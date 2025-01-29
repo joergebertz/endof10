@@ -1,0 +1,40 @@
+body {
+    color: #222;
+    font-family: sans-serif;
+    line-height: 1.5;
+    margin: 1rem auto;
+    max-width: 768px;
+    min-height: 99vh;
+    text-align: center;
+    color: #fff;
+    background: #285995;
+    background: radial-gradient(circle, #285995 0%, #13417b 75%);
+}
+
+header {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 1rem;
+}
+
+footer {
+    border-top: 1px solid #ddd;
+    margin-top: 1rem;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 1rem 0;
+}
+
+a,
+a:link {
+    color: #ff5;
+}
+a:visited {
+    color: #dd5;
+}
+a:hover,
+a:active {
+    color: #ff0;
+}

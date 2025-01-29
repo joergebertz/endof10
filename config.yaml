@@ -1,0 +1,7 @@
+baseURL: "https://endof10.org/"
+theme: "endof10"
+title: "End of 10"
+defaultContentLanguage: "en"
+enableGitInfo: true
+enableRobotsTXT: true
+buildFuture: true
