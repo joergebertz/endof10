@@ -9,7 +9,7 @@ Please check back later.
 
 ---
 
-Support for Windows 10 ends on Septermber 22, 2025.
+Support for Windows 10 ends on October 14, 2025.
 
 Microsoft wants you to buy a new computer.
 
