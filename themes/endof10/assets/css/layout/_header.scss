@@ -1,0 +1,17 @@
+header {
+    height: 5rem;
+    background: #0d2c54;
+    h1 {
+        margin: 0;
+        padding: 1.5rem;
+        font-size: 2rem;
+        line-height: 2rem;
+    }
+    a.siteTitle {
+        color: #fff;
+        text-decoration: none;
+        &:hover, &:focus, &:active {
+            text-decoration: underline;
+        }
+    }
+}

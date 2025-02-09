@@ -1,0 +1,4 @@
+<div class="box box-{{.Get `severity` }}">
+    {{ with .Get "title" }}<strong class="box-title">{{ . }}</strong>{{ end }}{{
+    .Inner | markdownify }}
+</div>

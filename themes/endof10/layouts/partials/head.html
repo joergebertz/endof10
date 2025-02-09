@@ -1,6 +1,7 @@
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width" />
-{{ hugo.Generator }}
-<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  {{ hugo.Generator }}
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
 {{ partialCached "head/css.html" . }}
 {{ partialCached "head/js.html" . }}

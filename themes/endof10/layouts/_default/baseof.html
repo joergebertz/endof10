@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 <html lang="{{ site.Language.LanguageCode }}" dir="{{ or site.Language.LanguageDirection `ltr` }}">
 <head>
-  {{ partial "head.html" . }}
+{{ partial "head.html" . }}
 </head>
 <body>
-  <header>
-    {{ partial "header.html" . }}
-  </header>
+  <header>{{ partial "header.html" . }}</header>
   <main>
+    <div class="box box-warning">
+      <strong class="box-title">Under Construction</strong>
+      This page is under construction. Please check back later.
+    </div>
     {{ block "main" . }}{{ end }}
   </main>
-  <footer>
-    {{ partial "footer.html" . }}
-  </footer>
+  <footer>{{ partial "footer.html" . }}</footer>
 </body>
 </html>

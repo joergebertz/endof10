@@ -1,0 +1,11 @@
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #333;
+    height: 10rem;
+    p {
+        max-width: 70ch;
+        margin: 1rem auto;
+    }
+}
