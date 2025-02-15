@@ -31,10 +31,14 @@ main {
 }
 
 hr {
-    max-width: 70ch;
+    max-width: 46rem;
     border: 0;
     border-top: 1px solid #ddd;
     margin: 1rem auto;
+}
+
+ol > li {
+    padding: 1rem;
 }
 
 a,

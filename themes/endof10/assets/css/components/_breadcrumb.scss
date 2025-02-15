@@ -8,6 +8,10 @@
         list-style: none;
         padding: 0;
         align-items: end;
+        li {
+            padding: 0;
+            margin: 0;
+        }
     }
 
     a, a:visited {

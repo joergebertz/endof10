@@ -2,4 +2,25 @@
 title: Linux Distros
 ---
 
-There are different packages of Linux, called distributions or distros. To make it easy to choose one that fits your needs, we have this tool.
+If you feel you're technically versed enough to do
+it yourself, here's a general guide to replace
+Windows 10 on your laptop.
+
+{{< box severity="warning" title="Do Backups!" >}}Before you start, make sure to back up any important
+data from the computer you're about to reinstall!{{< /box >}}
+
+1. **Download a new OS**{{< br >}}
+Download the operating system you want to install. If you
+don't know which one you want yet, this website can help:
+{{< br >}}
+{{< buttonLink href="#TODO" >}}distrochooser.de →{{< /buttonLink >}}
+2. **Flash to a USB key**{{< br >}}
+Flash the operating system to a USB stick using a standard
+tool, such as Etcher. This will overwrite all data on the USB
+stick, so make sure to back up the files you want to keep.
+{{< br >}}
+{{< buttonLink href="#TODO" >}}Get Etcher →{{< /buttonLink >}}
+3. **Boot and install on your computer**{{< br >}}
+Boot your computer from USB  you will need to know the
+correct keyboard combination beforehand. Then follow the
+instructions, and voilà! Welcome to your new, old computer!
