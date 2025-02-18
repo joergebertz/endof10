@@ -1,5 +1,5 @@
 ---
-title: Linux Distros
+title: DIY Install Guide
 ---
 
 If you feel you're technically versed enough to do

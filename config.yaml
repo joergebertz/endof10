@@ -5,3 +5,15 @@ defaultContentLanguage: "en"
 enableGitInfo: true
 enableRobotsTXT: true
 buildFuture: true
+
+menus:
+  main:
+    - name: Places
+      pageRef: /places
+      weight: 10
+    - name: Events
+      pageRef: /events
+      weight: 20
+    - name: DIY Install
+      pageRef: /install
+      weight: 30

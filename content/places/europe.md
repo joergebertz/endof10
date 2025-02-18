@@ -6,4 +6,4 @@ title: Europe
 
 In which country do search for support installin Linux?
 
-- [Germany](/groups/de/)
+- [Germany](/places/de/)

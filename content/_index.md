@@ -20,7 +20,7 @@ ready to help :)
 
 End of 10 is a project to help you do just that.
 
-{{< buttonLink href="/groups" >}}Find someone to help you →{{< /buttonLink >}}
+{{< buttonLink href="/places" >}}Find someone to help you →{{< /buttonLink >}}
 
 [Install Linux yourself →](/distros)
 
@@ -63,7 +63,7 @@ something else
 Then find your closest repair collective and go on using
 your brand-new old computer!
 
-{{< buttonLink href="/groups" >}}Save your old computer →{{< /buttonLink >}}
+{{< buttonLink href="/places" >}}Save your old computer →{{< /buttonLink >}}
 
 
 {{< box severity="warning" title="Under Construction" >}}This page isn't ready yet. If you want to support us making it ready, contact [KDE Eco](https://eco.kde.org/de/get-involved/){{< /box >}}
