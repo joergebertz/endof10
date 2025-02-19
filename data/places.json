@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Muster Repair Cafe",
+    "url": "https://example.com/",
+    "streetAddress": "Musterstraße 123",
+    "postalCode": "12345",
+    "addressLocality": "Musterstadt",
+    "addressRegion": "Musterland",
+    "addressCountry": "CA",
+    "latitude": 12.345678,
+    "longitude": 12.345678,
+    "email": "example@example.com",
+    "openingHours": "Mo,Tu,We,Th 09:00-12:00"
+  },
+  {
+    "name": "CCCHH (Z9)",
+    "url": "https://wiki.hamburg.ccc.de/club:z9:start",
+    "streetAddress": "Zeiseweg 9",
+    "postalCode": "22765",
+    "addressLocality": "Hamburg",
+    "addressRegion": "Hamburg",
+    "addressCountry": "DE",
+    "latitude": 53.5584128,
+    "longitude": 9.9447094,
+    "telephone": "+49 40 23830150"
+  },
+  {
+    "name": "TOPIO",
+    "url": "https://www.topio.info/repair-cafe-berlin-moabit.html",
+    "streetAddress": "Arminiusstraße 2-4",
+    "postalCode": "10551",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.52761,
+    "longitude": 13.33824,
+    "email": "reparierbar@topio.info",
+    "openingHours": "Mo 15:00-18:00"
+  },
+  {
+    "name": "resist.berlin",
+    "url": "https://resist.berlin",
+    "addressCountry": "DE"
+  },
+  {
+    "name": "Some other place"
+  }
+]

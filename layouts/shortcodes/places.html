@@ -1,0 +1,18 @@
+{{ $filterCountry := .Get "country" }}
+<ul>
+{{ range $place := .Site.Data.places }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}
+  <li>
+      <h3>Example Data: {{ with .url }}<a href="{{ . }}" target="_blank">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</h3>
+      {{ if or .streetAddress .latitude }}<p>
+        {{ if .streetAddress }}{{ .streetAddress }}, {{ .postalCode }} {{ .addressLocality }}{{ end }}
+        {{ if and .latitude .longitude }}(<a href="http://www.openstreetmap.org/?mlat={{ .latitude }}&mlon={{ .longitude }}#map=18/{{ .latitude }}/{{ .longitude }}&layers=T" target="_blank">OpenStreetMap</a> oder <a href="https://www.google.com/maps/search/?api=1&query={{ .latitude }}%2C{{ .longitude }}" target="_blank">Google Maps</a>){{ end }}
+      </p>{{ end }}
+      {{ with .openingHours }}<p>{{ . }}</p>{{ end }}
+      {{ if or .url .telephone .email }}<p>
+        {{ with .url }}<a href="{{ . }}" target="_blank">Website</a>{{ end }}
+        {{ with .telephone }}<a href="tel:{{ . }}"><span class="sr-only">telephone: </span>{{ . }}</a>{{ end }}
+        {{ with .email }}<a href="mailto:{{ . }}"><span class="sr-only">email: </span>{{ . }}</a>{{ end }}
+      </p>{{ end }}
+  </li>
+{{ end }}{{ end }}
+</ul>

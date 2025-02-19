@@ -6,12 +6,12 @@ title: Repair Shops and other places
 
 Here is a list of groups and collectives that can help you installing Linux on your device.
 
+{{< places >}}
+
 # Where are you located?
 
-{{< buttonLink href="/places/africa/" >}}Africa{{< /buttonLink >}}
-{{< buttonLink href="/places/americas/" >}}Americas{{< /buttonLink >}}
-{{< buttonLink href="/places/asia/" >}}Asia{{< /buttonLink >}}
-{{< buttonLink href="/places/australia/" >}}Australia{{< /buttonLink >}}
-{{< buttonLink href="/places/europe/" >}}Europe{{< /buttonLink >}}
-
----
+- [Africa](/places/africa/)
+- [Americas](/places/americas/)
+- [Asia](/places/asia/)
+- [Australia](/places/australia/)
+- [Europe](/places/europe/)
