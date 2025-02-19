@@ -1,8 +1,8 @@
 <nav aria-label="Breadcrumb" class="breadcrumb">
-    <ol>
-    {{- range .Ancestors.Reverse }}
+    <ol class="breadcrumb-ol">
+        {{- range .Ancestors.Reverse }}
         <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-    {{- end }}
-    <li><span aria-current="page">{{ .Title }}</span></li>
+        {{- end }}
+        <li><span aria-current="page">{{ .Title }}</span></li>
     </ol>
 </nav>

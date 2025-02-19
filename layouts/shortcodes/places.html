@@ -1,5 +1,5 @@
 {{ $filterCountry := .Get "country" }}
-<ul>
+<ul class="places">
 {{ range $place := .Site.Data.places }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}
   <li>
       <h3>Example Data: {{ with .url }}<a href="{{ . }}" target="_blank">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</h3>

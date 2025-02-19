@@ -10,17 +10,17 @@ Windows 10 on your laptop.
 data from the computer you're about to reinstall!{{< /box >}}
 
 1. **Download a new OS**{{< br >}}
-Download the operating system you want to install. If you
-don't know which one you want yet, this website can help:
-{{< br >}}
-{{< buttonLink href="#TODO" >}}distrochooser.de →{{< /buttonLink >}}
+   Download the operating system you want to install. If you
+   don't know which one you want yet, this website can help:
+   {{< br >}}
+   {{< buttonLink href="#TODO" >}}distrochooser.de →{{< /buttonLink >}}
 2. **Flash to a USB key**{{< br >}}
-Flash the operating system to a USB stick using a standard
-tool, such as Etcher. This will overwrite all data on the USB
-stick, so make sure to back up the files you want to keep.
-{{< br >}}
-{{< buttonLink href="#TODO" >}}Get Etcher →{{< /buttonLink >}}
+   Flash the operating system to a USB stick using a standard
+   tool, such as Etcher. This will overwrite all data on the USB
+   stick, so make sure to back up the files you want to keep.
+   {{< br >}}
+   {{< buttonLink href="#TODO" >}}Get Etcher →{{< /buttonLink >}}
 3. **Boot and install on your computer**{{< br >}}
-Boot your computer from USB  you will need to know the
-correct keyboard combination beforehand. Then follow the
-instructions, and voilà! Welcome to your new, old computer!
+   Boot your computer from USB  you will need to know the
+   correct keyboard combination beforehand. Then follow the
+   instructions, and voilà! Welcome to your new, old computer!

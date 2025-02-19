@@ -1,10 +1,10 @@
 ---
-title: Repair Shops and other places
+title: Where can I find Linux support?
 ---
 
 {{< box severity="info" title="Call for Contribution" >}}If you are aware of any group, that is missing, please contact us under TBD.{{< /box >}}
 
-Here is a list of groups and collectives that can help you installing Linux on your device.
+Here is a list of repair cafes, independent shops, organizations, groups and collectives that can help you installing Linux on your device.
 
 {{< places >}}
 
