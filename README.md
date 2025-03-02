@@ -2,10 +2,64 @@
 
 [![Build Status](https://binary-factory.kde.org/buildStatus/icon?job=Website_endof10-org)](https://binary-factory.kde.org/job/Website_endof10-org/)
 
-As a (Hu)Go module, it requires both Hugo and Go to work.
+As a (Hu)Go website, it requires both Hugo and Go to work.
 
 ### Development
+
 You can start it with `hugo server` and then open your browser at `http://localhost:1313`.
 
 ### I18n
+
 Will be setup later
+
+## Data
+
+### Places
+
+The places are stored in `data/places.json` and an entry in that array looks like the following:
+
+```json
+{
+  "name": "Example Repair Cafe",
+  "url": "https://example.com/",
+  "streetAddress": "Musterstraße 123",
+  "postalCode": "12345",
+  "addressLocality": "Musterstadt",
+  "addressRegion": "Musterland",
+  "addressCountry": "DE",
+  "latitude": 12.345678,
+  "longitude": 12.345678,
+  "email": "example@example.com",
+  "telephone": "+491631737743",
+  "openingHours": "Mo,Tu,We,Th 09:00-12:00"
+}
+```
+
+Allowed are the field from the
+[Schema.org PostalAddress](https://schema.org/PostalAddress):
+
+- `streetAddress`: The street address.
+- `postalCode`: The postal code.
+- `addressLocality`: The locality in which the street address is, and which is
+  in the region.
+- `addressRegion`: The region in which the locality is, and which is in the
+  country.
+- `addressCountry`: The country in 2-letter ISO 3166-1 alpha-2 format.
+
+And the following fields from the
+[Schema.org Organization](https://schema.org/Organization):
+
+- `name`: The name of the organization.
+- `url`: The URL of the place/organization.
+- `latitude`: The latitude of the place.
+- `longitude`: The longitude of the place.
+- `email`: The email to cantact to communicate with the people doing the linux
+  installation on the place.
+- `telephone`: The telephone number to contact the people doing the linux
+  installation on the place.
+
+As well as the
+
+- [`openingHours` property](https://schema.org/openingHours): The opening hours
+  where people can come to get help with installing linux. This has to be in
+  the format specified there.
