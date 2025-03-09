@@ -13,14 +13,14 @@ data from the computer you're about to reinstall!{{< /box >}}
    Download the operating system you want to install. If you
    don't know which one you want yet, this website can help:
    {{< br >}}
-   {{< buttonLink href="#TODO" >}}distrochooser.de →{{< /buttonLink >}}
+   {{< buttonLink href="https://distrochooser.de/" target="_blank" >}}distrochooser.de →{{< /buttonLink >}}
 2. **Flash to a USB key**{{< br >}}
    Flash the operating system to a USB stick using a standard
    tool, such as Etcher. This will overwrite all data on the USB
    stick, so make sure to back up the files you want to keep.
    {{< br >}}
-   {{< buttonLink href="#TODO" >}}Get Etcher →{{< /buttonLink >}}
+   {{< buttonLink href="https://etcher.balena.io/" target="_blank" >}}Get Etcher →{{< /buttonLink >}}
 3. **Boot and install on your computer**{{< br >}}
-   Boot your computer from USB  you will need to know the
+   Boot your computer from USB you will need to know the
    correct keyboard combination beforehand. Then follow the
    instructions, and voilà! Welcome to your new, old computer!

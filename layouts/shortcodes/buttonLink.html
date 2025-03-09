@@ -1,1 +1,1 @@
-<a class="btn" href="{{.Get `href` | relURL }}">{{ .Inner }}</a>
+<a class="btn" href="{{.Get `href` | relURL }}"{{ with (.Get `target`) }} target="{{ . }}"{{end}}>{{ .Inner }}</a>
