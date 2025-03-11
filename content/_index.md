@@ -2,7 +2,7 @@
 title: End of 10
 ---
 
-{{< homeTeaser >}}
+{{< homeTeaser src="/laptop.svg" alt="Use your old computer but with fresh new software." >}}
 Support for Windows 10 ends on October 14, 2025.
 
 Microsoft wants you to buy a new computer.
