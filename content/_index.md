@@ -2,13 +2,18 @@
 title: End of 10
 ---
 
-{{< homeTeaser src="/laptop.svg" alt="Use your old computer but with fresh new software." >}}
+{{< div class="homeTeaser" >}}
+  {{< div >}}{{< md >}}
 Support for Windows 10 ends on October 14, 2025.
 
 Microsoft wants you to buy a new computer.
 
 But what if you could make your current one fast and secure again?
-{{< /homeTeaser >}}
+  {{< /md >}}{{< /div >}}
+  {{< div >}}{{< md >}}
+![Use your old computer but with fresh new software.](/laptop.svg)
+  {{< /md >}}{{< /div >}}
+{{< /div >}}
 
 If you bought your computer after 2010, there's most likely no
 reason to throw it out. By just installing an up-to-date GNU/Linux
@@ -24,13 +29,13 @@ End of 10 is a project to help you do just that.
 
 [Install Linux yourself →](/distros)
 
-{{< card >}}
+{{< div class="card" >}}
 {{< p >}}Would you like to help others keep their computer alive after Windows 10?{{< /p >}}
 
 {{< p >}}{{< buttonLink href="/expert-signup" >}}Sign up as repair collective →{{< /buttonLink >}}{{< /p >}}
 
-{{< p >}}{{< buttonLink href="/expert-help" >}}I have expertise and want to help →{{< /buttonLink >}}{{< /p >}}
-{{< /card >}}
+{{< p >}}{{< buttonLink href="/expert-help" class="btn_small" >}}I have expertise and want to help →{{< /buttonLink >}}{{< /p >}}
+{{< /div >}}
 
 ## **5 Reasons** to update your old computer with GNU/Linux software
 
