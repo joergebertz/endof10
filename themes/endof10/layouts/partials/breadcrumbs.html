@@ -1,3 +1,4 @@
+{{ if eq $.Params.breadcrumbs true }}
 <nav aria-label="Breadcrumb" class="breadcrumb">
     <ol class="breadcrumb-ol">
         {{- range .Ancestors.Reverse }}
@@ -6,3 +7,4 @@
         <li><span aria-current="page">{{ .Title }}</span></li>
     </ol>
 </nav>
+{{ end }}

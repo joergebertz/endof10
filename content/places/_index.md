@@ -10,8 +10,5 @@ Here is a list of repair cafes, independent shops, organizations, groups and col
 
 # Where are you located?
 
-- [Africa](/places/africa/)
-- [Americas](/places/americas/)
-- [Asia](/places/asia/)
-- [Australia](/places/australia/)
-- [Europe](/places/europe/)
+- [Germany](/places/de/)
+- [Add a place in another country]()
