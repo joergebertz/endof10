@@ -17,3 +17,25 @@ menus:
     - name: DIY Install
       pageRef: /install
       weight: 30
+  footer:
+    - name: Places
+      pageRef: /places
+      weight: 20
+    - name: Events
+      pageRef: /events
+      weight: 30
+    - name: DIY Install
+      pageRef: /install
+      weight: 40
+    - name: Team
+      pageRef: /team
+      weight: 50
+    - name: Add repair collective
+      url:
+      weight: 60
+    - name: Add Event
+      url:
+      weight: 70
+    - name: Website source
+      url: https://invent.kde.org/websites/endof10-org
+      weight: 80

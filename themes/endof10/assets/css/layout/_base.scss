@@ -17,10 +17,13 @@
     box-sizing: border-box;
 }
 
+html {
+    font-size: 137.5%;
+}
+
 body {
     color: #222;
     font-family: InterVariable, Helvetica, Roboto, sans-serif;
-    font-size: 22px;
     font-weight: 500;
     font-optical-sizing: auto;
     line-height: 1.5;
@@ -33,9 +36,9 @@ body {
 
 main {
     padding: 2rem 0;
-    min-height: calc(100vh - 15rem);
+    min-height: calc(100vh - 21.2rem);
     @media (max-width: 70rem) {
-        min-height: calc(100vh - 20rem);
+        min-height: calc(100vh - 25rem);
     }
 
     p,

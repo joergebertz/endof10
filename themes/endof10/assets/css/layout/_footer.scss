@@ -1,11 +1,45 @@
 footer {
-    display: flex;
-    justify-content: center;
-    align-items: center;
     background: #333;
-    height: 10rem;
+    padding: 1rem;
+    font-size: 0.9rem;
     p {
-        max-width: 70ch;
+        max-width: 46rem;
         margin: 1rem auto;
+    }
+    nav {
+        max-width: 47rem;
+        margin: 1rem auto 2rem;
+    }
+    nav > ul {
+        display: grid;
+        max-width: 40rem;
+        padding: 0;
+        justify-items: stretch;
+        align-items: stretch;
+        gap: 0.3rem 1rem;
+        grid-auto-flow: column;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+
+        @media (max-width: 50rem) {
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr;
+        }
+
+        li {
+            list-style: none;
+            min-width: 5rem;
+            a {
+                display: block;
+                padding: 0.25rem 0.5rem;
+                border-radius: 0.5rem;
+
+                &:hover,
+                &:focus {
+                    color: #fff;
+                    background: #444;
+                }
+            }
+        }
     }
 }
