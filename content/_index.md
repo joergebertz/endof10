@@ -33,8 +33,6 @@ End of 10 is a project to help you do just that.
 {{< p >}}Would you like to help others keep their computer alive after Windows 10?{{< /p >}}
 
 {{< p >}}{{< buttonLink href="/expert-signup" >}}Sign up as repair collective →{{< /buttonLink >}}{{< /p >}}
-
-{{< p >}}{{< buttonLink href="/expert-help" class="btn_small" >}}I have expertise and want to help →{{< /buttonLink >}}{{< /p >}}
 {{< /div >}}
 
 ## **5 Reasons** to update your old computer with GNU/Linux software
