@@ -5,6 +5,7 @@ defaultContentLanguage: "en"
 enableGitInfo: true
 enableRobotsTXT: true
 buildFuture: true
+taxonomies: []
 
 menus:
   main:
