@@ -4,7 +4,7 @@
   <li>
     <h3>{{ with .url }}<a href="{{ . }}" target="_blank">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</h3>
     {{ if or .streetAddress .latitude }}<p>
-      🗺 {{ if .streetAddress }}{{ .streetAddress }}, {{ .postalCode }} {{ .addressLocality }}{{ if not $filterCountry }}, {{ .addressCountry }}{{ end }}{{ end }}
+    🗺 {{ if .streetAddress }}{{ .streetAddress }}, {{ .postalCode }} {{ .addressLocality }}{{ if not $filterCountry }}, <span class="country">{{ .addressCountry }}</span>{{ end }}{{ end }}
         {{ if and .latitude .longitude }}(<a href="http://www.openstreetmap.org/?mlat={{ .latitude }}&mlon={{ .longitude }}#map=18/{{ .latitude }}/{{ .longitude }}&layers=T" target="_blank">OpenStreetMap</a>){{ end }}
     </p>{{ end }}
     {{ with .openingHours }}<p>{{ . }}</p>{{ end }}

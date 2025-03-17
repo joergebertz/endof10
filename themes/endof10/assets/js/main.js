@@ -20,6 +20,19 @@ const init = () => {
     searchDiv.append(searchInput);
     searchableList.parentNode.insertBefore(searchDiv, searchableList);
   }
+
+  const countries = document.getElementsByClassName("country");
+  if (countries.length > 0) {
+    const locale =
+      document.getElementsByTagName("html")[0]?.getAttribute("lang") ?? "en";
+    const regions = new Intl.DisplayNames(locale, { type: "region" });
+    for (const country of countries) {
+      const countryName = regions.of(country.innerText);
+      if (countryName) {
+        country.innerText = countryName;
+      }
+    }
+  }
 };
 
 if (document.readyState !== "loading") {
