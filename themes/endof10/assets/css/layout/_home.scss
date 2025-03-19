@@ -1,5 +1,6 @@
 main > .home {
     text-align: center;
+    padding: 0 1rem;
 
     h2 {
     	margin-top: 4rem;
@@ -8,7 +9,7 @@ main > .home {
     h2 strong {
         display: block;
         font-size: 3rem;
-        margin-top: 14rem;
+        margin-top: 10rem;
         &:before {
             content: " ";
             margin: -6rem 12.5rem;
@@ -20,11 +21,15 @@ main > .home {
         }
     }
 
+    p {
+    		max-width: 30rem;
+    }
+
     .card {
         margin: 4rem auto 6rem;
-        padding: 1rem;
+        padding: 1rem 2rem;
         border-radius: 3rem;
-        max-width: 51rem;
+        max-width: 30rem;
         background: #21497a;
         background: linear-gradient(0deg, #21497a 0%, #0e315c 75%);
     }
@@ -42,6 +47,7 @@ main > .home {
         div > img {
             width: 100%;
             height: auto;
+            transform: scale(1.1);
         }
     }
     @media (min-width: 60rem) {
