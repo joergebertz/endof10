@@ -21,6 +21,12 @@ html {
     font-size: 137.5%;
 }
 
+@media (min-width: 700px) {
+	html {
+	    font-size: 180%;
+	}
+}
+
 body {
     color: #222;
     font-family: InterVariable, Helvetica, Roboto, sans-serif;
