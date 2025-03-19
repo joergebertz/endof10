@@ -23,14 +23,14 @@ Installing an OS may sound difficult, but you don't have to
 go it alone! With any luck, there are people in your area
 ready to help!
 
-{{< buttonLink href="/places" >}}Find someone to help you →{{< /buttonLink >}}
+{{< buttonLink href="/places" >}}Find someone to help&nbspyou&nbsp→{{< /buttonLink >}}
 
 [Install Linux yourself →](/distros)
 
 {{< div class="card" >}}
-{{< p >}}Would you like to help others keep their computer alive after Windows 10?{{< /p >}}
+{{< p >}}Would you like to help others keep their computer alive after Windows&nbsp10?{{< /p >}}
 
-{{< p >}}{{< buttonLink href="/expert-signup" >}}Sign up as repair collective →{{< /buttonLink >}}{{< /p >}}
+{{< p >}}{{< buttonLink href="/expert-signup" >}}Sign up as repair collective&nbsp→{{< /buttonLink >}}{{< /p >}}
 {{< /div >}}
 
 {{< div class="spacer" >}} {{< /div >}}
@@ -61,4 +61,4 @@ ready to help!
 Then find your closest repair cafe or independent computer shop
 and enjoy a brand-new, old computer!
 
-{{< buttonLink href="/places" >}}Repair your old computer →{{< /buttonLink >}}
+{{< buttonLink href="/places" >}}Repair your old computer&nbsp→{{< /buttonLink >}}
