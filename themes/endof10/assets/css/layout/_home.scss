@@ -49,9 +49,9 @@ main > .home {
             width: 100%;
             height: auto;
             transform: scale(1.1);
+            margin: 1rem 0 0;
         }
         p {
-			margin-bottom: 1.4em;
         }
     }
     @media (min-width: 60rem) {
@@ -62,6 +62,8 @@ main > .home {
             align-content: center;
             max-width: 90rem;
             gap: 5rem;
+			margin-bottom: 1.2em;
+			max-width: 17em;
         }
     }
 }
