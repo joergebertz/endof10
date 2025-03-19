@@ -38,6 +38,7 @@ main > .home {
         font-size: 1.5rem;
         margin: 2rem auto;
         padding: 1rem;
+        line-height: 1.2;
 
         div {
             max-width: 37rem;
@@ -48,6 +49,9 @@ main > .home {
             width: 100%;
             height: auto;
             transform: scale(1.1);
+        }
+        p {
+			margin-bottom: 1.4em;
         }
     }
     @media (min-width: 60rem) {
