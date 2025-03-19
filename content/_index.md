@@ -23,7 +23,7 @@ Installing an OS may sound difficult, but you don't have to
 go it alone! With any luck, there are people in your area
 ready to help!
 
-{{< buttonLink href="/places" >}}Find someone to help&nbspyou&nbsp→{{< /buttonLink >}}
+{{< buttonLink class="large" href="/places" >}}Find someone to help&nbspyou&nbsp→{{< /buttonLink >}}
 
 [Install Linux yourself →](/distros)
 
