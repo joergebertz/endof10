@@ -35,6 +35,8 @@ End of 10 is a project to help you do just that.
 {{< p >}}{{< buttonLink href="/expert-signup" >}}Sign up as repair collective →{{< /buttonLink >}}{{< /p >}}
 {{< /div >}}
 
+{{< div class="spacer" >}} {{< /div >}}
+
 ## **5 Reasons** to update your old computer with GNU/Linux software
 
 1. **It's waaaaay cheaper**{{< br >}}

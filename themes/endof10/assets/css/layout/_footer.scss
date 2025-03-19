@@ -1,7 +1,9 @@
 footer {
-    background: #333;
+    background: #082142;
     padding: 1rem;
+    margin-top: 4rem;
     font-size: 0.9rem;
+    color: #fffa;
     p {
         max-width: 46rem;
         margin: 1rem auto;
@@ -33,12 +35,6 @@ footer {
                 display: block;
                 padding: 0.25rem 0.5rem;
                 border-radius: 0.5rem;
-
-                &:hover,
-                &:focus {
-                    color: #fff;
-                    background: #444;
-                }
             }
         }
     }

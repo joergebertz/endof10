@@ -111,14 +111,17 @@ ol:not(.breadcrumb-ol) {
 
 a,
 a:link {
-    color: #ff5;
+    color: inherit;
 }
 a:visited {
-    color: #dd5;
+    color: inherit;
 }
 a:hover,
 a:active {
-    color: #ff0;
+    color: inherit;
+    background-color: #fff2;
+    border-radius: 2px;
+    box-shadow: 0 0 0 4px #fff2;
 }
 
 .sr-only {
