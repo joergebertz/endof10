@@ -21,9 +21,7 @@ operating system you can keep using it for years to come.
 
 Installing an OS may sound difficult, but you don't have to
 go it alone! With any luck, there are people in your area
-ready to help :)
-
-End of 10 is a project to help you do just that.
+ready to help!
 
 {{< buttonLink href="/places" >}}Find someone to help you →{{< /buttonLink >}}
 
