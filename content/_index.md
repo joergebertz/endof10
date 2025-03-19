@@ -35,19 +35,19 @@ ready to help!
 
 {{< div class="spacer" >}} {{< /div >}}
 
-## **5 Reasons** to update your old computer with GNU/Linux software
+## **5 Reasons** to upgrade your old computer to GNU/Linux
 
 1. **It's waaaaay cheaper**{{< br >}}
-   A new laptop costs money, a lot of money. Repair cafes will help
-   you, often for free. Software updates are also free, forever.
-   Show your support for both with donations!
+   A new laptop costs a lot of money. Repair cafes will often help
+   you for free. Software updates are also free, forever.
+   You can of course show your support for both with donations!
 2. **No ads, no spying**{{< br >}}
-   Windows comes with lots of ads and spyware nowadays, which will
-   slow down your computer … and increase your energy bill.
+   Windows comes with lots of ads and spyware nowadays,
+   slowing down your computer and increasing your energy bill.
 3. **Good for the planet**{{< br >}}
    Production of a computer accounts for 75+% of carbon emissions
-   over its lifecycle, and yet we throw away functioning devices
-   because of software, unnecessarily.
+   over its lifecycle. Keeping a functioning device longer is a hugely
+   effective way to reduce emissions.
 4. **Community support**{{< br >}}
    If you have any issues with your computer, the local repair cafe
    and independent computer shop are there for you. You can often
@@ -59,6 +59,6 @@ ready to help!
 ## Convinced?
 
 Then find your closest repair cafe or independent computer shop
-and enjoy a brand-new, old computer!
+and enjoy your brand-new, old computer!
 
 {{< buttonLink href="/places" >}}Repair your old computer&nbsp→{{< /buttonLink >}}
