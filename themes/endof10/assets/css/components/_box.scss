@@ -1,5 +1,4 @@
 .box {
-	display: block;
     width: 22rem;
     max-width: 90%;
     margin: 1rem auto;
@@ -12,7 +11,6 @@
     font-size: 0.7rem;
 
     &.box-warning {
-    		display: visible;
         background: #f5f1de;
         border-color: #e2bb0b;
     }
