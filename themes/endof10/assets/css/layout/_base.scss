@@ -112,6 +112,7 @@ ol:not(.breadcrumb-ol) {
 a,
 a:link {
     color: inherit;
+    border-radius: 0.3rem;
 }
 a:visited {
     color: inherit;
@@ -120,7 +121,6 @@ a:hover,
 a:active {
     color: inherit;
     background-color: #fff2;
-    border-radius: 2px;
     box-shadow: 0 0 0 4px #fff2;
 }
 
