@@ -18,7 +18,13 @@
 }
 
 html {
-    font-size: 137.5%;
+    font-size: 100%;
+}
+
+@media (min-width: 400px) {
+	html {
+	    font-size: 140%;
+	}
 }
 
 @media (min-width: 700px) {
