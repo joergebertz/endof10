@@ -6,7 +6,7 @@ If you feel you're technically versed enough to do
 it yourself, here's a general guide to replace
 Windows 10 on your laptop.
 
-{{< box severity="warning" title="Do Backups!" >}}Before you start, make sure to back up any important
+{{< box severity="warning" >}}⚠️ **Do Backups!** ⚠️ Before you start, make sure to back up any important
 data from the computer you're about to reinstall!{{< /box >}}
 
 1. **Download a new OS**{{< br >}}
