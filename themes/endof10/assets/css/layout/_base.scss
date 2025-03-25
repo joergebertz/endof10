@@ -22,15 +22,15 @@ html {
 }
 
 @media (min-width: 400px) {
-	html {
-	    font-size: 140%;
-	}
+    html {
+        font-size: 140%;
+    }
 }
 
 @media (min-width: 700px) {
-	html {
-	    font-size: 180%;
-	}
+    html {
+        font-size: 180%;
+    }
 }
 
 body {
@@ -137,10 +137,10 @@ a:active {
 }
 
 .sr-only {
-  position: absolute;
-  left: -10000px;
-  top: auto;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
 }

@@ -9,13 +9,13 @@ a.btn {
     transition: all 0.35s cubic-bezier(0.17, 0.89, 0.32, 1.28);
 
     &.large {
-		margin: 1rem 0 0;
-	    padding: 0.8rem 2.6rem;
-	    font-size: 1.2em;
+        margin: 1rem 0 0;
+        padding: 0.8rem 2.6rem;
+        font-size: 1.2em;
     }
 
     &:hover {
-	box-shadow: 0 0 0 3px #fff4;
+        box-shadow: 0 0 0 3px #fff4;
     }
 
     &:active {
