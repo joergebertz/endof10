@@ -11,15 +11,17 @@
     "longitude": 12.345678,
     "email": "example@example.com",
     "telephone": "+49 123 456789",
-    "openingHours": "Mo,Tu,We,Th 09:00-12:00"
+    "openingHours": "Mo,Tu,We,Th 09:00-12:00",
+    "estimatedCost": "15 €"
   },
   {
     "name": " Cafe Repair de Muster",
     "latitude": 12.345678,
     "longitude": 12.345678,
     "email": "example@example.com",
-    "telephone": "+49 123 456789",
-    "openingHours": "Mo,Tu,We,Th 09:00-12:00"
+    "telephone": "+49 123 456789",
+    "openingHours": "Mo,Tu,We,Th 09:00-12:00",
+    "estimatedCost": "Free"
   },
   {
     "name": "My Hometown Repair Cafe",
@@ -29,7 +31,8 @@
     "addressLocality": "Paris",
     "addressRegion": "Île-de-France",
     "addressCountry": "FR",
-    "telephone": "+49 123 456789"
+    "telephone": "+49 123 456789",
+    "estimatedCost": "Free"
   },
   {
     "name": "Muster Repair Cafe",

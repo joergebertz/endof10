@@ -8,12 +8,12 @@
         {{ if and .latitude .longitude }}(<a href="http://www.openstreetmap.org/?mlat={{ .latitude }}&mlon={{ .longitude }}#map=18/{{ .latitude }}/{{ .longitude }}&layers=T" target="_blank">OpenStreetMap</a>){{ end }}
     </p>{{ end }}
     {{ with .openingHours }}<p>{{ . }}</p>{{ end }}
-    {{ if or .url .telephone .email }}<ul>
+    {{ if or .url .telephone .email .estimatedCost }}<ul>
       {{ with .url }}<li>🔗 <a href="{{ . }}" target="_blank">Website</a></li>{{ end }}
       {{ with .telephone }}<li>✆ <a href="tel:{{ . }}"><span class="sr-only">telephone: </span>{{ . }}</a></li>{{ end }}
       {{ with .email }}<li>📧 <a href="mailto:{{ . }}"><span class="sr-only">email: </span>{{ . }}</a></li>{{ end }}
+      {{ with .estimatedCost }}<li>💶 <span class="sr-only">costs: </span>{{ . }}</li>{{ end }}
     </ul>{{ end }}
   </li>
 {{ end }}{{ end }}
 </ul>
-

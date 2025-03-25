@@ -31,7 +31,8 @@ The places are stored in `data/places.json` and an entry in that array looks lik
   "longitude": 12.345678,
   "email": "example@example.com",
   "telephone": "+491631737743",
-  "openingHours": "Mo,Tu,We,Th 09:00-12:00"
+  "openingHours": "Mo,Tu,We,Th 09:00-12:00",
+  "estimatedCost": "Free"
 }
 ```
 
@@ -63,3 +64,7 @@ As well as the
 - [`openingHours` property](https://schema.org/openingHours): The opening hours
   where people can come to get help with installing linux. This has to be in
   the format specified there.
+- [`estimatedCost` property](https://schema.org/estimatedCost) The estimated
+  costs for installing GNU/Linux as free text. This can be "Free", "Donation",
+  "Pay as much as you want", "10€", "10-20€", "20€+" or whatever describes the
+  costs best.
