@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Muster Event",
+    "startDate": "2025-05-01T19:00:00Z",
+    "endDate": "2025-05-01T22:00:00Z",
+    "description": "We install Linux together.",
+    "inLanguage": "de",
+    "url": "https://example.com/",
+    "streetAddress": "Musterstraße 123",
+    "postalCode": "12345",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 12.345678,
+    "longitude": 12.345678,
+    "email": "example@example.com",
+    "telephone": "+49 123 456789",
+    "estimatedCost": "15 €",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Event de Muster",
+    "startDate": "2025-05-01T19:00:00Z",
+    "endDate": "2025-05-01T22:00:00Z",
+    "inLanguage": "en",
+    "latitude": 12.345678,
+    "longitude": 12.345678,
+    "email": "example@example.com",
+    "telephone": "+49 123 456789",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode"
+  },
+  {
+    "name": "Some other Event",
+    "startDate": "2025-05-01T19:00:00Z",
+    "endDate": "2025-05-01T22:00:00Z",
+    "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode"
+  }
+]

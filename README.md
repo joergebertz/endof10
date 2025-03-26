@@ -68,3 +68,67 @@ As well as the
   costs for installing GNU/Linux as free text. This can be "Free", "Donation",
   "Pay as much as you want", "10€", "10-20€", "20€+" or whatever describes the
   costs best.
+
+### Events
+
+The places are stored in `data/events.json` and an entry in that array looks like the following:
+
+```json
+{
+  "name": "Example Event",
+  "startDate": "2025-05-01T19:00:00Z",
+  "endDate": "2025-05-01T22:00:00Z",
+  "description": "We install Linux together.",
+  "inLanguage": "de",
+  "url": "https://example.com/",
+  "streetAddress": "Musterstraße 123",
+  "postalCode": "12345",
+  "addressLocality": "Musterstadt",
+  "addressRegion": "Musterland",
+  "addressCountry": "DE",
+  "latitude": 12.345678,
+  "longitude": 12.345678,
+  "email": "example@example.com",
+  "telephone": "+491631737743",
+  "estimatedCost": "Free",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+}
+```
+
+Allowed are the field from the
+[Schema.org PostalAddress](https://schema.org/PostalAddress) for the location
+of the event if it is not an online only event:
+
+- `streetAddress`: The street address.
+- `postalCode`: The postal code.
+- `addressLocality`: The locality in which the street address is, and which is
+  in the region.
+- `addressRegion`: The region in which the locality is, and which is in the
+  country.
+- `addressCountry`: The country in 2-letter ISO 3166-1 alpha-2 format.
+
+And the following fields from the
+[Schema.org Event](https://schema.org/Event):
+
+- `name`: The name of the event.
+- `description`: The name of the event.
+- `url`: The URL of the event.
+- `startDate`: The start date and time of the event as ISO 8601 string.
+- `endDate`: The end date and time of the event as ISO 8601 string.
+- `inLanguage`: The language of the event in 2-letter ISO 639-1 format.
+- `eventAttendanceMode`: The attendance mode of the event. Can be
+  `https://schema.org/OfflineEventAttendanceMode` or
+  `https://schema.org/OnlineEventAttendanceMode` or
+  `https://schema.org/MixedEventAttendanceMode`.
+
+As well as the
+
+- `email`: The email to cantact to communicate with the people organizing the
+  event.
+- `telephone`: The telephone number to contact the people organizing the event.
+- `latitude`: The latitude of where the event is happening.
+- `longitude`: The longitude of where the event is happening.
+- [`estimatedCost` property](https://schema.org/estimatedCost) The estimated
+  costs for installing GNU/Linux as free text. This can be "Free", "Donation",
+  "Pay as much as you want", "10€", "10-20€", "20€+" or whatever describes the
+  costs best.
