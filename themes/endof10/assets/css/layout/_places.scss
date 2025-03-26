@@ -12,9 +12,17 @@
     }
 }
 
-ul.places {
+ul.places, ul.events {
     margin: 1rem auto;
     padding: 0;
+    .inLanguage {
+        display: inline-block;
+        padding: 0.1rem 0.3rem;
+        background: #21497a;
+        color: #fffa;
+        font-size: 0.8rem;
+        border-radius: 0.5rem;
+    }
 
     > li {
         background: #21497a;

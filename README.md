@@ -123,11 +123,14 @@ And the following fields from the
 
 As well as the
 
-- `email`: The email to cantact to communicate with the people organizing the
-  event.
-- `telephone`: The telephone number to contact the people organizing the event.
-- `latitude`: The latitude of where the event is happening.
-- `longitude`: The longitude of where the event is happening.
+- [`email` property](https://schema.org/email): The email to cantact to
+  communicate with the people organizing the event.
+- [`telephone` property](https://schema.org/telephone): The telephone number to
+  contact the people organizing the event.
+- [`latitude` property](https://schema.org/latitude): The latitude of where the
+  event is happening. Needed to link to OpenStreetMap.
+- [`longitude` property](https://schema.org/longitude): The longitude of where
+  the event is happening. Needed to link to OpenStreetMap.
 - [`estimatedCost` property](https://schema.org/estimatedCost) The estimated
   costs for installing GNU/Linux as free text. This can be "Free", "Donation",
   "Pay as much as you want", "10€", "10-20€", "20€+" or whatever describes the

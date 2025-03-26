@@ -1,0 +1,22 @@
+{{ $filterCountry := .Get "country" }}
+<ul class="events searchable">
+{{ range $place := .Site.Data.events }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}
+  <li>
+    <h3>{{ with .url }}<a href="{{ . }}" target="_blank">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}{{ with .inLanguage }} <span class="inLanguage">{{ . }}</span>{{ end }}</h3>
+    <p>⏰ <span class="sr-only">start: </span>{{ with .startDate }}<time class="startDate" datetime="{{ . }}">{{ time.Format ":date_full" . }} {{ time.Format ":time_long" . }}</time>{{ end }}{{ with .endDate }} (end: <time class="endDate" datetime="{{ . }}">{{ time.Format ":date_full" . }} {{ time.Format ":time_medium" . }}</time>){{ end }}</p>
+    {{ with .description }}<p>{{ . }}</p>{{ end }}
+    {{ if or .streetAddress .latitude }}<p>
+    🗺 {{ if .streetAddress }}{{ .streetAddress }}, {{ .postalCode }} {{ .addressLocality }}{{ if not $filterCountry }}, <span class="country">{{ .addressCountry }}</span>{{ end }}{{ end }}
+        {{ if and .latitude .longitude }}(<a href="http://www.openstreetmap.org/?mlat={{ .latitude }}&mlon={{ .longitude }}#map=18/{{ .latitude }}/{{ .longitude }}&layers=T" target="_blank">OpenStreetMap</a>){{ end }}
+    </p>{{ end }}
+    {{ with .openingHours }}<p>{{ . }}</p>{{ end }}
+    {{ if or .url .telephone .email .estimatedCost .eventAttendanceMode }}<ul>
+      {{ with .url }}<li>🔗 <a href="{{ . }}" target="_blank">Website</a></li>{{ end }}
+      {{ with .telephone }}<li>✆ <a href="tel:{{ . }}"><span class="sr-only">telephone: </span>{{ . }}</a></li>{{ end }}
+      {{ with .email }}<li>📧 <a href="mailto:{{ . }}"><span class="sr-only">email: </span>{{ . }}</a></li>{{ end }}
+      {{ with .estimatedCost }}<li>💶 <span class="sr-only">costs: </span>{{ . }}</li>{{ end }}
+      {{ with .eventAttendanceMode }}<li>{{ if eq . "https://schema.org/OfflineEventAttendanceMode" }}📍 offline{{ end }}{{ if eq . "https://schema.org/OnlineEventAttendanceMode" }}🌐 online{{ end }}{{ if eq . "https://schema.org/MixedEventAttendanceMode" }}🌐📍 online or offline{{ end }}</li>{{ end }}
+    </ul>{{ end }}
+  </li>
+{{ end }}{{ end }}
+</ul>
