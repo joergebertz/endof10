@@ -8,7 +8,6 @@ at the [events](/events/) that can help you with installing Linux.
 
 {{< places >}}
 
-# Where are you located?
-
-- [Germany](/places/de/)
-- [Add a place in another country]()
+{{< div >}}
+{{< p >}}{{< buttonLink href="/contribute" >}}Add your repair collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}}
+{{< /div >}}

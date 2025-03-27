@@ -31,11 +31,11 @@ menus:
     - name: Team
       pageRef: /team
       weight: 50
-    - name: Add repair collective
-      url:
+    - name: Add a place or event
+      url: /contribute
       weight: 60
-    - name: Add Event
-      url:
+    - name: Contribute
+      url: /contribute
       weight: 70
     - name: Website source
       url: https://invent.kde.org/websites/endof10-org

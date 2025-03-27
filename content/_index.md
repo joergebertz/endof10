@@ -30,7 +30,7 @@ ready to help!
 {{< div class="card" >}}
 {{< p >}}Would you like to help others keep their computer alive after Windows&nbsp10?{{< /p >}}
 
-{{< p >}}{{< buttonLink href="/expert-signup" >}}Sign up as repair collective&nbsp→{{< /buttonLink >}}{{< /p >}}
+{{< p >}}{{< buttonLink href="/contribute" >}}Sign up as repair collective&nbsp→{{< /buttonLink >}}{{< /p >}}
 {{< /div >}}
 
 {{< div class="spacer" >}} {{< /div >}}
