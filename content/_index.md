@@ -25,7 +25,7 @@ ready to help!
 
 {{< buttonLink class="large" href="/places" >}}Find someone to help&nbspyou&nbsp→{{< /buttonLink >}}
 
-[Install Linux yourself →](/distros)
+[Install Linux yourself →](/install)
 
 {{< div class="card" >}}
 {{< p >}}Would you like to help others keep their computer alive after Windows&nbsp10?{{< /p >}}
