@@ -1,50 +1,44 @@
 [
   {
-    "name": "Muster Repair Cafe",
-    "url": "https://example.com/",
-    "streetAddress": "Musterstraße 123",
-    "postalCode": "12345",
+    "name": "Linux-Café Esslingen",
+    "url": "https://www.linuxcafe-esslingen.de",
+    "streetAddress": "Küferstraße 46",
+    "postalCode": "73728",
+    "addressLocality": "Esslingen am Neckar",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude":  48.7397914,
+    "longitude": 9.3113418,
+    "email": "linux@reparaturcafe-esslingen.de",
+    "openingHours": "see website for schedule",
+    "estimatedCost": "Donation"
+  },
+  {
+    "name": "Resi - der Ressourcenladen",
+    "url": "https://www.resi-ressourcen.org/",
+    "streetAddress": "Bouchéstr. 79 B",
+    "postalCode": "12435",
     "addressLocality": "Berlin",
     "addressRegion": "Berlin",
     "addressCountry": "DE",
-    "latitude": 12.345678,
-    "longitude": 12.345678,
-    "email": "example@example.com",
-    "telephone": "+49 123 456789",
-    "openingHours": "Mo,Tu,We,Th 09:00-12:00",
-    "estimatedCost": "15 €"
+    "latitude": 52.4904565,
+    "longitude": 13.4492069,
+    "email": "resi@klima.kungerkiez.de",
+    "telephone": "+49 30 27 69 23 91",
+    "openingHours": "Every 3rd Wednesday of the month, 18:00-20:00 CET/CEST",
   },
   {
-    "name": " Cafe Repair de Muster",
-    "latitude": 12.345678,
-    "longitude": 12.345678,
-    "email": "example@example.com",
-    "telephone": "+49 123 456789",
-    "openingHours": "Mo,Tu,We,Th 09:00-12:00",
-    "estimatedCost": "Free"
-  },
-  {
-    "name": "My Hometown Repair Cafe",
-    "url": "https://example.com/",
-    "streetAddress": "Musterstraße 123",
-    "postalCode": "12345",
-    "addressLocality": "Paris",
-    "addressRegion": "Île-de-France",
-    "addressCountry": "FR",
-    "telephone": "+49 123 456789",
-    "estimatedCost": "Free"
-  },
-  {
-    "name": "Muster Repair Cafe",
-    "url": "https://example.com/",
-    "streetAddress": "Musterstraße 123",
-    "postalCode": "12345",
-    "addressLocality": "Ottawa",
-    "addressRegion": "Ontario",
-    "addressCountry": "CA",
-    "openingHours": "Mo,Tu,We,Th 09:00-12:00"
-  },
-  {
-    "name": "Some other place"
+    "name": "Topio e.V.",
+    "url": "https://www.topio.info/",
+    "streetAddress": "Arminiusmarkthalle, Arminiusstr. 2-4 (next to 'Drei Damen vom Grill')",
+    "postalCode": "10551",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.527652,
+    "longitude": 13.338440,
+    "email": "info@topio.info",
+    "openingHours": "Mo 15:00-18:00 CET/CEST",
+    "estimatedCost": "Donation"
   }
 ]
