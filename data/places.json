@@ -2,7 +2,7 @@
   {
     "name": "Linux-Café Esslingen",
     "url": "https://www.linuxcafe-esslingen.de",
-    "streetAddress": "Küferstraße 46",
+    "streetAddress": "Küferstr. 46",
     "postalCode": "73728",
     "addressLocality": "Esslingen am Neckar",
     "addressRegion": "Baden-Württemberg",
@@ -10,8 +10,8 @@
     "latitude":  48.7397914,
     "longitude": 9.3113418,
     "email": "linux@reparaturcafe-esslingen.de",
-    "openingHours": "see website for schedule",
-    "estimatedCost": "Donation"
+    "openingHours": "Terminplan siehe Website",
+    "estimatedCost": "Spende"
   },
   {
     "name": "Resi - der Ressourcenladen",
@@ -25,12 +25,12 @@
     "longitude": 13.4492069,
     "email": "resi@klima.kungerkiez.de",
     "telephone": "+49 30 27 69 23 91",
-    "openingHours": "Every 3rd Wednesday of the month, 18:00-20:00 CET/CEST",
+    "openingHours": "Jeden 3. Mittwoch im Monat, 18:00-20:00 CET/CEST"
   },
   {
     "name": "Topio e.V.",
     "url": "https://www.topio.info/",
-    "streetAddress": "Arminiusmarkthalle, Arminiusstr. 2-4 (next to 'Drei Damen vom Grill')",
+    "streetAddress": "Arminiusmarkthalle, Arminiusstr. 2-4",
     "postalCode": "10551",
     "addressLocality": "Berlin",
     "addressRegion": "Berlin",
@@ -39,6 +39,6 @@
     "longitude": 13.338440,
     "email": "info@topio.info",
     "openingHours": "Mo 15:00-18:00 CET/CEST",
-    "estimatedCost": "Donation"
+    "estimatedCost": "Spende"
   }
 ]
