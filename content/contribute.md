@@ -19,11 +19,11 @@ There are many ways to get involved:
 
 - Distribute materials in cafes, shops, universities, schools, etc. in your area
 - Help with our online presence (social media promotion, website, etc.)
-- Translate materials (website, infoflyers, etc.) (see 4 below)
+- Translate materials (website, infoflyers, etc.) (see below)
 - Volunteer with FOSS communities participating in the campaign (improving
   documentation, software debugging, design)
 - Add repair cafes and independent computer shops offering GNU/Linux to our
-  website (see 1 above)
+  website (see above)
 - Train volunteers at repair cafes in your area so they can offer GNU/Linux
   installation
 - Organize installation events for new users
