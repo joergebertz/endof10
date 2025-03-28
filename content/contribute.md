@@ -6,9 +6,9 @@ title: Contribute
 
 If you offer GNU/Linux installation, you can add your location right now!
 The easiest way is to send the following information by email to endof10 [at] lists.posteo.de.
-You can find a description of the information you can provide
+You can find a description of the information we need
 [for places](https://invent.kde.org/websites/endof10-org#places) and
-[for events](https://invent.kde.org/websites/endof10-org#events) on the git repo's readme.
+[for events](https://invent.kde.org/websites/endof10-org#events) at the Git repo's readme.
 
 If you are tech-savvy, you can help us out by making a [Merge Request changing the JSON of the End of 10 website's
 repository](https://invent.kde.org/websites/endof10-org/-/tree/master/data)
