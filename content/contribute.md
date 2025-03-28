@@ -42,7 +42,7 @@ how you'd like to get involved:
 
 ## How can I help with the translation of the endof10.org website?
 
-The website is hosted by KDE and the translation workflow follows the workflow
+The website is hosted by KDE and follows the translation workflow used
 for all of KDE's websites. You can learn more here:
 
 https://community.kde.org/Get_Involved/translation
