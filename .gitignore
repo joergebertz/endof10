@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2025 (c) Nico Düsing
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 # hugo
 /.hugo_build.lock
 /config/development/config.yaml

@@ -7,6 +7,26 @@ enableRobotsTXT: true
 buildFuture: true
 taxonomies: []
 
+i18n:
+  content:
+    default:
+      files:
+        - content/_index.md
+        - content/places/_index.md
+        - content/events/_index.md
+        - content/install.md
+        - content/team.md
+        - content/contribute.md
+  genToOtherDir: true
+  others:
+    - description
+    - title
+    - menu
+    - strings
+  shortcodes:
+    params:
+      img: [alt, caption]
+
 menus:
   main:
     - name: Places
