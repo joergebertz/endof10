@@ -18,14 +18,7 @@ i18n:
         - content/team.md
         - content/contribute.md
   genToOtherDir: true
-  others:
-    - description
-    - title
-    - menu
-    - strings
-  shortcodes:
-    params:
-      img: [alt, caption]
+
 
 menus:
   main:
