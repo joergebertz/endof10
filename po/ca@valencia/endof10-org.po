@@ -1,0 +1,457 @@
+# Translation of endof10-org.po to Catalan (Valencian)
+# Copyright (C) 2025 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+#
+# Josep M. Ferrer <txemaq@gmail.com>, 2025.
+# SPDX-FileCopyrightText: 2025 Antoni Bella Pérez <antonibella5@yahoo.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: websites-endof10-org\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-04-03 01:56+0000\n"
+"PO-Revision-Date: 2025-04-03 18:40+0200\n"
+"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
+"Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
+"Language: ca@valencia\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 23.08.5\n"
+
+#: content/_index.md:0
+msgid "End of 10"
+msgstr "Final del 10"
+
+#: content/_index.md:5
+msgid ""
+"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for Windows "
+"10 ends on October 14, 2025."
+msgstr ""
+"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} El suport per a "
+"Windows 10 acaba el 14 d'octubre de 2025."
+
+#: content/_index.md:9
+msgid "Microsoft wants you to buy a new computer."
+msgstr "Microsoft vol que et compres un ordinador nou."
+
+# skip-rule: t-sp_ad,t-ad_sp
+#: content/_index.md:11
+msgid ""
+"But what if you could make your current one fast and secure again? {{< /md "
+">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
+"new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+msgstr ""
+"Però què passaria si pogueres fer que el teu actual torne a ser ràpid i "
+"segur? {{< /md >}}{{< /div >}} {{< div >}}{{< md >}} ![Utilitza el teu "
+"ordinador antic però amb programari nou.](/laptop.svg) {{< /md >}}{{< /div "
+">}} {{< /div >}}"
+
+#: content/_index.md:18
+msgid ""
+"If you bought your computer after 2010, there's most likely no reason to "
+"throw it out. By just installing an up-to-date GNU/Linux operating system "
+"you can keep using it for years to come."
+msgstr ""
+"Si vas comprar l'ordinador després del 2010, és molt probable que no hi haja "
+"cap raó per a llançar-lo. Si instal·les un sistema operatiu GNU/Linux "
+"actual, podràs continuar utilitzant-lo durant anys."
+
+#: content/_index.md:22
+msgid ""
+"Installing an OS may sound difficult, but you don't have to go it alone! "
+"With any luck, there are people in your area ready to help!"
+msgstr ""
+"La instal·lació d'un sistema operatiu pot paréixer difícil, però no cal anar-"
+"hi sol! Amb sort, hi haurà gent a la teua zona preparada per ajudar!"
+
+#: content/_index.md:26
+msgid ""
+"{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
+"help&nbspyou&nbsp→{{< /buttonLink >}}"
+msgstr ""
+"{{< buttonLink class=\"large\" href=\"/places\" >}}Troba algú que "
+"t'ajude&nbsp→{{< /buttonLink >}}"
+
+#: content/_index.md:28
+msgid "[Install Linux yourself →](/install)"
+msgstr "[Instal·la Linux tu mateix →](/install)"
+
+#: content/_index.md:30
+msgid ""
+"{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
+"computer alive after Windows&nbsp10?{{< /p >}}"
+msgstr ""
+"{{< div class=\"card\" >}} {{< p >}}T'agradaria ajudar els altres a "
+"mantindre viu el seu ordinador després de Windows&nbsp10?{{< /p >}}"
+
+#: content/_index.md:33
+msgid ""
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
+"collective&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+msgstr ""
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Dona't d'alta com a "
+"col·lectiu de reparació&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#: content/_index.md:36
+msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
+msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
+
+#: content/_index.md:38
+msgid "**5 Reasons** to upgrade your old computer to GNU/Linux"
+msgstr "**5 motius** per a actualitzar l'ordinador antic a GNU/Linux"
+
+#: content/_index.md:40
+msgid ""
+"**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. Repair "
+"cafes will often help you for free. Software updates are also free, forever. "
+"You can of course show your support for both with donations!"
+msgstr ""
+"**És mooolt més barat**{{< br >}} Un ordinador portàtil nou costa molts "
+"diners. Els tallers de reparació sovint t'ajudaran de forma gratuïta. Les "
+"actualitzacions de programari també són gratuïtes, per sempre. Per "
+"descomptat, pots donar el teu suport amb donacions!"
+
+#: content/_index.md:44
+msgid ""
+"**No ads, no spying**{{< br >}} Windows comes with lots of ads and spyware "
+"nowadays, slowing down your computer and increasing your energy bill."
+msgstr ""
+"**Sense anuncis, sense espionatge**{{< br >}} Windows ve amb molts anuncis i "
+"programari espia hui en dia, alentint l'ordinador i augmentant la factura "
+"d'energia."
+
+#: content/_index.md:47
+msgid ""
+"**Good for the planet**{{< br >}} Production of a computer accounts for 75+% "
+"of carbon emissions over its lifecycle. Keeping a functioning device longer "
+"is a hugely effective way to reduce emissions."
+msgstr ""
+"**Bo per al planeta**{{< br >}} La producció d'un ordinador representa el "
+"75% o més de les emissions de carboni al llarg del seu cicle de vida. "
+"Mantindre un dispositiu que funcione durant més temps és una forma molt "
+"eficaç de reduir les emissions."
+
+#: content/_index.md:51
+msgid ""
+"**Community support**{{< br >}} If you have any issues with your computer, "
+"the local repair cafe and independent computer shop are there for you. You "
+"can often find community support in online forums, too."
+msgstr ""
+"**Assistència comunitària**{{< br >}} Si tens cap problema amb l'ordinador, "
+"el taller de reparació local i la botiga independent d'ordinadors hi són per "
+"a tu. Sovint també trobaràs suport comunitari en els fòrums en línia."
+
+#: content/_index.md:55
+msgid ""
+"**User control**{{< br >}} You are in control of the software, not "
+"companies. Use your computer how you want, for as long as you want."
+msgstr ""
+"**Control d'usuari**{{< br >}} Tens el control del programari, no les "
+"empreses. Utilitza el teu ordinador com vullgues, durant el temps que "
+"vullgues."
+
+#: content/_index.md:59
+msgid "Convinced?"
+msgstr "Et convenç?"
+
+#: content/_index.md:61
+msgid ""
+"Then find your closest repair cafe or independent computer shop and enjoy "
+"your brand-new, old computer!"
+msgstr ""
+"Troba el taller de reparació o la botiga independent d'ordinadors més "
+"propera i gaudix del teu ordinador antic com si fora nou!"
+
+#: content/_index.md:64
+msgid ""
+"{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp→{{< /"
+"buttonLink >}}"
+msgstr ""
+"{{< buttonLink href=\"/places\" >}}Repara l'ordinador antic&nbsp→{{< /"
+"buttonLink >}}"
+
+#: content/contribute.md:0
+msgid "Contribute"
+msgstr "Col·laboreu-hi"
+
+#: content/contribute.md:5
+msgid ""
+"When can I publish our repair café or independent computer shop at endof10."
+"org?"
+msgstr ""
+"Quan puc publicar el nostre taller de reparació o botiga d'informàtica "
+"independent a endof10.org?"
+
+#: content/contribute.md:7
+msgid ""
+"You can add your location right now if you offer GNU/Linux installation! The "
+"easiest way is to send as much of the following information as possible by "
+"email to endof10 [at] lists.posteo.de. You can find a description of the "
+"information we need [for places](https://invent.kde.org/websites/endof10-"
+"org#places) and [for events](https://invent.kde.org/websites/endof10-"
+"org#events) at the Git repo's readme."
+msgstr ""
+"Pots afegir la teua ubicació ara mateix si oferixes la instal·lació de GNU/"
+"Linux! La manera més fàcil és enviar tanta informació com siga possible de "
+"la informació següent per correu electrònic a endof10 [at] lists.posteo.de. "
+"Trobaràs una descripció de la informació que necessitem [per als llocs]"
+"(https://invent.kde.org/websites/endof10-org.places) i [per als "
+"esdeveniments](https://invent.kde.org/websites/endof10-org.events) al "
+"«readme» del repositori Git."
+
+# skip-rule: t-com_obe_tan
+#: content/contribute.md:13
+msgid ""
+"If you have the technical know-how, you can help us out by providing that "
+"information in a [Merge Request changing the JSON of the End of 10 website's "
+"repository](https://invent.kde.org/websites/endof10-org/-/tree/master/data)."
+msgstr ""
+"Si tens el coneixement tècnic, pots ajudar-nos a proporcionar esta "
+"informació en una [petició de fusió canviant JSON del repositori del lloc "
+"web «Final del 10»](https://invent.kde.org/websites/endof10-org/-/tree/"
+"master/data)."
+
+#: content/contribute.md:16
+msgid "How can I get involved with the campaign?"
+msgstr "Com puc participar en la campanya?"
+
+#: content/contribute.md:18
+msgid "There are many ways to get involved:"
+msgstr "Hi ha moltes maneres de col·laborar-hi:"
+
+#: content/contribute.md:20
+msgid ""
+"Add repair cafes and independent computer shops offering GNU/Linux to our "
+"website"
+msgstr ""
+"Afig tallers de reparació i botigues independents d'ordinadors que oferixen "
+"GNU/Linux en el nostre lloc web"
+
+#: content/contribute.md:22
+msgid "Organize installation events"
+msgstr "Organitza esdeveniments d'instal·lació"
+
+#: content/contribute.md:23
+msgid "Train volunteers at repair cafes in your area"
+msgstr "Forma voluntaris als tallers de reparació de la teua zona"
+
+#: content/contribute.md:24
+msgid "Design materials for new users like how-tos, promotional flyers, etc."
+msgstr ""
+"Dissenya materials per a usuaris nous com guies, fulls de mà promocionals, "
+"etc."
+
+#: content/contribute.md:25
+msgid ""
+"Distribute materials in cafes, shops, universities, schools, and so on in "
+"your area"
+msgstr ""
+"Distribuïx materials en cafès, botigues, universitats, escoles, etc. a la "
+"teua zona"
+
+#: content/contribute.md:26
+msgid "Help with our online presence (social media promotion, website, etc.)"
+msgstr ""
+"Ajuda amb la nostra presència en línia (promoció de mitjans socials, web, "
+"etc.)"
+
+#: content/contribute.md:27
+msgid "Translate materials like the website, infoflyers, etc. (more below)"
+msgstr ""
+"Traduïx materials com el lloc web, fulls de mà informatius, etc. (més avall)"
+
+#: content/contribute.md:28
+msgid ""
+"Volunteer with FOSS communities participating in the campaign (improving "
+"documentation, software debugging, design)"
+msgstr ""
+"Fes de voluntari en les comunitats FOSS que participen en la campanya "
+"(millora de documentació, depuració de programari, disseny)"
+
+#: content/contribute.md:30
+msgid "Your ideas!"
+msgstr "Altres idees teues!"
+
+#: content/contribute.md:32
+msgid "Please contact us so we can coordinate your efforts with ours."
+msgstr ""
+"Per favor, contacta amb nosaltres per a poder coordinar els teus esforços "
+"amb els nostres."
+
+#: content/contribute.md:34
+msgid "Which communication platforms does the End of 10 campaign use?"
+msgstr "Quines plataformes de comunicació utilitza la campanya «Final del 10»?"
+
+#: content/contribute.md:36
+msgid ""
+"Write us at one of these public channels, introduce yourself, and let us "
+"know how you'd like to get involved:"
+msgstr ""
+"Escriu-nos en un d'estos canals públics, presenta't i fes-nos saber com "
+"t'agradaria col·laborar:"
+
+#: content/contribute.md:39
+msgid "Matrix: https://matrix.to/#/#win2linux:kde.org"
+msgstr "Matrix: https://matrix.to/#/#win2linux:kde.org"
+
+#: content/contribute.md:40
+msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
+msgstr "Llista de correu: https://lists.posteo.de/listinfo/endof10"
+
+#: content/contribute.md:42
+msgid "How can I help with the translation of the endof10.org website?"
+msgstr "Com puc ajudar amb la traducció del lloc web endof10.org?"
+
+#: content/contribute.md:44
+msgid ""
+"The website is hosted by KDE and follows the translation workflow used for "
+"all of KDE's websites. You can learn more here:"
+msgstr ""
+"El lloc web està allotjat per KDE i seguix el flux de treball de traducció "
+"utilitzat en tots els llocs web de KDE. Obtindràs més informació ací:"
+
+#: content/contribute.md:47
+msgid "https://community.kde.org/Get_Involved/translation"
+msgstr "https://community.kde.org/Get_Involved/translation"
+
+#: content/contribute.md:49
+msgid ""
+"Please see the individual teams for language-specific information (e.g., "
+"here for German: https://community.kde.org/KDE_Localization/de)"
+msgstr ""
+"Consulta els equips individuals per a informació específica de l'idioma (p. "
+"ex., ací per a l'alemany: https://community.kde.org/KDE_Localization/de)"
+
+#: content/contribute.md:52
+msgid "Do you already have a flyer/poster advertising the End of 10 campaign?"
+msgstr "Ja tens un full de mà/poster publicitari de la campanya «Final de 10»?"
+
+#: content/contribute.md:54
+msgid "You can find our information flyers in various languages here:"
+msgstr "Trobaràs els nostres fulls de mà informatius en diversos idiomes ací:"
+
+#: content/contribute.md:56
+msgid ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
+msgstr ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
+
+#: content/events/_index.md:0
+msgid "Upcoming Events"
+msgstr "Esdeveniments pròxims"
+
+#: content/events/_index.md:5
+msgid ""
+"Here is a list of events that can help you installing Linux on your device. "
+"You can also look in [places](/places/) who provide help more regularly."
+msgstr ""
+"Ací hi ha una llista d'esdeveniments a on et poden ajudar a instal·lar Linux "
+"en el teu dispositiu. També hi veuràs [llocs](/places/) que proporcionen "
+"ajuda amb més regularitat."
+
+#: content/events/_index.md:10
+msgid ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
+"event&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Afig el teu "
+"esdeveniment&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#: content/install.md:0
+msgid "DIY Install Guide"
+msgstr "Guia d'instal·lació «fes-t'ho tu»"
+
+#: content/install.md:5
+msgid ""
+"If you feel you're technically versed enough to do it yourself, here's a "
+"general guide to replace Windows 10 on your laptop."
+msgstr ""
+"Si et sents tècnicament suficientment versat per a fer-ho tu mateix, ací hi "
+"ha una guia general per a reemplaçar Windows 10 en el teu ordinador portàtil."
+
+#: content/install.md:9
+msgid ""
+"{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
+"sure to back up any important data from the computer you're about to "
+"reinstall!{{< /box >}}"
+msgstr ""
+"{{< box severity=\"warning\" >}}⚠️ **Fes una còpia de seguretat!** ⚠️ Abans de "
+"començar, assegura't de fer una còpia de seguretat de qualsevol dada "
+"important de l'ordinador que estàs a punt de reinstal·lar!{{< /box >}}"
+
+#: content/install.md:12
+msgid ""
+"**Download a new OS**{{< br >}} Download the operating system you want to "
+"install. If you don't know which one you want yet, this website can help: "
+"{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
+"\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink "
+">}}"
+msgstr ""
+"**Baixa un SO nou**{{< br >}} Baixa el sistema operatiu que vols instal·lar. "
+"Si encara no saps quin vols, este web t'ajudarà: {{< br >}} {{< buttonLink "
+"href=\"https://distrochooser.de/\" class=\"btn_small btn_mt\" target=\"_blank"
+"\" >}}distrochooser.de →{{< /buttonLink >}}"
+
+#: content/install.md:17
+msgid ""
+"**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
+"using a standard tool, such as Etcher. This will overwrite all data on the "
+"USB stick, so make sure to back up the files you want to keep. {{< br >}} "
+"{{< buttonLink href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
+msgstr ""
+"**Grava a una memòria USB**{{< br >}} Grava el sistema operatiu a una "
+"memòria USB utilitzant una eina estàndard, com ara Etcher. Açò sobreescriurà "
+"totes les dades de la memòria USB, així que assegura't de fer una còpia de "
+"seguretat dels fitxers que vols conservar. {{< br >}} {{< buttonLink href="
+"\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" target=\"_blank\" "
+">}}Obtindre Etcher →{{< /buttonLink >}}"
+
+#: content/install.md:23
+msgid ""
+"**Boot and install on your computer**{{< br >}} Boot your computer from USB "
+"you will need to know the correct keyboard combination beforehand. Then "
+"follow the instructions, and voilà! Welcome to your new, old computer!"
+msgstr ""
+"**Arranca i instal·la al teu ordinador**{{< br >}} Per a arrancar el teu "
+"ordinador des d'USB necessitaràs conéixer prèviament la combinació correcta "
+"del teclat. Seguix les instruccions, i heus ací! Et donem la benvinguda al "
+"teu ordinador antic com si fora nou!"
+
+#: content/places/_index.md:0
+msgid "Where can I find Linux support?"
+msgstr "A on puc trobar suport de Linux?"
+
+#: content/places/_index.md:5
+msgid ""
+"Here is a list of repair cafes, independent shops, organizations, groups and "
+"collectives that can help you installing Linux on your device. Also take a "
+"look at the [events](/events/) that can help you with installing Linux."
+msgstr ""
+"Ací tens una llista de tallers de reparació, botigues independents, "
+"organitzacions, grups i col·lectius que vos poden ajudar a instal·lar Linux "
+"en el teu dispositiu. Fes també una ullada als [esdeveniments](/events/) on "
+"t'ajudaran a instal·lar Linux."
+
+#: content/places/_index.md:11
+msgid ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
+"collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Afig el teu "
+"col·lectiu de reparació o un altre lloc&nbsp→{{< /buttonLink >}}{{< /p >}} "
+"{{< /div >}}"
+
+#: content/team.md:0
+msgid "Team behind End of 10"
+msgstr "Equip de «Final del 10»"
+
+#: content/team.md:5
+msgid ""
+"{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. We "
+"will add the team members soon. {{< /div >}}"
+msgstr ""
+"{{< div class=\"box box-warning\" >}} ⚠️ Esta pàgina està en construcció. "
+"Prompte afegirem els membres de l'equip. {{< /div >}}"
