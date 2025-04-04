@@ -35,7 +35,7 @@
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-05-17T07:00:00Z",
     "endDate": "2025-05-17T10:00:00Z",
-    "description": "Modernize your 'old' Computer with Linux",
+    "description": "Modernisiere deinen ‚alten‘ Computer mit Linux",
     "inLanguage": "de",
     "url": "https://repaircafe-scharnstein.at/",
     "streetAddress": "Kalkofen 6a",
@@ -45,16 +45,14 @@
     "addressCountry": "AT",
     "latitude": 47.898933604473704,
     "longitude": 13.952767187548629,
-    "email": "harald.reingruber@gmail.com",
-    "telephone": "+436504272534",
-    "estimatedCost": "kostenlos",
+    "estimatedCost": "auf Spendenbasis",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-09-13T07:00:00Z",
     "endDate": "2025-09-13T10:00:00Z",
-    "description": "Modernize your 'old' Computer with Linux",
+    "description": "Modernisiere deinen ‚alten‘ Computer mit Linux",
     "inLanguage": "de",
     "url": "https://repaircafe-scharnstein.at/",
     "streetAddress": "Kalkofen 6a",
@@ -64,9 +62,7 @@
     "addressCountry": "AT",
     "latitude": 47.898933604473704,
     "longitude": 13.952767187548629,
-    "email": "harald.reingruber@gmail.com",
-    "telephone": "+436504272534",
-    "estimatedCost": "kostenlos",
+    "estimatedCost": "auf Spendenbasis",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
 ]
