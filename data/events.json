@@ -16,22 +16,6 @@
     "estimatedCost": "kostenlos"
   },
   {
-    "name": "CryptoParty @ Amerika-Gedenkbibliothek",
-    "startDate": "2025-05-25T12:00:00Z",
-    "endDate": "2025-05-25T14:00:00Z",
-    "description": "Linux Install Party",
-    "inLanguage": "de",
-    "url": "https://cryptoparty.in/berlin/zlb",
-    "streetAddress": "Blücherplatz 1",
-    "postalCode": "10961",
-    "addressLocality": "Berlin",
-    "addressRegion": "Berlin",
-    "addressCountry": "DE",
-    "latitude": 52.49672,
-    "longitude": 13.39295,
-    "estimatedCost": "kostenlos"
-  },
-  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-05-17T07:00:00Z",
     "endDate": "2025-05-17T10:00:00Z",
@@ -47,6 +31,22 @@
     "longitude": 13.952767187548629,
     "estimatedCost": "auf Spendenbasis",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "CryptoParty @ Amerika-Gedenkbibliothek",
+    "startDate": "2025-05-25T12:00:00Z",
+    "endDate": "2025-05-25T14:00:00Z",
+    "description": "Linux Install Party",
+    "inLanguage": "de",
+    "url": "https://cryptoparty.in/berlin/zlb",
+    "streetAddress": "Blücherplatz 1",
+    "postalCode": "10961",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.49672,
+    "longitude": 13.39295,
+    "estimatedCost": "kostenlos"
   },
   {
     "name": "Repair-Cafe Scharnstein (AT)",
