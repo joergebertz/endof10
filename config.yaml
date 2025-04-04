@@ -19,6 +19,12 @@ i18n:
         - content/contribute.md
   genToOtherDir: true
 
+languages:
+  en:
+    languageCode: en
+    languageName: English
+    title: End of 10
+    weight: 1
 
 menus:
   main:

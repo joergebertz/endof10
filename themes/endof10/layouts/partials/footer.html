@@ -1,16 +1,11 @@
 {{ partial "menu.html" (dict "menuID" "footer" "page" .) }}
 <p class="license" xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
-    <a property="dct:title" rel="cc:attributionURL" href="https://endof10.org/">End of 10 website content</a> is licensed under
+    <a property="dct:title" rel="cc:attributionURL" href="https://endof10.org/">{{ i18n "footer.license.reference" }}</a> {{ i18n "footer.license.connect" }}
     <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer" style="display:inline-block;"
     >CC BY 4.0<img style="height:1rem;margin-left:0.4rem;vertical-align:text-bottom" src="/cc.svg" alt=""><img style="height:1rem;margin-left:4px;vertical-align:text-bottom" src="/by.svg" alt="">
     </a>
 </p>
 <p class="footnote">
-    Thanks to KDE for supporting the project by hosting the website and
-    providing the infrastructure. You can contact the
-    <a href="mailto:kde-www@kde.org">KDE Webmasters</a> (public mailing list) or
-    see the <a href="https://kde.org/privacypolicy/">Privacy Policy</a> and
-    <a href="https://kde.org/community/whatiskde/impressum/">Legal Notices</a>
-    for more information.
+   {{ i18n "footer.footnote" | markdownify }}
 </p>
 {{ partialCached "js.html" . }}
