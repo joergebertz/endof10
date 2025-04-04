@@ -14,6 +14,20 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "Ingenieurbüro Dr. Ostlender",
+    "url": "http://www.ostlender-consulting.de",
+    "streetAddress": "Kaltenbrunnenstrasse 9",
+    "postalCode": "79807",
+    "addressLocality": "Lottstetten",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 47.6301300,
+    "longitude": 8.5775700,
+    "email": "aos@ostlender-consulting.de",
+    "telephone": "+4977454979405",
+    "openingHours": "Mo,Tu,We,Th,Fr 09:00-17:00"
+  },
+  {
     "name": "Resi - der Ressourcenladen",
     "url": "https://www.resi-ressourcen.org/",
     "streetAddress": "Bouchéstraße 79 B",
