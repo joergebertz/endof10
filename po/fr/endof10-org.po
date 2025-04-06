@@ -1,30 +1,35 @@
+#
+# SPDX-FileCopyrightText: 2025 Xavier Besnard <xavier.besnard@kde.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-03 01:56+0000\n"
-"PO-Revision-Date: 2025-04-04 05:32+0200\n"
-"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
-"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
+"PO-Revision-Date: 2025-04-04 17:58+0200\n"
+"Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
+"Language-Team: French <French <kde-francophone@kde.org>>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 24.12.3\n"
 
 #: content/_index.md:0
 msgid "End of 10"
-msgstr ""
+msgstr "Fin de Windows 10"
 
 #: content/_index.md:5
 msgid ""
 "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for Windows "
 "10 ends on October 14, 2025."
 msgstr ""
+"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} La prise en charge de "
+"Windows 10 se termine le 14 octobre 2025."
 
 #: content/_index.md:9
 msgid "Microsoft wants you to buy a new computer."
-msgstr ""
+msgstr "Microsoft veut que vous achetiez un nouvel ordinateur."
 
 #: content/_index.md:11
 msgid ""
@@ -32,6 +37,10 @@ msgid ""
 ">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
 "new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 msgstr ""
+"Mais que se passerait-il si vous pouviez rendre votre ordinateur actuel "
+"rapide et sécurisé à nouveau ? {{< /md >}}{{< /div >}} {{< div >}}{{< md "
+">}} ![Utilisez votre ancien ordinateur mais avec de nouveaux logiciels.](/"
+"laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 
 #: content/_index.md:18
 msgid ""
@@ -39,42 +48,56 @@ msgid ""
 "throw it out. By just installing an up-to-date GNU/Linux operating system "
 "you can keep using it for years to come."
 msgstr ""
+"Si vous avez acheté votre ordinateur après 2010, il n'y a probablement "
+"aucune raison de le jeter. En installant simplement un système "
+"d'exploitation GNU / Linux à jour, vous pouvez continuer à l'utiliser "
+"pendant des années."
 
 #: content/_index.md:22
 msgid ""
 "Installing an OS may sound difficult, but you don't have to go it alone! "
 "With any luck, there are people in your area ready to help!"
 msgstr ""
+"L'installation d'un système d'exploitation pourrait sembler difficile, mais "
+"vous n'avez pas à vous lancer tout seul(e) ! Avec un peu de chance, il y a "
+"des gens dans votre région prêts à vous aider !"
 
 #: content/_index.md:26
 msgid ""
 "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
 "help&nbspyou&nbsp→{{< /buttonLink >}}"
 msgstr ""
+"{{< buttonLink class=\"large\" href=\"/places\" >}}Trouver quelqu'un pour "
+"vous aider →{{< /buttonLink >}}"
 
 #: content/_index.md:28
 msgid "[Install Linux yourself →](/install)"
-msgstr ""
+msgstr "[Installez Linux par vous-même→](/install)"
 
 #: content/_index.md:30
 msgid ""
 "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
 "computer alive after Windows&nbsp10?{{< /p >}}"
 msgstr ""
+"{{< div class=\"card\" >}} {{< p >}}Voulez-vous aider d'autres personnes à "
+"conserver leur ordinateur en vie après Windows 10 ? {{< /p >}}"
 
 #: content/_index.md:33
 msgid ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
 "collective&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Inscrivez-vous en tant que "
+"collectif d'entraide → {{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/_index.md:36
 msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
-msgstr ""
+msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
 #: content/_index.md:38
 msgid "**5 Reasons** to upgrade your old computer to GNU/Linux"
 msgstr ""
+"**5 raisons** de mettre à niveau votre ancien ordinateur vers GNU / Linux"
 
 #: content/_index.md:40
 msgid ""
@@ -82,12 +105,19 @@ msgid ""
 "cafes will often help you for free. Software updates are also free, forever. "
 "You can of course show your support for both with donations!"
 msgstr ""
+"**C'est vraiment bien moins cher**{{< br >}} Un nouvel ordinateur portable "
+"coûte beaucoup d'argent. Les cafés d'entraide vous aideront souvent "
+"gratuitement. Les mises à jour logicielles sont également gratuites, pour "
+"toujours. Vous pouvez bien sûr affirmer votre soutien aux deux par des dons !"
 
 #: content/_index.md:44
 msgid ""
 "**No ads, no spying**{{< br >}} Windows comes with lots of ads and spyware "
 "nowadays, slowing down your computer and increasing your energy bill."
 msgstr ""
+"**Aucune publicité, aucun espionnage**{{< br >}} Le système d'exploitation "
+"Windows est livré de nos jours, avec beaucoup de publicités et de logiciels "
+"espions, ralentissant votre ordinateur et augmentant votre facture d'énergie."
 
 #: content/_index.md:47
 msgid ""
@@ -95,6 +125,10 @@ msgid ""
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
 "is a hugely effective way to reduce emissions."
 msgstr ""
+"**Bon pour la planète**{{< br >}} La production d'un ordinateur représente "
+"plus de 75 % des émissions de carbone tout au long de son cycle de vie. Le "
+"maintien en fonction d'un ordinateur plus longtemps est un moyen extrêmement "
+"efficace de réduire les émissions."
 
 #: content/_index.md:51
 msgid ""
@@ -102,38 +136,51 @@ msgid ""
 "the local repair cafe and independent computer shop are there for you. You "
 "can often find community support in online forums, too."
 msgstr ""
+"** Assistance à la communauté **{{< br >}} Si vous rencontrez des problèmes "
+"avec votre ordinateur, le centre d'entraide local et le magasin "
+"d'ordinateurs indépendant sont là pour vous. Vous pouvez également souvent "
+"trouver un soutien communautaire sur les forums en ligne."
 
 #: content/_index.md:55
 msgid ""
 "**User control**{{< br >}} You are in control of the software, not "
 "companies. Use your computer how you want, for as long as you want."
 msgstr ""
+"** Contrôle de l'utilisateur **{{< br >}} Vous contrôlez les logiciels et "
+"non les entreprises. Utilisez votre ordinateur comme vous le souhaitez, "
+"aussi longtemps que vous le souhaitez."
 
 #: content/_index.md:59
 msgid "Convinced?"
-msgstr ""
+msgstr "Êtes-vous convaincu(e) ?"
 
 #: content/_index.md:61
 msgid ""
 "Then find your closest repair cafe or independent computer shop and enjoy "
 "your brand-new, old computer!"
 msgstr ""
+"Ensuite, trouvez votre café d'entraide ou votre magasin d'informatique "
+"indépendant le plus proche et profitez de votre tout nouvel ordinateur !"
 
 #: content/_index.md:64
 msgid ""
 "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp→{{< /"
 "buttonLink >}}"
 msgstr ""
+"{{< buttonLink href=\"/places\" >}}Réparer votre ancien ordinateur  →{{< /"
+"buttonLink >}}"
 
 #: content/contribute.md:0
 msgid "Contribute"
-msgstr ""
+msgstr "Contribuer"
 
 #: content/contribute.md:5
 msgid ""
 "When can I publish our repair café or independent computer shop at endof10."
 "org?"
 msgstr ""
+"Quand puis-je publier notre café d'entraide ou notre magasin d'informatique "
+"indépendant sur le site « endof10.org » ?"
 
 #: content/contribute.md:7
 msgid ""
@@ -144,6 +191,13 @@ msgid ""
 "org#places) and [for events](https://invent.kde.org/websites/endof10-"
 "org#events) at the Git repo's readme."
 msgstr ""
+"Vous pouvez ajouter votre emplacement dès maintenant si vous proposez "
+"l'installation de GNU / Linux ! La façon la plus simple est d'envoyer autant "
+"d'informations que possible par courriel à l'adresse « endof10 [at] lists."
+"posteo.de ». Vous pouvez trouver une description des informations dont nous "
+"avons besoin [pour les emplacements](https://invent.kde.org/websites/endof10-"
+"org#places) et [pour les évènements](https://invent.kde.org/websites/endof10-"
+"org#events) sur le fichier « Readme » du dépôt Git."
 
 #: content/contribute.md:13
 msgid ""
@@ -151,137 +205,178 @@ msgid ""
 "information in a [Merge Request changing the JSON of the End of 10 website's "
 "repository](https://invent.kde.org/websites/endof10-org/-/tree/master/data)."
 msgstr ""
+"Si vous avez le savoir-faire technique, vous pouvez nous aider en "
+"fournissant ces informations dans une [demande de fusion modifiant le "
+"fichier « JSON » du dépôt du site Internet « Fin de Windows 10](https://"
+"invent.kde.org/websites/endof10-org/-/tree/master/data)."
 
 #: content/contribute.md:16
 msgid "How can I get involved with the campaign?"
-msgstr ""
+msgstr "Comment puis-je contribuer à la campagne ?"
 
 #: content/contribute.md:18
 msgid "There are many ways to get involved:"
-msgstr ""
+msgstr "Il y a toutes sortes de manières de contribuer :"
 
 #: content/contribute.md:20
 msgid ""
 "Add repair cafes and independent computer shops offering GNU/Linux to our "
 "website"
 msgstr ""
+"Ajouter des cafés d'entraide et des magasins d'informatique indépendants "
+"proposant GNU / Linux à notre site Internet"
 
 #: content/contribute.md:22
 msgid "Organize installation events"
-msgstr ""
+msgstr "Organiser des évènements d'installation"
 
 #: content/contribute.md:23
 msgid "Train volunteers at repair cafes in your area"
-msgstr ""
+msgstr "Former des bénévoles dans les cafés d'entraide de votre région"
 
 #: content/contribute.md:24
 msgid "Design materials for new users like how-tos, promotional flyers, etc."
 msgstr ""
+"Concevoir des matériels pour les nouveaux utilisateurs comme des "
+"instructions, des dépliants promotionnels, etc."
 
 #: content/contribute.md:25
 msgid ""
 "Distribute materials in cafes, shops, universities, schools, and so on in "
 "your area"
 msgstr ""
+"Distribuer du matériel dans les cafés, les magasins, les universités, les "
+"écoles, etc. de votre région"
 
 #: content/contribute.md:26
 msgid "Help with our online presence (social media promotion, website, etc.)"
 msgstr ""
+"Aider à notre présence en ligne (Promotion sur les réseaux sociaux, site "
+"Internet, etc.)"
 
 #: content/contribute.md:27
 msgid "Translate materials like the website, infoflyers, etc. (more below)"
 msgstr ""
+"Traduire des média tels que le site Internet, les dépliants d'informations, "
+"etc. (Voir plus ci-dessous)"
 
 #: content/contribute.md:28
 msgid ""
 "Volunteer with FOSS communities participating in the campaign (improving "
 "documentation, software debugging, design)"
 msgstr ""
+"Bénévole auprès des communautés FOSS (Free and Open Source Software) "
+"participant à la campagne (Amélioration de la documentation, débogage de "
+"logiciels, conception)"
 
 #: content/contribute.md:30
 msgid "Your ideas!"
-msgstr ""
+msgstr "Vos idées !"
 
 #: content/contribute.md:32
 msgid "Please contact us so we can coordinate your efforts with ours."
 msgstr ""
+"Veuillez nous contacter afin que nous puissions coordonner vos efforts avec "
+"les nôtres."
 
 #: content/contribute.md:34
 msgid "Which communication platforms does the End of 10 campaign use?"
 msgstr ""
+"Quelles sont les plateformes de communication utilisées par la campagne "
+"« Fin de Windows 10 » ?"
 
 #: content/contribute.md:36
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
 msgstr ""
+"Écrivez-nous sur l'un de ces canaux publics, présentez-vous et dites-nous "
+"comment vous souhaitez contribuer :"
 
 #: content/contribute.md:39
 msgid "Matrix: https://matrix.to/#/#win2linux:kde.org"
-msgstr ""
+msgstr "Matrix : https://matrix.to/#/#win2linux:kde.org"
 
 #: content/contribute.md:40
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
-msgstr ""
+msgstr "Liste de diffusion : https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:42
 msgid "How can I help with the translation of the endof10.org website?"
 msgstr ""
+"Comment puis-je aider à la traduction du site Internet « endof10.org » ?"
 
 #: content/contribute.md:44
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites. You can learn more here:"
 msgstr ""
+"Le site Internet est hébergé par KDE et suit le flux de traduction utilisé "
+"pour tous les sites Internet de KDE. Vous pouvez en savoir plus ici :"
 
 #: content/contribute.md:47
 msgid "https://community.kde.org/Get_Involved/translation"
-msgstr ""
+msgstr "https://community.kde.org/Get_Involved/translation"
 
 #: content/contribute.md:49
 msgid ""
 "Please see the individual teams for language-specific information (e.g., "
 "here for German: https://community.kde.org/KDE_Localization/de)"
 msgstr ""
+"Veuillez consulter les équipes individuelles pour obtenir des informations "
+"spécifiques à une langue (Par exemple, ici pour le français : https://"
+"community.kde.org/KDE_Localization/fr)"
 
 #: content/contribute.md:52
 msgid "Do you already have a flyer/poster advertising the End of 10 campaign?"
 msgstr ""
+"Avez-vous déjà un dépliant / affiche annonçant la campagne « Fin de Windows "
+"10 » ?"
 
 #: content/contribute.md:54
 msgid "You can find our information flyers in various languages here:"
 msgstr ""
+"Vous pouvez trouver nos dépliants d'informations en plusieurs langues ici :"
 
 #: content/contribute.md:56
 msgid ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 msgstr ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
-msgstr ""
+msgstr "Prochains évènements"
 
 #: content/events/_index.md:5
 msgid ""
 "Here is a list of events that can help you installing Linux on your device. "
 "You can also look in [places](/places/) who provide help more regularly."
 msgstr ""
+"Vous trouverez ici une liste d'évènements pouvant vous aider à installer "
+"Linux sur votre périphérique. Vous pouvez également rechercher des [endroits]"
+"(/places/) fournissant de l'aide plus régulièrement."
 
 #: content/events/_index.md:10
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
 "event&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Ajoutez votre "
+"évènement →{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
-msgstr ""
+msgstr "Guide d'installation « DIY » (Do It Yourself)"
 
 #: content/install.md:5
 msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
 "general guide to replace Windows 10 on your laptop."
 msgstr ""
+"Si vous sentez que vous êtes techniquement assez expérimenté pour le faire "
+"vous-même, voici un guide général pour remplacer Windows 10 sur votre "
+"ordinateur portable."
 
 #: content/install.md:9
 msgid ""
@@ -289,6 +384,10 @@ msgid ""
 "sure to back up any important data from the computer you're about to "
 "reinstall!{{< /box >}}"
 msgstr ""
+"{{< box severity=\"warning\" >}}⚠️ **Effectuez des sauvegardes ! ** ⚠️ Avant "
+"de commencer, veuillez vous assurez d'avoir sauvegarder toutes les données "
+"importantes de l'ordinateur que vous êtes sur le point de réinstaller ! {{< /"
+"box >}}"
 
 #: content/install.md:12
 msgid ""
@@ -298,6 +397,11 @@ msgid ""
 "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink "
 ">}}"
 msgstr ""
+"**Téléchargez un nouveau système d'exploitation**{{< br >}} Téléchargez le "
+"système d'exploitation que vous souhaitez installer. Si vous ne savez pas "
+"encore lequel vous voulez, ce site Internet peut vous aider : {{< br >}} {{< "
+"buttonLink href=\"https://distrochooser.de/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}distrochooser.de →{{< /buttonLink >}}"
 
 #: content/install.md:17
 msgid ""
@@ -307,6 +411,12 @@ msgid ""
 "{{< buttonLink href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" "
 "target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
 msgstr ""
+"** Écrire sur une clé USB **{{< br >}} Écrivez votre système d'exploitation "
+"sur une clé USB à l'aide d'un outil standard, tel que Etcher. Cela écrasera "
+"toutes les données de la clé USB, alors veuillez vous assurer d'enregistrer "
+"tous les fichiers que vous souhaitez conserver. {{< br >}} {{< buttonLink "
+"href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" target=\"_blank"
+"\" >}}Télécharger Etcher →{{< /buttonLink >}}"
 
 #: content/install.md:23
 msgid ""
@@ -314,10 +424,15 @@ msgid ""
 "you will need to know the correct keyboard combination beforehand. Then "
 "follow the instructions, and voilà! Welcome to your new, old computer!"
 msgstr ""
+"**Démarrez et installez sur votre ordinateur**{{< br >}} Démarrez votre "
+"ordinateur à partir d'une clé USB. Vous devrez connaître la bonne "
+"combinaison de clavier au préalable. Veuillez suivre ensuite les "
+"instructions, et c'est parti ! Bienvenue sur votre nouvel et ancien "
+"ordinateur !"
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
-msgstr ""
+msgstr "Où peut-on trouver de l'aide concernant Linux ?"
 
 #: content/places/_index.md:5
 msgid ""
@@ -325,19 +440,28 @@ msgid ""
 "collectives that can help you installing Linux on your device. Also take a "
 "look at the [events](/events/) that can help you with installing Linux."
 msgstr ""
+"Vous trouverez ici une liste de cafés d'entraide, de magasins indépendants, "
+"d'organisations, de groupes et de collectifs pouvant vous aider à installer "
+"Linux sur votre ordinateur. Veuillez également jeter un coup d'œil aux "
+"[évènements](/events/) pouvant vous aider à installer Linux."
 
 #: content/places/_index.md:11
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
 "collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Ajoutez votre "
+"collectif d'entraide ou un autre endroit → {{< /buttonLink >}}{{< /p >}} "
+"{{< /div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr ""
+msgstr "Équipe derrière la fin de Windows 10"
 
 #: content/team.md:5
 msgid ""
 "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. We "
 "will add the team members soon. {{< /div >}}"
 msgstr ""
+"{{< div class=\"box-warning\" >}} ⚠️ Cette page est en construction. Nous "
+"ajouterons bientôt les membres de l'équipe. {{< /div >}}"

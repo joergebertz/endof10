@@ -63,8 +63,8 @@ msgid ""
 "Installing an OS may sound difficult, but you don't have to go it alone! "
 "With any luck, there are people in your area ready to help!"
 msgstr ""
-"La instal·lació d'un sistema operatiu pot paréixer difícil, però no cal anar-"
-"hi sol! Amb sort, hi haurà gent a la teua zona preparada per ajudar!"
+"La instal·lació d'un sistema operatiu pot paréixer difícil, però no cal fer-"
+"ho tot sol! Amb sort, hi haurà gent a la teua zona preparada per ajudar!"
 
 #: content/_index.md:26
 msgid ""
@@ -277,8 +277,8 @@ msgstr "Altres idees teues!"
 #: content/contribute.md:32
 msgid "Please contact us so we can coordinate your efforts with ours."
 msgstr ""
-"Per favor, contacta amb nosaltres per a poder coordinar els teus esforços "
-"amb els nostres."
+"Per favor, contacta'ns per a poder coordinar els teus esforços amb els "
+"nostres."
 
 #: content/contribute.md:34
 msgid "Which communication platforms does the End of 10 campaign use?"
