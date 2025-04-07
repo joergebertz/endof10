@@ -3,22 +3,22 @@
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
-# Josep M. Ferrer <txemaq@gmail.com>, 2025.
 # SPDX-FileCopyrightText: 2025 Antoni Bella Pérez <antonibella5@yahoo.com>
+# Josep M. Ferrer <txemaq@gmail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-03 01:56+0000\n"
-"PO-Revision-Date: 2025-04-03 18:40+0200\n"
-"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
+"PO-Revision-Date: 2025-04-06 11:45+0200\n"
+"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 22.12.3\n"
 
 #: content/_index.md:0
 msgid "End of 10"
@@ -43,10 +43,10 @@ msgid ""
 ">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
 "new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 msgstr ""
-"Però què passaria si pogueres fer que el teu actual torne a ser ràpid i "
-"segur? {{< /md >}}{{< /div >}} {{< div >}}{{< md >}} ![Utilitza el teu "
-"ordinador antic però amb programari nou.](/laptop.svg) {{< /md >}}{{< /div "
-">}} {{< /div >}}"
+"Però què passaria si pogueres fer que el teu ordinador actual torne a ser "
+"ràpid i segur? {{< /md >}}{{< /div >}} {{< div >}}{{< md >}} ![Utilitza el "
+"teu ordinador antic però amb programari nou.](/laptop.svg) {{< /md >}}{{< /"
+"div >}} {{< /div >}}"
 
 #: content/_index.md:18
 msgid ""
@@ -64,7 +64,7 @@ msgid ""
 "With any luck, there are people in your area ready to help!"
 msgstr ""
 "La instal·lació d'un sistema operatiu pot paréixer difícil, però no cal fer-"
-"ho tot sol! Amb sort, hi haurà gent a la teua zona preparada per ajudar!"
+"ho tot sol! Amb sort, hi haurà gent a prop teu disposada a ajudar!"
 
 #: content/_index.md:26
 msgid ""
@@ -196,10 +196,9 @@ msgstr ""
 "Pots afegir la teua ubicació ara mateix si oferixes la instal·lació de GNU/"
 "Linux! La manera més fàcil és enviar tanta informació com siga possible de "
 "la informació següent per correu electrònic a endof10 [at] lists.posteo.de. "
-"Trobaràs una descripció de la informació que necessitem [per als llocs]"
-"(https://invent.kde.org/websites/endof10-org.places) i [per als "
-"esdeveniments](https://invent.kde.org/websites/endof10-org.events) al "
-"«readme» del repositori Git."
+"Trobaràs una descripció de la informació que necessitem [dels llocs](https://"
+"invent.kde.org/websites/endof10-org.places) i [dels esdeveniments](https://"
+"invent.kde.org/websites/endof10-org.events) al «readme» del repositori Git."
 
 # skip-rule: t-com_obe_tan
 #: content/contribute.md:13
@@ -260,7 +259,7 @@ msgstr ""
 #: content/contribute.md:27
 msgid "Translate materials like the website, infoflyers, etc. (more below)"
 msgstr ""
-"Traduïx materials com el lloc web, fulls de mà informatius, etc. (més avall)"
+"Traduïx materials com el lloc web, fulls de mà informatius, etc. (més davall)"
 
 #: content/contribute.md:28
 msgid ""
@@ -368,8 +367,8 @@ msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
 "general guide to replace Windows 10 on your laptop."
 msgstr ""
-"Si et sents tècnicament suficientment versat per a fer-ho tu mateix, ací hi "
-"ha una guia general per a reemplaçar Windows 10 en el teu ordinador portàtil."
+"Si et sents tècnicament preparat per a fer-ho tu mateix, ací hi ha una guia "
+"general per a reemplaçar Windows 10 en el teu ordinador portàtil."
 
 #: content/install.md:9
 msgid ""
@@ -417,7 +416,7 @@ msgid ""
 msgstr ""
 "**Arranca i instal·la al teu ordinador**{{< br >}} Per a arrancar el teu "
 "ordinador des d'USB necessitaràs conéixer prèviament la combinació correcta "
-"del teclat. Seguix les instruccions, i heus ací! Et donem la benvinguda al "
+"de teclat. Seguix les instruccions, i heus ací! Et donem la benvinguda al "
 "teu ordinador antic com si fora nou!"
 
 #: content/places/_index.md:0
