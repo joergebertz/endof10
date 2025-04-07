@@ -29,6 +29,10 @@ languages:
     title: End of 10
     weight: 1
     menus:
+      main:
+        - name: Places
+          url: /places
+          weight: 10
       footer:
         - name: Contribute
           url: /contribute
