@@ -1,5 +1,9 @@
 ---
 title: Contribute
+menu:
+  footer:
+    name: Add a place or event
+    weight: 50
 ---
 
 ## When can I publish our repair café or independent computer shop at endof10.org?

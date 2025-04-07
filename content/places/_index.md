@@ -1,5 +1,12 @@
 ---
 title: Where can I find Linux support?
+menu:
+  main:
+    name: Places
+    weight: 10
+  footer:
+    name: Places
+    weight: 10
 ---
 
 Here is a list of repair cafes, independent shops, organizations, groups and

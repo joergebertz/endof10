@@ -9,3 +9,5 @@
    {{ i18n "footer.footnote" | markdownify }}
 </p>
 {{ partialCached "js.html" . }}
+{{ if .IsTranslated }}
+<p><strong>{{ i18n "translations" }}</strong>{{ range .Translations }} - <a href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>{{ end }}</p>{{ end }}

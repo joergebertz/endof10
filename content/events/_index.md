@@ -1,5 +1,12 @@
 ---
 title: Upcoming Events
+menu:
+  main:
+    name: Events
+    weight: 20
+  footer:
+    name: Events
+    weight: 20
 ---
 
 Here is a list of events that can help you installing Linux on your device. You

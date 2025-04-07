@@ -1,5 +1,12 @@
 ---
 title: DIY Install Guide
+menu:
+  main:
+    name: DIY Install
+    weight: 30
+  footer:
+    name: DIY Install
+    weight: 30
 ---
 
 If you feel you're technically versed enough to do
