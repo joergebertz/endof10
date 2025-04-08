@@ -1,5 +1,20 @@
 [
   {
+    "name": "Repair-Café Oberhaching",
+    "url": "https://www.vhs-oberhaching.de/programm/gesellschaft-leben/kategorie/Repair-Caf/13#inhalt",
+    "streetAddress": "Raiffeisenallee 6",
+    "postalCode": "82041",
+    "addressLocality": "Oberhaching",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.030380843247556,
+    "longitude": 11.582784126927596,
+    "email": "info@vhs-oberhaching.de",
+    "telephone": "089/15 92 38 37 10",
+    "openingHours": "Mo-Do.: 9-14 Uhr"
+    "estimatedCost": "Vortrag: gebührenfrei / Linux-Installationsworkshop: 10 Euro"
+  },
+  {
     "name": "Linux-Café Esslingen",
     "url": "https://www.linuxcafe-esslingen.de",
     "streetAddress": "Küferstraße 46",
