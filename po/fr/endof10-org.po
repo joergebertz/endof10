@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-03 01:56+0000\n"
+"POT-Creation-Date: 2025-04-08 02:01+0000\n"
 "PO-Revision-Date: 2025-04-04 17:58+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Lokalize 24.12.3\n"
 
-#: content/_index.md:0
+#: config.yaml:0 content/_index.md:0
 msgid "End of 10"
 msgstr "Fin de Windows 10"
 
@@ -174,7 +174,11 @@ msgstr ""
 msgid "Contribute"
 msgstr "Contribuer"
 
-#: content/contribute.md:5
+#: content/contribute.md:0
+msgid "Add a place or event"
+msgstr ""
+
+#: content/contribute.md:9
 msgid ""
 "When can I publish our repair café or independent computer shop at endof10."
 "org?"
@@ -182,7 +186,7 @@ msgstr ""
 "Quand puis-je publier notre café d'entraide ou notre magasin d'informatique "
 "indépendant sur le site « endof10.org » ?"
 
-#: content/contribute.md:7
+#: content/contribute.md:11
 msgid ""
 "You can add your location right now if you offer GNU/Linux installation! The "
 "easiest way is to send as much of the following information as possible by "
@@ -199,7 +203,7 @@ msgstr ""
 "org#places) et [pour les évènements](https://invent.kde.org/websites/endof10-"
 "org#events) sur le fichier « Readme » du dépôt Git."
 
-#: content/contribute.md:13
+#: content/contribute.md:17
 msgid ""
 "If you have the technical know-how, you can help us out by providing that "
 "information in a [Merge Request changing the JSON of the End of 10 website's "
@@ -210,15 +214,15 @@ msgstr ""
 "fichier « JSON » du dépôt du site Internet « Fin de Windows 10](https://"
 "invent.kde.org/websites/endof10-org/-/tree/master/data)."
 
-#: content/contribute.md:16
+#: content/contribute.md:20
 msgid "How can I get involved with the campaign?"
 msgstr "Comment puis-je contribuer à la campagne ?"
 
-#: content/contribute.md:18
+#: content/contribute.md:22
 msgid "There are many ways to get involved:"
 msgstr "Il y a toutes sortes de manières de contribuer :"
 
-#: content/contribute.md:20
+#: content/contribute.md:24
 msgid ""
 "Add repair cafes and independent computer shops offering GNU/Linux to our "
 "website"
@@ -226,21 +230,21 @@ msgstr ""
 "Ajouter des cafés d'entraide et des magasins d'informatique indépendants "
 "proposant GNU / Linux à notre site Internet"
 
-#: content/contribute.md:22
+#: content/contribute.md:26
 msgid "Organize installation events"
 msgstr "Organiser des évènements d'installation"
 
-#: content/contribute.md:23
+#: content/contribute.md:27
 msgid "Train volunteers at repair cafes in your area"
 msgstr "Former des bénévoles dans les cafés d'entraide de votre région"
 
-#: content/contribute.md:24
+#: content/contribute.md:28
 msgid "Design materials for new users like how-tos, promotional flyers, etc."
 msgstr ""
 "Concevoir des matériels pour les nouveaux utilisateurs comme des "
 "instructions, des dépliants promotionnels, etc."
 
-#: content/contribute.md:25
+#: content/contribute.md:29
 msgid ""
 "Distribute materials in cafes, shops, universities, schools, and so on in "
 "your area"
@@ -248,19 +252,19 @@ msgstr ""
 "Distribuer du matériel dans les cafés, les magasins, les universités, les "
 "écoles, etc. de votre région"
 
-#: content/contribute.md:26
+#: content/contribute.md:30
 msgid "Help with our online presence (social media promotion, website, etc.)"
 msgstr ""
 "Aider à notre présence en ligne (Promotion sur les réseaux sociaux, site "
 "Internet, etc.)"
 
-#: content/contribute.md:27
+#: content/contribute.md:31
 msgid "Translate materials like the website, infoflyers, etc. (more below)"
 msgstr ""
 "Traduire des média tels que le site Internet, les dépliants d'informations, "
 "etc. (Voir plus ci-dessous)"
 
-#: content/contribute.md:28
+#: content/contribute.md:32
 msgid ""
 "Volunteer with FOSS communities participating in the campaign (improving "
 "documentation, software debugging, design)"
@@ -269,23 +273,23 @@ msgstr ""
 "participant à la campagne (Amélioration de la documentation, débogage de "
 "logiciels, conception)"
 
-#: content/contribute.md:30
+#: content/contribute.md:34
 msgid "Your ideas!"
 msgstr "Vos idées !"
 
-#: content/contribute.md:32
+#: content/contribute.md:36
 msgid "Please contact us so we can coordinate your efforts with ours."
 msgstr ""
 "Veuillez nous contacter afin que nous puissions coordonner vos efforts avec "
 "les nôtres."
 
-#: content/contribute.md:34
+#: content/contribute.md:38
 msgid "Which communication platforms does the End of 10 campaign use?"
 msgstr ""
 "Quelles sont les plateformes de communication utilisées par la campagne "
 "« Fin de Windows 10 » ?"
 
-#: content/contribute.md:36
+#: content/contribute.md:40
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
@@ -293,20 +297,20 @@ msgstr ""
 "Écrivez-nous sur l'un de ces canaux publics, présentez-vous et dites-nous "
 "comment vous souhaitez contribuer :"
 
-#: content/contribute.md:39
+#: content/contribute.md:43
 msgid "Matrix: https://matrix.to/#/#win2linux:kde.org"
 msgstr "Matrix : https://matrix.to/#/#win2linux:kde.org"
 
-#: content/contribute.md:40
+#: content/contribute.md:44
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgstr "Liste de diffusion : https://lists.posteo.de/listinfo/endof10"
 
-#: content/contribute.md:42
+#: content/contribute.md:46
 msgid "How can I help with the translation of the endof10.org website?"
 msgstr ""
 "Comment puis-je aider à la traduction du site Internet « endof10.org » ?"
 
-#: content/contribute.md:44
+#: content/contribute.md:48
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites. You can learn more here:"
@@ -314,11 +318,11 @@ msgstr ""
 "Le site Internet est hébergé par KDE et suit le flux de traduction utilisé "
 "pour tous les sites Internet de KDE. Vous pouvez en savoir plus ici :"
 
-#: content/contribute.md:47
+#: content/contribute.md:51
 msgid "https://community.kde.org/Get_Involved/translation"
 msgstr "https://community.kde.org/Get_Involved/translation"
 
-#: content/contribute.md:49
+#: content/contribute.md:53
 msgid ""
 "Please see the individual teams for language-specific information (e.g., "
 "here for German: https://community.kde.org/KDE_Localization/de)"
@@ -327,18 +331,18 @@ msgstr ""
 "spécifiques à une langue (Par exemple, ici pour le français : https://"
 "community.kde.org/KDE_Localization/fr)"
 
-#: content/contribute.md:52
+#: content/contribute.md:56
 msgid "Do you already have a flyer/poster advertising the End of 10 campaign?"
 msgstr ""
 "Avez-vous déjà un dépliant / affiche annonçant la campagne « Fin de Windows "
 "10 » ?"
 
-#: content/contribute.md:54
+#: content/contribute.md:58
 msgid "You can find our information flyers in various languages here:"
 msgstr ""
 "Vous pouvez trouver nos dépliants d'informations en plusieurs langues ici :"
 
-#: content/contribute.md:56
+#: content/contribute.md:60
 msgid ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 msgstr ""
@@ -348,7 +352,11 @@ msgstr ""
 msgid "Upcoming Events"
 msgstr "Prochains évènements"
 
-#: content/events/_index.md:5
+#: content/events/_index.md:0
+msgid "Events"
+msgstr ""
+
+#: content/events/_index.md:12
 msgid ""
 "Here is a list of events that can help you installing Linux on your device. "
 "You can also look in [places](/places/) who provide help more regularly."
@@ -357,7 +365,7 @@ msgstr ""
 "Linux sur votre périphérique. Vous pouvez également rechercher des [endroits]"
 "(/places/) fournissant de l'aide plus régulièrement."
 
-#: content/events/_index.md:10
+#: content/events/_index.md:17
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
 "event&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
@@ -369,7 +377,13 @@ msgstr ""
 msgid "DIY Install Guide"
 msgstr "Guide d'installation « DIY » (Do It Yourself)"
 
-#: content/install.md:5
+#: content/install.md:0
+#, fuzzy
+#| msgid "DIY Install Guide"
+msgid "DIY Install"
+msgstr "Guide d'installation « DIY » (Do It Yourself)"
+
+#: content/install.md:12
 msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
 "general guide to replace Windows 10 on your laptop."
@@ -378,7 +392,7 @@ msgstr ""
 "vous-même, voici un guide général pour remplacer Windows 10 sur votre "
 "ordinateur portable."
 
-#: content/install.md:9
+#: content/install.md:16
 msgid ""
 "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
 "sure to back up any important data from the computer you're about to "
@@ -389,7 +403,7 @@ msgstr ""
 "importantes de l'ordinateur que vous êtes sur le point de réinstaller ! {{< /"
 "box >}}"
 
-#: content/install.md:12
+#: content/install.md:19
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. If you don't know which one you want yet, this website can help: "
@@ -403,7 +417,7 @@ msgstr ""
 "buttonLink href=\"https://distrochooser.de/\" class=\"btn_small btn_mt\" "
 "target=\"_blank\" >}}distrochooser.de →{{< /buttonLink >}}"
 
-#: content/install.md:17
+#: content/install.md:24
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Etcher. This will overwrite all data on the "
@@ -418,7 +432,7 @@ msgstr ""
 "href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" target=\"_blank"
 "\" >}}Télécharger Etcher →{{< /buttonLink >}}"
 
-#: content/install.md:23
+#: content/install.md:30
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from USB "
 "you will need to know the correct keyboard combination beforehand. Then "
@@ -434,7 +448,11 @@ msgstr ""
 msgid "Where can I find Linux support?"
 msgstr "Où peut-on trouver de l'aide concernant Linux ?"
 
-#: content/places/_index.md:5
+#: content/places/_index.md:0
+msgid "Places"
+msgstr ""
+
+#: content/places/_index.md:12
 msgid ""
 "Here is a list of repair cafes, independent shops, organizations, groups and "
 "collectives that can help you installing Linux on your device. Also take a "
@@ -445,7 +463,7 @@ msgstr ""
 "Linux sur votre ordinateur. Veuillez également jeter un coup d'œil aux "
 "[évènements](/events/) pouvant vous aider à installer Linux."
 
-#: content/places/_index.md:11
+#: content/places/_index.md:18
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
 "collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
@@ -458,7 +476,11 @@ msgstr ""
 msgid "Team behind End of 10"
 msgstr "Équipe derrière la fin de Windows 10"
 
-#: content/team.md:5
+#: content/team.md:0
+msgid "Team"
+msgstr ""
+
+#: content/team.md:9
 msgid ""
 "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. We "
 "will add the team members soon. {{< /div >}}"
