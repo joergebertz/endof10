@@ -20,6 +20,7 @@ i18n:
   genToOtherDir: true
   others:
     - title
+    - strings
 
 languages:
   en:
@@ -27,7 +28,7 @@ languages:
     languageName: English
     title: End of 10
     weight: 1
-    menus:
+    menu:
       footer:
         - name: Contribute
           url: /contribute
