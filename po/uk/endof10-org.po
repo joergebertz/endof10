@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-08 02:01+0000\n"
-"PO-Revision-Date: 2025-04-03 20:35+0300\n"
+"PO-Revision-Date: 2025-04-08 09:43+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -173,7 +173,7 @@ msgstr "Участь у проєкті"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "Додати місце або подію"
 
 #: content/contribute.md:9
 msgid ""
@@ -342,7 +342,7 @@ msgstr "Майбутні події"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "Події"
 
 #: content/events/_index.md:12
 msgid ""
@@ -366,8 +366,6 @@ msgid "DIY Install Guide"
 msgstr "Самостійне встановлення"
 
 #: content/install.md:0
-#, fuzzy
-#| msgid "DIY Install Guide"
 msgid "DIY Install"
 msgstr "Самостійне встановлення"
 
@@ -437,7 +435,7 @@ msgstr "Де можуть допомогти з Linux?"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "Місця"
 
 #: content/places/_index.md:12
 msgid ""
@@ -464,7 +462,7 @@ msgstr "Команда «Кінець 10»"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Команда"
 
 #: content/team.md:9
 msgid ""

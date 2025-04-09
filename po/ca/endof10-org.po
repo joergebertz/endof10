@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-08 02:01+0000\n"
-"PO-Revision-Date: 2025-04-06 11:45+0200\n"
+"PO-Revision-Date: 2025-04-08 09:18+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -177,7 +177,7 @@ msgstr "Col·laboreu-hi"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "Afegeix un lloc o esdeveniment"
 
 #: content/contribute.md:9
 msgid ""
@@ -348,7 +348,7 @@ msgstr "Esdeveniments pròxims"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "Esdeveniments"
 
 #: content/events/_index.md:12
 msgid ""
@@ -372,10 +372,8 @@ msgid "DIY Install Guide"
 msgstr "Guia d'instal·lació «fes-t'ho tu»"
 
 #: content/install.md:0
-#, fuzzy
-#| msgid "DIY Install Guide"
 msgid "DIY Install"
-msgstr "Guia d'instal·lació «fes-t'ho tu»"
+msgstr "Instal·lació «fes-t'ho tu»"
 
 #: content/install.md:12
 msgid ""
@@ -440,7 +438,7 @@ msgstr "A on puc trobar suport del Linux?"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "Llocs"
 
 #: content/places/_index.md:12
 msgid ""
@@ -468,7 +466,7 @@ msgstr "Equip de «Final del 10»"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Equip"
 
 #: content/team.md:9
 msgid ""

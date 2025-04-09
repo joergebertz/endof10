@@ -4,16 +4,16 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-08 02:01+0000\n"
-"PO-Revision-Date: 2025-04-03 09:26+0200\n"
+"PO-Revision-Date: 2025-04-08 06:47+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.12.3\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
+"X-Generator: Poedit 3.5\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -172,7 +172,7 @@ msgstr "Prispevajte"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "Dodajte mesto ali dogodek"
 
 #: content/contribute.md:9
 msgid ""
@@ -338,7 +338,7 @@ msgstr "Prihajajoči dogodki"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "Dogodki"
 
 #: content/events/_index.md:12
 msgid ""
@@ -361,10 +361,8 @@ msgid "DIY Install Guide"
 msgstr "Navodila za \"naredi sam\" namestitev"
 
 #: content/install.md:0
-#, fuzzy
-#| msgid "DIY Install Guide"
 msgid "DIY Install"
-msgstr "Navodila za \"naredi sam\" namestitev"
+msgstr "\"Naredi sam\" namestitev"
 
 #: content/install.md:12
 msgid ""
@@ -430,7 +428,7 @@ msgstr "Kje lahko najdem podporo za Linux?"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "Mesta"
 
 #: content/places/_index.md:12
 msgid ""
@@ -458,7 +456,7 @@ msgstr "Ekipa za Koncem 10"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Ekipa"
 
 #: content/team.md:9
 msgid ""

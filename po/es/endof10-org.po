@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-08 02:01+0000\n"
-"PO-Revision-Date: 2025-04-04 02:17+0100\n"
+"PO-Revision-Date: 2025-04-08 14:31+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -174,7 +174,7 @@ msgstr "Colabora"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "Añade un lugar o evento"
 
 #: content/contribute.md:9
 msgid ""
@@ -346,7 +346,7 @@ msgstr "Próximos eventos"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "Eventos"
 
 #: content/events/_index.md:12
 msgid ""
@@ -370,10 +370,8 @@ msgid "DIY Install Guide"
 msgstr "Guía de instalación «Hazlo tú mismo»"
 
 #: content/install.md:0
-#, fuzzy
-#| msgid "DIY Install Guide"
 msgid "DIY Install"
-msgstr "Guía de instalación «Hazlo tú mismo»"
+msgstr "Instalación «Hazlo tú mismo»"
 
 #: content/install.md:12
 msgid ""
@@ -440,7 +438,7 @@ msgstr "¿Dónde puedo encontrar asistencia sobre Linux?"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "Lugares"
 
 #: content/places/_index.md:12
 msgid ""
@@ -468,7 +466,7 @@ msgstr "El equipo detrás de Fin de 10"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Equipo"
 
 #: content/team.md:9
 msgid ""

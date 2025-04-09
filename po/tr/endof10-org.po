@@ -25,7 +25,7 @@ msgid ""
 "10 ends on October 14, 2025."
 msgstr ""
 "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Windows 10 için olan "
-"destek, 14 Ekim 2025 tarihinde bitiyor."
+"güncelleme desteği 14 Ekim 2025 tarihinde bitiyor."
 
 #: content/_index.md:9
 msgid "Microsoft wants you to buy a new computer."
@@ -72,7 +72,7 @@ msgstr ""
 
 #: content/_index.md:28
 msgid "[Install Linux yourself →](/install)"
-msgstr "[Kendiniz Linux kurun&nbsp→](/install)"
+msgstr "[Kendiniz Linux kurun →](/install)"
 
 #: content/_index.md:30
 msgid ""
@@ -175,7 +175,7 @@ msgstr "Katkıda Bulun"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "Bir yer veya etkinlik ekleyin"
 
 #: content/contribute.md:9
 msgid ""
@@ -335,11 +335,11 @@ msgstr ""
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
-msgstr "Gelecek Etkinlikler"
+msgstr "Gelecek etkinlikler"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "Etkinlikler"
 
 #: content/events/_index.md:12
 msgid ""
@@ -360,13 +360,11 @@ msgstr ""
 
 #: content/install.md:0
 msgid "DIY Install Guide"
-msgstr "Kendin Kur Kılavuzu"
+msgstr "Kendin kur kılavuzu"
 
 #: content/install.md:0
-#, fuzzy
-#| msgid "DIY Install Guide"
 msgid "DIY Install"
-msgstr "Kendin Kur Kılavuzu"
+msgstr "Kendin kur"
 
 #: content/install.md:12
 msgid ""
@@ -398,8 +396,8 @@ msgstr ""
 "**Yeni bir işletim sistemi indirin**{{< br >}} Kurmak istediğiniz işletim "
 "sistemini indirin. Henüz hangisini istediğinizi bilmiyorsanız bu web sitesi "
 "size yardımcı olabilir: {{< br >}} {{< buttonLink href=\"https://"
-"distrochooser.de/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
-"distrochooser.de&nbsp→{{< /buttonLink >}}"
+"distrochooser.de/tr\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
+"distrochooser.de →{{< /buttonLink >}}"
 
 #: content/install.md:24
 msgid ""
@@ -414,7 +412,7 @@ msgstr ""
 "tüm verilerin üzerine yazacaktır, bu nedenle saklamak istediğiniz dosyaları "
 "yedeklediğinizden emin olun. {{< br >}} {{< buttonLink href=\"https://etcher."
 "balena.io/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Etcher’ı "
-"indirin&nbsp→{{< /buttonLink >}}"
+"indirin →{{< /buttonLink >}}"
 
 #: content/install.md:30
 msgid ""
@@ -429,11 +427,11 @@ msgstr ""
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
-msgstr "Nerede Linux desteği bulabilirim?"
+msgstr "Linux kurmama kim yardımcı olabilir?"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "Yerler"
 
 #: content/places/_index.md:12
 msgid ""
@@ -444,7 +442,7 @@ msgstr ""
 "İşte aygıtınıza Linux kurmanıza yardımcı olabilecek onarım kafelerinin, "
 "bağımsız mağazaların, organizasyonların, grupların ve toplulukların bir "
 "listesi. Ayrıca, Linux kurmanıza yardımcı olabilecek [etkinliklerin](/"
-"events/) listesine bakın"
+"events/) listesine bakın."
 
 #: content/places/_index.md:18
 msgid ""
@@ -461,7 +459,7 @@ msgstr "10’un Sonu kampanyasının arkasındaki ekip"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Takım"
 
 #: content/team.md:9
 msgid ""
