@@ -20,6 +20,7 @@ i18n:
   genToOtherDir: true
   others:
     - title
+    - strings
 
 languages:
   en:

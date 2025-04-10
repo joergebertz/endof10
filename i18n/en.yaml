@@ -1,14 +1,26 @@
 translations:
   other: "Languages"
-contact.website: "Website"
-contact.telephone: "Telephone"
-contact.email: "Email"
-contact.costs: "costs"
-contact.attendance.offline: "offline"
-contact.attendance.online: "online"
-contact.attendance.mixed: "online or offline"
-contact.start: "start"
-contact.end: "start"
-footer.license.reference: "End of 10 website content"
-footer.license.connect: "is licensed under"
-footer.footnote: " Thanks to KDE for supporting the project by hosting the website and providing the infrastructure. You can contact the [KDE Webmasters](mailto:kde-www@kde.org) (public mailing list) or see the [Privacy Policy](https://kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/whatiskde/impressum/) for more information."
+contact.website:
+  other: "Website"
+contact.telephone:
+  other: "Telephone"
+contact.email:
+  other: "Email"
+contact.costs:
+  other: "costs"
+contact.attendance.offline:
+  other: "offline"
+contact.attendance.online:
+  other: "online"
+contact.attendance.mixed:
+  other: "online or offline"
+contact.start:
+  other: "start"
+contact.end:
+  other: "start"
+footer.license.reference:
+  other: "End of 10 website content"
+footer.license.connect:
+  other: "is licensed under"
+footer.footnote:
+  other: " Thanks to KDE for supporting the project by hosting the website and providing the infrastructure. You can contact the [KDE Webmasters](mailto:kde-www@kde.org) (public mailing list) or see the [Privacy Policy](https://kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/whatiskde/impressum/) for more information."
