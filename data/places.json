@@ -10,7 +10,7 @@
   "latitude": 50.08346,
   "longitude": 14.48032,
   "email": "endof10@brmlab.cz",
-  "openingHours": "Út, Čt 12:00-20:00",
+  "openingHours": "Út, Čt 12:00-20:00 CET/CEST",
   "estimatedCost": "Zdarma"
   },
   {
@@ -24,7 +24,7 @@
     "latitude": 52.5123618,
     "longitude": 13.4989723,
     "email": "endof10-lwberlin@mailbox.org",
-    "openingHours": "2. Do im Monat, 18:00-20:00 CEST"
+    "openingHours": "2. Do im Monat, 18:00-20:00 CET/CEST"
   },
   {
     "name": "Resi - der Ressourcenladen",
@@ -80,7 +80,7 @@
     "longitude": 8.5775700,
     "email": "aos@ostlender-consulting.de",
     "telephone": "+4977454979405",
-    "openingHours": "Mo,Tu,We,Th,Fr 09:00-17:00"
+    "openingHours": "Mo,Tu,We,Th,Fr 09:00-17:00 CET/CEST"
   },
   {
     "name": "Repair-Café Oberhaching",
@@ -94,7 +94,7 @@
     "longitude": 11.582784126927596,
     "email": "info@vhs-oberhaching.de",
     "telephone": "089/15 92 38 37 10",
-    "openingHours": "Mo-Do.: 9-14 Uhr",
+    "openingHours": "Mo-Do.: 9-14 Uhr CET/CEST",
     "estimatedCost": "Vortrag: gebührenfrei / Linux-Installationsworkshop: 10 Euro"
   }
 ]
