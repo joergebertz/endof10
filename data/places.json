@@ -1,5 +1,19 @@
 [
   {
+  "name": "brmlab, z.s.",
+  "url": "https://brmlab.cz/",
+  "streetAddress": "Pod Kapličkou 3155/20",
+  "postalCode": "130 00",
+  "addressLocality": "Praha-3 Strašnice",
+  "addressRegion": "Praha",
+  "addressCountry": "CZ",
+  "latitude": 50.08346,
+  "longitude": 14.48032,
+  "email": "endof10@brmlab.cz",
+  "openingHours": "Út, Čt 12:00-20:00",
+  "estimatedCost": "Zdarma"
+  },
+  {
     "name": "LinuxWorks!",
     "url": "https://www.linux-works.de/",
     "streetAddress": "Kieztreff Undine, Hagenstr. 57",
