@@ -69,5 +69,18 @@
     "email": "info@topio.info",
     "openingHours": "Mo 15:00-18:00 CET/CEST",
     "estimatedCost": "auf Spendenbasis"
+  },
+  {
+    "name": "LinuxWorks!",
+    "url": "https://www.linux-works.de/",
+    "streetAddress": "Kieztreff Undine, Hagenstr. 57",
+    "postalCode": "10365",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.5123618,
+    "longitude": 13.4989723,
+    "email": "endof10-lwberlin@mailbox.org",
+    "openingHours": "2. Do im Monat, 18:00-20:00 CEST"
   }
 ]
