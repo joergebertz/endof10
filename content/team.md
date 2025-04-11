@@ -6,11 +6,7 @@ menu:
     weight: 40
 ---
 
-{{< div class="box box-warning" >}}
-⚠️ This page is under construction. We will add the team members soon.
-{{< /div >}}
-
-This campaign has been made possible by the enthusiastic contributions of the following people (names listed in alphabetical order by last name):
+This campaign has been made possible by the enthusiastic contributions of the following people (listed in alphabetical order by last name):
 
 * Joseph P. De Veaugh-Geiss (KDE Eco)
 * Tobias Diekershoff (FSFE)
