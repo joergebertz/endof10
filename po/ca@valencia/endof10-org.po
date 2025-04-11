@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-08 02:01+0000\n"
+"POT-Creation-Date: 2025-04-11 01:53+0000\n"
 "PO-Revision-Date: 2025-04-09 12:34+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
-msgstr "Final del&nbsp10"
+msgstr "Final de la 10"
 
 #: content/_index.md:5
 msgid ""
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "Si tens el coneixement tècnic, pots ajudar-nos a proporcionar esta "
 "informació en una [petició de fusió canviant JSON del repositori del lloc "
-"web «Final del 10»](https://invent.kde.org/websites/endof10-org/-/tree/"
+"web «Final de la 10»](https://invent.kde.org/websites/endof10-org/-/tree/"
 "master/data)."
 
 #: content/contribute.md:20
@@ -285,7 +285,8 @@ msgstr ""
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End of 10 campaign use?"
-msgstr "Quines plataformes de comunicació utilitza la campanya «Final del 10»?"
+msgstr ""
+"Quines plataformes de comunicació utilitza la campanya «Final de la 10»?"
 
 #: content/contribute.md:40
 msgid ""
@@ -329,7 +330,8 @@ msgstr ""
 
 #: content/contribute.md:56
 msgid "Do you already have a flyer/poster advertising the End of 10 campaign?"
-msgstr "Ja tens un full de mà/poster publicitari de la campanya «Final de 10»?"
+msgstr ""
+"Ja tens un full de mà/poster publicitari de la campanya «Final de la 10»?"
 
 #: content/contribute.md:58
 msgid "You can find our information flyers in various languages here:"
@@ -461,7 +463,7 @@ msgstr ""
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr "Equip de «Final del 10»"
+msgstr "Equip de «Final de la 10»"
 
 #: content/team.md:0
 msgid "Team"
@@ -474,3 +476,86 @@ msgid ""
 msgstr ""
 "{{< div class=\"box box-warning\" >}} ⚠️ Esta pàgina està en construcció. "
 "Prompte afegirem els membres de l'equip. {{< /div >}}"
+
+#: content/team.md:13
+msgid ""
+"This campaign has been made possible by the enthusiastic contributions of "
+"the following people (names listed in alphabetical order by last name):"
+msgstr ""
+
+#: content/team.md:15
+msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
+msgstr ""
+
+#: content/team.md:16
+msgid "Tobias Diekershoff (FSFE)"
+msgstr ""
+
+#: content/team.md:17
+msgid "Nico Düsing (Web Development)"
+msgstr ""
+
+#: content/team.md:18
+msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
+msgstr ""
+
+#: content/team.md:19
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr ""
+
+#: content/team.md:20
+msgid "Gerardo Zamudio (Outreach)"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Languages"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Website"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Telephone"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Email"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "costs"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "offline"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "online"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "online or offline"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "start"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "End of 10 website content"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "is licensed under"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid ""
+" Thanks to KDE for supporting the project by hosting the website and "
+"providing the infrastructure. You can contact the [KDE Webmasters](mailto:"
+"kde-www@kde.org) (public mailing list) or see the [Privacy Policy](https://"
+"kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
+"whatiskde/impressum/) for more information."
+msgstr ""

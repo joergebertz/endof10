@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-08 02:01+0000\n"
+"POT-Creation-Date: 2025-04-11 01:53+0000\n"
 "PO-Revision-Date: 2025-04-07 23:08+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -447,3 +447,86 @@ msgid ""
 msgstr ""
 "{{< div class=\"box box-warning\" >}} ⚠️ 이 페이지는 공사 중입니다. 팀 구성원"
 "을 추가할 예정입니다. {{< /div >}}"
+
+#: content/team.md:13
+msgid ""
+"This campaign has been made possible by the enthusiastic contributions of "
+"the following people (names listed in alphabetical order by last name):"
+msgstr ""
+
+#: content/team.md:15
+msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
+msgstr ""
+
+#: content/team.md:16
+msgid "Tobias Diekershoff (FSFE)"
+msgstr ""
+
+#: content/team.md:17
+msgid "Nico Düsing (Web Development)"
+msgstr ""
+
+#: content/team.md:18
+msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
+msgstr ""
+
+#: content/team.md:19
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr ""
+
+#: content/team.md:20
+msgid "Gerardo Zamudio (Outreach)"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Languages"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Website"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Telephone"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Email"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "costs"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "offline"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "online"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "online or offline"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "start"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "End of 10 website content"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "is licensed under"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid ""
+" Thanks to KDE for supporting the project by hosting the website and "
+"providing the infrastructure. You can contact the [KDE Webmasters](mailto:"
+"kde-www@kde.org) (public mailing list) or see the [Privacy Policy](https://"
+"kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
+"whatiskde/impressum/) for more information."
+msgstr ""
