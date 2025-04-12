@@ -64,5 +64,37 @@
     "longitude": 13.952767187548629,
     "estimatedCost": "auf Spendenbasis",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Repair-Café Oberhaching",
+    "startDate": "2025-10-22T18:00:00Z",
+    "endDate": "2025-10-22T20:00:00Z",
+    "description": "Der geht doch noch! Alte Computer und Laptops sicher nutzen!",
+    "inLanguage": "de",
+    "url": "https://www.vhs-oberhaching.de/programm/gesellschaft-leben/kategorie/Repair-Caf/13#inhalt",
+    "streetAddress": "Raiffeisenallee 6",
+    "postalCode": "82041",
+    "addressLocality": "Oberhaching",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.030380843247556,
+    "longitude": 11.582784126927596,
+    "estimatedCost": "10 Euro"
+  },
+  {
+    "name": "Repair-Café Oberhaching",
+    "startDate": "2025-10-25T10:00:00Z",
+    "endDate": "2025-10-25T15:00:00Z",
+    "description": "Linux leicht gemacht: Der einfache Einstieg für Anfänger (inkl. Installation)",
+    "inLanguage": "de",
+    "url": "https://www.vhs-oberhaching.de/programm/gesellschaft-leben/kategorie/Repair-Caf/13#inhalt",
+    "streetAddress": "Raiffeisenallee 6",
+    "postalCode": "82041",
+    "addressLocality": "Oberhaching",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.030380843247556,
+    "longitude": 11.582784126927596,
+    "estimatedCost": "10 Euro"
   }
 ]
