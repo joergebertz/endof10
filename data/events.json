@@ -16,6 +16,22 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "FLISoL Uruguay",
+    "startDate": "2025-04-25T17:00:00Z",
+    "endDate": "2025-04-26T20:00:00Z",
+    "description": "Festival Latinoamericano de Instalación de Software Libre",
+    "inLanguage": "es",
+    "url": "https://wiki.flisol.uy/montevideo/2025",
+    "streetAddress": "Arenal Grande 1390",
+    "postalCode": "11200",
+    "addressLocality": "Montevideo",
+    "addressRegion": "Montevideo",
+    "addressCountry": "UY",
+    "latitude": -34.8991876,
+    "longitude": -56.1757813,
+    "estimatedCost": "Gratuito"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-05-17T07:00:00Z",
     "endDate": "2025-05-17T10:00:00Z",
