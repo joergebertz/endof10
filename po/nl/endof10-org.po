@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-11 01:53+0000\n"
-"PO-Revision-Date: 2025-04-04 12:18+0200\n"
+"POT-Creation-Date: 2025-04-12 01:52+0000\n"
+"PO-Revision-Date: 2025-04-11 10:35+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -37,6 +37,9 @@ msgid ""
 ">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
 "new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 msgstr ""
+"Maar wat als u uw huidige opnieuw snel en veilig kan maken? {{< /md >}}{{< /"
+"div >}} {{< div >}}{{< md >}} ![Gebruik uw oude computer maar met frisde "
+"nieuwe software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 
 #: content/_index.md:18
 msgid ""
@@ -44,12 +47,17 @@ msgid ""
 "throw it out. By just installing an up-to-date GNU/Linux operating system "
 "you can keep using it for years to come."
 msgstr ""
+"Als u uw computer na 2010 hebt gekocht, is er zeer waarschijnlijk geen reden "
+"om het weg te gooien. Door gewoon een up-to-date GNU/Linux besturingssysteem "
+"te installeren kunt u het voor de komende jaren nog gebruiken."
 
 #: content/_index.md:22
 msgid ""
 "Installing an OS may sound difficult, but you don't have to go it alone! "
 "With any luck, there are people in your area ready to help!"
 msgstr ""
+"Een OS installeren kan moeilijk klinken, maar u hoeft het niet alleen te "
+"doen! Met een beetje geluk zijn er mensen in uw omgeving klaar om te helpen!"
 
 #: content/_index.md:26
 msgid ""
@@ -81,11 +89,11 @@ msgstr ""
 
 #: content/_index.md:36
 msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
-msgstr ""
+msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
 #: content/_index.md:38
 msgid "**5 Reasons** to upgrade your old computer to GNU/Linux"
-msgstr ""
+msgstr "**5 redenen** om uw oude computer naar GNU/Linux op te waarderen"
 
 #: content/_index.md:40
 msgid ""
@@ -93,12 +101,19 @@ msgid ""
 "cafes will often help you for free. Software updates are also free, forever. "
 "You can of course show your support for both with donations!"
 msgstr ""
+"**Het is veeeel goedkoper**{{< br >}} Een nieuwe laptop kost veel geld. "
+"Reparatiecafés zullen u vaak gratis helpen. Software bijwerken is ook "
+"gratis, voor eeuwig. U kunt natuurlijk uw ondersteuning voor beiden tonen "
+"met donaties!"
 
 #: content/_index.md:44
 msgid ""
 "**No ads, no spying**{{< br >}} Windows comes with lots of ads and spyware "
 "nowadays, slowing down your computer and increasing your energy bill."
 msgstr ""
+"**Geen advertenties, geen spioneren**{{< br >}} Windows komt tegenwoordig "
+"met veel advertenties en spyware, uw computer daarmee vertragend en uw "
+"energierekening verhogend."
 
 #: content/_index.md:47
 msgid ""
@@ -106,6 +121,9 @@ msgid ""
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
 "is a hugely effective way to reduce emissions."
 msgstr ""
+"**Goed voor de planeet**{{< br >}} Productie van een computer zorgt voor 75+"
+"% van koolstofemissies over zijn leeftijd. Een functionerend apparaat langer "
+"in leven te houden is een enorm effectieve manier om emissies te verminderen."
 
 #: content/_index.md:51
 msgid ""
@@ -113,6 +131,10 @@ msgid ""
 "the local repair cafe and independent computer shop are there for you. You "
 "can often find community support in online forums, too."
 msgstr ""
+"**Ondersteuning door de gemeenschap**{{< br >}} Als u een probleem hebt met "
+"uw computer is er het lokale reparatiecafé en onafhankelijke computerwinkel "
+"er voor u. U kunt vaak ook ondersteuning door de gemeenschap vinden in "
+"online forums."
 
 #: content/_index.md:55
 msgid ""
@@ -279,7 +301,7 @@ msgstr "Komende evenementen"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "Gebeurtenissen"
 
 #: content/events/_index.md:12
 msgid ""
@@ -345,7 +367,7 @@ msgstr ""
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "Plaatsen"
 
 #: content/places/_index.md:12
 msgid ""
@@ -366,79 +388,73 @@ msgstr ""
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Team"
 
 #: content/team.md:9
 msgid ""
-"{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. We "
-"will add the team members soon. {{< /div >}}"
-msgstr ""
-
-#: content/team.md:13
-msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
-"the following people (names listed in alphabetical order by last name):"
+"the following people (listed in alphabetical order by last name):"
 msgstr ""
 
-#: content/team.md:15
+#: content/team.md:11
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr ""
 
-#: content/team.md:16
+#: content/team.md:12
 msgid "Tobias Diekershoff (FSFE)"
 msgstr ""
 
-#: content/team.md:17
+#: content/team.md:13
 msgid "Nico Düsing (Web Development)"
 msgstr ""
 
-#: content/team.md:18
+#: content/team.md:14
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
-msgstr ""
+msgstr "Bettina Louis (Outreach, gebeurtenissen, levenslang leren)"
 
-#: content/team.md:19
+#: content/team.md:15
 msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
+msgstr "Nicole Teale (Kies voor Groen van KDE)"
 
-#: content/team.md:20
+#: content/team.md:16
 msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgstr "Gerardo Zamudio (Outreach)"
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "Talen"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "Website"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "Telefoon"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "E-mail"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "kosten"
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "offline"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "online"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
-msgstr ""
+msgstr "online of offline"
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr ""
+msgstr "starten"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

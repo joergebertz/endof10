@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-11 01:53+0000\n"
-"PO-Revision-Date: 2025-04-08 09:43+0300\n"
+"POT-Creation-Date: 2025-04-12 01:52+0000\n"
+"PO-Revision-Date: 2025-04-11 09:11+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -465,86 +465,84 @@ msgid "Team"
 msgstr "Команда"
 
 #: content/team.md:9
-msgid ""
-"{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. We "
-"will add the team members soon. {{< /div >}}"
-msgstr ""
-"{{< div class=\"box box-warning\" >}} ⚠️ Роботу над цією сторінкою ще не "
-"завершено. Невдовзі ми додамо дані учасників команди. {{< /div >}}"
-
-#: content/team.md:13
+#, fuzzy
+#| msgid ""
+#| "This campaign has been made possible by the enthusiastic contributions of "
+#| "the following people (names listed in alphabetical order by last name):"
 msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
-"the following people (names listed in alphabetical order by last name):"
+"the following people (listed in alphabetical order by last name):"
 msgstr ""
+"Ця кампанія була б неможливою без ентузіастів, вказаних нижче людей (імена "
+"вказані за абеткою за прізвищем):"
+
+#: content/team.md:11
+msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
+
+#: content/team.md:12
+msgid "Tobias Diekershoff (FSFE)"
+msgstr "Tobias Diekershoff (FSFE)"
+
+#: content/team.md:13
+msgid "Nico Düsing (Web Development)"
+msgstr "Nico Düsing (веброзробка)"
+
+#: content/team.md:14
+msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
+msgstr "Bettina Louis (просування, події, навчання)"
 
 #: content/team.md:15
-msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr "Nicole Teale (KDE's Opt Green)"
 
 #: content/team.md:16
-msgid "Tobias Diekershoff (FSFE)"
-msgstr ""
-
-#: content/team.md:17
-msgid "Nico Düsing (Web Development)"
-msgstr ""
-
-#: content/team.md:18
-msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
-msgstr ""
-
-#: content/team.md:19
-msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
-
-#: content/team.md:20
 msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgstr "Gerardo Zamudio (просування)"
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "Мови"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "Сайт"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "Телефон"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "Ел. пошта"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "ціни"
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "поза мережею"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "у мережі"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
-msgstr ""
+msgstr "у мережі або поза нею"
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr ""
+msgstr "початок"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "Вміст сайта «Кінець 10»"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "ліцензовано за умов дотримання"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -554,3 +552,15 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+" Дякуємо KDE за підтримку проєкту, розміщення вебсайта та надання "
+"інфраструктури. Ви можете зв’язатися з [вебмайстрами KDE](mailto:kde-www@kde."
+"org) (загальнодоступний список листування) або переглянути [Правила "
+"конфіденційності](https://kde.org/privacypolicy/) та [Юридичні повідомлення]"
+"(https://kde.org/community/whatiskde/impressum/), щоб дізнатися більше."
+
+#~ msgid ""
+#~ "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. "
+#~ "We will add the team members soon. {{< /div >}}"
+#~ msgstr ""
+#~ "{{< div class=\"box box-warning\" >}} ⚠️ Роботу над цією сторінкою ще не "
+#~ "завершено. Невдовзі ми додамо дані учасників команди. {{< /div >}}"

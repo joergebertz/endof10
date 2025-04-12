@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-11 01:53+0000\n"
-"PO-Revision-Date: 2025-04-08 14:31+0100\n"
+"POT-Creation-Date: 2025-04-12 01:52+0000\n"
+"PO-Revision-Date: 2025-04-11 20:42+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -470,57 +470,49 @@ msgstr "Equipo"
 
 #: content/team.md:9
 msgid ""
-"{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. We "
-"will add the team members soon. {{< /div >}}"
+"This campaign has been made possible by the enthusiastic contributions of "
+"the following people (listed in alphabetical order by last name):"
 msgstr ""
-"{{< div class=\"box box-warning\" >}} ⚠️ Esta página está en construcción. "
-"Añadiremos los miembros del equipo en breve. {{< /div >}}"
+
+#: content/team.md:11
+msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
+
+#: content/team.md:12
+msgid "Tobias Diekershoff (FSFE)"
+msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:13
-msgid ""
-"This campaign has been made possible by the enthusiastic contributions of "
-"the following people (names listed in alphabetical order by last name):"
-msgstr ""
-
-#: content/team.md:15
-msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
-
-#: content/team.md:16
-msgid "Tobias Diekershoff (FSFE)"
-msgstr ""
-
-#: content/team.md:17
 msgid "Nico Düsing (Web Development)"
-msgstr ""
+msgstr "Nico Düsing (Desarrollo web)"
 
-#: content/team.md:18
+#: content/team.md:14
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr ""
 
-#: content/team.md:19
+#: content/team.md:15
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr ""
 
-#: content/team.md:20
+#: content/team.md:16
 msgid "Gerardo Zamudio (Outreach)"
 msgstr ""
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "Idiomas"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "Sitio web"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "Teléfono"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "Correo electrónico"
 
 #: i18n/en.yaml:0
 msgid "costs"
@@ -528,27 +520,27 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "no conectado"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "en línea"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
-msgstr ""
+msgstr "en línea o no conectado"
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr ""
+msgstr "iniciar"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "Contenido del sitio web Fin de 10"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "con licencia"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -558,3 +550,10 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+
+#~ msgid ""
+#~ "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. "
+#~ "We will add the team members soon. {{< /div >}}"
+#~ msgstr ""
+#~ "{{< div class=\"box box-warning\" >}} ⚠️ Esta página está en construcción. "
+#~ "Añadiremos los miembros del equipo en breve. {{< /div >}}"

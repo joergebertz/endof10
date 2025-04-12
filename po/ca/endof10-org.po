@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-11 01:53+0000\n"
-"PO-Revision-Date: 2025-04-10 21:38+0200\n"
+"POT-Creation-Date: 2025-04-12 01:52+0000\n"
+"PO-Revision-Date: 2025-04-11 09:58+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -22,7 +22,7 @@ msgstr ""
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
-msgstr "Final del 10"
+msgstr "La fi del 10"
 
 #: content/_index.md:5
 msgid ""
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "Si tens el coneixement tècnic, pots ajudar-nos a proporcionar aquesta "
 "informació en una [petició de fusió canviant el JSON del repositori del lloc "
-"web «Final del 10»](https://invent.kde.org/websites/endof10-org/-/tree/"
+"web «La fi del 10»](https://invent.kde.org/websites/endof10-org/-/tree/"
 "master/data)."
 
 #: content/contribute.md:20
@@ -285,7 +285,7 @@ msgstr ""
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End of 10 campaign use?"
-msgstr "Quines plataformes de comunicació utilitza la campanya «Final del 10»?"
+msgstr "Quines plataformes de comunicació utilitza la campanya «La fi del 10»?"
 
 #: content/contribute.md:40
 msgid ""
@@ -462,93 +462,91 @@ msgstr ""
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr "Equip de «Final del 10»"
+msgstr "Equip de «La fi del 10»"
 
 #: content/team.md:0
 msgid "Team"
 msgstr "Equip"
 
 #: content/team.md:9
-msgid ""
-"{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. We "
-"will add the team members soon. {{< /div >}}"
-msgstr ""
-"{{< div class=\"box box-warning\" >}} ⚠️ Aquesta pàgina està en construcció. "
-"Aviat afegirem les persones de l'equip. {{< /div >}}"
-
-#: content/team.md:13
+#, fuzzy
+#| msgid ""
+#| "This campaign has been made possible by the enthusiastic contributions of "
+#| "the following people (names listed in alphabetical order by last name):"
 msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
-"the following people (names listed in alphabetical order by last name):"
+"the following people (listed in alphabetical order by last name):"
 msgstr ""
+"Aquesta campanya ha estat possible gràcies a les col·laboracions entusiastes "
+"de les persones següents (els noms figuren en ordre alfabètic per cognom):"
+
+#: content/team.md:11
+msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
+
+#: content/team.md:12
+msgid "Tobias Diekershoff (FSFE)"
+msgstr "Tobias Diekershoff (FSFE)"
+
+#: content/team.md:13
+msgid "Nico Düsing (Web Development)"
+msgstr "Nico Düsing (Desenvolupament web)"
+
+#: content/team.md:14
+msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
+msgstr "Bettina Louis (Divulgació, esdeveniments, formació contínua)"
 
 #: content/team.md:15
-msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr "Nicole Teale (Opció verda de KDE)"
 
 #: content/team.md:16
-msgid "Tobias Diekershoff (FSFE)"
-msgstr ""
-
-#: content/team.md:17
-msgid "Nico Düsing (Web Development)"
-msgstr ""
-
-#: content/team.md:18
-msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
-msgstr ""
-
-#: content/team.md:19
-msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
-
-#: content/team.md:20
 msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgstr "Gerardo Zamudio (Divulgació)"
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "Idiomes"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "Lloc web"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "Telèfon"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "Correu electrònic"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "costos"
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "fora de línia"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "en línia"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
-msgstr ""
+msgstr "en línia o fora de línia"
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr ""
+msgstr "inici"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "El contingut del lloc web «La fi del 10»"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "està llicenciat segons la"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -558,3 +556,15 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+" Gràcies a KDE per donar suport al projecte hostatjant el lloc web i "
+"proporcionant la infraestructura. Podeu contactar amb els [administradors de "
+"la web de KDE](mailto:kde-www@kde.org) (llista de correu pública) o vegeu la "
+"[Política de privadesa](https://kde.org/privacypolicy/) i els [Avisos legals]"
+"(https://kde.org/community/whatiskde/impressum/) per a més informació."
+
+#~ msgid ""
+#~ "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. "
+#~ "We will add the team members soon. {{< /div >}}"
+#~ msgstr ""
+#~ "{{< div class=\"box box-warning\" >}} ⚠️ Aquesta pàgina està en "
+#~ "construcció. Aviat afegirem les persones de l'equip. {{< /div >}}"
