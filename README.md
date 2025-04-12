@@ -1,4 +1,4 @@
-# endof10.org
+# https://endof10.org/
 
 [![Build Status](https://binary-factory.kde.org/buildStatus/icon?job=Website_endof10-org)](https://binary-factory.kde.org/job/Website_endof10-org/)
 
