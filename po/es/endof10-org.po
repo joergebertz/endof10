@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-12 01:52+0000\n"
-"PO-Revision-Date: 2025-04-11 20:42+0100\n"
+"PO-Revision-Date: 2025-04-12 21:12+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -473,6 +473,8 @@ msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
 msgstr ""
+"Esta campaña ha sido posible gracias a la entusiasta colaboración de las "
+"siguientes personas (listadas en orden alfabético por apellido):"
 
 #: content/team.md:11
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
@@ -484,19 +486,19 @@ msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:13
 msgid "Nico Düsing (Web Development)"
-msgstr "Nico Düsing (Desarrollo web)"
+msgstr "Nico Düsing (desarrollo web)"
 
 #: content/team.md:14
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
-msgstr ""
+msgstr "Bettina Louis (divulgación, eventos, aprendizaje de toda la vida)"
 
 #: content/team.md:15
 msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
+msgstr "Nicole Teale (iniciativa «Elige verde» de KDE)"
 
 #: content/team.md:16
 msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgstr "Gerardo Zamudio (divulgación)"
 
 #: i18n/en.yaml:0
 msgid "Languages"
@@ -516,7 +518,7 @@ msgstr "Correo electrónico"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "costes"
 
 #: i18n/en.yaml:0
 msgid "offline"
@@ -550,10 +552,8 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
-
-#~ msgid ""
-#~ "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. "
-#~ "We will add the team members soon. {{< /div >}}"
-#~ msgstr ""
-#~ "{{< div class=\"box box-warning\" >}} ⚠️ Esta página está en construcción. "
-#~ "Añadiremos los miembros del equipo en breve. {{< /div >}}"
+"Gracias a KDE por apoyar el proyecto por alojar el sitio web y proporcionar "
+"la infraestructura. Puede contactar con los [webmasters de KDE](mailto:kde-"
+"www@kde.org) (lista de correo pública) o consultar la [Política de "
+"privacidad](https://kde.org/privacypolicy/) y las [Noticias legales](https://"
+"kde.org/community/whatiskde/impressum/) para más información."

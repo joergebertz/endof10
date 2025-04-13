@@ -462,10 +462,6 @@ msgid "Team"
 msgstr "Takım"
 
 #: content/team.md:9
-#, fuzzy
-#| msgid ""
-#| "This campaign has been made possible by the enthusiastic contributions of "
-#| "the following people (names listed in alphabetical order by last name):"
 msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
@@ -554,10 +550,3 @@ msgstr ""
 "www@kde.org) (genel posta listesi) ile iletişime geçebilir veya [gizlilik "
 "politikasına](https://kde.org/privacypolicy/) ve [yasal tebligata](https://"
 "kde.org/community/whatiskde/impressum/) bakabilirsiniz."
-
-#~ msgid ""
-#~ "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. "
-#~ "We will add the team members soon. {{< /div >}}"
-#~ msgstr ""
-#~ "{{< div class=\"box box-warning\" >}} ⚠️ Bu sayfa yapım aşamasındadır. "
-#~ "Takım üyelerini kısa süre içinde ekleyeceğiz. {{< /div >}}"

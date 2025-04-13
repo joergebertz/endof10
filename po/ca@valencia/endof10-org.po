@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-12 01:52+0000\n"
-"PO-Revision-Date: 2025-04-09 12:34+0200\n"
+"PO-Revision-Date: 2025-04-12 14:14+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca@valencia\n"
@@ -474,74 +474,76 @@ msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
 msgstr ""
+"Esta campanya ha sigut possible gràcies a les col·laboracions entusiastes de "
+"les persones següents (segons l'ordre alfabètic del cognom):"
 
 #: content/team.md:11
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:12
 msgid "Tobias Diekershoff (FSFE)"
-msgstr ""
+msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:13
 msgid "Nico Düsing (Web Development)"
-msgstr ""
+msgstr "Nico Düsing (desenvolupament web)"
 
 #: content/team.md:14
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
-msgstr ""
+msgstr "Bettina Louis (divulgació, esdeveniments, formació contínua)"
 
 #: content/team.md:15
 msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
+msgstr "Nicole Teale (opció verda de KDE)"
 
 #: content/team.md:16
 msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgstr "Gerardo Zamudio (divulgació)"
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "Idiomes"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "Lloc web"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "Telèfon"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "Correu electrònic"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "costos"
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "fora de línia"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "en línia"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
-msgstr ""
+msgstr "en línia o fora de línia"
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr ""
+msgstr "inici"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "El contingut del lloc web «Final de la 10»"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "està llicenciat d'acord amb la"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -551,10 +553,9 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
-
-#~ msgid ""
-#~ "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. "
-#~ "We will add the team members soon. {{< /div >}}"
-#~ msgstr ""
-#~ "{{< div class=\"box box-warning\" >}} ⚠️ Esta pàgina està en construcció. "
-#~ "Prompte afegirem els membres de l'equip. {{< /div >}}"
+" Gràcies a KDE per donar suport al projecte allotjant el lloc web i "
+"proporcionant la infraestructura. Per a més informació, podeu contactar amb "
+"els [administradors de la web de KDE](mailto:kde-www@kde.org) (llista de "
+"correu pública) o vegeu la [Política de privadesa](https://kde.org/"
+"privacypolicy/) i els [Avisos legals](https://kde.org/community/whatiskde/"
+"impressum/)."

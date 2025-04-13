@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-12 01:52+0000\n"
-"PO-Revision-Date: 2025-04-11 09:58+0200\n"
+"PO-Revision-Date: 2025-04-12 14:14+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -469,16 +469,12 @@ msgid "Team"
 msgstr "Equip"
 
 #: content/team.md:9
-#, fuzzy
-#| msgid ""
-#| "This campaign has been made possible by the enthusiastic contributions of "
-#| "the following people (names listed in alphabetical order by last name):"
 msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
 msgstr ""
 "Aquesta campanya ha estat possible gràcies a les col·laboracions entusiastes "
-"de les persones següents (els noms figuren en ordre alfabètic per cognom):"
+"de les persones següents (segons l'ordre alfabètic del cognom):"
 
 #: content/team.md:11
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
