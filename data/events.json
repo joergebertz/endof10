@@ -49,6 +49,23 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Betriebssystem Linux, die sichere Alternative zu Windows (Teil 1) (25F54330)",
+    "startDate": "2025-06-17T18:00:00Z",
+    "endDate": "2025-06-17T21:00:00Z",
+    "description": "Lehrgang für jeden, der von Microsoft als Betriebssystem Abschied nehmen möchte. Stattdessen wird das sichere, schnelle und stabile Linux Mint installier. Die Verbraucherzentrale warnt vor der Nutzung von Windows 10/11. Anmeldung über die Webseite.",
+    "inLanguage": "de",
+    "url": "https://www.vhs-buxtehude.de/programm/kostenlos/kurs/Betriebssystem-Linux-die-sichere-Alternative-zu-Windows-Teil-1/25F54330?Fsize=1",
+    "streetAddress": "VHS-Haus, Raum 106, Bertha-von-Suttner-Allee 9",
+    "postalCode": "21614",
+    "addressLocality": "Buxtehude",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 53.461093,
+    "longitude": 9.685096,
+    "estimatedCost": "Normalpreis 26,40 €",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-09-13T07:00:00Z",
     "endDate": "2025-09-13T10:00:00Z",
