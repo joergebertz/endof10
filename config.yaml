@@ -36,3 +36,8 @@ languages:
         - name: Website source
           url: https://invent.kde.org/websites/endof10-org
           weight: 80
+
+markup:
+  goldmark:
+    extensions:
+      typographer: false
