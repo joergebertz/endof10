@@ -26,6 +26,10 @@ const autoredirectOnLanguageMismatch = () => {
     const parts = locale.split("-");
     for (let i = parts.length; i > 0; i--) {
       const lang = parts.slice(0, i).join("-");
+      if (websiteLang === lang) {
+        // already there
+        return;
+      }
       if (availableLanguages.has(lang)) {
         redirectToLanguage(lang);
         return;
