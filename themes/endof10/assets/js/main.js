@@ -1,3 +1,40 @@
+const redirectToLanguage = (lang) => {
+  const languageLink = document.querySelector('a[hreflang="' + lang + '"]');
+  if (languageLink) {
+    window.location.href =
+      languageLink.href + window.location.search + window.location.hash;
+  }
+};
+
+const autoredirectOnLanguageMismatch = () => {
+  const websiteLang = document
+    .getElementsByTagName("html")[0]
+    ?.getAttribute("lang");
+  const storedLang = localStorage.getItem("lang");
+  if (websiteLang === storedLang) {
+    return;
+  } else if (storedLang) {
+    redirectToLanguage(storedLang);
+  }
+  // no stored language, search for first match
+  const availableLanguages = new Set();
+  document
+    .querySelectorAll("a[hreflang]")
+    .forEach((e) => availableLanguages.add(e.getAttribute("hreflang")));
+  // if ["de-DE-pirat", "en"] is given, first try "de-DE-pirat", then "de-DE", then "de", then "en"
+  for (const locale of navigator.languages) {
+    const parts = locale.split("-");
+    for (let i = parts.length; i > 0; i--) {
+      const lang = parts.slice(0, i).join("-");
+      if (availableLanguages.has(lang)) {
+        redirectToLanguage(lang);
+        return;
+      }
+    }
+  }
+  // the favorite languages are all not supported, keep the current language
+};
+
 const addSearch = () => {
   const searchableLists = document.getElementsByClassName("searchable");
   for (const searchableList of searchableLists) {
@@ -96,6 +133,7 @@ const executeFailSafe = (func) => {
 };
 
 const init = () => {
+  executeFailSafe(() => autoredirectOnLanguageMismatch());
   executeFailSafe(() => addSearch());
 
   const locale =
