@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-12 01:52+0000\n"
-"PO-Revision-Date: 2025-04-11 10:35+0200\n"
+"PO-Revision-Date: 2025-04-13 17:30+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -141,22 +141,28 @@ msgid ""
 "**User control**{{< br >}} You are in control of the software, not "
 "companies. Use your computer how you want, for as long as you want."
 msgstr ""
+"**Gebruikerscontrole**{{< br >}} U bent in controle over de software, niet "
+"bedrijven. Gebruik uw computer zoals u dat wilt, Voor zolang als u wilt."
 
 #: content/_index.md:59
 msgid "Convinced?"
-msgstr ""
+msgstr "Overtuigd?"
 
 #: content/_index.md:61
 msgid ""
 "Then find your closest repair cafe or independent computer shop and enjoy "
 "your brand-new, old computer!"
 msgstr ""
+"Ga dan op zoek naar uw dichts bijzijnde reparatiecafé of onafhankelijke "
+"computerwinkel en geniet van uw brand-nieuwe, oude computer!"
 
 #: content/_index.md:64
 msgid ""
 "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp→{{< /"
 "buttonLink >}}"
 msgstr ""
+"{{< buttonLink href=\"/places\" >}}Repareer uw oude computer&nbsp→{{< /"
+"buttonLink >}}"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -164,13 +170,15 @@ msgstr "Bijdragen"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "Voeg een plaats of gebeurtenis toe"
 
 #: content/contribute.md:9
 msgid ""
 "When can I publish our repair café or independent computer shop at endof10."
 "org?"
 msgstr ""
+"Wanneer kan ik ons reparatiecafé of onafhankelijke computerwinkel publiceren "
+"op endof10.org?"
 
 #: content/contribute.md:11
 msgid ""
@@ -181,6 +189,13 @@ msgid ""
 "org#places) and [for events](https://invent.kde.org/websites/endof10-"
 "org#events) at the Git repo's readme."
 msgstr ""
+"U kunt uw locatie nu als toevoegen als u GNU/Linux installatie aanbiedt! De "
+"gemakkelijkste manier is om zoveel mogelijk van de volgende informatie als "
+"mogelijk per e-mail naar endof10 [at] lists.posteo.de te sturen. U kunt een "
+"beschrijving van de informatie die we nodig hebben vinden [voor plaatsen]"
+"(https://invent.kde.org/websites/endof10-org#places) en [voor gebeurtenissen]"
+"(https://invent.kde.org/websites/endof10-org#events) in de readme van de Git "
+"opslagruimtes."
 
 #: content/contribute.md:17
 msgid ""
@@ -188,88 +203,108 @@ msgid ""
 "information in a [Merge Request changing the JSON of the End of 10 website's "
 "repository](https://invent.kde.org/websites/endof10-org/-/tree/master/data)."
 msgstr ""
+"Als u de technisch kennis hebt kunt u ons helpen door die informatie te "
+"leveren in een [Merge Request na wijzigen van de JSON in de opslagruimte van "
+"de website End of 10](https://invent.kde.org/websites/endof10-org/-/tree/"
+"master/data)."
 
 #: content/contribute.md:20
 msgid "How can I get involved with the campaign?"
-msgstr ""
+msgstr "Hoe kan ik meedoen met de campagne?"
 
 #: content/contribute.md:22
 msgid "There are many ways to get involved:"
-msgstr ""
+msgstr "Er zijn vele manieren om mee te doen:"
 
 #: content/contribute.md:24
 msgid ""
 "Add repair cafes and independent computer shops offering GNU/Linux to our "
 "website"
 msgstr ""
+"Voeg reparatiecafés en onafhankelijke computerwinkels die GNU/Linux leveren "
+"toe aan onze website"
 
 #: content/contribute.md:26
 msgid "Organize installation events"
-msgstr ""
+msgstr "Organiseer gebeurtenissen voor installaties"
 
 #: content/contribute.md:27
 msgid "Train volunteers at repair cafes in your area"
-msgstr ""
+msgstr "Train vrijwilligers in reparatiecafés in uw omgeving"
 
 #: content/contribute.md:28
 msgid "Design materials for new users like how-tos, promotional flyers, etc."
 msgstr ""
+"Ontwikkel materialen voor nieuwe gebruikers zoals hoe-te-doen, "
+"promotieflyers, etc."
 
 #: content/contribute.md:29
 msgid ""
 "Distribute materials in cafes, shops, universities, schools, and so on in "
 "your area"
 msgstr ""
+"Distribueer materialen in cafés, winkels, universiteiten, scholen enzovoort "
+"in uw omgeving"
 
 #: content/contribute.md:30
 msgid "Help with our online presence (social media promotion, website, etc.)"
 msgstr ""
+"Help met onze online aanwezigheid (sociale media promotie, website, etc.)"
 
 #: content/contribute.md:31
 msgid "Translate materials like the website, infoflyers, etc. (more below)"
 msgstr ""
+"Vertaal materialen zoals de website, infoflyers, etc. (meer onderstaand)"
 
 #: content/contribute.md:32
 msgid ""
 "Volunteer with FOSS communities participating in the campaign (improving "
 "documentation, software debugging, design)"
 msgstr ""
+"Wees vrijwilliger bij FOSS gemeenschappen die meedoen in de campagne door "
+"(documentatie te verbeteren, software te debuggen, ontwerpen)"
 
 #: content/contribute.md:34
 msgid "Your ideas!"
-msgstr ""
+msgstr "Uw ideeën!"
 
 #: content/contribute.md:36
 msgid "Please contact us so we can coordinate your efforts with ours."
 msgstr ""
+"Neem contact met ons op zodat we uw inspanningen met de onze kunnen "
+"coördineren."
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End of 10 campaign use?"
-msgstr ""
+msgstr "Welk communicatieplatforms gebruikt de Einde of 10 campagne?"
 
 #: content/contribute.md:40
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
 msgstr ""
+"Schrijf ons op een van deze publieke kanalen, introduceer jezelf en laat ons "
+"weten hoe u graag mee wilt doen:"
 
 #: content/contribute.md:43
 msgid "Matrix: https://matrix.to/#/#win2linux:kde.org"
-msgstr ""
+msgstr "Matrix: https://matrix.to/#/#win2linux:kde.org"
 
 #: content/contribute.md:44
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
-msgstr ""
+msgstr "E-maillijst: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "How can I help with the translation of the endof10.org website?"
-msgstr ""
+msgstr "Hoe kan ik helpen met de vertaling van de website endof10.org?"
 
 #: content/contribute.md:48
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites. You can learn more here:"
 msgstr ""
+"De website wordt gehost door KDE en volgt de werkmethode voor vertalen "
+"gebruikt voor alle websites van KDE. U kunt hier meer te weten komen:"
 
 #: content/contribute.md:51
 msgid "https://community.kde.org/Get_Involved/translation"
@@ -280,14 +315,17 @@ msgid ""
 "Please see the individual teams for language-specific information (e.g., "
 "here for German: https://community.kde.org/KDE_Localization/de)"
 msgstr ""
+"Bekijk de individuele teams voor taal-specifieke informatie (bijv., hier "
+"voor Duits: https://community.kde.org/KDE_Localization/de)"
 
 #: content/contribute.md:56
 msgid "Do you already have a flyer/poster advertising the End of 10 campaign?"
 msgstr ""
+"Hebt u al een flyer/poster met een advertentie voor de Eind-van-10 campagne?"
 
 #: content/contribute.md:58
 msgid "You can find our information flyers in various languages here:"
-msgstr ""
+msgstr "U kunt onze informatie-flyers in verschillende talen hier vinden:"
 
 #: content/contribute.md:60
 msgid ""
@@ -308,26 +346,33 @@ msgid ""
 "Here is a list of events that can help you installing Linux on your device. "
 "You can also look in [places](/places/) who provide help more regularly."
 msgstr ""
+"Hier is een lijst met gebeurtenissen die u kunnen helpen Linux op uw "
+"apparaat te installeren. U kunt ook look in [plaatsen](/places/) kijken die "
+"meer regelmatig hulp bieden."
 
 #: content/events/_index.md:17
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
 "event&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Voeg uw "
+"gebeurtenis toe&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
-msgstr ""
+msgstr "DIY Installatiegids"
 
 #: content/install.md:0
 msgid "DIY Install"
-msgstr ""
+msgstr "DIY installatie"
 
 #: content/install.md:12
 msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
 "general guide to replace Windows 10 on your laptop."
 msgstr ""
+"Als u het gevoel hebt dat u technisch ver genoeg bent om het zelf te doen, "
+"dan is hier een algemene gids om Windows 10 op uw laptop te vervangen."
 
 #: content/install.md:16
 msgid ""
@@ -335,6 +380,10 @@ msgid ""
 "sure to back up any important data from the computer you're about to "
 "reinstall!{{< /box >}}"
 msgstr ""
+"{{< box severity=\"warning\" >}}⚠️ **Maak reservekopieën!** ⚠️ Voordat u "
+"begint, let erop om een reservekopie te maken van alle belangrijke gegevens "
+"op de computer waarvan u op het punt staat deze opnieuw te installeren!{{< /"
+"box >}}"
 
 #: content/install.md:19
 msgid ""
@@ -344,6 +393,11 @@ msgid ""
 "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink "
 ">}}"
 msgstr ""
+"**Download een nieuwe OS**{{< br >}} Download het besturingssysteem dat u "
+"wilt installeren. Als u nog niet weet welke u wilt dan kan deze website "
+"helpen: {{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
+"\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink "
+">}}"
 
 #: content/install.md:24
 msgid ""
@@ -353,6 +407,12 @@ msgid ""
 "{{< buttonLink href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" "
 "target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
 msgstr ""
+"**Zet het op een USB-stick**{{< br >}} Zet het besturingssysteem op een USB-"
+"stick met een standaard hulpmiddel, zoals Etcher. Dit zal alle gegevens op "
+"de USB-stick overschrijven, maak dus een reservekopie van de bestanden die u "
+"wilt behouden. {{< br >}} {{< buttonLink href=\"https://etcher.balena.io/\" "
+"class=\"btn_small btn_mt\" target=\"_blank\" >}}Etcher ophalen→{{< /"
+"buttonLink >}}"
 
 #: content/install.md:30
 msgid ""
@@ -360,10 +420,13 @@ msgid ""
 "you will need to know the correct keyboard combination beforehand. Then "
 "follow the instructions, and voilà! Welcome to your new, old computer!"
 msgstr ""
+"**Boot en installeer op uw computer**{{< br >}} Boot uw computer vanaf USB, "
+"u moet van te voren weten wat de juiste toetsenbordcombinatie hiervoor is. "
+"Volg daarna de instructies en voilà! Welkom tot uw nieuwe, oude computer!"
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
-msgstr ""
+msgstr "Waar kan ik Linux ondersteuning vinden?"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -375,16 +438,23 @@ msgid ""
 "collectives that can help you installing Linux on your device. Also take a "
 "look at the [events](/events/) that can help you with installing Linux."
 msgstr ""
+"Hier is een lijst met reparatiecafés, onafhankelijke winkels, organisaties, "
+"groepen en collectieven die u kunnen helpen Linux te installeren op uw "
+"apparaat. Neem ook een kijkje op de [gebeurtenissen](/events/) die u kunnen "
+"helpen met het installeren van Linux."
 
 #: content/places/_index.md:18
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
 "collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Voeg uw "
+"reparatie collectief of ander plaatsen toe&nbsp→{{< /buttonLink >}}{{< /p "
+">}} {{< /div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr ""
+msgstr "Team achter Einde van 10"
 
 #: content/team.md:0
 msgid "Team"
@@ -395,18 +465,20 @@ msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
 msgstr ""
+"Deze campagne is mogelijk gemaakt door de enthousiaste bijdragen van de "
+"volgende mensen (in de lijst in alfabetische volgorde op achternaam):"
 
 #: content/team.md:11
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:12
 msgid "Tobias Diekershoff (FSFE)"
-msgstr ""
+msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:13
 msgid "Nico Düsing (Web Development)"
-msgstr ""
+msgstr "Nico Düsing (Webontwikkeling)"
 
 #: content/team.md:14
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
@@ -458,11 +530,11 @@ msgstr "starten"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "Website-inhoud van Einde van 10"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "onder de licentie"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -472,3 +544,8 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+" Dank aan KDE voor ondersteuning van het project door het hosten van de "
+"website en het leveren van de infrastructuur. U kunt contact opnemen met de "
+"[KDE Webmasters](mailto:kde-www@kde.org) (publieke e-maillijst) of zie het "
+"[Privacybeleid](https://kde.org/privacypolicy/) en [Juridische notities]"
+"(https://kde.org/community/whatiskde/impressum/) voor meer informatie."
