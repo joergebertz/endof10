@@ -16,5 +16,5 @@ at the [events](/events/) that can help you with installing Linux.
 {{< places >}}
 
 {{< div >}}
-{{< p >}}{{< buttonLink href="/contribute" >}}Add your repair collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}}
+{{< p >}}{{< buttonLink href="/contribute" >}}Add your repair collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}}
 {{< /div >}}
