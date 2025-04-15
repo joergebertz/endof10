@@ -48,20 +48,14 @@ main > .home {
 
         div > img {
             width: 100%;
+            max-width: 30rem;
             height: auto;
             transform: scale(1.1);
-            margin: 1rem 0 0;
+            margin: 2rem 0 0;
         }
-    }
-    @media (min-width: 60rem) {
-        .homeTeaser {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            align-content: center;
-            max-width: 90rem;
-            gap: 5rem;
-            margin-bottom: 1.2em;
+        p {
+			margin-bottom: 1.2em;
+			max-width: 17em;
         }
     }
 }
