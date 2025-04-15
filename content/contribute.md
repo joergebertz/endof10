@@ -59,7 +59,7 @@ You can find our information flyers in various languages here:
 
 https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets
 
-## Why isn't <insert favorite distro here> promoted on the website?
+## Why isn't \<insert favorite distro here\> promoted on the website?
 
 The End Of 10 website as well as campaign press releases, campaign info-flyers, etc. are purposefully distro-agnostic. We want it to be possible for campaign materials and activities to be adopted and referred to by all FOSS communities.
 
@@ -67,5 +67,5 @@ The End Of 10 website as well as campaign press releases, campaign info-flyers, 
 
 Individual FOSS communities are welcome to promote their own work in the context of the campaign, with two caveats: (i) it must be clear you are speaking for your community and not the campaign, and (ii) you do not speak negatively about the work of other communities. For example, one of the planned activities is a "10 reasons to …" social media campaign with the hashtag `#EndOf10`. In this context:
 
-* A community may do outreach to end-users from their own social media account with a "10 reasons to switch to <insert favorite distro here>" while including the `#EndOf10` hashtag. In this example, it would be unacceptable to disparage any other distro in the list of reasons.
+* A community may do outreach to end-users from their own social media account with a "10 reasons to switch to \<insert favorite distro here\>" while including the `#EndOf10` hashtag. However, in the list of reasons it would be unacceptable to disparage any other distro or FOSS community.
 * By contrast, activity from the official End of 10 social media account will *not* promote any specific distro, and instead remain distro-neutral (e.g., "10 reasons to switch to GNU/Linux").
