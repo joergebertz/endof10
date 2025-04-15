@@ -106,7 +106,7 @@ msgid ""
 "You can of course show your support for both with donations!"
 msgstr ""
 "**Çooook daha ucuz**{{< br >}} Yeni bir bilgisayar çok para tutar. Onarım "
-"yapabileceğiniz kafeler çoğu zaman size ücretsiz olarak yardımcı olurlar. "
+"yapabileceğiniz dükkanlar çoğu zaman size ücretsiz olarak yardımcı olurlar. "
 "Yazılım güncellemeleri de sonsuza kadar ücretsizdir. Tabii ki desteğinizi "
 "bağış yaparak gösterebilirsiniz!"
 
@@ -136,7 +136,7 @@ msgid ""
 "can often find community support in online forums, too."
 msgstr ""
 "**Topluluk desteği**{{< br >}} Bilgisayarınızla ilgili herhangi bir "
-"sorununuz varsa yerel onarım kafeleri ve bağımsız bilgisayar mağazaları "
+"sorununuz varsa yerel onarım dükkanları ve bağımsız bilgisayar mağazaları "
 "sizin için oradadır. Topluluk desteğini genellikle çevrimiçi forumlarda da "
 "bulabilirsiniz."
 
@@ -158,7 +158,7 @@ msgid ""
 "Then find your closest repair cafe or independent computer shop and enjoy "
 "your brand-new, old computer!"
 msgstr ""
-"O zaman size en yakın onarım kafesini veya bağımsız bilgisayar mağazasını "
+"O zaman size en yakın onarım dükkanını veya bağımsız bilgisayar mağazasını "
 "bulun ve yepyeni, eski bilgisayarınızın keyfini çıkarın!"
 
 #: content/_index.md:64
@@ -171,7 +171,7 @@ msgstr ""
 
 #: content/contribute.md:0
 msgid "Contribute"
-msgstr "Katkıda Bulun"
+msgstr "Katkıda bulun"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
@@ -182,8 +182,8 @@ msgid ""
 "When can I publish our repair café or independent computer shop at endof10."
 "org?"
 msgstr ""
-"Onarım kafemizi veya bağımsız bilgisayar mağazamızı endof10.org’da ne zaman "
-"yayımlayabilirim?"
+"Onarım dükkanımızı veya bağımsız bilgisayar mağazamızı endof10.org’da ne "
+"zaman yayımlayabilirim?"
 
 #: content/contribute.md:11
 msgid ""
@@ -225,8 +225,8 @@ msgid ""
 "Add repair cafes and independent computer shops offering GNU/Linux to our "
 "website"
 msgstr ""
-"Web sitemize, GNU/Linux kurulum olanağı sunan onarım kafelerini ve bağımsız "
-"bilgisayar mağazalarını ekleyin"
+"Web sitemize, GNU/Linux kurulum olanağı sunan onarım dükkanlarını ve "
+"bağımsız bilgisayar mağazalarını ekleyin"
 
 #: content/contribute.md:26
 msgid "Organize installation events"
@@ -234,7 +234,7 @@ msgstr "Kurulum etkinlikleri düzenleyin"
 
 #: content/contribute.md:27
 msgid "Train volunteers at repair cafes in your area"
-msgstr "Yörenizdeki onarım kafelerinde gönüllülere eğitim verin"
+msgstr "Yörenizdeki onarım dükkanlarında gönüllülere eğitim verin"
 
 #: content/contribute.md:28
 msgid "Design materials for new users like how-tos, promotional flyers, etc."
@@ -247,7 +247,7 @@ msgid ""
 "Distribute materials in cafes, shops, universities, schools, and so on in "
 "your area"
 msgstr ""
-"Bu materyalleri yörenizdeki kafelerde, mağazalarda, üniversitelerde, "
+"Bu materyalleri yörenizdeki dükkanlarda, mağazalarda, üniversitelerde, "
 "okullarda ve benzeri yerlerde dağıtın"
 
 #: content/contribute.md:30
@@ -439,7 +439,7 @@ msgid ""
 "collectives that can help you installing Linux on your device. Also take a "
 "look at the [events](/events/) that can help you with installing Linux."
 msgstr ""
-"İşte aygıtınıza Linux kurmanıza yardımcı olabilecek onarım kafelerinin, "
+"İşte aygıtınıza Linux kurmanıza yardımcı olabilecek onarım dükkanlarının, "
 "bağımsız mağazaların, organizasyonların, grupların ve toplulukların bir "
 "listesi. Ayrıca, Linux kurmanıza yardımcı olabilecek [etkinliklerin](/"
 "events/) listesine bakın."

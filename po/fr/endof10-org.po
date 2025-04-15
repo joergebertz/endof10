@@ -1,11 +1,10 @@
-#
 # SPDX-FileCopyrightText: 2025 Xavier Besnard <xavier.besnard@kde.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-12 01:52+0000\n"
-"PO-Revision-Date: 2025-04-04 17:58+0200\n"
+"PO-Revision-Date: 2025-04-13 13:59+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
 "Language: fr\n"
@@ -176,7 +175,7 @@ msgstr "Contribuer"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "Ajouter un lieu ou un évènement"
 
 #: content/contribute.md:9
 msgid ""
@@ -269,7 +268,7 @@ msgid ""
 "Volunteer with FOSS communities participating in the campaign (improving "
 "documentation, software debugging, design)"
 msgstr ""
-"Bénévole auprès des communautés FOSS (Free and Open Source Software) "
+"Bénévole auprès des communautés FOSS (Free & Open Source Software) "
 "participant à la campagne (Amélioration de la documentation, débogage de "
 "logiciels, conception)"
 
@@ -354,7 +353,7 @@ msgstr "Prochains évènements"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "Évènements"
 
 #: content/events/_index.md:12
 msgid ""
@@ -378,8 +377,6 @@ msgid "DIY Install Guide"
 msgstr "Guide d'installation « DIY » (Do It Yourself)"
 
 #: content/install.md:0
-#, fuzzy
-#| msgid "DIY Install Guide"
 msgid "DIY Install"
 msgstr "Guide d'installation « DIY » (Do It Yourself)"
 
@@ -450,7 +447,7 @@ msgstr "Où peut-on trouver de l'aide concernant Linux ?"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "Emplacements"
 
 #: content/places/_index.md:12
 msgid ""
@@ -478,81 +475,86 @@ msgstr "Équipe derrière la fin de Windows 10"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Équipe"
 
 #: content/team.md:9
 msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
 msgstr ""
+"Cette campagne a été rendue possible grâce aux contributions enthousiastes "
+"des personnes suivantes (Noms classés par ordre alphabétique par nom de "
+"famille) :"
 
 #: content/team.md:11
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:12
 msgid "Tobias Diekershoff (FSFE)"
-msgstr ""
+msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:13
 msgid "Nico Düsing (Web Development)"
-msgstr ""
+msgstr "Nico Düsing (Développement Internet)"
 
 #: content/team.md:14
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr ""
+"Bettina Louis (Sensibilisation, Événements, Apprentissage tout au long de la "
+"vie)"
 
 #: content/team.md:15
 msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
+msgstr "Nicole Teale (Opt Green de KDE)"
 
 #: content/team.md:16
 msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgstr "Gerardo Zamudio (Outreach)"
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "Langues"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "Site Internet"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "Téléphone"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "Courriel"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "coûts"
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "hors ligne"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "en ligne"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
-msgstr ""
+msgstr "En ligne ou hors ligne"
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr ""
+msgstr "début"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "Contenu du site Internet « Fin de Windows 10 »"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "est sous la licence"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -562,6 +564,12 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+"Merci à KDE d'avoir soutenu le projet en hébergeant le site Internet et en "
+"fournissant l'infrastructure. Vous pouvez contacter les [webmestres de KDE]"
+"(mailto :kde-www@kde.org) (liste de diffusion publique) ou consulter la "
+"[politique de confidentialité](https://kde.org/privacypolicy/) et les "
+"[mentions légales](https://kde.org/community/whatiskde/impressum/) pour plus "
+"d'informations."
 
 #~ msgid ""
 #~ "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. "
