@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-12 01:52+0000\n"
+"POT-Creation-Date: 2025-04-16 01:55+0000\n"
 "PO-Revision-Date: 2025-04-03 19:44\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -53,8 +53,8 @@ msgstr ""
 
 #: content/_index.md:26
 msgid ""
-"{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
-"help&nbspyou&nbsp→{{< /buttonLink >}}"
+"{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
+"you&nbsp;→{{< /buttonLink >}}"
 msgstr ""
 
 #: content/_index.md:28
@@ -64,13 +64,13 @@ msgstr ""
 #: content/_index.md:30
 msgid ""
 "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
-"computer alive after Windows&nbsp10?{{< /p >}}"
+"computer alive after Windows&nbsp;10?{{< /p >}}"
 msgstr ""
 
 #: content/_index.md:33
 msgid ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
-"collective&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+"collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
 
 #: content/_index.md:36
@@ -126,7 +126,7 @@ msgstr ""
 
 #: content/_index.md:64
 msgid ""
-"{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp→{{< /"
+"{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
 "buttonLink >}}"
 msgstr ""
 
@@ -283,7 +283,7 @@ msgstr ""
 #: content/events/_index.md:17
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-"event&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+"event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
 
 #: content/install.md:0
@@ -350,7 +350,7 @@ msgstr ""
 #: content/places/_index.md:18
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
-"collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+"collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
 
 #: content/team.md:0
