@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-16 01:55+0000\n"
+"POT-Creation-Date: 2025-04-17 01:55+0000\n"
 "PO-Revision-Date: 2025-04-04 18:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -63,45 +63,33 @@ msgstr ""
 "yardımcı olacak kişiler bulabilirsiniz."
 
 #: content/_index.md:26
-#, fuzzy
-#| msgid ""
-#| "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
-#| "help&nbspyou&nbsp→{{< /buttonLink >}}"
 msgid ""
 "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
 "you&nbsp;→{{< /buttonLink >}}"
 msgstr ""
 "{{< buttonLink class=\"large\" href=\"/places\" >}}Size yardımcı olacak "
-"birilerini bulun&nbsp→{{< /buttonLink >}}"
+"birilerini bulun&nbsp;→{{< /buttonLink >}}"
 
 #: content/_index.md:28
 msgid "[Install Linux yourself →](/install)"
 msgstr "[Kendiniz Linux kurun →](/install)"
 
 #: content/_index.md:30
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp10?{{< /p >}}"
 msgid ""
 "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
 "computer alive after Windows&nbsp;10?{{< /p >}}"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}}Windows&nbsp10’dan sonrası için "
+"{{< div class=\"card\" >}} {{< p >}}Windows&nbsp;10’dan sonrası için "
 "başkalarının bilgisayarlarını çalışır durumda tutmalarına yardımcı olmak "
 "ister misiniz?{{< /p >}}"
 
 #: content/_index.md:33
-#, fuzzy
-#| msgid ""
-#| "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
-#| "collective&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgid ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
 "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Bir onarım topluluğu olarak "
-"kaydolun&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+"kaydolun&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/_index.md:36
 msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
@@ -174,15 +162,11 @@ msgstr ""
 "bulun ve yepyeni, eski bilgisayarınızın keyfini çıkarın!"
 
 #: content/_index.md:64
-#, fuzzy
-#| msgid ""
-#| "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp→{{< /"
-#| "buttonLink >}}"
 msgid ""
 "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
 "buttonLink >}}"
 msgstr ""
-"{{< buttonLink href=\"/places\" >}}Eski bilgisayarınızı onarın&nbsp→{{< /"
+"{{< buttonLink href=\"/places\" >}}Eski bilgisayarınızı onarın&nbsp;→{{< /"
 "buttonLink >}}"
 
 #: content/contribute.md:0
@@ -349,6 +333,48 @@ msgid ""
 msgstr ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 
+#: content/contribute.md:62
+msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
+msgstr ""
+
+#: content/contribute.md:64
+msgid ""
+"The End Of 10 website as well as campaign press releases, campaign info-"
+"flyers, etc. are purposefully distro-agnostic. We want it to be possible for "
+"campaign materials and activities to be adopted and referred to by all FOSS "
+"communities."
+msgstr ""
+
+#: content/contribute.md:66
+msgid ""
+"Does distro-agnostic mean FOSS communities cannot promote their own work?"
+msgstr ""
+
+#: content/contribute.md:68
+msgid ""
+"Individual FOSS communities are welcome to promote their own work in the "
+"context of the campaign, with two caveats: (i) it must be clear you are "
+"speaking for your community and not the campaign, and (ii) you do not speak "
+"negatively about the work of other communities. For example, one of the "
+"planned activities is a \"10 reasons to …\" social media campaign with the "
+"hashtag `#EndOf10`. In this context:"
+msgstr ""
+
+#: content/contribute.md:70
+msgid ""
+"A community may do outreach to end-users from their own social media account "
+"with a \"10 reasons to switch to \\<insert favorite distro here\\>\" while "
+"including the `#EndOf10` hashtag. However, in the list of reasons it would "
+"be unacceptable to disparage any other distro or FOSS community."
+msgstr ""
+
+#: content/contribute.md:71
+msgid ""
+"By contrast, activity from the official End of 10 social media account will "
+"*not* promote any specific distro, and instead remain distro-neutral (e.g., "
+"\"10 reasons to switch to GNU/Linux\")."
+msgstr ""
+
 #: content/events/_index.md:0
 msgid "Upcoming Events"
 msgstr "Gelecek etkinlikler"
@@ -367,16 +393,12 @@ msgstr ""
 "bölümüne bakın."
 
 #: content/events/_index.md:17
-#, fuzzy
-#| msgid ""
-#| "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-#| "event&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
 "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Etkinliğinizi "
-"ekleyin&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+"ekleyin&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -465,18 +487,13 @@ msgstr ""
 "events/) listesine bakın."
 
 #: content/places/_index.md:18
-#, fuzzy
-#| msgid ""
-#| "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-#| "repair collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /"
-#| "div >}}"
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
 "collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Onarım "
-"topluluğunuzu veya başka bir yeri ekleyin&nbsp→{{< /buttonLink >}}{{< /p >}} "
-"{{< /div >}}"
+"topluluğunuzu veya başka bir yeri ekleyin&nbsp;→{{< /buttonLink >}}{{< /p "
+">}} {{< /div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
