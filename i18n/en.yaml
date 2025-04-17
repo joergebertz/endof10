@@ -17,7 +17,7 @@ contact.attendance.mixed:
 contact.start:
   other: "start"
 contact.end:
-  other: "start"
+  other: "end"
 footer.license.reference:
   other: "End of 10 website content"
 footer.license.connect:
