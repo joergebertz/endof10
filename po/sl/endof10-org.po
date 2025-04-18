@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-17 01:55+0000\n"
-"PO-Revision-Date: 2025-04-16 07:13+0200\n"
+"POT-Creation-Date: 2025-04-18 01:56+0000\n"
+"PO-Revision-Date: 2025-04-17 06:42+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -335,6 +335,8 @@ msgstr ""
 #: content/contribute.md:62
 msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
 msgstr ""
+"Zakaj \\<tu vstavite najljubšo distribucijo\\> ni promovirana na spletnem "
+"mestu?"
 
 #: content/contribute.md:64
 msgid ""
@@ -343,11 +345,17 @@ msgid ""
 "campaign materials and activities to be adopted and referred to by all FOSS "
 "communities."
 msgstr ""
+"Spletno mesto End Of 10 ter sporočila za javnost o kampanji, informativni "
+"letaki o kampanji itd. so namerno neodvisni od distribucije. Želimo, da bi "
+"bilo mogoče, da bi gradivo in dejavnosti kampanje sprejele in se nanje "
+"sklicevale vse skupnosti prostega in odprtokodnega programja."
 
 #: content/contribute.md:66
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"Ali neodvisnost od distribucije pomeni, da skupnosti prostega in "
+"odprtokodnega programja ne morejo promovirati svojega dela?"
 
 #: content/contribute.md:68
 msgid ""
@@ -358,6 +366,12 @@ msgid ""
 "planned activities is a \"10 reasons to …\" social media campaign with the "
 "hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Posamezne skupnosti prostega in odprtokodnega programja so dobrodošle, da "
+"promovirajo svoje delo v okviru kampanje, z dvema opozoriloma: (i) jasno "
+"mora biti, da govorite v imenu svoje skupnosti in ne v imenu kampanje, in "
+"(ii) ne govorijo negativno o delu drugih skupnosti. Ena od načrtovanih "
+"aktivnosti je na primer kampanja na družbenih omrežjih »10 razlogov za …« s "
+"ključnikom `#EndOf10`. V tem kontekstu:"
 
 #: content/contribute.md:70
 msgid ""
@@ -366,6 +380,11 @@ msgid ""
 "including the `#EndOf10` hashtag. However, in the list of reasons it would "
 "be unacceptable to disparage any other distro or FOSS community."
 msgstr ""
+"Skupnost se lahko obrne na končne uporabnike iz lastnega računa družabnih "
+"medijev z \"10 razlogi za prehod na \\<tu vstavite priljubljeno distribucijo"
+"\\>\", pri tem pa vključi ključnik `#EndOf10`. Vendar bi bilo na seznamu "
+"razlogov nesprejemljivo omalovaževati katero koli drugo distribucijo ali "
+"skupnost prostega in odprtokodnega programja."
 
 #: content/contribute.md:71
 msgid ""
@@ -373,6 +392,9 @@ msgid ""
 "*not* promote any specific distro, and instead remain distro-neutral (e.g., "
 "\"10 reasons to switch to GNU/Linux\")."
 msgstr ""
+"Nasprotno pa dejavnost iz uradnega računa družabnih medijev End of 10 *ne* "
+"promovira nobene posebne distribucije in namesto tega ostaja nevtralna glede "
+"distribucije (npr. \"10 razlogov za prehod na GNU/Linux\")."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -567,6 +589,10 @@ msgstr "online ali offline"
 #: i18n/en.yaml:0
 msgid "start"
 msgstr "začetek"
+
+#: i18n/en.yaml:0
+msgid "end"
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

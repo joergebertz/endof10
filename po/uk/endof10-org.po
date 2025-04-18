@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-17 01:55+0000\n"
-"PO-Revision-Date: 2025-04-16 09:12+0300\n"
+"POT-Creation-Date: 2025-04-18 01:56+0000\n"
+"PO-Revision-Date: 2025-04-17 13:06+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -339,6 +339,7 @@ msgstr ""
 #: content/contribute.md:62
 msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
 msgstr ""
+"Чому на сайті немає \\<ваш улюблений дистрибутив\\> у розділі просування?"
 
 #: content/contribute.md:64
 msgid ""
@@ -347,11 +348,17 @@ msgid ""
 "campaign materials and activities to be adopted and referred to by all FOSS "
 "communities."
 msgstr ""
+"Вебсайт «Кінець 10», а також прес-релізи кампанії, інформаційні листівки "
+"кампанії тощо навмисно не згадують дистрибутивів. Ми хочемо, щоб усі "
+"спільноти FOSS могли використовувати матеріали матеріали кампанії та брати "
+"участь у заходах."
 
 #: content/contribute.md:66
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"Те, що кампанію не прив'язано до дистрибутива, означає, що спільноти FOSS не "
+"можуть просувати у її межах власні роботи?"
 
 #: content/contribute.md:68
 msgid ""
@@ -362,6 +369,12 @@ msgid ""
 "planned activities is a \"10 reasons to …\" social media campaign with the "
 "hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Окремі спільноти FOSS можуть просувати власну роботу в контексті кампанії, "
+"але з двома застереженнями: (i) має бути чітко зазначено, що ви виступаєте "
+"від імені своєї спільноти, а не кампанії, та (ii) ви не повинні негативно "
+"висловлюватися про роботу інших спільнот. Наприклад, одним із запланованих "
+"заходів є кампанія в соціальних мережах «10 причин…» з хештегом «#EndOf10». "
+"У цьому контексті:"
 
 #: content/contribute.md:70
 msgid ""
@@ -370,6 +383,11 @@ msgid ""
 "including the `#EndOf10` hashtag. However, in the list of reasons it would "
 "be unacceptable to disparage any other distro or FOSS community."
 msgstr ""
+"Спільнота може здійснювати інформаційну роботу з кінцевими користувачами зі "
+"свого облікового запису в соціальних мережах, додавши «10 причин перейти на "
+"\\<вставити тут улюблений дистрибутив\\>», додавши хештег `#EndOf10`. Однак "
+"у списку причин було б неприйнятно зневажати будь-який інший дистрибутив чи "
+"спільноту FOSS."
 
 #: content/contribute.md:71
 msgid ""
@@ -377,6 +395,9 @@ msgid ""
 "*not* promote any specific distro, and instead remain distro-neutral (e.g., "
 "\"10 reasons to switch to GNU/Linux\")."
 msgstr ""
+"Натомість, дії офіційного облікового запису «Кінець 10» у соціальних мережах "
+"*не* просуватиме якийсь конкретний дистрибутив, а натомість залишатиметься "
+"нейтральною до нього (наприклад, «10 причин перейти на GNU/Linux»)."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -573,6 +594,10 @@ msgstr "у мережі або поза нею"
 #: i18n/en.yaml:0
 msgid "start"
 msgstr "початок"
+
+#: i18n/en.yaml:0
+msgid "end"
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

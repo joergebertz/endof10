@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-17 01:55+0000\n"
+"POT-Creation-Date: 2025-04-18 01:56+0000\n"
 "PO-Revision-Date: 2025-04-15 10:09+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
@@ -614,6 +614,10 @@ msgstr "En ligne ou hors ligne"
 #: i18n/en.yaml:0
 msgid "start"
 msgstr "début"
+
+#: i18n/en.yaml:0
+msgid "end"
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

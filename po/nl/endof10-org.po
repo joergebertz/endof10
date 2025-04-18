@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-17 01:55+0000\n"
-"PO-Revision-Date: 2025-04-16 11:24+0200\n"
+"POT-Creation-Date: 2025-04-18 01:56+0000\n"
+"PO-Revision-Date: 2025-04-18 00:50+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -336,6 +336,7 @@ msgstr ""
 #: content/contribute.md:62
 msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
 msgstr ""
+"Waarom is \\<insert favorite distro here\\> niet gepromoot op de website?"
 
 #: content/contribute.md:64
 msgid ""
@@ -344,11 +345,17 @@ msgid ""
 "campaign materials and activities to be adopted and referred to by all FOSS "
 "communities."
 msgstr ""
+"De website End Of 10 evenals campagne persuitgaven, campagne info-flyers, "
+"etc. zijn met opzet distro-agnostisch. We willen het mogelijk zijn voor "
+"campagnematerialen en activiteiten om geadopteerd en naar verwezen te worden "
+"door alle FOSS-gemeenschappen."
 
 #: content/contribute.md:66
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"Betekent distro-agnostisch dat FOSS-gemeenschappen niet hun eigen werk "
+"kunnen promoten?"
 
 #: content/contribute.md:68
 msgid ""
@@ -569,6 +576,10 @@ msgstr "online of offline"
 #: i18n/en.yaml:0
 msgid "start"
 msgstr "starten"
+
+#: i18n/en.yaml:0
+msgid "end"
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

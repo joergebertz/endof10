@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-17 01:55+0000\n"
-"PO-Revision-Date: 2025-04-16 11:58+0200\n"
+"POT-Creation-Date: 2025-04-18 01:56+0000\n"
+"PO-Revision-Date: 2025-04-17 20:32+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -22,7 +22,7 @@ msgstr ""
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
-msgstr "La fi del 10"
+msgstr "Final del 10"
 
 #: content/_index.md:5
 msgid ""
@@ -213,7 +213,7 @@ msgid ""
 msgstr ""
 "Si tens el coneixement tècnic, pots ajudar-nos a proporcionar aquesta "
 "informació en una [petició de fusió canviant el JSON del repositori del lloc "
-"web «La fi del 10»](https://invent.kde.org/websites/endof10-org/-/tree/"
+"web «Final del 10»](https://invent.kde.org/websites/endof10-org/-/tree/"
 "master/data)."
 
 #: content/contribute.md:20
@@ -285,7 +285,7 @@ msgstr ""
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End of 10 campaign use?"
-msgstr "Quines plataformes de comunicació utilitza la campanya «La fi del 10»?"
+msgstr "Quines plataformes de comunicació utilitza la campanya «Final del 10»?"
 
 #: content/contribute.md:40
 msgid ""
@@ -329,7 +329,8 @@ msgstr ""
 
 #: content/contribute.md:56
 msgid "Do you already have a flyer/poster advertising the End of 10 campaign?"
-msgstr "Ja tens un full de mà/poster publicitari de la campanya «Final de 10»?"
+msgstr ""
+"Ja tens un full de mà/poster publicitari de la campanya «Final del 10»?"
 
 #: content/contribute.md:58
 msgid "You can find our information flyers in various languages here:"
@@ -345,6 +346,8 @@ msgstr ""
 #: content/contribute.md:62
 msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
 msgstr ""
+"Per què no es promociona \\<insereix aquí la distribució favorita\\> al lloc "
+"web?"
 
 #: content/contribute.md:64
 msgid ""
@@ -353,12 +356,19 @@ msgid ""
 "campaign materials and activities to be adopted and referred to by all FOSS "
 "communities."
 msgstr ""
+"El lloc web «Final del 10», així com els comunicats de premsa de campanya, "
+"els fulls de mà informatius de campanya, etc. són expressament independents "
+"de les distribucions. Volem que sigui possible que totes les comunitats FOSS "
+"adoptin i facin referència als materials i les activitats de campanya."
 
 #: content/contribute.md:66
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"Independent de les distribucions vol dir que les comunitats FOSS no poden "
+"promoure el seu treball propi?"
 
+# skip-rule: t-acc_obe
 #: content/contribute.md:68
 msgid ""
 "Individual FOSS communities are welcome to promote their own work in the "
@@ -368,7 +378,14 @@ msgid ""
 "planned activities is a \"10 reasons to …\" social media campaign with the "
 "hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Les comunitats FOSS individuals són benvingudes a promoure el seu treball "
+"propi en el context de la campanya, amb dues condicions: (i) ha de quedar "
+"clar que parleu en nom de la vostra comunitat i no de la campanya, i (ii) no "
+"parleu negativament sobre el treball d'altres comunitats. Per exemple, una "
+"de les activitats previstes és una campanya de «10 raons per…» a les xarxes "
+"socials amb l'etiqueta `#EndOf10`. En aquest context:"
 
+# skip-rule: t-acc_obe
 #: content/contribute.md:70
 msgid ""
 "A community may do outreach to end-users from their own social media account "
@@ -376,6 +393,11 @@ msgid ""
 "including the `#EndOf10` hashtag. However, in the list of reasons it would "
 "be unacceptable to disparage any other distro or FOSS community."
 msgstr ""
+"Una comunitat pot fer divulgació als usuaris finals des del seu compte de "
+"xarxes socials amb «10 raons per canviar a \\<insereix aquí la distribució "
+"favorita\\>» mentre s'inclou l'etiqueta `#EndOf10`. No obstant això, en la "
+"llista de raons seria inacceptable menysprear qualsevol altra distribució o "
+"comunitat FOSS."
 
 #: content/contribute.md:71
 msgid ""
@@ -383,6 +405,10 @@ msgid ""
 "*not* promote any specific distro, and instead remain distro-neutral (e.g., "
 "\"10 reasons to switch to GNU/Linux\")."
 msgstr ""
+"Per contra, l'activitat a xarxes socials del compte oficial de «Final del "
+"10» *no* promourà cap distribució específica, i en el seu lloc seguirà una "
+"neutralitat de distribució (per exemple, «10 raons per a canviar a GNU/"
+"Linux»)."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -504,7 +530,7 @@ msgstr ""
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr "Equip de «La fi del 10»"
+msgstr "Equip del «Final del 10»"
 
 #: content/team.md:0
 msgid "Team"
@@ -579,8 +605,12 @@ msgid "start"
 msgstr "inici"
 
 #: i18n/en.yaml:0
+msgid "end"
+msgstr ""
+
+#: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr "El contingut del lloc web «La fi del 10»"
+msgstr "El contingut del lloc web «Final del 10»"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"

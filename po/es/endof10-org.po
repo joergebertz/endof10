@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-17 01:55+0000\n"
-"PO-Revision-Date: 2025-04-16 12:40+0100\n"
+"POT-Creation-Date: 2025-04-18 01:56+0000\n"
+"PO-Revision-Date: 2025-04-17 12:12+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -209,8 +209,8 @@ msgid ""
 msgstr ""
 "Ti tienes los conocimientos técnicos necesarios, puedes ayudarnos "
 "proporcionándonos dicha información en una [Solicitud de fusión para cambiar "
-"el archivo JSON en el repositorio del sitio web de Fin de 10](https://invent."
-"kde.org/websites/endof10-org/-/tree/master/data)."
+"el archivo JSON en el repositorio del sitio web de «Fin de 10»](https://"
+"invent.kde.org/websites/endof10-org/-/tree/master/data)."
 
 #: content/contribute.md:20
 msgid "How can I get involved with the campaign?"
@@ -282,7 +282,7 @@ msgstr ""
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End of 10 campaign use?"
-msgstr "¿Qué plataformas de comunicación usa la campaña Fin de 10?"
+msgstr "¿Qué plataformas de comunicación usa la campaña «Fin de 10»?"
 
 #: content/contribute.md:40
 msgid ""
@@ -327,7 +327,7 @@ msgstr ""
 
 #: content/contribute.md:56
 msgid "Do you already have a flyer/poster advertising the End of 10 campaign?"
-msgstr "¿Existe algún folleto o póster publicitario de la campaña Fin de 10?"
+msgstr "¿Existe algún folleto o póster publicitario de la campaña «Fin de 10»?"
 
 #: content/contribute.md:58
 msgid "You can find our information flyers in various languages here:"
@@ -343,6 +343,8 @@ msgstr ""
 #: content/contribute.md:62
 msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
 msgstr ""
+"¿Por qué \\<inserta aquí tu distribución favorita\\> no se promociona en "
+"este sitio web?"
 
 #: content/contribute.md:64
 msgid ""
@@ -351,11 +353,17 @@ msgid ""
 "campaign materials and activities to be adopted and referred to by all FOSS "
 "communities."
 msgstr ""
+"El sitio web «Fin de 10», así como los comunicados de prensa, folletos "
+"informativos, etc., de las campañas, son deliberadamente distroagnósticos. "
+"Queremos que los materiales y actividades de la campaña se puedan adoptar y "
+"consultar por todas las comunidades de FOSS."
 
 #: content/contribute.md:66
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"¿Distroagnóstico significa que las comunidades FOSS no pueden promocionar su "
+"propio trabajo?"
 
 #: content/contribute.md:68
 msgid ""
@@ -366,6 +374,12 @@ msgid ""
 "planned activities is a \"10 reasons to …\" social media campaign with the "
 "hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Las comunidades FOSS individuales pueden promocionar su propio trabajo en el "
+"contexto de la campaña, con dos condiciones: (i) debe quedar claro que "
+"hablan en nombre de su comunidad y no de la campaña, y (ii) no deben hablar "
+"negativamente del trabajo de otras comunidades. Por ejemplo, una de las "
+"actividades planificadas es una campaña en redes sociales llamada «10 "
+"razones para…» con la etiqueta `#EndOf10`. En este contexto:"
 
 #: content/contribute.md:70
 msgid ""
@@ -374,6 +388,11 @@ msgid ""
 "including the `#EndOf10` hashtag. However, in the list of reasons it would "
 "be unacceptable to disparage any other distro or FOSS community."
 msgstr ""
+"Una comunidad puede comunicarse con los usuarios finales en sus redes "
+"sociales con «10 razones para cambiar a \\<inserta aquí tu distribución "
+"favorita\\>» e incluir la etiqueta `#EndOf10`. Sin embargo, en la lista de "
+"razones sería inaceptable menospreciar a cualquier otra distribución o "
+"comunidad de software libre."
 
 #: content/contribute.md:71
 msgid ""
@@ -381,6 +400,10 @@ msgid ""
 "*not* promote any specific distro, and instead remain distro-neutral (e.g., "
 "\"10 reasons to switch to GNU/Linux\")."
 msgstr ""
+"Por el contrario, la actividad de la cuenta oficial de redes sociales de "
+"«Fin de 10» *no* promoverá ninguna distribución específica y, en cambio, "
+"permanecerá neutral respecto a otras distribuciones (por ejemplo, «10 "
+"razones para cambiar a GNU/Linux\")."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -504,7 +527,7 @@ msgstr ""
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr "El equipo detrás de Fin de 10"
+msgstr "El equipo detrás de «Fin de 10»"
 
 #: content/team.md:0
 msgid "Team"
@@ -579,8 +602,12 @@ msgid "start"
 msgstr "iniciar"
 
 #: i18n/en.yaml:0
+msgid "end"
+msgstr ""
+
+#: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr "Contenido del sitio web Fin de 10"
+msgstr "Contenido del sitio web «Fin de 10»"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-17 01:55+0000\n"
+"POT-Creation-Date: 2025-04-18 01:56+0000\n"
 "PO-Revision-Date: 2025-04-04 18:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -335,7 +335,7 @@ msgstr ""
 
 #: content/contribute.md:62
 msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
-msgstr ""
+msgstr "Neden \\<en sevdiğim dağıtım\\> burada tanıtılmıyor?"
 
 #: content/contribute.md:64
 msgid ""
@@ -344,11 +344,17 @@ msgid ""
 "campaign materials and activities to be adopted and referred to by all FOSS "
 "communities."
 msgstr ""
+"10’un Sonu web sitesi, basın bildirileri, kampanya broşürleri ve benzeri "
+"belgeler özellikle herhangi bir dağıtımı belirtmemektedir. Biz, tüm kampanya "
+"malzemelerinin ve etkinliklerinin bütün özgür yazılım topluluklarına "
+"referans olması gerektiğini düşünüyoruz."
 
 #: content/contribute.md:66
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"Dağıtımlardan bağımsız olması, toplulukların kendi çalışmalarının reklâmını "
+"yapamayacakları anlamına mı geliyor?"
 
 #: content/contribute.md:68
 msgid ""
@@ -359,6 +365,12 @@ msgid ""
 "planned activities is a \"10 reasons to …\" social media campaign with the "
 "hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Bağımsız özgür yazılım toplulukları, kampanya dahilinde iki önemli noktaya "
+"dikkat ederek kendi çalışmalarının tanıtımını yapabilirlir: (i) Kendi "
+"topluluğunuz adına konuşmanız; (ii) Başka toplulukların adına kötü sözler "
+"sarf etmemeniz. Örneğin, tasarlanan etkinliklerden bir tanesi “Şunu yapmak "
+"için 10 neden…” adında, “EndOf10” etiketini içeren bir sosyal medya "
+"kampanyası gibi."
 
 #: content/contribute.md:70
 msgid ""
@@ -367,6 +379,10 @@ msgid ""
 "including the `#EndOf10` hashtag. However, in the list of reasons it would "
 "be unacceptable to disparage any other distro or FOSS community."
 msgstr ""
+"Bir topluluk kendi sosyal medya hesaplarından “\\<En sevdiğiniz dağıtıma\\> "
+"geçmek için 10 neden” gibi bir çalışma yapabilir ve “EndOf10” etiketini "
+"kullanabilir. Ancak nedenlerin arasında başka bir dağıtım veya özgür yazılım "
+"topluluğu hakkında kötü sözler olmamalıdır."
 
 #: content/contribute.md:71
 msgid ""
@@ -374,6 +390,10 @@ msgid ""
 "*not* promote any specific distro, and instead remain distro-neutral (e.g., "
 "\"10 reasons to switch to GNU/Linux\")."
 msgstr ""
+"Resmî 10’un Sonu sosyal medya hesaplarından herhangi bir topluluğa veya "
+"dağtımını tanıtmaya yönelik bir çalışma yapılmayacaktır ve kesinlikle "
+"dağıtımlardan bağımsız duruş korunacaktır (örneğin, “GNU/Linux’a geçmek için "
+"10 neden” gibi)."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -570,6 +590,10 @@ msgstr "çevrimiçi veya çevrimdışı"
 #: i18n/en.yaml:0
 msgid "start"
 msgstr "başlangıç"
+
+#: i18n/en.yaml:0
+msgid "end"
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
