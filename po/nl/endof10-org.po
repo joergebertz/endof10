@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-18 01:56+0000\n"
-"PO-Revision-Date: 2025-04-18 00:50+0200\n"
+"PO-Revision-Date: 2025-04-18 12:37+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -366,6 +366,12 @@ msgid ""
 "planned activities is a \"10 reasons to …\" social media campaign with the "
 "hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Individuele FOSS-gemeenschappen zijn welkom om hun eigen werk in de context "
+"van de campagne te promoten, met twee voorbehouden: (i) het moet duidelijk "
+"zijn dat u voor uw gemeenschap spreekt en niet de campagne en (ii) u moet "
+"niet negatief spreken over het werk van andere gemeten. Bijvoorbeeld, een "
+"van de geplande activiteiten is een sociale media campagne \"10 redenen om …"
+"\" met de hashtag `#EndOf10`. In deze context:"
 
 #: content/contribute.md:70
 msgid ""
@@ -374,6 +380,11 @@ msgid ""
 "including the `#EndOf10` hashtag. However, in the list of reasons it would "
 "be unacceptable to disparage any other distro or FOSS community."
 msgstr ""
+"Een gemeenschap kan zich richten op eindgebruikers vanuit hun eigen sociale "
+"media account met een \"10 redenen om om te schakelen naar \\<insert "
+"favorite distro here\\>\" terwijl ze de hashtag `#EndOf10` meenemen. In de "
+"lijst met redenen zou het onacceptabel zijn om elke andere distributie of "
+"FOSS-gemeenschap te kleineren."
 
 #: content/contribute.md:71
 msgid ""
@@ -381,6 +392,10 @@ msgid ""
 "*not* promote any specific distro, and instead remain distro-neutral (e.g., "
 "\"10 reasons to switch to GNU/Linux\")."
 msgstr ""
+"Daarentegen, activiteit uit het officiële sociale media account van End of "
+"10 zal *geen* enkele specifieke distributie promoten en in plaats daarvan "
+"distributie-neutraal blijven (bijv., \"10 redenen om om te schakelen naar "
+"GNU/Linux\")."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -579,7 +594,7 @@ msgstr "starten"
 
 #: i18n/en.yaml:0
 msgid "end"
-msgstr ""
+msgstr "einde"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

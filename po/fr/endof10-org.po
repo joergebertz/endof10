@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-18 01:56+0000\n"
-"PO-Revision-Date: 2025-04-15 10:09+0200\n"
+"PO-Revision-Date: 2025-04-17 09:29+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
 "Language: fr\n"
@@ -62,38 +62,26 @@ msgstr ""
 "des gens dans votre région prêts à vous aider !"
 
 #: content/_index.md:26
-#, fuzzy
-#| msgid ""
-#| "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
-#| "help&nbspyou&nbsp→{{< /buttonLink >}}"
 msgid ""
 "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
 "you&nbsp;→{{< /buttonLink >}}"
 msgstr ""
-"{{< buttonLink class=\"large\" href=\"/places\" >}}Trouver quelqu'un pour "
-"vous aider →{{< /buttonLink >}}"
+"{{< buttonLink class=\"large\" href=\"/places\" >}}Trouver une personne qui "
+"peut vous aider →{{< buttonLink class=\"large\" href=\"/places\" >}}"
 
 #: content/_index.md:28
 msgid "[Install Linux yourself →](/install)"
 msgstr "[Installez Linux par vous-même→](/install)"
 
 #: content/_index.md:30
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp10?{{< /p >}}"
 msgid ""
 "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
 "computer alive after Windows&nbsp;10?{{< /p >}}"
 msgstr ""
 "{{< div class=\"card\" >}} {{< p >}}Voulez-vous aider d'autres personnes à "
-"conserver leur ordinateur en vie après Windows 10 ? {{< /p >}}"
+"maintenir leur ordinateur en vie après Windows 10 ? {{< /p >}}"
 
 #: content/_index.md:33
-#, fuzzy
-#| msgid ""
-#| "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
-#| "collective&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgid ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
 "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
@@ -174,10 +162,6 @@ msgstr ""
 "indépendant le plus proche et profitez de votre tout nouvel ordinateur !"
 
 #: content/_index.md:64
-#, fuzzy
-#| msgid ""
-#| "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp→{{< /"
-#| "buttonLink >}}"
 msgid ""
 "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
 "buttonLink >}}"
@@ -423,10 +407,6 @@ msgstr ""
 "(/places/) fournissant de l'aide plus régulièrement."
 
 #: content/events/_index.md:17
-#, fuzzy
-#| msgid ""
-#| "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-#| "event&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
 "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
@@ -523,17 +503,12 @@ msgstr ""
 "[évènements](/events/) pouvant vous aider à installer Linux."
 
 #: content/places/_index.md:18
-#, fuzzy
-#| msgid ""
-#| "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-#| "repair collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /"
-#| "div >}}"
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
 "collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Ajoutez votre "
-"collectif d'entraide ou un autre endroit → {{< /buttonLink >}}{{< /p >}} "
+"collectif d'entraide ou un autre emplacement → {{< /buttonLink >}}{{< /p >}} "
 "{{< /div >}}"
 
 #: content/team.md:0

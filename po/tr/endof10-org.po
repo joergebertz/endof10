@@ -593,7 +593,7 @@ msgstr "başlangıç"
 
 #: i18n/en.yaml:0
 msgid "end"
-msgstr ""
+msgstr "bitiş"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
