@@ -54,20 +54,25 @@ main {
 
     p,
     ul,
-    ol,
+    ol {
+        max-width: 36rem;
+        margin: 1em auto;
+        line-height: 1.5;
+    }
     h1,
     h2,
     h3,
     h4,
     h5,
     h6 {
-        max-width: 46rem;
-        margin: 1rem auto;
+    	max-width: 36rem;
+	    margin: 1.5em auto 1em;
+	    line-height: 1.2;
     }
 }
 
 hr {
-    max-width: 46rem;
+    max-width: 36rem;
     border: 0;
     border-top: 1px solid #ddd;
     margin: 1rem auto;
@@ -132,7 +137,12 @@ a:hover,
 a:active {
     color: inherit;
     background-color: #fff2;
-    box-shadow: 0 0 0 4px #fff2;
+    box-shadow: 0 0 0 10px #fff2;
+}
+a:focus {
+	background-color: #fff2;
+    box-shadow: 0 0 0 10px #fff2;
+	outline: none;
 }
 
 .sr-only {
