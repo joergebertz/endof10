@@ -6,13 +6,13 @@
     <p>⏰ <span class="sr-only">{{ i18n "contact.start" }}: </span>{{ with .startDate }}<time class="startDate" datetime="{{ . }}">{{ time.Format ":date_full" . }} {{ time.Format ":time_long" . }}</time>{{ end }}{{ with .endDate }} ({{ i18n "contact.end" }}: <time class="endDate" datetime="{{ . }}">{{ time.Format ":date_full" . }} {{ time.Format ":time_medium" . }}</time>){{ end }}</p>
     {{ with .description }}<p>{{ . }}</p>{{ end }}
     {{ if or .streetAddress .latitude }}<p>
-    🗺 {{ if .streetAddress }}{{ .streetAddress }}, {{ .postalCode }} {{ .addressLocality }}{{ if not $filterCountry }}, <span class="country">{{ .addressCountry }}</span>{{ end }}{{ end }}
-        {{ if and .latitude .longitude }}(<a href="http://www.openstreetmap.org/?mlat={{ .latitude }}&amp;mlon={{ .longitude }}#map=18/{{ .latitude }}/{{ .longitude }}&amp;layers=T" target="_blank">OpenStreetMap</a>){{ end }}
+    🌍 {{ if .streetAddress }}{{ .streetAddress }}, {{ .postalCode }} {{ .addressLocality }}{{ if not $filterCountry }}, <span class="country">{{ .addressCountry }}</span>{{ end }}{{ end }}
+        {{ if and .latitude .longitude }}(<a href="http://www.openstreetmap.org/?mlat={{ .latitude }}&amp;mlon={{ .longitude }}#map=18/{{ .latitude }}/{{ .longitude }}&amp;layers=T" target="_blank">Map</a>){{ end }}
     </p>{{ end }}
     {{ with .openingHours }}<p>{{ . }}</p>{{ end }}
     {{ if or .url .telephone .email .estimatedCost .eventAttendanceMode }}<ul>
       {{ with .url }}<li>🔗 <a href="{{ . }}" target="_blank">{{ i18n "contact.website" }}</a></li>{{ end }}
-      {{ with .telephone }}<li>✆ <a href="tel:{{ . }}"><span class="sr-only">{{ i18n "contact.telephone" }}: </span>{{ . }}</a></li>{{ end }}
+      {{ with .telephone }}<li>📱<a href="tel:{{ . }}"><span class="sr-only">{{ i18n "contact.telephone" }}: </span>{{ . }}</a></li>{{ end }}
       {{ with .email }}<li>📧 <a href="mailto:{{ . }}"><span class="sr-only">{{ i18n "contact.email" }}: </span>{{ . }}</a></li>{{ end }}
       {{ with .estimatedCost }}<li>💶 <span class="sr-only">{{ i18n "contact.costs" }}: </span>{{ . }}</li>{{ end }}
       {{ with .eventAttendanceMode }}<li>{{ if eq . "https://schema.org/OfflineEventAttendanceMode" }}📍 {{ i18n "contact.attendance.offline" }}{{ end }}{{ if eq . "https://schema.org/OnlineEventAttendanceMode" }}🌐 {{ i18n "contact.attendance.online" }}{{ end }}{{ if eq . "https://schema.org/MixedEventAttendanceMode" }}🌐📍 {{ i18n "contact.attendance.mixed" }}{{ end }}</li>{{ end }}
