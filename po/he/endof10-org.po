@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-18 01:56+0000\n"
-"PO-Revision-Date: 2025-04-16 08:48+0300\n"
+"PO-Revision-Date: 2025-04-19 18:41+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
 "Language: he\n"
@@ -60,10 +60,6 @@ msgstr ""
 "לבד! עם קצת מזל יתכן שיש אנשים בסביבתך שיוכלו לסייע!"
 
 #: content/_index.md:26
-#, fuzzy
-#| msgid ""
-#| "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
-#| "help&nbspyou&nbsp→{{< /buttonLink >}}"
 msgid ""
 "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
 "you&nbsp;→{{< /buttonLink >}}"
@@ -76,10 +72,6 @@ msgid "[Install Linux yourself →](/install)"
 msgstr "[התקנת לינוקס בעצמך ←](/install)"
 
 #: content/_index.md:30
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp10?{{< /p >}}"
 msgid ""
 "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
 "computer alive after Windows&nbsp;10?{{< /p >}}"
@@ -88,10 +80,6 @@ msgstr ""
 "שלהם בחיים אחרי עידן Windows 10?{{< /p >}}"
 
 #: content/_index.md:33
-#, fuzzy
-#| msgid ""
-#| "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
-#| "collective&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgid ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
 "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
@@ -131,8 +119,8 @@ msgid ""
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
 "is a hugely effective way to reduce emissions."
 msgstr ""
-"**עושים טוב לכדור הארץ**{{< br >}} ייצור מחשבים אחראי על 75+% של פליטות "
-"פחמניות במהלך חייו. הארכת חיי המכשירים משפיעה רבות על הפחתת הפליטות."
+"**עושים טוב לכדור הארץ**{{< br >}} ייצור מחשבים אחראי על למעלה מ־75% מפליטות "
+"הפחמן במהלך חייו. הארכת חיי המכשירים משפיעה רבות על הפחתת הפליטות."
 
 #: content/_index.md:51
 msgid ""
@@ -141,7 +129,7 @@ msgid ""
 "can often find community support in online forums, too."
 msgstr ""
 "**תמיכה קהילתית**{{< br >}} אם נתקלת בבעיות עם המחשב שלך, המעבדה השכונתית "
-"וחנויות המחשבים העצמאיות יוכלו לסייע שלך. אפשר למצוא תמיכה קהילתית בפורומים "
+"וחנויות המחשבים העצמאיות יוכלו לסייע לך. אפשר למצוא תמיכה קהילתית בפורומים "
 "המקוונים בנוסף."
 
 #: content/_index.md:55
@@ -165,15 +153,11 @@ msgstr ""
 "החדש-ישן שלך!"
 
 #: content/_index.md:64
-#, fuzzy
-#| msgid ""
-#| "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp→{{< /"
-#| "buttonLink >}}"
 msgid ""
 "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
 "buttonLink >}}"
 msgstr ""
-"{{< buttonLink href=\"/places\" >}}תיקון המחשב הישן שלך←{{< /buttonLink >}}"
+"{{< buttonLink href=\"/places\" >}}תיקון המחשב הישן שלך ←{{< /buttonLink >}}"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -331,7 +315,7 @@ msgstr ""
 
 #: content/contribute.md:62
 msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
-msgstr ""
+msgstr "למה ההפצה \\<הפצה כלשהי שחשובה לך\\> לא זוכה לקידום במסגרת האתר?"
 
 #: content/contribute.md:64
 msgid ""
@@ -340,11 +324,15 @@ msgid ""
 "campaign materials and activities to be adopted and referred to by all FOSS "
 "communities."
 msgstr ""
+"אתר תום עידן ה־10 לרבות מסע הפרסום במדיה, מנשרי מסע הפרסום וכו׳. בכוונה לא "
+"מציינים שמות של הפצות מסוימות. אנו רוצים שהחומר השיווקי והפעילויות יאומצו "
+"ויזכו להפניות על פני כל קהילת הקוד הפתוח העולמית."
 
 #: content/contribute.md:66
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"האם העדר ציון הפצה משמעה שקהילות קוד פתוח לא יכולות לקדם את היצירה שלהן?"
 
 #: content/contribute.md:68
 msgid ""
@@ -355,6 +343,11 @@ msgid ""
 "planned activities is a \"10 reasons to …\" social media campaign with the "
 "hashtag `#EndOf10`. In this context:"
 msgstr ""
+"קהילות קוד פתוח עצמאיות מוזמנות לקדם את היצירה שלהן בהקשר של מסע הפרסום, תוך "
+"התחשבות בשתי נקודות: (א) חובה להצהיר באופן ברור שזאת המלצה מטעם הקהילה שלך "
+"ולא מטעם מסע הפרסום, ו־(ב) אין לדבר סררה על יצירה של קהילות אחרות. למשל, אחת "
+"הפעילויות המתוכננות היא מסע פרסום „10 סיבות ל…” ברשתות החברתיות עם תגית "
+"ההקבץ ‚‎#EndOf10’. בהקשר הזה:"
 
 #: content/contribute.md:70
 msgid ""
@@ -363,6 +356,9 @@ msgid ""
 "including the `#EndOf10` hashtag. However, in the list of reasons it would "
 "be unacceptable to disparage any other distro or FOSS community."
 msgstr ""
+"קהילה יכולה לפנות למשתמשי הקצה דרך חשבונות הרשתות החברתיות שלה עם המסר „10 "
+"סיבות לעבור ל\\<הפצה כלשהי שחשובה לך\\>” בצירוף תגית ההקבץ ‚‎#EndOf10’. עם "
+"זאת, ברשימת הסיבות אין זה מקובל להלין על הפצה או קהילת קוד פתוח אחרות."
 
 #: content/contribute.md:71
 msgid ""
@@ -370,6 +366,8 @@ msgid ""
 "*not* promote any specific distro, and instead remain distro-neutral (e.g., "
 "\"10 reasons to switch to GNU/Linux\")."
 msgstr ""
+"מנגד, פעילות מהחשבון הרשמי של תום עידן ה־10 *לא* תקדם אף הפצה מסוימת, ובמקום "
+"תישאר נייטרלית בכל הנוגע להפצות (למשל: „10 סיבות לעבור לגנו/לינוקס”)."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -388,16 +386,12 @@ msgstr ""
 "לפנות אל [מקומות](/places/) שם מספקים סיוע באופן יותר שוטף."
 
 #: content/events/_index.md:17
-#, fuzzy
-#| msgid ""
-#| "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-#| "event&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
 "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}הוספת "
-"האירועשלך←{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}הוספת האירוע "
+"שלך←{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -480,11 +474,6 @@ msgstr ""
 "events/) שיכולים לסייע לך להתקין לינוקס."
 
 #: content/places/_index.md:18
-#, fuzzy
-#| msgid ""
-#| "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-#| "repair collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /"
-#| "div >}}"
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
 "collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
@@ -570,7 +559,7 @@ msgstr "התחלה"
 
 #: i18n/en.yaml:0
 msgid "end"
-msgstr ""
+msgstr "סוף"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-18 01:56+0000\n"
-"PO-Revision-Date: 2025-04-17 12:12+0100\n"
+"PO-Revision-Date: 2025-04-18 17:48+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -599,11 +599,11 @@ msgstr "en línea o no conectado"
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr "iniciar"
+msgstr "inicio"
 
 #: i18n/en.yaml:0
 msgid "end"
-msgstr ""
+msgstr "fin"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
