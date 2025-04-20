@@ -67,7 +67,7 @@ msgid ""
 "you&nbsp;→{{< /buttonLink >}}"
 msgstr ""
 "{{< buttonLink class=\"large\" href=\"/places\" >}}Trouver une personne qui "
-"peut vous aider →{{< buttonLink class=\"large\" href=\"/places\" >}}"
+"peut vous aider →{{< /buttonLink >}}"
 
 #: content/_index.md:28
 msgid "[Install Linux yourself →](/install)"
