@@ -10,6 +10,8 @@ const autoredirectOnLanguageMismatch = () => {
   const websiteLang = document
     .getElementsByTagName("html")[0]
     ?.getAttribute("lang");
+
+  // 'lang' is stored when a user clicks on a translation link (see: themes/endof10/layouts/partials/footer.html)
   const storedLang = localStorage.getItem("lang");
   if (websiteLang === storedLang) {
     return;
