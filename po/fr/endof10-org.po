@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-18 01:56+0000\n"
-"PO-Revision-Date: 2025-04-17 09:29+0200\n"
+"PO-Revision-Date: 2025-04-19 09:32+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
 "Language: fr\n"
@@ -350,6 +350,8 @@ msgstr ""
 #: content/contribute.md:62
 msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
 msgstr ""
+"Pourquoi les distributions  \\<Kubuntu ou Neon\\> ne sont pas recommandées "
+"sur le site Internet ?"
 
 #: content/contribute.md:64
 msgid ""
@@ -358,11 +360,18 @@ msgid ""
 "campaign materials and activities to be adopted and referred to by all FOSS "
 "communities."
 msgstr ""
+"Le site Internet « Fin de Windows 10 » ainsi que les communiqués de presse "
+"de la campagne, les dépliants d'information de la campagne, etc. sont "
+"délibérément neutres vis-à-vis des distributions. Nous souhaitons que les "
+"supports et les activités de la campagne puissent être adoptés et référencés "
+"par toutes les communautés « FOSS »."
 
 #: content/contribute.md:66
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"Est ce que être neutre vis-à-vis des distributions signifie-t-il que les "
+"communautés FOSS ne peuvent pas  faire la promotion de leur propre travail ?"
 
 #: content/contribute.md:68
 msgid ""
@@ -373,6 +382,13 @@ msgid ""
 "planned activities is a \"10 reasons to …\" social media campaign with the "
 "hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Les communautés individuelles de logiciels libres (FOSS) sont invitées à "
+"faire la promotion de leur propre travail dans le contexte de la campagne, "
+"avec deux mises en garde : (i) il doit être clair que vous parlez au nom de "
+"votre communauté et non de la campagne et (ii) vous parlez aucunement "
+"négativement du travail des autres communautés. Par exemple, l'une des "
+"activités prévues est une campagne de médias sociaux « 10 raisons de… » avec "
+"le hashtag « #EndOf10 ». Dans ce cadre :"
 
 #: content/contribute.md:70
 msgid ""
@@ -381,6 +397,11 @@ msgid ""
 "including the `#EndOf10` hashtag. However, in the list of reasons it would "
 "be unacceptable to disparage any other distro or FOSS community."
 msgstr ""
+"Une communauté peut sensibiliser les utilisateurs finaux à partir de son "
+"propre compte de réseau social en indiquant « 10 raisons de passer aux "
+"distributions \\<Kubuntu ou Neon\\> » tout en incluant le hashtag "
+"« #EndOf10 ». Cependant, dans la liste des raisons, il serait inacceptable "
+"d'être critique envers toute autre distribution ou communauté « FOSS »."
 
 #: content/contribute.md:71
 msgid ""
@@ -388,6 +409,10 @@ msgid ""
 "*not* promote any specific distro, and instead remain distro-neutral (e.g., "
 "\"10 reasons to switch to GNU/Linux\")."
 msgstr ""
+"En revanche, les activités du compte de réseau social officiel « Fin de "
+"Windows 10 » ne feront *aucune promotion* d'une distribution spécifique et "
+"resterons strictement neutres (Par exemple, « 10 raisons de passer à GNU / "
+"Linux »)."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -592,7 +617,7 @@ msgstr "début"
 
 #: i18n/en.yaml:0
 msgid "end"
-msgstr ""
+msgstr "fin"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
