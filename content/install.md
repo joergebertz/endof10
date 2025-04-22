@@ -23,7 +23,7 @@ data from the computer you're about to reinstall!{{< /box >}}
    {{< buttonLink href="https://distrochooser.de/" class="btn_small btn_mt" target="_blank" >}}distrochooser.de →{{< /buttonLink >}}
 2. **Flash to a USB key**{{< br >}}
    Flash the operating system to a USB stick using a standard
-   tool, such as Etcher. This will overwrite all data on the USB
+   tool, such as Rufus. This will overwrite all data on the USB
    stick, so make sure to back up the files you want to keep.
    {{< br >}}
    {{< buttonLink href="https://rufus.ie/en/" class="btn_small btn_mt" target="_blank" >}}Get Rufus →{{< /buttonLink >}}
