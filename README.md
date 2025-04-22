@@ -36,7 +36,7 @@ The places are stored in `data/places.json` and an entry in that array looks lik
 }
 ```
 
-To add a place, use alphabetical ordering: `addressCountry` > `addressLocality` > `name`.
+Use alphabetical ordering when adding a place: `addressCountry` > `addressLocality` > `name`.
 
 Allowed are the field from the
 [Schema.org PostalAddress](https://schema.org/PostalAddress):
@@ -96,6 +96,9 @@ The places are stored in `data/events.json` and an entry in that array looks lik
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
 }
 ```
+
+Use date (nearest time-wise comes at top) plus alphabetical ordering when adding an event: `date` > `addressCountry` > `addressLocality`.
+
 Allowed are the field from the
 [Schema.org PostalAddress](https://schema.org/PostalAddress) for the location
 of the event if it is not an online only event:
