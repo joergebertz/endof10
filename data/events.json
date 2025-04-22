@@ -1,5 +1,23 @@
 [
   {
+    "name": "FLISoL CABA",
+    "startDate": "2025-04-26T09:00:00Z",
+    "endDate": "2025-04-26T18:00:00Z",
+    "description": "Festival Latinoamericano de Instalación de Software Libre",
+    "inLanguage": "es",
+    "url": "https://eventol.flisol.org.ar/events/flisol-caba-2025/",
+    "streetAddress": "Av. triunvirato 3274",
+    "postalCode": "C1427AAR",
+    "addressLocality": "Ciudad Autónoma de Buenos Aires",
+    "addressRegion": "Ciudad Autónomas de Buenos Aires",
+    "addressCountry": "AR",
+    "latitude": -34.58415,
+    "longitude": -58.466806,
+    "email": flisol@osiux.com,
+    "estimatedCost": "Gratuito",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "FLISoL Uruguay",
     "startDate": "2025-04-25T17:00:00Z",
     "endDate": "2025-04-26T20:00:00Z",
