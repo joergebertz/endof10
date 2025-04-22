@@ -17,6 +17,8 @@ const autoredirectOnLanguageMismatch = () => {
     return;
   } else if (storedLang) {
     redirectToLanguage(storedLang);
+    // there is a storedLang, so don't search for browser defaults.t
+    return;
   }
   // no stored language, search for first match
   const availableLanguages = new Set();
@@ -28,7 +30,7 @@ const autoredirectOnLanguageMismatch = () => {
     const parts = locale.split("-");
     for (let i = parts.length; i > 0; i--) {
       const lang = parts.slice(0, i).join("-");
-      if (websiteLang === lang) {
+      if (websiteLang.startsWith(searchString)) {
         // already there
         return;
       }
