@@ -26,7 +26,7 @@ data from the computer you're about to reinstall!{{< /box >}}
    tool, such as Etcher. This will overwrite all data on the USB
    stick, so make sure to back up the files you want to keep.
    {{< br >}}
-   {{< buttonLink href="https://etcher.balena.io/" class="btn_small btn_mt" target="_blank" >}}Get Etcher →{{< /buttonLink >}}
+   {{< buttonLink href="https://rufus.ie/en/" class="btn_small btn_mt" target="_blank" >}}Get Rufus →{{< /buttonLink >}}
 3. **Boot and install on your computer**{{< br >}}
    Boot your computer from USB you will need to know the
    correct keyboard combination beforehand. Then follow the
