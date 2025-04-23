@@ -1,4 +1,21 @@
 [
+   {
+    "name": "FLISoL Veracruz",
+    "startDate": "2025-04-24T15:00:00Z",
+    "endDate": "2025-04-25T20:00:00Z",
+    "description": "Festival Latinoamericano de Instalación de Software Libre. Evento de Difusión de Software Libre, en el cual contaremos con Ponencias, Talleres, Competencia de Programación, GameJam de Godot, y mucho más...",
+    "inLanguage": "es",
+    "url": "https://flisol.info/FLISOL2025/Mexico/Boca%20del%20Rio",
+    "streetAddress": "Bv. Adolfo Ruíz Cortines 455",
+    "postalCode": "94294",
+    "addressLocality": "Boca del Río",
+    "addressRegion": "Boca del Río",
+    "addressCountry": "México",
+    "latitude": ,
+    "longitude": ,
+    "email": "flisol.boca@gmail.com",
+    "estimatedCost": "Gratuito"
+  },
   {
     "name": "Linux-Desktop Installation Party @ GLT25",
     "startDate": "2025-04-25T11:00:00Z",
@@ -66,6 +83,23 @@
     "email": "flisol@osiux.com",
     "estimatedCost": "Gratuito",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "FLISoL Córdoba",
+    "startDate": "2025-04-26T12:30:00Z",
+    "endDate": "2025-04-26T22:30:00Z",
+    "description": "Esta es la edición Córdoba Capital, Argentina del Flisol. El FLISoL (Festival Latinoamericano de Instalación de Software Libre) es el evento de difusión de software libre más grande de Latinoamérica. Se realiza desde 2005 y, desde 2008, tiene lugar el cuarto sábado de abril de cada año de manera simultánea en numerosas ciudades de América Latina y España.",
+    "inLanguage": "es",
+    "url": "flisol.librease.org.ar",
+    "streetAddress": "Bv. de la Reforma",
+    "postalCode": "X5000",
+    "addressLocality": "Capital",
+    "addressRegion": "Córdoba",
+    "addressCountry": "Argentina",
+    "latitude": ,
+    "longitude": ,
+    "email": "flisol@librebase.org.ar",
+    "estimatedCost": "Gratuito"
   },
   {
     "name": "Flisol 2025 - Resistencia",
