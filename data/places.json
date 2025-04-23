@@ -1,17 +1,17 @@
 [
   {
-  "name": "brmlab, z.s.",
-  "url": "https://brmlab.cz/",
-  "streetAddress": "Pod Kapličkou 3155/20",
-  "postalCode": "130 00",
-  "addressLocality": "Praha-3 Strašnice",
-  "addressRegion": "Praha",
-  "addressCountry": "CZ",
-  "latitude": 50.08346,
-  "longitude": 14.48032,
-  "email": "endof10@brmlab.cz",
-  "openingHours": "Út, Čt 12:00-20:00 CET/CEST",
-  "estimatedCost": "Zdarma"
+    "name": "brmlab, z.s.",
+    "url": "https://brmlab.cz/",
+    "streetAddress": "Pod Kapličkou 3155/20",
+    "postalCode": "130 00",
+    "addressLocality": "Praha-3 Strašnice",
+    "addressRegion": "Praha",
+    "addressCountry": "CZ",
+    "latitude": 50.08346,
+    "longitude": 14.48032,
+    "email": "endof10@brmlab.cz",
+    "openingHours": "Út, Čt 12:00-20:00 CET/CEST",
+    "estimatedCost": "Zdarma"
   },
   {
     "name": "LinuxWorks!",
@@ -126,5 +126,18 @@
     "email": "info@repaircafe-rinteln.de",
     "openingHours": "jeden 1.Samstag im Monat, ausser im Juli+August von 15-18 Uhr",
     "estimatedCost": "auf Spendenbasis"
+  },
+  {
+    "name": "Repair Café Furesø",
+    "url": "https://www.facebook.com/repaircafefuresoe/",
+    "streetAddress": "Galaksen, Bymidten 48",
+    "postalCode": "3500",
+    "addressLocality": "Værløse",
+    "addressRegion": "Værløse",
+    "addressCountry": "DK",
+    "latitude": 55.7832867,
+    "longitude": 12.3714080,
+    "email": "repaircafefuresoe@gmail.com",
+    "openingHours": "Ca. en gang per måned. Se vores facebook for tidspunkter."
   }
 ]
