@@ -96,5 +96,19 @@
     "telephone": "089/15 92 38 37 10",
     "openingHours": "Mo-Do.: 9-14 Uhr CET/CEST",
     "estimatedCost": "Vortrag: gebührenfrei / Linux-Installationsworkshop: 10 Euro"
+  },
+  {
+    "name": "Repaircafe Rinteln",
+    "url": "www.repaircafe-rinteln.de",
+    "streetAddress": "Ostertorstr.2",
+    "postalCode": "31737",
+    "addressLocality": "Rinteln",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude":  52.1946,
+    "longitude": 9.1072,
+    "email": "info@repaircafe-rinteln.de",
+    "openingHours": "jeden 1.Samstag im Monat, ausser im Juli+August von 15-18 Uhr",
+    "estimatedCost": "auf Spendenbasis"
   }
 ]
