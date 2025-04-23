@@ -16,6 +16,24 @@
     "estimatedCost": "Gratuito"
   },
   {
+    "name": "FLISoL FaI UNComa - Neuquén Argentina",
+    "startDate": "2025-04-26T11:00:00-03:00",
+    "endDate": "2025-04-26T15:00:00-03:00",
+    "description": "Festival Latinoamericano de Software Libre en la Facultad de Informática de la Universidad Nacional del Comahue, Neuquén, Argentina.",
+    "inLanguage" : "es",
+    "url": "https://flisol.info/FLISOL2025/Argentina/Neuquen",
+    "streetAddress": "Buenos Aires 1400",
+    "postalCode": "Q8300",
+    "addressLocality": "Neuquén",
+    "addressRegion": "Neuquén",
+    "addressCountry": "AR",
+    "latitude": -38.939706,
+    "longitude": -68.053721,
+    "email": "controlz@fi.uncoma.edu.ar",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "FLISoL CABA",
     "startDate": "2025-04-26T12:00:00Z",
     "endDate": "2025-04-26T21:00:00Z",
