@@ -34,6 +34,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Flisol 2025 - Resistencia",
+    "startDate": "2025-04-26T18:30:00Z",
+    "endDate": "2025-04-27T00:00:00Z",
+    "description": "Festival Latinoamericano de Instalación de Software Libre",
+    "inLanguage": "es",
+    "url": "https://eventol.flisol.org.ar/events/flisol-rcia-2025/",
+    "streetAddress": "Pellegrini 69",
+    "postalCode": "3500",
+    "addressLocality": "Resistencia",
+    "addressRegion": "Chaco",
+    "addressCountry": "AR",
+    "latitude": -27.453665,
+    "longitude": -58.9836099,
+    "email": "mavignau@gmail.com",
+    "telephone": "+543624709305",
+    "estimatedCost": "Gratuito",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-05-17T07:00:00Z",
     "endDate": "2025-05-17T10:00:00Z",
