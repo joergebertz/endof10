@@ -55,6 +55,22 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "Quartiersmanagement Lannesdorf/Mehlem",
+    "startDate": "2025-05-24T14:00:00Z",
+    "endDate": "2025-04-24T18:00:00Z",
+    "description": "Wechsel von Windows 10 nach Linux",
+    "inLanguage": "de",
+    "url": "https://www.quartier-lannesdorf-mehlem.de/begegnung-kurse-und-veranstaltungen/escape-room-loewe-von-muenster/wechsel-von-windows-10-nach-linux",
+    "streetAddress": "Ellesdorfer Straße 52",
+    "postalCode": "53179",
+    "addressLocality": "Bonn-Lannesdorf",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 50.663068,
+    "longitude": 7.178649,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Linux-Café Esslingen",
     "url": "https://www.linuxcafe-esslingen.de",
     "streetAddress": "Küferstraße 46",
