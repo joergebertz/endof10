@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-18 01:56+0000\n"
-"PO-Revision-Date: 2025-04-07 23:08+0200\n"
+"PO-Revision-Date: 2025-04-22 23:17+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
 "Language: ko\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 24.12.3\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -59,44 +59,32 @@ msgstr ""
 "는 없습니다! 주변에 있는 다른 사람들과 함께 하세요!"
 
 #: content/_index.md:26
-#, fuzzy
-#| msgid ""
-#| "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
-#| "help&nbspyou&nbsp→{{< /buttonLink >}}"
 msgid ""
 "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
 "you&nbsp;→{{< /buttonLink >}}"
 msgstr ""
-"{{< buttonLink class=\"large\" href=\"/places\" >}}내 주변의 사람들&nbsp찾기"
-"&nbsp→{{< /buttonLink >}}"
+"{{< buttonLink class=\"large\" href=\"/places\" >}}내 주변의 사람들&nbsp;찾기"
+"&nbsp;→{{< /buttonLink >}}"
 
 #: content/_index.md:28
 msgid "[Install Linux yourself →](/install)"
 msgstr "[스스로 리눅스 설치하기 →](/install)"
 
 #: content/_index.md:30
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp10?{{< /p >}}"
 msgid ""
 "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
 "computer alive after Windows&nbsp;10?{{< /p >}}"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}}Windows&nbsp10 지원 중단 이후에도 다른 사"
-"람들이 컴퓨터를 계속 쓸 수 있도록 도와 주고 싶으신가요?{{< /p >}}"
+"{{< div class=\"card\" >}} {{< p >}}Windows&nbsp;10 지원 중단 이후에도 다른 "
+"사람들이 컴퓨터를 계속 쓸 수 있도록 도와 주고 싶으신가요?{{< /p >}}"
 
 #: content/_index.md:33
-#, fuzzy
-#| msgid ""
-#| "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
-#| "collective&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgid ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
 "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
-"{{< p >}}{{< buttonLink href=\"/contribute\" >}}수리 공방으로 등록하기"
-"&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}수리 공방으로 등록하기&nbsp;"
+"→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/_index.md:36
 msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
@@ -165,15 +153,11 @@ msgstr ""
 "세요!"
 
 #: content/_index.md:64
-#, fuzzy
-#| msgid ""
-#| "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp→{{< /"
-#| "buttonLink >}}"
 msgid ""
 "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
 "buttonLink >}}"
 msgstr ""
-"{{< buttonLink href=\"/places\" >}}오래된 컴퓨터 수리하기&nbsp→{{< /"
+"{{< buttonLink href=\"/places\" >}}오래된 컴퓨터 수리하기&nbsp;→{{< /"
 "buttonLink >}}"
 
 #: content/contribute.md:0
@@ -182,7 +166,7 @@ msgstr "기여하기"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "장소나 이벤트 추가"
 
 #: content/contribute.md:9
 msgid ""
@@ -335,7 +319,7 @@ msgstr ""
 
 #: content/contribute.md:62
 msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
-msgstr ""
+msgstr "왜 \\<내가 좋아하는 배포판 입력\\>이 웹사이트에서 홍보되지 않나요?"
 
 #: content/contribute.md:64
 msgid ""
@@ -344,11 +328,16 @@ msgid ""
 "campaign materials and activities to be adopted and referred to by all FOSS "
 "communities."
 msgstr ""
+"End Of 10 웹사이트와 캠페인 보도 자료, 캠페인 정보 유인물 등은 의도적으로 배"
+"포판 중립적으로 기획되었습니다. 모든 FOSS 커뮤니티에서 사용할 수 있도록 캠페"
+"인 자료와 활동을 구성했습니다."
 
 #: content/contribute.md:66
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"배포판 중립적이라면 FOSS 커뮤니티에서 자신들의 성과물을 홍보하지 못하는 것 아"
+"닌가요?"
 
 #: content/contribute.md:68
 msgid ""
@@ -359,6 +348,11 @@ msgid ""
 "planned activities is a \"10 reasons to …\" social media campaign with the "
 "hashtag `#EndOf10`. In this context:"
 msgstr ""
+"개별적인 FOSS 커뮤니티에서는 이 캠페인의 취지에 따라서 성과물을 홍보할 수 있"
+"지만 다음 두 가지를 유의해 주셨으면 합니다. 1) 캠페인을 대표하는 것이 아니라 "
+"커뮤니티를 대표해서 발언할 것, 2) 다른 커뮤니티의 성과물을 부정적으로 언급하"
+"지 말 것. 예를 들어서 `#EndOf10` 해시태그를 달고 \"...해야 하는 10가지 이유"
+"\"라는 소셜 미디어 캠페인을 기획한다고 가정합시다. 이때,"
 
 #: content/contribute.md:70
 msgid ""
@@ -367,6 +361,10 @@ msgid ""
 "including the `#EndOf10` hashtag. However, in the list of reasons it would "
 "be unacceptable to disparage any other distro or FOSS community."
 msgstr ""
+"커뮤니티에서는 일반 사용자를 대상으로 소셜 미디어 계정에 \"\\<내가 좋아하는 "
+"배포판 입력\\>으로 전환해야 하는 10가지 이유\"라는 글을 쓰면서 `#EndOf10` 해"
+"시태그를 추가할 수도 있습니다. 그러나, 여기에서 언급하는 이유에 다른 배포판이"
+"나 FOSS 커뮤니티를 폄하하는 내용을 포함하는 것은 올바르지 않은 행동입니다."
 
 #: content/contribute.md:71
 msgid ""
@@ -374,6 +372,9 @@ msgid ""
 "*not* promote any specific distro, and instead remain distro-neutral (e.g., "
 "\"10 reasons to switch to GNU/Linux\")."
 msgstr ""
+"또한, 공식적인 End of 10 소셜 미디어 계정에서는 특정한 배포판을 홍보하지 *않"
+"을* 것이며, 최대한 배포판 중립적인 언어를 사용할 것입니다(예: \"GNU/리눅스로 "
+"전환해야 하는 10가지 이유\")."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -381,7 +382,7 @@ msgstr "다가오는 이벤트"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "이벤트"
 
 #: content/events/_index.md:12
 msgid ""
@@ -392,26 +393,20 @@ msgstr ""
 "개최하는 곳의 정보는 [장소](/places/) 목록에서 확인할 수 있습니다."
 
 #: content/events/_index.md:17
-#, fuzzy
-#| msgid ""
-#| "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-#| "event&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
 "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}내 이벤트 추가하"
-"기&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+"기&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
 msgstr "DIY 설치 가이드"
 
 #: content/install.md:0
-#, fuzzy
-#| msgid "DIY Install Guide"
 msgid "DIY Install"
-msgstr "DIY 설치 가이드"
+msgstr "DIY 설치"
 
 #: content/install.md:12
 msgid ""
@@ -474,7 +469,7 @@ msgstr "리눅스 지원은 어디에서 받을 수 있나요?"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "장소"
 
 #: content/places/_index.md:12
 msgid ""
@@ -487,17 +482,12 @@ msgstr ""
 "방법을 도와 주는 있는 행사에 대해서 확인할 수 있습니다."
 
 #: content/places/_index.md:18
-#, fuzzy
-#| msgid ""
-#| "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-#| "repair collective or other place&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /"
-#| "div >}}"
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
 "collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}내 수리 카페나 다"
-"른 장소 추가&nbsp→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+"른 장소 추가&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -505,85 +495,86 @@ msgstr "End of 10 팀"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "팀"
 
 #: content/team.md:9
 msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
 msgstr ""
+"이 캠페인은 다음 사람들의 기여로 탄생했습니다(성의 알파벳 순서로 정렬됨):"
 
 #: content/team.md:11
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgstr "Joseph P. De Veaugh-Geiss(KDE Eco)"
 
 #: content/team.md:12
 msgid "Tobias Diekershoff (FSFE)"
-msgstr ""
+msgstr "Tobias Diekershoff(FSFE)"
 
 #: content/team.md:13
 msgid "Nico Düsing (Web Development)"
-msgstr ""
+msgstr "Nico Düsing(웹 개발)"
 
 #: content/team.md:14
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
-msgstr ""
+msgstr "Bettina Louis(홍보, 이벤트, 평생 교육)"
 
 #: content/team.md:15
 msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
+msgstr "Nicole Teale(KDE의 Opt Green)"
 
 #: content/team.md:16
 msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgstr "Gerardo Zamudio(홍보)"
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "언어"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "웹사이트"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "전화"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "이메일"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "비용"
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "오프라인"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "온라인"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
-msgstr ""
+msgstr "온라인 또는 오프라인"
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr ""
+msgstr "시작"
 
 #: i18n/en.yaml:0
 msgid "end"
-msgstr ""
+msgstr "끝"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "End of 10 웹사이트 내용"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "의 라이선스 조건은"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -593,6 +584,10 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+" 웹사이트 호스팅과 필요한 인프라 제공을 통한 지원에 대해서 KDE에 감사의 말을 "
+"드립니다. [KDE 웹마스터](mailto:kde-www@kde.org)(공개 메일링 리스트)에게 연락"
+"하거나, [개인정보취급방침](https://kde.org/privacypolicy/) 및 [법적 고지]"
+"(https://kde.org/community/whatiskde/impressum/)를 볼 수 있습니다."
 
 #~ msgid ""
 #~ "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. "
