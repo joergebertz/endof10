@@ -13,5 +13,6 @@ This campaign has been made possible by the enthusiastic contributions of the fo
 * Tobias Diekershoff (FSFE)
 * Nico Düsing (Web Development)
 * Bettina Louis (Outreach, Events, Lifelong learning)
+* Carolina Silva Rode (Outreach Latin America)
 * Nicole Teale (KDE's Opt Green)
 * Gerardo Zamudio (Outreach)
