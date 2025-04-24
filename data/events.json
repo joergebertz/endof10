@@ -98,6 +98,21 @@
     "estimatedCost": "Gratuito"
   },
   {
+    "name": "FLISoL Sierras Chicas 2025",
+    "startDate": "2025-04-26T13:00:00Z",
+    "endDate": "2025-04-26T21:00:00Z",
+    "description": "Este año el Festival Latinoamericano de Instalación de Software Libre ( FLISoL ) en Sierras Chicas se desarrollará en Rio Ceballos. Es nuestra intención acercarnos a cada localidad del corredor serrano, es por ello que las locaciones varían cada año.",
+    "inLanguage": "es",
+    "url": "https://eventol.flisol.org.ar/events/flisol-sierras-chicas-2025/",
+    "streetAddress": "C. Dermidio Loza 252",
+    "postalCode": "X5111XAA",
+    "addressLocality": "Río Ceballos",
+    "addressRegion": "Córdoba",
+    "addressCountry": "Argentina",
+    "email": "flisolsc@protonmail.com",
+    "estimatedCost": "Gratuito"
+  },
+  {
     "name": "Flisol 2025 - Resistencia",
     "startDate": "2025-04-26T18:30:00Z",
     "endDate": "2025-04-27T00:00:00Z",
