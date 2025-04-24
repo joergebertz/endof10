@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-18 01:56+0000\n"
+"POT-Creation-Date: 2025-04-24 01:56+0000\n"
 "PO-Revision-Date: 2025-04-22 23:17+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -440,12 +440,19 @@ msgstr ""
 "target=\"_blank\" >}}distrochooser.de →{{< /buttonLink >}}"
 
 #: content/install.md:24
+#, fuzzy
+#| msgid ""
+#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
+#| "stick using a standard tool, such as Etcher. This will overwrite all data "
+#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
+#| "br >}} {{< buttonLink href=\"https://etcher.balena.io/\" class="
+#| "\"btn_small btn_mt\" target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
-"using a standard tool, such as Etcher. This will overwrite all data on the "
+"using a standard tool, such as Rufus. This will overwrite all data on the "
 "USB stick, so make sure to back up the files you want to keep. {{< br >}} "
-"{{< buttonLink href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" "
-"target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
+"{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
 "**USB 메모리에 기록**{{< br >}} Etcher와 같은 도구를 사용하여 USB 메모리에 운"
 "영체제를 기록합니다. USB 메모리에 있었던 모든 데이터를 삭제하므로, 필요한 파"
@@ -505,26 +512,30 @@ msgstr ""
 "이 캠페인은 다음 사람들의 기여로 탄생했습니다(성의 알파벳 순서로 정렬됨):"
 
 #: content/team.md:11
+msgid "Tobias Bernard (GNOME Design Team)"
+msgstr ""
+
+#: content/team.md:12
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss(KDE Eco)"
 
-#: content/team.md:12
+#: content/team.md:13
 msgid "Tobias Diekershoff (FSFE)"
 msgstr "Tobias Diekershoff(FSFE)"
 
-#: content/team.md:13
+#: content/team.md:14
 msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing(웹 개발)"
 
-#: content/team.md:14
+#: content/team.md:15
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis(홍보, 이벤트, 평생 교육)"
 
-#: content/team.md:15
+#: content/team.md:16
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale(KDE의 Opt Green)"
 
-#: content/team.md:16
+#: content/team.md:17
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio(홍보)"
 

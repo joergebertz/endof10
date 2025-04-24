@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-18 01:56+0000\n"
+"POT-Creation-Date: 2025-04-24 01:56+0000\n"
 "PO-Revision-Date: 2025-04-03 19:44\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -361,10 +361,10 @@ msgstr ""
 #: content/install.md:24
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
-"using a standard tool, such as Etcher. This will overwrite all data on the "
+"using a standard tool, such as Rufus. This will overwrite all data on the "
 "USB stick, so make sure to back up the files you want to keep. {{< br >}} "
-"{{< buttonLink href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" "
-"target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
+"{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
 
 #: content/install.md:30
@@ -410,26 +410,30 @@ msgid ""
 msgstr ""
 
 #: content/team.md:11
-msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
+msgid "Tobias Bernard (GNOME Design Team)"
 msgstr ""
 
 #: content/team.md:12
-msgid "Tobias Diekershoff (FSFE)"
+msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr ""
 
 #: content/team.md:13
-msgid "Nico Düsing (Web Development)"
+msgid "Tobias Diekershoff (FSFE)"
 msgstr ""
 
 #: content/team.md:14
-msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
+msgid "Nico Düsing (Web Development)"
 msgstr ""
 
 #: content/team.md:15
-msgid "Nicole Teale (KDE's Opt Green)"
+msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr ""
 
 #: content/team.md:16
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr ""
+
+#: content/team.md:17
 msgid "Gerardo Zamudio (Outreach)"
 msgstr ""
 

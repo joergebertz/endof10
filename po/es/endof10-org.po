@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-18 01:56+0000\n"
-"PO-Revision-Date: 2025-04-18 17:48+0100\n"
+"POT-Creation-Date: 2025-04-24 01:56+0000\n"
+"PO-Revision-Date: 2025-04-24 00:24+0200\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.12.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -38,7 +38,7 @@ msgid ""
 ">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
 "new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 msgstr ""
-"¿Pero qué pasaría si pudieras hacer que el que tienes ahora fuera rápido y "
+"Pero ¿qué pasaría si pudieras hacer que el que tienes ahora fuera rápido y "
 "seguro de nuevo? {{< /md >}}{{< /div >}} {{< div >}}{{< md >}} ![Usa tu "
 "antiguo equipo con software nuevo y al día.](/laptop.svg) {{< /md >}}{{< /"
 "div >}} {{< /div >}}"
@@ -125,7 +125,7 @@ msgid ""
 "is a hugely effective way to reduce emissions."
 msgstr ""
 "**Bueno para el planeta**{{< br >}} La producción de un equipo informático "
-"representa más del 75&nbsp% de las emisiones de carbono a lo largo de su "
+"representa más del 75&nbsp;% de las emisiones de carbono a lo largo de su "
 "ciclo de vida. Mantener un dispositivo en funcionamiento durante más tiempo "
 "es una forma sumamente eficaz de reducir las emisiones."
 
@@ -207,7 +207,7 @@ msgid ""
 "information in a [Merge Request changing the JSON of the End of 10 website's "
 "repository](https://invent.kde.org/websites/endof10-org/-/tree/master/data)."
 msgstr ""
-"Ti tienes los conocimientos técnicos necesarios, puedes ayudarnos "
+"Si tienes los conocimientos técnicos necesarios, puedes ayudarnos "
 "proporcionándonos dicha información en una [Solicitud de fusión para cambiar "
 "el archivo JSON en el repositorio del sitio web de «Fin de 10»](https://"
 "invent.kde.org/websites/endof10-org/-/tree/master/data)."
@@ -225,8 +225,8 @@ msgid ""
 "Add repair cafes and independent computer shops offering GNU/Linux to our "
 "website"
 msgstr ""
-"Añade a nuestro sitio web talleres de reparación y tiendas de computadoras "
-"independientes que ofrecen GNU/Linux"
+"Añade en nuestro sitio web talleres de reparación y tiendas de computadoras "
+"independientes que ofrezcan GNU/Linux"
 
 #: content/contribute.md:26
 msgid "Organize installation events"
@@ -272,7 +272,7 @@ msgstr ""
 
 #: content/contribute.md:34
 msgid "Your ideas!"
-msgstr "¡Tus ideas!"
+msgstr "¡Con tus ideas!"
 
 #: content/contribute.md:36
 msgid "Please contact us so we can coordinate your efforts with ours."
@@ -309,7 +309,7 @@ msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites. You can learn more here:"
 msgstr ""
-"El sitio web está alojado por KDE y sigue el procedimiento de traducción "
+"El sitio web está alojado por KDE y sigue el procedimiento de traducción que "
 "usan todos los sitios web de KDE. Puedes saber más sobre esto aquí:"
 
 #: content/contribute.md:51
@@ -322,8 +322,8 @@ msgid ""
 "here for German: https://community.kde.org/KDE_Localization/de)"
 msgstr ""
 "Consulta los equipos individuales para obtener información específica de un "
-"idioma (por ejemplo, para el español, https://community.kde.org/"
-"KDE_Localization/es)."
+"idioma (por ejemplo, para el alemán, https://community.kde.org/"
+"KDE_Localization/de)"
 
 #: content/contribute.md:56
 msgid "Do you already have a flyer/poster advertising the End of 10 campaign?"
@@ -472,12 +472,19 @@ msgstr ""
 "buttonLink >}}"
 
 #: content/install.md:24
+#, fuzzy
+#| msgid ""
+#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
+#| "stick using a standard tool, such as Etcher. This will overwrite all data "
+#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
+#| "br >}} {{< buttonLink href=\"https://etcher.balena.io/\" class="
+#| "\"btn_small btn_mt\" target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
-"using a standard tool, such as Etcher. This will overwrite all data on the "
+"using a standard tool, such as Rufus. This will overwrite all data on the "
 "USB stick, so make sure to back up the files you want to keep. {{< br >}} "
-"{{< buttonLink href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" "
-"target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
+"{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
 "**Grábalo en una memoria USB**{{< br >}} Graba el sistema operativo en una "
 "memoria USB usando una herramienta estándar, como Etcher. Esto sobrescribirá "
@@ -492,7 +499,7 @@ msgid ""
 "you will need to know the correct keyboard combination beforehand. Then "
 "follow the instructions, and voilà! Welcome to your new, old computer!"
 msgstr ""
-"**Reinicia e instálalo en tu equipo**{{< br >}} Para arranca tu equipo con "
+"**Reinicia e instálalo en tu equipo**{{< br >}} Para arrancar tu equipo con "
 "la memoria USB tendrás que conocer previamente la combinación de teclas "
 "correcta. A partir de ahí, sigue las instrucciones y ¡ya está! ¡Bienvenido a "
 "tu nuevo antiguo equipo!"
@@ -542,26 +549,30 @@ msgstr ""
 "siguientes personas (listadas en orden alfabético por apellido):"
 
 #: content/team.md:11
+msgid "Tobias Bernard (GNOME Design Team)"
+msgstr ""
+
+#: content/team.md:12
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
-#: content/team.md:12
+#: content/team.md:13
 msgid "Tobias Diekershoff (FSFE)"
 msgstr "Tobias Diekershoff (FSFE)"
 
-#: content/team.md:13
+#: content/team.md:14
 msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (desarrollo web)"
 
-#: content/team.md:14
+#: content/team.md:15
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (divulgación, eventos, aprendizaje de toda la vida)"
 
-#: content/team.md:15
+#: content/team.md:16
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (iniciativa «Elige verde» de KDE)"
 
-#: content/team.md:16
+#: content/team.md:17
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (divulgación)"
 
@@ -621,8 +632,8 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
-"Gracias a KDE por apoyar el proyecto por alojar el sitio web y proporcionar "
-"la infraestructura. Puede contactar con los [webmasters de KDE](mailto:kde-"
-"www@kde.org) (lista de correo pública) o consultar la [Política de "
-"privacidad](https://kde.org/privacypolicy/) y las [Noticias legales](https://"
-"kde.org/community/whatiskde/impressum/) para más información."
+"Gracias a KDE por apoyar el proyecto alojando el sitio web y por "
+"proporcionar la infraestructura. Puedes contactar con los [webmasters de KDE]"
+"(mailto:kde-www@kde.org) (lista de correo pública) o consultar la [Política "
+"de privacidad](https://kde.org/privacypolicy/) y las [Noticias legales]"
+"(https://kde.org/community/whatiskde/impressum/) para más información."

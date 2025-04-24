@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-18 01:56+0000\n"
+"POT-Creation-Date: 2025-04-24 01:56+0000\n"
 "PO-Revision-Date: 2025-04-18 06:42+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -461,12 +461,19 @@ msgstr ""
 "buttonLink >}}"
 
 #: content/install.md:24
+#, fuzzy
+#| msgid ""
+#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
+#| "stick using a standard tool, such as Etcher. This will overwrite all data "
+#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
+#| "br >}} {{< buttonLink href=\"https://etcher.balena.io/\" class="
+#| "\"btn_small btn_mt\" target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
-"using a standard tool, such as Etcher. This will overwrite all data on the "
+"using a standard tool, such as Rufus. This will overwrite all data on the "
 "USB stick, so make sure to back up the files you want to keep. {{< br >}} "
-"{{< buttonLink href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" "
-"target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
+"{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
 "**Priprava USB ključa**{{< br >}} Napišite operacijski sistem na USB ključ z "
 "uporabo standardnega orodja, kot je Etcher. To bo prepisalo vse podatke na "
@@ -531,26 +538,30 @@ msgstr ""
 "po abecednem vrstnem redu priimkov):"
 
 #: content/team.md:11
+msgid "Tobias Bernard (GNOME Design Team)"
+msgstr ""
+
+#: content/team.md:12
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
-#: content/team.md:12
+#: content/team.md:13
 msgid "Tobias Diekershoff (FSFE)"
 msgstr "Tobias Diekershoff (FSFE)"
 
-#: content/team.md:13
+#: content/team.md:14
 msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (Spletni razvoj)"
 
-#: content/team.md:14
+#: content/team.md:15
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (Ozaveščanje, Dogodki, Vseživljenjsko učenje)"
 
-#: content/team.md:15
+#: content/team.md:16
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (KDE's Opt Green)"
 
-#: content/team.md:16
+#: content/team.md:17
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Ozaveščanje)"
 

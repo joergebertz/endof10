@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-18 01:56+0000\n"
-"PO-Revision-Date: 2025-04-18 08:55+0300\n"
+"POT-Creation-Date: 2025-04-24 01:56+0000\n"
+"PO-Revision-Date: 2025-04-23 14:56+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -25,7 +25,7 @@ msgid ""
 "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for Windows "
 "10 ends on October 14, 2025."
 msgstr ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Супровід Windows 10 "
+"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Підтримка Windows 10 "
 "завершується 14 жовтня 2025 року."
 
 #: content/_index.md:9
@@ -466,12 +466,19 @@ msgstr ""
 "distrochooser.de →{{< /buttonLink >}}"
 
 #: content/install.md:24
+#, fuzzy
+#| msgid ""
+#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
+#| "stick using a standard tool, such as Etcher. This will overwrite all data "
+#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
+#| "br >}} {{< buttonLink href=\"https://etcher.balena.io/\" class="
+#| "\"btn_small btn_mt\" target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
-"using a standard tool, such as Etcher. This will overwrite all data on the "
+"using a standard tool, such as Rufus. This will overwrite all data on the "
 "USB stick, so make sure to back up the files you want to keep. {{< br >}} "
-"{{< buttonLink href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" "
-"target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
+"{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
 "**Запишіть систему на флешку USB**{{< br >}} Запишіть операційну систему на "
 "флешку USB за допомогою стандартної програми, наприклад Etcher. У результаті "
@@ -536,26 +543,30 @@ msgstr ""
 "вказані за абеткою за прізвищем):"
 
 #: content/team.md:11
+msgid "Tobias Bernard (GNOME Design Team)"
+msgstr ""
+
+#: content/team.md:12
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
-#: content/team.md:12
+#: content/team.md:13
 msgid "Tobias Diekershoff (FSFE)"
 msgstr "Tobias Diekershoff (FSFE)"
 
-#: content/team.md:13
+#: content/team.md:14
 msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (веброзробка)"
 
-#: content/team.md:14
+#: content/team.md:15
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (просування, події, навчання)"
 
-#: content/team.md:15
+#: content/team.md:16
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (KDE's Opt Green)"
 
-#: content/team.md:16
+#: content/team.md:17
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (просування)"
 
