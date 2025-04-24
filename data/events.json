@@ -83,6 +83,20 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "FLISoL San Juan",
+    "startDate": "2025-04-26T12:00:00Z",
+    "endDate": "2025-04-26T17:00:00Z",
+    "description": "Festival Latinoamercano de Instalación de Software Libre. Charlas, talleres e instalaciones de Software Libre.",
+    "inLanguage": "es",
+    "url": "https://flisol.info/FLISOL2025/Argentina/San-Juan",
+    "streetAddress": "Av. Ignacio de la Roza y Meglioli",
+    "addressLocality": "Rivadavia",
+    "addressRegion": "San Juan",
+    "addressCountry": "Argentina",
+    "email": "flisol.arg@gmail.com",
+    "estimatedCost": "Gratuito"
+  },
+  {
     "name": "FLISoL Córdoba",
     "startDate": "2025-04-26T12:30:00Z",
     "endDate": "2025-04-26T22:30:00Z",
@@ -111,6 +125,20 @@
     "addressCountry": "Argentina",
     "email": "flisolsc@protonmail.com",
     "estimatedCost": "Gratuito"
+  },
+  {
+    "name": "FLISoL UTEC 2025",
+    "startDate": "2025-04-26T16:00:00Z",
+    "endDate": "2025-04-26T19:30:00Z",
+    "description": "FLISoL 2025, instalación de Linux y networking",
+    "inLanguage": "es",
+    "url": "https://flisol.info/FLISOL2025/Peru/Lima-UTEC#preview",
+    "streetAddress": "Jr. Medrano Silva, 165 Barranco",
+    "addressLocality": "Lima Metropolitana",
+    "addressRegion": "Lima",
+    "addressCountry": "Perú",
+    "email": " csl@utec.edu.pe, acm@utec.edu.pe",
+    "estimatedCost": "Gratuito (inscripciones cerradas)"
   },
   {
     "name": "Flisol 2025 - Resistencia",
