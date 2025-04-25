@@ -14,6 +14,19 @@
     "estimatedCost": "Zdarma"
   },
   {
+    "name": "berlinCreators e.V.",
+    "url": "https://berlincreators.de/",
+    "streetAddress": "Lehrter Straße 53",
+    "postalCode": "10557",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.5345932,
+    "longitude": 13.3584231,
+    "email": "info@berlincreators.de",
+    "openingHours": "Jeden Di. und Fr. ab 18:00 CET/CEST"
+  },
+  {
     "name": "LinuxWorks!",
     "url": "https://www.linux-works.de/",
     "streetAddress": "Kieztreff Undine, Hagenstr. 57",
