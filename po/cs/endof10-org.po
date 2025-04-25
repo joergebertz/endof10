@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-24 01:56+0000\n"
+"POT-Creation-Date: 2025-04-25 01:58+0000\n"
 "PO-Revision-Date: 2025-04-23 17:54+0200\n"
 "Last-Translator: Jan Papez (honyczek) <honyczek@centrum.cz>\n"
 "Language-Team: Czech <kde-i18n-cs@kde.org>\n"
@@ -493,10 +493,14 @@ msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr ""
 
 #: content/team.md:16
-msgid "Nicole Teale (KDE's Opt Green)"
+msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr ""
 
 #: content/team.md:17
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr ""
+
+#: content/team.md:18
 msgid "Gerardo Zamudio (Outreach)"
 msgstr ""
 

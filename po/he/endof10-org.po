@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-24 01:56+0000\n"
+"POT-Creation-Date: 2025-04-25 01:58+0000\n"
 "PO-Revision-Date: 2025-04-19 18:41+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -525,10 +525,14 @@ msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "בטינה לואי (יח״צ, אירועים, למידה מתמשכת)"
 
 #: content/team.md:16
+msgid "Carolina Silva Rode (Outreach Latin America)"
+msgstr ""
+
+#: content/team.md:17
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "ניקול טיל (מצוות Opt Green של KDE)"
 
-#: content/team.md:17
+#: content/team.md:18
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "ג׳ררדו צמודיו (יח״צ)"
 
