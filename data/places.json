@@ -111,6 +111,21 @@
     "estimatedCost": "Vortrag: gebührenfrei / Linux-Installationsworkshop: 10 Euro"
   },
   {
+    "name": "Offener Computerraum im TiP",
+    "url": "https://www.freiesoftwareog.org/",
+    "streetAddress": "Stegermattstraße 22",
+    "postalCode": "77652",
+    "addressLocality": "Offenburg",
+    "addressRegion": "Ortenau",
+    "addressCountry": "DE",
+    "latitude": 48.465747,
+    "longitude": 7.945733,
+    "email": "kontakt@freiesoftwareog.org",
+    "telephone": "+491631737743",
+    "openingHours": "Tu 17:30-19:30",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repaircafe Rinteln",
     "url": "https://www.repaircafe-rinteln.de",
     "streetAddress": "Ostertorstr.2",
