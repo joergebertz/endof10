@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-25 01:58+0000\n"
-"PO-Revision-Date: 2025-04-24 11:43+0200\n"
+"PO-Revision-Date: 2025-04-25 10:15+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -22,7 +22,7 @@ msgstr ""
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
-msgstr "Final del&nbsp;10"
+msgstr "Final del 10"
 
 #: content/_index.md:5
 msgid ""
@@ -566,7 +566,7 @@ msgstr "Bettina Louis (Divulgació, esdeveniments, formació contínua)"
 
 #: content/team.md:16
 msgid "Carolina Silva Rode (Outreach Latin America)"
-msgstr ""
+msgstr "Carolina Silva Rode (Outreach Latin America)"
 
 #: content/team.md:17
 msgid "Nicole Teale (KDE's Opt Green)"

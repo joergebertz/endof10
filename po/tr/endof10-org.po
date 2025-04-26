@@ -5,15 +5,15 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-25 01:58+0000\n"
-"PO-Revision-Date: 2025-04-04 18:41+0300\n"
-"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
+"PO-Revision-Date: 2025-04-25 09:29+0300\n"
+"Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.07.70\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -462,13 +462,6 @@ msgstr ""
 "distrochooser.de →{{< /buttonLink >}}"
 
 #: content/install.md:24
-#, fuzzy
-#| msgid ""
-#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
-#| "stick using a standard tool, such as Etcher. This will overwrite all data "
-#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
-#| "br >}} {{< buttonLink href=\"https://etcher.balena.io/\" class="
-#| "\"btn_small btn_mt\" target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -476,12 +469,12 @@ msgid ""
 "{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
 "target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
-"**Bir USB belleğe flaşlayın**{{< br >}} Etcher gibi standart bir araç "
+"**Bir USB belleğe flaşlayın**{{< br >}} Rufus gibi standart bir araç "
 "kullanarak işletim sistemini bir USB belleğe aktarın. Bu, USB çubuğundaki "
 "tüm verilerin üzerine yazacaktır, bu nedenle saklamak istediğiniz dosyaları "
-"yedeklediğinizden emin olun. {{< br >}} {{< buttonLink href=\"https://etcher."
-"balena.io/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Etcher’ı "
-"indirin →{{< /buttonLink >}}"
+"yedeklediğinizden emin olun. {{< br >}} {{< buttonLink href=\"https://rufus."
+"ie/tr/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Rufus’u indirin "
+"→{{< /buttonLink >}}"
 
 #: content/install.md:30
 msgid ""
@@ -540,7 +533,7 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Tobias Bernard (GNOME Design Team)"
-msgstr ""
+msgstr "Tobias Bernard (GNOME Tasarım Takımı)"
 
 #: content/team.md:12
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
@@ -560,7 +553,7 @@ msgstr "Bettina Louis (Sosyal yardım, etkinlikler, yaşam boyu öğrenme)"
 
 #: content/team.md:16
 msgid "Carolina Silva Rode (Outreach Latin America)"
-msgstr ""
+msgstr "Carolina Silva Rode (Latin Amerika sosyal yardım)"
 
 #: content/team.md:17
 msgid "Nicole Teale (KDE's Opt Green)"
