@@ -1,5 +1,21 @@
 [
-   {
+  {
+    "name": "Hackerspace Bielefeld e.V.",
+    "startDate": "2025-03-29T14:00:00Z",
+    "endDate": "2025-03-29T17:00:00Z",
+    "description": "Linux Install Party",
+    "inLanguage": "de",
+    "url": "https://hackerspace-bielefeld.de/2025/02/linux-install-party-29-03-2025/",
+    "streetAddress": "Blomestraße 27",
+    "postalCode": "33609",
+    "addressLocality": "Bielefeld",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 52.0369478,
+    "longitude": 8.5691410,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "FLISoL Veracruz",
     "startDate": "2025-04-24T15:00:00Z",
     "endDate": "2025-04-25T20:00:00Z",
