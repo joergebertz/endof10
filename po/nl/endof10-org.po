@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-25 01:58+0000\n"
-"PO-Revision-Date: 2025-04-24 22:43+0200\n"
+"POT-Creation-Date: 2025-04-27 01:58+0000\n"
+"PO-Revision-Date: 2025-04-25 09:38+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -553,13 +553,17 @@ msgstr "Bettina Louis (Outreach, gebeurtenissen, levenslang leren)"
 
 #: content/team.md:16
 msgid "Carolina Silva Rode (Outreach Latin America)"
-msgstr ""
+msgstr "Carolina Silva Rode (Outreach Latijns Amerika)"
 
 #: content/team.md:17
+msgid "Geoffrey Teale (Website)"
+msgstr ""
+
+#: content/team.md:18
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (Kies voor Groen van KDE)"
 
-#: content/team.md:18
+#: content/team.md:19
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Outreach)"
 

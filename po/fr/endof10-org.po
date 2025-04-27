@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-25 01:58+0000\n"
+"POT-Creation-Date: 2025-04-27 01:58+0000\n"
 "PO-Revision-Date: 2025-04-19 09:32+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
@@ -587,10 +587,14 @@ msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr ""
 
 #: content/team.md:17
+msgid "Geoffrey Teale (Website)"
+msgstr ""
+
+#: content/team.md:18
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (Opt Green de KDE)"
 
-#: content/team.md:18
+#: content/team.md:19
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Outreach)"
 
