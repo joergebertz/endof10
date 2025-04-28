@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-27 01:58+0000\n"
-"PO-Revision-Date: 2025-04-25 09:26+0300\n"
+"PO-Revision-Date: 2025-04-27 16:45+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -561,7 +561,7 @@ msgstr "Carolina Silva Rode (поширення у Латинській Амер
 
 #: content/team.md:17
 msgid "Geoffrey Teale (Website)"
-msgstr ""
+msgstr "Geoffrey Teale (вебсайт)"
 
 #: content/team.md:18
 msgid "Nicole Teale (KDE's Opt Green)"

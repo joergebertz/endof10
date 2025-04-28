@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-27 01:58+0000\n"
-"PO-Revision-Date: 2025-04-25 09:38+0200\n"
+"PO-Revision-Date: 2025-04-27 14:34+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -557,7 +557,7 @@ msgstr "Carolina Silva Rode (Outreach Latijns Amerika)"
 
 #: content/team.md:17
 msgid "Geoffrey Teale (Website)"
-msgstr ""
+msgstr "Geoffrey Teale (Website)"
 
 #: content/team.md:18
 msgid "Nicole Teale (KDE's Opt Green)"

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-27 01:58+0000\n"
-"PO-Revision-Date: 2025-04-25 10:15+0200\n"
+"PO-Revision-Date: 2025-04-27 08:21+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 22.12.3\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -546,7 +546,7 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Tobias Bernard (GNOME Design Team)"
-msgstr "Tobias Bernard (GNOME Design Team)"
+msgstr "Tobias Bernard (Equip de disseny de GNOME)"
 
 #: content/team.md:12
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
@@ -566,11 +566,11 @@ msgstr "Bettina Louis (Divulgació, esdeveniments, formació contínua)"
 
 #: content/team.md:16
 msgid "Carolina Silva Rode (Outreach Latin America)"
-msgstr "Carolina Silva Rode (Outreach Latin America)"
+msgstr "Carolina Silva Rode (Divulgació a Llatinoamèrica)"
 
 #: content/team.md:17
 msgid "Geoffrey Teale (Website)"
-msgstr ""
+msgstr "Geoffrey Teale (Lloc web)"
 
 #: content/team.md:18
 msgid "Nicole Teale (KDE's Opt Green)"
@@ -641,10 +641,3 @@ msgstr ""
 "la web de KDE](mailto:kde-www@kde.org) (llista de correu pública) o vegeu la "
 "[Política de privadesa](https://kde.org/privacypolicy/) i els [Avisos legals]"
 "(https://kde.org/community/whatiskde/impressum/) per a més informació."
-
-#~ msgid ""
-#~ "{{< div class=\"box box-warning\" >}} ⚠️ This page is under construction. "
-#~ "We will add the team members soon. {{< /div >}}"
-#~ msgstr ""
-#~ "{{< div class=\"box box-warning\" >}} ⚠️ Aquesta pàgina està en "
-#~ "construcció. Aviat afegirem les persones de l'equip. {{< /div >}}"
