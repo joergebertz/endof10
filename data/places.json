@@ -140,6 +140,20 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "Linux User Group",
+    "url": "https://lug-vs.org",
+    "streetAddress": "Am Krebsgraben 15",
+    "postalCode": "78048",
+    "addressLocality": "VS-Villingen",
+    "addressRegion": "Baden Würtemberg",
+    "addressCountry": "DE",
+    "latitude": 48.067719,
+    "longitude": 8.443974,
+    "email": "vorstand@lug-vs.org",
+    "openingHours": "Auf Anfrage, meist Freitags im vspace.one, sonst online im BBB",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Café Furesø",
     "url": "https://www.facebook.com/repaircafefuresoe/",
     "streetAddress": "Galaksen, Bymidten 48",
