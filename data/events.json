@@ -360,6 +360,22 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "VHS Herrenberg",
+    "startDate": "2025-10-06T19:00:00Z",
+    "endDate": "2025-10-06T21:15:00Z",
+    "description": "Supportende für Windows 10 – Was nun? Vortrag: Sicher weiterarbeiten oder clever umsteigen: Ihre Optionen im Überblick (Kursnummer: 501100)",
+    "inLanguage": "de",
+    "url": "https://www.vhs.herrenberg.de/",
+    "streetAddress": "Tübinger Straße 38 - 40",
+    "postalCode": "71083",
+    "addressLocality": "Herrenberg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.59425418252043,
+    "longitude": 8.873392539866835,
+    "estimatedCost": "12,00 €"
+  },
+  {
     "name": "Repair-Café Oberhaching",
     "startDate": "2025-10-25T10:00:00Z",
     "endDate": "2025-10-25T15:00:00Z",
