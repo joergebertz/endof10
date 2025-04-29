@@ -390,5 +390,21 @@
     "latitude": 48.030380843247556,
     "longitude": 11.582784126927596,
     "estimatedCost": "10 Euro"
+  },
+  {
+    "name": "VHS Herrenberg",
+    "startDate": "2025-11-08T09:00:00Z",
+    "endDate": "2025-11-08T15:00:00Z",
+    "description": "Linux-Schnuppertag: Linux - eine Alternative zu Windows?! (Kursnummer: 501101)",
+    "inLanguage": "de",
+    "url": "https://www.vhs.herrenberg.de/",
+    "streetAddress": "Tübinger Straße 38 - 40",
+    "postalCode": "71083",
+    "addressLocality": "Herrenberg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.59425418252043,
+    "longitude": 8.873392539866835,
+    "estimatedCost": "59,00 €"
   }
 ]
