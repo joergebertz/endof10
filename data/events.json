@@ -176,6 +176,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Flisol 2025 - La Paz, Bolivia",
+    "startDate": "2025-05-02T14:00:00Z",
+    "endDate": "2025-05-03T18:00:00Z",
+    "description": "Join us for free talks, workshops, and Linux installations!",
+    "inLanguage": "es",
+    "url": "https://flisol2025.hacklab.org.bo/",
+    "streetAddress": "Pasaje Juan Manuel Loza Nº 420, Miraflores",
+    "postalCode": "00000",
+    "addressLocality": "La Paz",
+    "addressRegion": "La Paz",
+    "addressCountry": "BO",
+    "latitude": -16.503889,
+    "longitude": -68.123716,
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-05-17T07:00:00Z",
     "endDate": "2025-05-17T10:00:00Z",
