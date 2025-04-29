@@ -293,6 +293,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "VHS Herrenberg",
+    "startDate": "2025-06-28T09:00:00Z",
+    "endDate": "2025-06-28T15:00:00Z",
+    "description": "Linux-Schnuppertag: Linux - eine Alternative zu Windows?!",
+    "inLanguage": "de",
+    "url": "https://www.vhs.herrenberg.de/programm/beruf.html?action%5B89%5D=course&courseId=481-C-6115050&rowIndex=0",
+    "streetAddress": "Tübinger Straße 38 - 40",
+    "postalCode": "71083",
+    "addressLocality": "Herrenberg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.59425418252043,
+    "longitude": 8.873392539866835,
+    "estimatedCost": "59,00 €"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-09-13T07:00:00Z",
     "endDate": "2025-09-13T10:00:00Z",
