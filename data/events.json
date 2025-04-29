@@ -344,6 +344,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "VHS Hannover",
+    "startDate": "2025-09-20T10:00:00Z",
+    "endDate": "2025-09-20T16:00:00Z",
+    "description": "Linux-Erlebnistag Hannover",
+    "inLanguage": "de",
+    "url": "https://www.vhs-hannover.de/vhs-programm/digital/betriebssysteme-und-netzwerke/kurs/Linux-Erlebnistag-Hannover-Freiheit-fuer-deinen-Computer/252KP54001",
+    "streetAddress": "Burgstraße 14",
+    "postalCode": "30159",
+    "addressLocality": "Hannover",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 52.3745,
+    "longitude": 9.7386,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Repair-Café Oberhaching",
     "startDate": "2025-10-22T18:00:00Z",
     "endDate": "2025-10-22T20:00:00Z",
