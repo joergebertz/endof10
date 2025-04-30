@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-27 01:58+0000\n"
+"POT-Creation-Date: 2025-04-30 01:58+0000\n"
 "PO-Revision-Date: 2025-04-27 17:00+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -562,18 +562,24 @@ msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (divulgación, eventos, aprendizaje de toda la vida)"
 
 #: content/team.md:16
+#, fuzzy
+#| msgid "Gerardo Zamudio (Outreach)"
+msgid "Bernard Sadaka (Outreach)"
+msgstr "Gerardo Zamudio (divulgación)"
+
+#: content/team.md:17
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (divulgación en Latinoamérica)"
 
-#: content/team.md:17
+#: content/team.md:18
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (sitio web)"
 
-#: content/team.md:18
+#: content/team.md:19
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (iniciativa «Elige verde» de KDE)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (divulgación)"
 
