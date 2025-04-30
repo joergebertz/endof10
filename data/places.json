@@ -27,6 +27,20 @@
     "openingHours": "Jeden Di. und Fr. ab 18:00 CET/CEST"
   },
   {
+    "name": "Berliner Linux User Group e. V.",
+    "url": "https://belug.de/",
+    "streetAddress": "Lehrter Straße 53",
+    "postalCode": "10557",
+    "addressLocality": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.5344684,
+    "longitude": 13.3585277,
+    "email": "kontakt@belug.de",
+    "telephone": "+493045490376",
+    "openingHours": "We 18:00–22:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "LinuxWorks!",
     "url": "https://www.linux-works.de/",
     "streetAddress": "Kieztreff Undine, Hagenstr. 57",
