@@ -225,6 +225,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "FLISol Valencia - Venezuela",
+    "startDate": "2025-05-17T14:00:00Z",
+    "endDate": "2025-05-17T17:00:00Z",
+    "description": "Festival Latinoamercano de Instalación de Software Libre. Charlas, talleres e instalaciones de Software Libre.",
+    "inLanguage": "es",
+    "url": "https://flisol.info/FLISOL2025/Venezuela/Valencia",
+    "streetAddress": "Av Bolivar Norte - Libreria La Alegria",
+    "postalCode": "2001",
+    "addressLocality": "Valencia",
+    "addressRegion": "Carabobo",
+    "addressCountry": "Venezuela",
+    "latitude": 10.222402411786701,
+    "longitude": -68.00996706131062,
+    "estimatedCost": "Gratuito"
+  },
+  {
     "name": "Jubiläumsveranstaltung VHS",
     "startDate": "2025-05-24T09:30:00Z",
     "endDate": "2025-05-24T16:00:00Z",
@@ -242,6 +258,21 @@
     "telephone": "+497819480572",
     "estimatedCost": "kostenlos",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "FLISoL Ecuador - Guayaquil 2025",
+    "startDate": "2025-05-31T14:00:00Z",
+    "endDate": "2025-05-31T17:00:00Z",
+    "description": "Llegó el momento! 🚀 FLISoL Guayaquil 2025 abre sus puertas para ti, en el evento de tecnología libre más grande de Latinoamérica.",
+    "inLanguage": "es",
+    "url": "https://lu.ma/qq6m2ohc",
+    "streetAddress": "Universidad Católica de Santiago de Guayaquil, Facultad de Ingeniería",
+
+    "addressLocality": "Guayaquil",
+    "addressRegion": "Guayas",
+    "addressCountry": "Ecuador",
+    "email": "contacto@flisolguayaquil.org",
+    "estimatedCost": "Gratuito"
   },
   {
     "name": "Quartiersmanagement Lannesdorf/Mehlem",
