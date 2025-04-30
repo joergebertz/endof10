@@ -10,7 +10,7 @@ You can start it with `hugo server` and then open your browser at `http://localh
 
 ### I18n
 
-Will be setup later
+See [hugoi18n](https://invent.kde.org/websites/hugo-i18n)
 
 ## Data
 

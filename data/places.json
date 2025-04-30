@@ -14,6 +14,19 @@
     "estimatedCost": "Zdarma"
   },
   {
+    "name": "berlinCreators e.V.",
+    "url": "https://berlincreators.de/",
+    "streetAddress": "Lehrter Straße 53",
+    "postalCode": "10557",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.5345932,
+    "longitude": 13.3584231,
+    "email": "info@berlincreators.de",
+    "openingHours": "Jeden Di. und Fr. ab 18:00 CET/CEST"
+  },
+  {
     "name": "LinuxWorks!",
     "url": "https://www.linux-works.de/",
     "streetAddress": "Kieztreff Undine, Hagenstr. 57",
@@ -98,8 +111,23 @@
     "estimatedCost": "Vortrag: gebührenfrei / Linux-Installationsworkshop: 10 Euro"
   },
   {
+    "name": "Offener Computerraum im TiP",
+    "url": "https://www.freiesoftwareog.org/",
+    "streetAddress": "Stegermattstraße 22",
+    "postalCode": "77652",
+    "addressLocality": "Offenburg",
+    "addressRegion": "Ortenau",
+    "addressCountry": "DE",
+    "latitude": 48.465747,
+    "longitude": 7.945733,
+    "email": "kontakt@freiesoftwareog.org",
+    "telephone": "+491631737743",
+    "openingHours": "Tu 17:30-19:30",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repaircafe Rinteln",
-    "url": "www.repaircafe-rinteln.de",
+    "url": "https://www.repaircafe-rinteln.de",
     "streetAddress": "Ostertorstr.2",
     "postalCode": "31737",
     "addressLocality": "Rinteln",
@@ -110,6 +138,20 @@
     "email": "info@repaircafe-rinteln.de",
     "openingHours": "jeden 1.Samstag im Monat, ausser im Juli+August von 15-18 Uhr",
     "estimatedCost": "auf Spendenbasis"
+  },
+  {
+    "name": "Linux User Group",
+    "url": "https://lug-vs.org",
+    "streetAddress": "Am Krebsgraben 15",
+    "postalCode": "78048",
+    "addressLocality": "VS-Villingen",
+    "addressRegion": "Baden Würtemberg",
+    "addressCountry": "DE",
+    "latitude": 48.067719,
+    "longitude": 8.443974,
+    "email": "vorstand@lug-vs.org",
+    "openingHours": "Auf Anfrage, meist Freitags im vspace.one, sonst online im BBB",
+    "estimatedCost": "Free"
   },
   {
     "name": "Repair Café Furesø",
@@ -123,5 +165,19 @@
     "longitude": 12.3714080,
     "email": "repaircafefuresoe@gmail.com",
     "openingHours": "Ca. en gang per måned. Se vores facebook for tidspunkter."
+  },
+  {
+    "name": "Prato Linux User Group",
+    "url": "https://www.linux.prato.it",
+    "streetAddress": "via Galcianese 34",
+    "postalCode": "59100",
+    "addressLocality": "Prato",
+    "addressRegion": "Toscana",
+    "addressCountry": "IT",
+    "latitude":  43.879171,
+    "longitude": 11.076146,
+    "email": "info@linux.prato.it",
+    "openingHours": "Martedì sera, dalle 20. Controllare il sito per aggiornamenti sugli orari.",
+    "estimatedCost": "Offerta libera"
   }
 ]

@@ -10,4 +10,4 @@
 </p>
 {{ partialCached "js.html" . }}
 {{ if .IsTranslated }}
-<p><strong>{{ i18n "translations" }}</strong>{{ range .Translations }} - <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}" onclick="localStorage.setItem('lang', '{{ .Language.Lang }}')">{{ .Language.LanguageName }}</a>{{ end }}</p>{{ end }}
+<p><strong>{{ i18n "translations" }}</strong>{{ range sort .Translations "Language.LanguageName" }} - <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}" onclick="localStorage.setItem('lang', '{{ .Language.Lang }}')">{{ .Language.LanguageName }}</a>{{ end }}</p>{{ end }}

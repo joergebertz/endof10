@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-24 01:56+0000\n"
-"PO-Revision-Date: 2025-04-24 00:24+0200\n"
+"POT-Creation-Date: 2025-04-30 01:58+0000\n"
+"PO-Revision-Date: 2025-04-27 17:00+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -472,13 +472,6 @@ msgstr ""
 "buttonLink >}}"
 
 #: content/install.md:24
-#, fuzzy
-#| msgid ""
-#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
-#| "stick using a standard tool, such as Etcher. This will overwrite all data "
-#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
-#| "br >}} {{< buttonLink href=\"https://etcher.balena.io/\" class="
-#| "\"btn_small btn_mt\" target=\"_blank\" >}}Get Etcher →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -487,11 +480,11 @@ msgid ""
 "target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
 "**Grábalo en una memoria USB**{{< br >}} Graba el sistema operativo en una "
-"memoria USB usando una herramienta estándar, como Etcher. Esto sobrescribirá "
+"memoria USB usando una herramienta estándar, como Rufus. Esto sobrescribirá "
 "todos los datos que existan en la memoria USB, por lo que debes asegurarte "
 "de hacer una copia de seguridad de los datos que quieras conservar. {{< br "
-">}} {{< buttonLink href=\"https://etcher.balena.io/\" class=\"btn_small "
-"btn_mt\" target=\"_blank\" >}}Obtener Etcher →{{< /buttonLink >}}"
+">}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}Obtener Rufus →{{< /buttonLink >}}"
 
 #: content/install.md:30
 msgid ""
@@ -550,7 +543,7 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Tobias Bernard (GNOME Design Team)"
-msgstr ""
+msgstr "Tobias Bernard (Equipo de diseño de GNOME)"
 
 #: content/team.md:12
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
@@ -569,10 +562,24 @@ msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (divulgación, eventos, aprendizaje de toda la vida)"
 
 #: content/team.md:16
+#, fuzzy
+#| msgid "Gerardo Zamudio (Outreach)"
+msgid "Bernard Sadaka (Outreach)"
+msgstr "Gerardo Zamudio (divulgación)"
+
+#: content/team.md:17
+msgid "Carolina Silva Rode (Outreach Latin America)"
+msgstr "Carolina Silva Rode (divulgación en Latinoamérica)"
+
+#: content/team.md:18
+msgid "Geoffrey Teale (Website)"
+msgstr "Geoffrey Teale (sitio web)"
+
+#: content/team.md:19
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (iniciativa «Elige verde» de KDE)"
 
-#: content/team.md:17
+#: content/team.md:20
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (divulgación)"
 

@@ -1,5 +1,21 @@
 [
-   {
+  {
+    "name": "Hackerspace Bielefeld e.V.",
+    "startDate": "2025-03-29T14:00:00Z",
+    "endDate": "2025-03-29T17:00:00Z",
+    "description": "Linux Install Party",
+    "inLanguage": "de",
+    "url": "https://hackerspace-bielefeld.de/2025/02/linux-install-party-29-03-2025/",
+    "streetAddress": "Blomestraße 27",
+    "postalCode": "33609",
+    "addressLocality": "Bielefeld",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 52.0369478,
+    "longitude": 8.5691410,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "FLISoL Veracruz",
     "startDate": "2025-04-24T15:00:00Z",
     "endDate": "2025-04-25T20:00:00Z",
@@ -160,6 +176,38 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Flisol 2025 - La Paz, Bolivia",
+    "startDate": "2025-05-02T14:00:00Z",
+    "endDate": "2025-05-03T18:00:00Z",
+    "description": "Join us for free talks, workshops, and Linux installations!",
+    "inLanguage": "es",
+    "url": "https://flisol2025.hacklab.org.bo/",
+    "streetAddress": "Pasaje Juan Manuel Loza Nº 420, Miraflores",
+    "postalCode": "00000",
+    "addressLocality": "La Paz",
+    "addressRegion": "La Paz",
+    "addressCountry": "BO",
+    "latitude": -16.503889,
+    "longitude": -68.123716,
+    "estimatedCost": "Free"
+  },
+  {
+    "name": "Taller de instalación y ayuda de GNU/Linux València",
+    "startDate": "2025-05-30T15:00:00Z",
+    "endDate": "2025-05-30T16:30:00Z",
+    "description": "Todos los meses nos reunimos en Las Naves para ayudar y ser ayudados en la instalación de GNU/Linux y otras formas de liberar máquinas.",
+    "inLanguage": "es",
+    "url": "https://gnulinuxvalencia.org/calendario/2025-05-30-taller-dinstallacio/",
+    "streetAddress": "Avinguda Joan Verdeguer 16",
+    "postalCode": "46024",
+    "addressLocality": "València",
+    "addressRegion": "València",
+    "addressCountry": "ES",
+    "latitude": 39.45870,
+    "longitude": -0.33798,
+    "estimatedCost": "Entrada libre"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-05-17T07:00:00Z",
     "endDate": "2025-05-17T10:00:00Z",
@@ -177,9 +225,28 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Jubiläumsveranstaltung VHS",
+    "startDate": "2025-05-24T09:30:00Z",
+    "endDate": "2025-05-24T16:00:00Z",
+    "description": "Alles zu GNU/Linux und den Wechsel zu Freier Software.",
+    "inLanguage": "de",
+    "url": "https://www.vhs-offenburg.de/programm/kurssuche/kurs/Windows-zu-Linux-Zeit-fuer-einen-Wechsel/251501175#inhalt",
+    "streetAddress": "Amand-Goegg-Straße 4",
+    "postalCode": "77654",
+    "addressLocality": "Offenburg",
+    "addressRegion": "Ortenau",
+    "addressCountry": "DE",
+    "latitude": 48.468081,
+    "longitude": 7.956113,
+    "email": "kontakt@freiesoftwareog.org",
+    "telephone": "+497819480572",
+    "estimatedCost": "kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Quartiersmanagement Lannesdorf/Mehlem",
     "startDate": "2025-05-24T14:00:00Z",
-    "endDate": "2025-04-24T18:00:00Z",
+    "endDate": "2025-05-24T18:00:00Z",
     "description": "Wechsel von Windows 10 nach Linux",
     "inLanguage": "de",
     "url": "https://www.quartier-lannesdorf-mehlem.de/begegnung-kurse-und-veranstaltungen/escape-room-loewe-von-muenster/wechsel-von-windows-10-nach-linux",
@@ -196,9 +263,9 @@
     "name": "CryptoParty @ Amerika-Gedenkbibliothek",
     "startDate": "2025-05-25T12:00:00Z",
     "endDate": "2025-05-25T14:00:00Z",
-    "description": "Linux Install Party",
+    "description": "Linux Install Party, Anmeldung unter lip-berlin@posteo.de gebeten",
     "inLanguage": "de",
-    "url": "https://cryptoparty.in/berlin/zlb",
+    "url": "https://www.zlb.de/linux-install-party",
     "streetAddress": "Blücherplatz 1",
     "postalCode": "10961",
     "addressLocality": "Berlin",
@@ -224,6 +291,22 @@
     "longitude": 9.685096,
     "estimatedCost": "Normalpreis 26,40 €",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "VHS Herrenberg",
+    "startDate": "2025-06-28T09:00:00Z",
+    "endDate": "2025-06-28T15:00:00Z",
+    "description": "Linux-Schnuppertag: Linux - eine Alternative zu Windows?!",
+    "inLanguage": "de",
+    "url": "https://www.vhs.herrenberg.de/programm/beruf.html?action%5B89%5D=course&courseId=481-C-6115050&rowIndex=0",
+    "streetAddress": "Tübinger Straße 38 - 40",
+    "postalCode": "71083",
+    "addressLocality": "Herrenberg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.59425418252043,
+    "longitude": 8.873392539866835,
+    "estimatedCost": "59,00 €"
   },
   {
     "name": "Repair-Cafe Scharnstein (AT)",
@@ -261,6 +344,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "VHS Hannover",
+    "startDate": "2025-09-20T10:00:00Z",
+    "endDate": "2025-09-20T16:00:00Z",
+    "description": "Linux-Erlebnistag Hannover",
+    "inLanguage": "de",
+    "url": "https://www.vhs-hannover.de/vhs-programm/digital/betriebssysteme-und-netzwerke/kurs/Linux-Erlebnistag-Hannover-Freiheit-fuer-deinen-Computer/252KP54001",
+    "streetAddress": "Burgstraße 14",
+    "postalCode": "30159",
+    "addressLocality": "Hannover",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 52.3745,
+    "longitude": 9.7386,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Repair-Café Oberhaching",
     "startDate": "2025-10-22T18:00:00Z",
     "endDate": "2025-10-22T20:00:00Z",
@@ -277,6 +376,22 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "VHS Herrenberg",
+    "startDate": "2025-10-06T19:00:00Z",
+    "endDate": "2025-10-06T21:15:00Z",
+    "description": "Supportende für Windows 10 – Was nun? Vortrag: Sicher weiterarbeiten oder clever umsteigen: Ihre Optionen im Überblick (Kursnummer: 501100)",
+    "inLanguage": "de",
+    "url": "https://www.vhs.herrenberg.de/",
+    "streetAddress": "Tübinger Straße 38 - 40",
+    "postalCode": "71083",
+    "addressLocality": "Herrenberg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.59425418252043,
+    "longitude": 8.873392539866835,
+    "estimatedCost": "12,00 €"
+  },
+  {
     "name": "Repair-Café Oberhaching",
     "startDate": "2025-10-25T10:00:00Z",
     "endDate": "2025-10-25T15:00:00Z",
@@ -291,5 +406,21 @@
     "latitude": 48.030380843247556,
     "longitude": 11.582784126927596,
     "estimatedCost": "10 Euro"
+  },
+  {
+    "name": "VHS Herrenberg",
+    "startDate": "2025-11-08T09:00:00Z",
+    "endDate": "2025-11-08T15:00:00Z",
+    "description": "Linux-Schnuppertag: Linux - eine Alternative zu Windows?! (Kursnummer: 501101)",
+    "inLanguage": "de",
+    "url": "https://www.vhs.herrenberg.de/",
+    "streetAddress": "Tübinger Straße 38 - 40",
+    "postalCode": "71083",
+    "addressLocality": "Herrenberg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.59425418252043,
+    "longitude": 8.873392539866835,
+    "estimatedCost": "59,00 €"
   }
 ]

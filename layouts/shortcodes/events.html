@@ -1,6 +1,6 @@
 {{ $filterCountry := .Get "country" }}
 <ul class="events searchable">
-{{ range $place := .Site.Data.events }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}
+{{ range $place := .Site.Data.events }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}{{ if ge (time.AsTime .startDate) time.Now.UTC }}
   <li>
     <h3>{{ with .url }}<a href="{{ . }}" target="_blank">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}{{ with .inLanguage }} <span class="inLanguage">{{ . }}</span>{{ end }}</h3>
     <p>⏰ <span class="sr-only">{{ i18n "contact.start" }}: </span>{{ with .startDate }}<time class="startDate" datetime="{{ . }}">{{ time.Format ":date_full" . }} {{ time.Format ":time_long" . }}</time>{{ end }}{{ with .endDate }} ({{ i18n "contact.end" }}: <time class="endDate" datetime="{{ . }}">{{ time.Format ":date_full" . }} {{ time.Format ":time_medium" . }}</time>){{ end }}</p>
@@ -18,5 +18,5 @@
       {{ with .eventAttendanceMode }}<li>{{ if eq . "https://schema.org/OfflineEventAttendanceMode" }}📍 {{ i18n "contact.attendance.offline" }}{{ end }}{{ if eq . "https://schema.org/OnlineEventAttendanceMode" }}🌐 {{ i18n "contact.attendance.online" }}{{ end }}{{ if eq . "https://schema.org/MixedEventAttendanceMode" }}🌐📍 {{ i18n "contact.attendance.mixed" }}{{ end }}</li>{{ end }}
     </ul>{{ end }}
   </li>
-{{ end }}{{ end }}
+{{ end }}{{ end }}{{ end }}
 </ul>
