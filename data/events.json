@@ -192,22 +192,6 @@
     "estimatedCost": "Free"
   },
   {
-    "name": "Taller de instalación y ayuda de GNU/Linux València",
-    "startDate": "2025-05-30T15:00:00Z",
-    "endDate": "2025-05-30T16:30:00Z",
-    "description": "Todos los meses nos reunimos en Las Naves para ayudar y ser ayudados en la instalación de GNU/Linux y otras formas de liberar máquinas.",
-    "inLanguage": "es",
-    "url": "https://gnulinuxvalencia.org/calendario/2025-05-30-taller-dinstallacio/",
-    "streetAddress": "Avinguda Joan Verdeguer 16",
-    "postalCode": "46024",
-    "addressLocality": "València",
-    "addressRegion": "València",
-    "addressCountry": "ES",
-    "latitude": 39.45870,
-    "longitude": -0.33798,
-    "estimatedCost": "Entrada libre"
-  },
-  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-05-17T07:00:00Z",
     "endDate": "2025-05-17T10:00:00Z",
@@ -260,20 +244,6 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
-    "name": "FLISoL Ecuador - Guayaquil 2025",
-    "startDate": "2025-05-31T14:00:00Z",
-    "endDate": "2025-05-31T17:00:00Z",
-    "description": "Llegó el momento! 🚀 FLISoL Guayaquil 2025 abre sus puertas para ti, en el evento de tecnología libre más grande de Latinoamérica.",
-    "inLanguage": "es",
-    "url": "https://lu.ma/qq6m2ohc",
-    "streetAddress": "Universidad Católica de Santiago de Guayaquil, Facultad de Ingeniería",
-    "addressLocality": "Guayaquil",
-    "addressRegion": "Guayas",
-    "addressCountry": "Ecuador",
-    "email": "contacto@flisolguayaquil.org",
-    "estimatedCost": "Gratuito"
-  },
-  {
     "name": "Quartiersmanagement Lannesdorf/Mehlem",
     "startDate": "2025-05-24T14:00:00Z",
     "endDate": "2025-05-24T18:00:00Z",
@@ -304,6 +274,36 @@
     "latitude": 52.49672,
     "longitude": 13.39295,
     "estimatedCost": "kostenlos"
+  },
+  {
+    "name": "Taller de instalación y ayuda de GNU/Linux València",
+    "startDate": "2025-05-30T15:00:00Z",
+    "endDate": "2025-05-30T16:30:00Z",
+    "description": "Todos los meses nos reunimos en Las Naves para ayudar y ser ayudados en la instalación de GNU/Linux y otras formas de liberar máquinas.",
+    "inLanguage": "es",
+    "url": "https://gnulinuxvalencia.org/calendario/2025-05-30-taller-dinstallacio/",
+    "streetAddress": "Avinguda Joan Verdeguer 16",
+    "postalCode": "46024",
+    "addressLocality": "València",
+    "addressRegion": "València",
+    "addressCountry": "ES",
+    "latitude": 39.45870,
+    "longitude": -0.33798,
+    "estimatedCost": "Entrada libre"
+  },
+  {
+    "name": "FLISoL Ecuador - Guayaquil 2025",
+    "startDate": "2025-05-31T14:00:00Z",
+    "endDate": "2025-05-31T17:00:00Z",
+    "description": "Llegó el momento! 🚀 FLISoL Guayaquil 2025 abre sus puertas para ti, en el evento de tecnología libre más grande de Latinoamérica.",
+    "inLanguage": "es",
+    "url": "https://lu.ma/qq6m2ohc",
+    "streetAddress": "Universidad Católica de Santiago de Guayaquil, Facultad de Ingeniería",
+    "addressLocality": "Guayaquil",
+    "addressRegion": "Guayas",
+    "addressCountry": "Ecuador",
+    "email": "contacto@flisolguayaquil.org",
+    "estimatedCost": "Gratuito"
   },
   {
     "name": "Betriebssystem Linux, die sichere Alternative zu Windows (Teil 1) (25F54330)",
