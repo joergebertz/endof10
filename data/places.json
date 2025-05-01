@@ -110,6 +110,21 @@
     "openingHours": "Mo,Tu,We,Th,Fr 09:00-17:00 CET/CEST"
   },
   {
+    "name":"Linux User Group Nürnberg",
+    "url":"https://www.lug-noris.de/",
+    "streetAddress":"Schnepfenreuther Hauptstr. 19",
+    "postalCode":"90425",
+    "addressLocality":"Nürnberg",
+    "addressRegion":"Bayern",
+    "addressCountry":"DE",
+    "latitude":49.48109,
+    "longitude":11.05462,
+    "email":"kontakt@lug-noris.de",
+    "telephone":"-",
+    "openingHours":"1. und 3. Donnerstag im Monat, 18:00 Uhr",
+    "estimatedCost":"Frei"
+  },
+  {
     "name": "Repair-Café Oberhaching",
     "url": "https://www.vhs-oberhaching.de/programm/gesellschaft-leben/kategorie/Repair-Caf/13#inhalt",
     "streetAddress": "Raiffeisenallee 6",
