@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-30 01:58+0000\n"
-"PO-Revision-Date: 2025-04-27 17:00+0100\n"
+"PO-Revision-Date: 2025-04-30 19:50+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -562,10 +562,8 @@ msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (divulgación, eventos, aprendizaje de toda la vida)"
 
 #: content/team.md:16
-#, fuzzy
-#| msgid "Gerardo Zamudio (Outreach)"
 msgid "Bernard Sadaka (Outreach)"
-msgstr "Gerardo Zamudio (divulgación)"
+msgstr "Bernard Sadaka (divulgación)"
 
 #: content/team.md:17
 msgid "Carolina Silva Rode (Outreach Latin America)"

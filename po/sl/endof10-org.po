@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-30 01:58+0000\n"
-"PO-Revision-Date: 2025-04-27 07:28+0200\n"
+"PO-Revision-Date: 2025-04-30 06:35+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -551,10 +551,8 @@ msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (Ozaveščanje, Dogodki, Vseživljenjsko učenje)"
 
 #: content/team.md:16
-#, fuzzy
-#| msgid "Gerardo Zamudio (Outreach)"
 msgid "Bernard Sadaka (Outreach)"
-msgstr "Gerardo Zamudio (Ozaveščanje)"
+msgstr "Bernard Sadaka (Ozaveščanje)"
 
 #: content/team.md:17
 msgid "Carolina Silva Rode (Outreach Latin America)"
