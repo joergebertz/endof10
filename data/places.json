@@ -110,6 +110,21 @@
     "openingHours": "Mo,Tu,We,Th,Fr 09:00-17:00 CET/CEST"
   },
   {
+    "name":"Linux-Treff Mannheim-Neckarau",
+    "url":"https://www.linux-neckarau.de/index.html",
+    "streetAddress":"Hartl's Bistro, Rheingoldstr. 77",
+    "postalCode":"68199",
+    "addressLocality":"Mannheim",
+    "addressRegion":"Baden-Württemberg",
+    "addressCountry":"DE",
+    "latitude":49.45403743327792,
+    "longitude":8.48276631062401,
+    "email":"endof10@orthodox.in-berlin.de",
+    "telephone":"-",
+    "openingHours":"mittwochs 15 bis 17 Uhr und freitags 19 bis 21 Uhr",
+    "estimatedCost":"Frei"
+  },
+  {
     "name":"Linux User Group Nürnberg",
     "url":"https://www.lug-noris.de/",
     "streetAddress":"Schnepfenreuther Hauptstr. 19",
