@@ -376,6 +376,25 @@
     "estimatedCost": "59,00 €"
   },
   {
+    "name": "VHS Duisburg",
+    "startDate": "2025-06-28T11:00:00Z",
+    "endDate": "2025-06-28T15:00:00Z",
+    "description": "Veranstaltung: Digitaltag – Nachhaltig digital",
+    "inLanguage": "de",
+    "url": "https://digitaltag.eu/aktion/nachhaltig-digital",
+    "streetAddress": "Steinsche Gasse 26",
+    "postalCode": "47051",
+    "addressLocality": "Duisburg",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.43310049077806,
+    "longitude": 6.761076423276214,
+    "email": "j.sosic@stadt-duisburg.de",
+    "telephone": "+49 203 283 3725",
+    "estimatedCost": "Kostenlos",
+    "eventAttendanceMode": "vor Ort"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-09-13T07:00:00Z",
     "endDate": "2025-09-13T10:00:00Z",
