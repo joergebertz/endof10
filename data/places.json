@@ -223,5 +223,19 @@
     "email": "info@linux.prato.it",
     "openingHours": "Martedì sera, dalle 20. Controllare il sito per aggiornamenti sugli orari.",
     "estimatedCost": "Offerta libera"
+  },
+  {
+    "name": "Thai Linux User Community",
+    "url": "https://thailinux.techtransthai.org",
+    "streetAddress": "Jojo Café, 1359 Rama 4 Rd.",
+    "postalCode": "10330",
+    "addressLocality": "Pathum Wan",
+    "addressRegion": "Bangkok",
+    "addressCountry": "TH",
+    "latitude": 13.7342998, 
+    "longitude": 100.5256649,
+    "email": "thailinuxusercommunity@pm.me",
+    "openingHours": "Mo-Su 10:00-17:00",
+    "estimatedCost": "Free"
   }
 ]
