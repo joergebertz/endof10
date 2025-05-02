@@ -28,7 +28,7 @@ data from the computer you're about to reinstall!{{< /box >}}
    {{< br >}}
    {{< buttonLink href="https://rufus.ie/en/" class="btn_small btn_mt" target="_blank" >}}Get Rufus →{{< /buttonLink >}}
 3. **Boot and install on your computer**{{< br >}}
-   Boot your computer from USB. You will need to know the
+   Boot your computer from your USB stick. You will need to know the
    correct keyboard combination beforehand. At this point you will
    overwrite all data on the computer, so have a back up of the files
    you want to keep. Follow the instructions, and voilà! Welcome 
