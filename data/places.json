@@ -14,6 +14,21 @@
     "estimatedCost": "Zdarma"
   },
   {
+    "name": "Repaircafé Hüfnerhaus Beeskow",
+    "url": "https://www.huefnerhaus.de",
+    "streetAddress": "Adrianstraße 11",
+    "postalCode": "15848",
+    "addressLocality": "Beeskow",
+    "addressRegion": "Brandenburg",
+    "addressCountry": "DE",
+    "latitude": 52.175212,
+    "longitude": 14.251758,
+    "email": "anmeldung@huefnerhaus.de ",
+    "telephone": "+49 3366 3384290",
+    "openingHours": "Bitte vorher anmelden! Repaircafé: jeden 3. Samstag im Monat von 14 - 17 Uhr. Computercafé: vierzehntägig mittwochs 16 - 17:30.",
+    "estimatedCost": "Spende nach eigenem Ermessen"
+  },
+  {
     "name": "berlinCreators e.V.",
     "url": "https://berlincreators.de/",
     "streetAddress": "Lehrter Straße 53",
