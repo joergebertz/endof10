@@ -253,5 +253,20 @@
     "telephone": "+66835267462",
     "openingHours": "Mo-Su 10:00-17:00",
     "estimatedCost": "Free"
+  },
+  {
+    "name": "Mundane Data LLC",
+    "url": "https://mundanedata.com",
+    "streetAddress": "2601 S Lemay Ave Unit 7 PMB 277 (Mailing Address Only)",
+    "postalCode": "80525",
+    "addressLocality": "Fort Collins",
+    "addressRegion": "Colorado",
+    "addressCountry": "US",
+    "latitude": 40.550958,
+    "longitude": -105.059523,
+    "email": "refurb@mundanedata.com",
+    "telephone": "+19702368632",
+    "openingHours": "Mornings and afternoons, local time",
+    "estimatedCost": "Varies based on quantity, typically Free"
   }
 ]
