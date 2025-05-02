@@ -9,7 +9,7 @@ menu:
     weight: 20
 ---
 
-Here is a list of events where you get can help with Linux. You
+Here is a list of events where you can get help with Linux. You
 can also look for [places](/places/) that provide help more regularly.
 
 {{< events >}}
