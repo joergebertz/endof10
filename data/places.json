@@ -227,6 +227,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Kanthaus",
+    "url": "https://kanthaus.online",
+    "streetAddress": "Kantstraße 20",
+    "postalCode": "04808",
+    "addressLocality": "Wurzen",
+    "addressRegion": "Sachsen",
+    "addressCountry": "DE",
+    "latitude": 51.3670861,
+    "longitude": 12.7407715,
+    "email": "endof10@kanthaus.online",
+    "openingHours": "Auf Anfrage / Upon request",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Café Furesø",
     "url": "https://www.facebook.com/repaircafefuresoe/",
     "streetAddress": "Galaksen, Bymidten 48",
