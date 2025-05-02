@@ -20,7 +20,7 @@ reason to throw it out. By just installing an up-to-date Linux
 operating system you can keep using it for years to come.
 
 Installing an operating system may sound difficult, but you don't have to
-go it alone. With any luck, there are people in your area
+do it alone. With any luck, there are people in your area
 ready to help!
 
 {{< buttonLink class="large" href="/places" >}}Find someone to help&nbsp;you&nbsp;→{{< /buttonLink >}}
