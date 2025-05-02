@@ -16,11 +16,11 @@ But what if you could make your current one fast and secure again?
 {{< /div >}}
 
 If you bought your computer after 2010, there's most likely no
-reason to throw it out. By just installing an up-to-date GNU/Linux
+reason to throw it out. By just installing an up-to-date Linux
 operating system you can keep using it for years to come.
 
-Installing an OS may sound difficult, but you don't have to
-go it alone! With any luck, there are people in your area
+Installing an operating system may sound difficult, but you don't have to
+go it alone. With any luck, there are people in your area
 ready to help!
 
 {{< buttonLink class="large" href="/places" >}}Find someone to help&nbsp;you&nbsp;→{{< /buttonLink >}}
@@ -35,7 +35,7 @@ ready to help!
 
 {{< div class="spacer" >}} {{< /div >}}
 
-## **5 Reasons** to upgrade your old computer to GNU/Linux
+## **5 Reasons** to upgrade your old computer to Linux
 
 1. **It's waaaaay cheaper**{{< br >}}
    A new laptop costs a lot of money. Repair cafes will often help
@@ -50,7 +50,7 @@ ready to help!
    effective way to reduce emissions.
 4. **Community support**{{< br >}}
    If you have any issues with your computer, the local repair cafe
-   and independent computer shop are there for you. You can often
+   and independent computer shop are there for you. You can
    find community support in online forums, too.
 5. **User control**{{< br >}}
    You are in control of the software, not companies. Use your

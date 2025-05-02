@@ -9,8 +9,8 @@ menu:
     weight: 20
 ---
 
-Here is a list of events that can help you installing Linux on your device. You
-can also look in [places](/places/) who provide help more regularly.
+Here is a list of events where you get can help with Linux. You
+can also look for [places](/places/) that provide help more regularly.
 
 {{< events >}}
 

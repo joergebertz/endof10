@@ -15,6 +15,6 @@ This campaign has been made possible by the enthusiastic contributions of the fo
 * Bettina Louis (Outreach, Events, Lifelong learning)
 * Bernard Sadaka (Outreach)
 * Carolina Silva Rode (Outreach Latin America)
-* Geoffrey Teale (Website)
 * Nicole Teale (KDE's Opt Green)
+* Geoffrey Teale (Website)
 * Gerardo Zamudio (Outreach)

@@ -18,7 +18,7 @@ data from the computer you're about to reinstall!{{< /box >}}
 
 1. **Download a new OS**{{< br >}}
    Download the operating system you want to install. If you
-   don't know which one you want yet, this website can help:
+   don't know which one you want yet, this website may help:
    {{< br >}}
    {{< buttonLink href="https://distrochooser.de/" class="btn_small btn_mt" target="_blank" >}}distrochooser.de →{{< /buttonLink >}}
 2. **Flash to a USB key**{{< br >}}
@@ -28,6 +28,8 @@ data from the computer you're about to reinstall!{{< /box >}}
    {{< br >}}
    {{< buttonLink href="https://rufus.ie/en/" class="btn_small btn_mt" target="_blank" >}}Get Rufus →{{< /buttonLink >}}
 3. **Boot and install on your computer**{{< br >}}
-   Boot your computer from USB you will need to know the
-   correct keyboard combination beforehand. Then follow the
-   instructions, and voilà! Welcome to your new, old computer!
+   Boot your computer from USB. You will need to know the
+   correct keyboard combination beforehand. At this point you will
+   overwrite all data on the computer, so have a back up of the files
+   you want to keep. Follow the instructions, and voilà! Welcome 
+   to your new, old computer!

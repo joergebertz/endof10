@@ -1,5 +1,5 @@
 ---
-title: Where can I find Linux support?
+title: Where can I find support?
 menu:
   main:
     name: Places
@@ -10,8 +10,8 @@ menu:
 ---
 
 Here is a list of repair cafes, independent shops, organizations, groups and
-collectives that can help you installing Linux on your device. Also take a look
-at the [events](/events/) that can help you with installing Linux.
+collectives where you can get help with Linux on a regular basis.
+Also take a look at the [events](/events/).
 
 {{< places >}}
 
