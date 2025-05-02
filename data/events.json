@@ -192,6 +192,24 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux Party",
+    "startDate": "2025-05-10T12:00:00Z",
+    "endDate": "2025-05-10T16:00:00Z",
+    "description": "Vorträge, Ausprobieren und Linux installieren, alles in einem Event!",
+    "inLanguage": "DE",
+    "url": "https://www.computerwerk.org/linux-party-2/",
+    "streetAddress": "Hochschulstraße 1",
+    "postalCode": "64289",
+    "addressLocality": "Darmstadt",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE",
+    "email": "kontakt@computerwerk.org",
+    "latitude": 49.876703,
+    "longitude": 8.656701,
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-05-17T07:00:00Z",
     "endDate": "2025-05-17T10:00:00Z",
@@ -292,6 +310,25 @@
     "estimatedCost": "Entrada libre"
   },
   {
+    "name": "งานสัมมนา End of 10: Onboarding to GNU/Linux",
+    "startDate": "2025-05-31T10:00:00Z",
+    "endDate": "2025-05-31T17:00:00Z",
+    "description": "ด้วยทาง Microsoft จะยกเลิกการสนับสนุนระบบปฏิบัติการ Windows 10 ในวันที่ 14 ตุลาคม 2025 ซึ่งอาจส่งผลต่อความปลอดภัยและประสิทธิภาพของการใช้งาน ชาวชุมชน Linux ไทยจึงจัดงานสัมมนา End of 10: Onboarding to GNU/Linux ขึ้น เพื่อเตรียมความพร้อมให้ผู้ใช้งานทุกท่านสามารถย้ายระบบไปสู่ GNU/Linux อย่างราบรื่น",
+    "inLanguage": "th",
+    "url": "https://thailinuxusergroup.freeforums.net/thread/196/end-10-onboarding-gnu-linux",
+    "streetAddress": "Jojo Café, 1359 Rama 4 Rd.",
+    "postalCode": "10330",
+    "addressLocality": "Pathum Wan",
+    "addressRegion": "Bangkok",
+    "addressCountry": "TH",
+    "latitude": 13.7342998,
+    "longitude": 100.5256649,
+    "email": "thailinuxusercommunity@pm.me",
+    "telephone": "+66835267462",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "FLISoL Ecuador - Guayaquil 2025",
     "startDate": "2025-05-31T14:00:00Z",
     "endDate": "2025-05-31T17:00:00Z",
@@ -304,25 +341,6 @@
     "addressCountry": "Ecuador",
     "email": "contacto@flisolguayaquil.org",
     "estimatedCost": "Gratuito"
-  },
-  {
-    "name": "งานสัมมนา End of 10: Onboarding to GNU/Linux",
-    "startDate": "2025-05-31T10:00:00Z",
-    "endDate": "2025-05-31T17:00:00Z",
-    "description": "ด้วยทาง Microsoft จะยกเลิกการสนับสนุนระบบปฏิบัติการ Windows 10 ในวันที่ 14 ตุลาคม 2025 ซึ่งอาจส่งผลต่อความปลอดภัยและประสิทธิภาพของการใช้งาน ชาวชุมชน Linux ไทยจึงจัดงานสัมมนา End of 10: Onboarding to GNU/Linux ขึ้น เพื่อเตรียมความพร้อมให้ผู้ใช้งานทุกท่านสามารถย้ายระบบไปสู่ GNU/Linux อย่างราบรื่น",
-    "inLanguage": "th",
-    "url": "https://thailinuxusergroup.freeforums.net/thread/196/end-10-onboarding-gnu-linux",
-    "streetAddress": "Jojo Café, 1359 Rama 4 Rd.",
-    "postalCode": "10330",
-    "addressLocality": "Pathum Wan",
-    "addressRegion": "Bangkok",
-    "addressCountry": "TH",
-    "latitude": 13.7342998, 
-    "longitude": 100.5256649,
-    "email": "thailinuxusercommunity@pm.me",
-    "telephone": "+66835267462",
-    "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Betriebssystem Linux, die sichere Alternative zu Windows (Teil 1) (25F54330)",
