@@ -210,6 +210,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "VHS Bad Aibling",
+    "startDate": "2025-05-13T15:00:00Z",
+    "endDate": "2025-05-13T18:00:00Z",
+    "description": "Der Windows-10-Support läuft im Oktober aus! Was tun?",
+    "inLanguage": "de",
+    "url": "https://www.vhs-bad-aibling.de/kurse/edv-und-digitales/kurs/Der-Windows-10-Support-laeuft-im-Oktober-aus-Was-tun/W185 ",
+    "streetAddress": "Heubergstraße 2",
+    "postalCode": "83043",
+    "addressLocality": "Bad Aibling",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 47.855888,
+    "longitude": 12.004436,
+    "email": "info(at)vhs-bad-aibling.de",
+    "telephone": "+49 8061 4444",
+    "estimatedCost": "10,- Euro",
+    "eventAttendanceMode": "vor Ort"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-05-17T07:00:00Z",
     "endDate": "2025-05-17T10:00:00Z",
