@@ -56,7 +56,7 @@ https://community.kde.org/Get_Involved/translation
 
 ## Do you already have a flyer/poster advertising the End Of 10 campaign?
 
-You can find information-flyers in various languages here:
+You can find a leaflet in various languages here:
 
 https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets
 
