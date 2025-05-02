@@ -14,6 +14,20 @@
     "estimatedCost": "Zdarma"
   },
   {
+    "name": "Repair Café Bad Zwischenahn",
+    "url": "https://www.weniger-ist-machbar.de/home_83-.html",
+    "streetAddress": "Schillerstraße 2",
+    "postalCode": "26160",
+    "addressLocality": "Bad Zwischenahn",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 53.177340,
+    "longitude": 8.000129,
+    "email": "repair-cafe-bz@weniger-ist-machbar.de",
+    "telephone": "+49 175 5861617",
+    "openingHours": "Jeden ersten Samstag im Monat von 14 bis 17 Uhr."
+  },
+  {
     "name": "Repaircafé Hüfnerhaus Beeskow",
     "url": "https://www.huefnerhaus.de",
     "streetAddress": "Adrianstraße 11",
