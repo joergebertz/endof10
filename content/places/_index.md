@@ -1,5 +1,5 @@
 ---
-title: Where can I find support?
+title: Where can I find Linux support?
 menu:
   main:
     name: Places
