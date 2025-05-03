@@ -1,7 +1,7 @@
 [
   {
     "name": "Invented Waldviertel",
-    "url": "https://invented.at/",
+    "url": "http://invented.at/",
     "streetAddress": "Rafings 2",
     "postalCode": "3841",
     "addressLocality": "Windigsteig",
@@ -10,7 +10,6 @@
     "latitude": 48.775740,
     "longitude": 15.297715,
     "email": "invented@michaelpollak.org",
-    "telephone": "+43000",
     "openingHours": "nach Vereinbarung",
     "estimatedCost": "Free"
   },
