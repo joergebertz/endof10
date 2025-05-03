@@ -14,6 +14,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "GELOS (Grupo de Extensão em Livre & Open Source - USP)",
+    "url": "https://gelos.club",
+    "streetAddress": "Av. Trabalhador São Carlense, 400. ICMC, Sala 3-155 (Localizada no bloco 3)",
+    "postalCode": "13566-590",
+    "addressLocality": "São Carlos",
+    "addressRegion": "São Paulo",
+    "addressCountry": "BR",
+    "latitude": -22.007589,
+    "longitude": -47.894333,
+    "email": "contato@gelos.club",
+    "openingHours": "Em dias e horários variados pessoalmente em nossa sala (ver página de 'plantões' em nosso site), ou suporte remoto 24/7 nos nossos grupos no Matrix e Telegram",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "brmlab, z.s.",
     "url": "https://brmlab.cz/",
     "streetAddress": "Pod Kapličkou 3155/20",
