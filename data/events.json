@@ -346,8 +346,8 @@
   },
   {
     "name": "งานสัมมนา End of 10: Onboarding to GNU/Linux",
-    "startDate": "2025-05-31T10:00:00Z",
-    "endDate": "2025-05-31T17:00:00Z",
+    "startDate": "2025-05-31T03:00:00Z",
+    "endDate": "2025-05-31T10:00:00Z",
     "description": "ด้วยทาง Microsoft จะยกเลิกการสนับสนุนระบบปฏิบัติการ Windows 10 ในวันที่ 14 ตุลาคม 2025 ซึ่งอาจส่งผลต่อความปลอดภัยและประสิทธิภาพของการใช้งาน ชาวชุมชน Linux ไทยจึงจัดงานสัมมนา End of 10: Onboarding to GNU/Linux ขึ้น เพื่อเตรียมความพร้อมให้ผู้ใช้งานทุกท่านสามารถย้ายระบบไปสู่ GNU/Linux อย่างราบรื่น",
     "inLanguage": "th",
     "url": "https://thailinuxusergroup.freeforums.net/thread/196/end-10-onboarding-gnu-linux",
