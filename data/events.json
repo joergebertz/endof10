@@ -313,6 +313,22 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Linux-Install-Party der Datenpunks Bielefeld",
+    "startDate": "2025-05-27T16:00:00Z",
+    "endDate": "2025-05-27T20:00:00Z",
+    "description": "Linux Install Party der Datenpunks, bei Fragen post@datenpunks.de kontaktieren",
+    "inLanguage": "de",
+    "url": "https://datenpunks.de/linux-install-party/",
+    "streetAddress": "Mühlenstraße 5",
+    "postalCode": "33607",
+    "addressLocality": "Bielefeld",
+    "addressRegion": "Bielefeld",
+    "addressCountry": "DE",
+    "latitude":  52.0204596,
+    "longitude": 8.5464700,
+    "estimatedCost": "kostenlos (5€, falls USB-Stick mitgenommen werden soll)"
+  },
+  {
     "name": "Taller de instalación y ayuda de GNU/Linux València",
     "startDate": "2025-05-30T15:00:00Z",
     "endDate": "2025-05-30T16:30:00Z",
