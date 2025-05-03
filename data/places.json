@@ -254,6 +254,20 @@
     "openingHours": "Ca. en gang per måned. Se vores facebook for tidspunkter."
   },
   {
+    "name": "Associazione PCOfficina",
+    "url": "https://pcofficina.org",
+    "streetAddress": "via Pimentel 5",
+    "postalCode": "20127",
+    "addressLocality": "Milano",
+    "addressRegion": "Lombardia",
+    "addressCountry": "IT",
+    "latitude": 45.49754743121163,
+    "longitude": 9.223561909590334,
+    "email": "info@pcofficina.org",
+    "openingHours": "Martedì sera, dalle 21:00, solo su appuntamento.",
+    "estimatedCost": "Offerta libera"
+  },
+  {
     "name": "Prato Linux User Group",
     "url": "https://www.linux.prato.it",
     "streetAddress": "via Galcianese 34",
