@@ -43,6 +43,10 @@ how you'd like to get involved:
 - Matrix: https://matrix.to/#/#endof10:kde.org
 - Mailing list: https://lists.posteo.de/listinfo/endof10
 
+## Is the campaign active on social media?
+
+We are on the Fediverse! Follow our Mastodon account and boost our posts: https://floss.social/@endof10
+
 ## How can I help with the translation of the endof10.org website?
 
 The website is hosted by KDE and follows the translation workflow used
