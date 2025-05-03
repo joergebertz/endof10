@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-04-30 01:58+0000\n"
-"PO-Revision-Date: 2025-04-30 15:24+0200\n"
+"PO-Revision-Date: 2025-05-01 16:17+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
 "Language: fr\n"
@@ -576,10 +576,8 @@ msgstr ""
 "vie)"
 
 #: content/team.md:16
-#, fuzzy
-#| msgid "Gerardo Zamudio (Outreach)"
 msgid "Bernard Sadaka (Outreach)"
-msgstr "Gerardo Zamudio (Outreach)"
+msgstr "Bernard Sadaka (Communication)"
 
 #: content/team.md:17
 msgid "Carolina Silva Rode (Outreach Latin America)"
