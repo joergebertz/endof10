@@ -262,6 +262,23 @@
     "estimatedCost": "Gratuito"
   },
   {
+    "name": "Journées du Logiciel Libre 2025",
+    "startDate": "2025-05-24T08:00:00Z",
+    "endDate": "2025-05-25T16:00:00Z",
+    "description": "Install party des Journées du Logiciel Libre 2025",
+    "inLanguage": "fr",
+    "url": "https://jdll.org/",
+    "streetAddress": "19 allée de Fontenay",
+    "postalCode": "69007",
+    "addressLocality": "Lyon",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude":"45.732410",
+    "longitude":"4.831973",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Jubiläumsveranstaltung VHS",
     "startDate": "2025-05-24T09:30:00Z",
     "endDate": "2025-05-24T16:00:00Z",
