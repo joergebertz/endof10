@@ -125,6 +125,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Datenpunks Bielefeld",
+    "url": "https://datenpunks.de",
+    "streetAddress": "Mühlenstraße 5",
+    "postalCode": "33607",
+    "addressLocality": "Bielefeld",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 52.0204596,
+    "longitude": 8.5464700,
+    "email": "post@datenpunks.de",
+    "openingHours": "Auf Anfrage / Upon request",
+    "estimatedCost": "Free / Spende"
+  },
+  {
     "name": "Linux-Café Esslingen",
     "url": "https://www.linuxcafe-esslingen.de",
     "streetAddress": "Küferstraße 46",
