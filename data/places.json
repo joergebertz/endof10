@@ -111,6 +111,20 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "Wertstatt Reparaturcafé",
+    "url": "https://wertstatt-reparaturcafe.de/",
+    "streetAddress": "Senftenberger Ring 54",
+    "postalCode": "13435",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.605250,
+    "longitude": 13.352522,
+    "email": "info@wertstatt-reparaturcafe.de",
+    "openingHours": "Jeden 1. und 3. Samstag im Monat von 11:00 bis 14:00 Uhr",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux-Café Esslingen",
     "url": "https://www.linuxcafe-esslingen.de",
     "streetAddress": "Küferstraße 46",
