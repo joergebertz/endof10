@@ -209,6 +209,22 @@
     "openingHours":"mittwochs 15 bis 17 Uhr und freitags 19 bis 21 Uhr",
     "estimatedCost":"Frei"
   },
+
+  {
+    "name":"Linux User Group Frankfurt",
+    "url":"https://www.lugfrankfurt.de/en/Home",
+    "streetAddress":"Landgrafenring 14b",
+    "postalCode":"63073",
+    "addressLocality":"Offenbach",
+    "addressRegion":"Hessen",
+    "addressCountry":"DE",
+    "latitude":50.09940,
+    "longitude":8.78228,
+    "email":"info@lugfrankfurt.de",
+    "telephone":"-",
+    "openingHours":"2. Montag und 4. Dienstag im Monat, 19:00 Uhr",
+    "estimatedCost":"Frei"
+  },
   {
     "name":"Linux User Group Nürnberg",
     "url":"https://www.lug-noris.de/",
