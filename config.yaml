@@ -6,6 +6,8 @@ enableGitInfo: true
 enableRobotsTXT: true
 buildFuture: true
 taxonomies: []
+params:
+  meLinks: ["https://floss.social/@Endof10"]
 
 i18n:
   content:

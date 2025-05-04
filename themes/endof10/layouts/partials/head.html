@@ -2,5 +2,6 @@
   <meta name="viewport" content="width=device-width" />
   <link rel="icon" href="/icon-blue.svg" type="image/svg+xml">
   {{ hugo.Generator }}
+  {{ range .Site.Params.meLinks }}<link rel="me" href="{{ . }}">{{ end }}
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
 {{ partialCached "css.html" . }}
