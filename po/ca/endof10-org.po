@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-04-30 01:58+0000\n"
+"POT-Creation-Date: 2025-05-04 02:05+0000\n"
 "PO-Revision-Date: 2025-04-30 10:12+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -49,19 +49,28 @@ msgstr ""
 "div >}} {{< /div >}}"
 
 #: content/_index.md:18
+#, fuzzy
+#| msgid ""
+#| "If you bought your computer after 2010, there's most likely no reason to "
+#| "throw it out. By just installing an up-to-date GNU/Linux operating system "
+#| "you can keep using it for years to come."
 msgid ""
 "If you bought your computer after 2010, there's most likely no reason to "
-"throw it out. By just installing an up-to-date GNU/Linux operating system "
-"you can keep using it for years to come."
+"throw it out. By just installing an up-to-date Linux operating system you "
+"can keep using it for years to come."
 msgstr ""
 "Si vas comprar l'ordinador després del 2010, és molt probable que no hi hagi "
 "cap raó per a llançar-lo. Si instal·les un sistema operatiu GNU/Linux actual "
 "pots continuar utilitzant-lo durant anys."
 
 #: content/_index.md:22
+#, fuzzy
+#| msgid ""
+#| "Installing an OS may sound difficult, but you don't have to go it alone! "
+#| "With any luck, there are people in your area ready to help!"
 msgid ""
-"Installing an OS may sound difficult, but you don't have to go it alone! "
-"With any luck, there are people in your area ready to help!"
+"Installing an operating system may sound difficult, but you don't have to do "
+"it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
 "La instal·lació d'un sistema operatiu pot semblar difícil, però no cal fer-"
 "ho sol! Amb sort, hi ha gent a prop teu disposada a ajudar!"
@@ -99,7 +108,9 @@ msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
 msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
 #: content/_index.md:38
-msgid "**5 Reasons** to upgrade your old computer to GNU/Linux"
+#, fuzzy
+#| msgid "**5 Reasons** to upgrade your old computer to GNU/Linux"
+msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "**5 motius** per a actualitzar l'ordinador antic a GNU/Linux"
 
 #: content/_index.md:40
@@ -134,10 +145,15 @@ msgstr ""
 "eficaç de reduir les emissions."
 
 #: content/_index.md:51
+#, fuzzy
+#| msgid ""
+#| "**Community support**{{< br >}} If you have any issues with your "
+#| "computer, the local repair cafe and independent computer shop are there "
+#| "for you. You can often find community support in online forums, too."
 msgid ""
 "**Community support**{{< br >}} If you have any issues with your computer, "
 "the local repair cafe and independent computer shop are there for you. You "
-"can often find community support in online forums, too."
+"can find community support in online forums, too."
 msgstr ""
 "**Assistència comunitària**{{< br >}} Si tens cap problema amb l'ordinador, "
 "el taller de reparació local i la botiga independent d'ordinadors hi són per "
@@ -188,84 +204,97 @@ msgstr ""
 "independent a endof10.org?"
 
 #: content/contribute.md:11
-msgid ""
-"You can add your location right now if you offer GNU/Linux installation! The "
-"easiest way is to send as much of the following information as possible by "
-"email to endof10 [at] lists.posteo.de. You can find a description of the "
-"information we need [for places](https://invent.kde.org/websites/endof10-"
-"org#places) and [for events](https://invent.kde.org/websites/endof10-"
-"org#events) at the Git repo's readme."
+msgid "If you offer Linux help, you can add your location right now!"
 msgstr ""
-"Pots afegir la teva ubicació ara mateix si ofereixes la instal·lació de GNU/"
-"Linux! La manera més fàcil és enviar tanta informació com sigui possible de "
-"la informació següent per correu electrònic a endof10 [at] lists.posteo.de. "
-"Pots trobar una descripció de la informació que necessitem [dels llocs]"
-"(https://invent.kde.org/websites/endof10-org.places) i [dels esdeveniments]"
-"(https://invent.kde.org/websites/endof10-org.events) al «readme» del "
-"repositori Git."
+
+#: content/contribute.md:13
+msgid ""
+"A description of the information we need [for places](https://invent.kde.org/"
+"websites/endof10-org#places) and [for events](https://invent.kde.org/"
+"websites/endof10-org#events) can be found at the Git repository's README. "
+"Send the information by email to endof10 [at] lists.posteo.de. If you can, "
+"help us out by providing that information in JSON format."
+msgstr ""
 
 # skip-rule: t-com_obe_tan
-#: content/contribute.md:17
+#: content/contribute.md:20
+#, fuzzy
+#| msgid ""
+#| "If you have the technical know-how, you can help us out by providing that "
+#| "information in a [Merge Request changing the JSON of the End of 10 "
+#| "website's repository](https://invent.kde.org/websites/endof10-org/-/tree/"
+#| "master/data)."
 msgid ""
-"If you have the technical know-how, you can help us out by providing that "
-"information in a [Merge Request changing the JSON of the End of 10 website's "
-"repository](https://invent.kde.org/websites/endof10-org/-/tree/master/data)."
+"If you have the technical know-how, you can also make a [Merge Request]"
+"(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
+"the End Of 10 website's repository."
 msgstr ""
 "Si tens el coneixement tècnic, pots ajudar-nos a proporcionar aquesta "
 "informació en una [petició de fusió canviant el JSON del repositori del lloc "
 "web «Final del 10»](https://invent.kde.org/websites/endof10-org/-/tree/"
 "master/data)."
 
-#: content/contribute.md:20
+#: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
 msgstr "Com puc participar en la campanya?"
 
-#: content/contribute.md:22
-msgid "There are many ways to get involved:"
-msgstr "Hi ha moltes maneres de col·laborar-hi:"
-
-#: content/contribute.md:24
+#: content/contribute.md:26
+#, fuzzy
+#| msgid "Please contact us so we can coordinate your efforts with ours."
 msgid ""
-"Add repair cafes and independent computer shops offering GNU/Linux to our "
-"website"
+"There are many ways to get involved! Contact us so we can coordinate your "
+"efforts with ours."
+msgstr ""
+"Si us plau, contacta amb nosaltres per a poder coordinar els teus esforços "
+"amb els nostres."
+
+#: content/contribute.md:28
+#, fuzzy
+#| msgid ""
+#| "Add repair cafes and independent computer shops offering GNU/Linux to our "
+#| "website"
+msgid ""
+"Put repair cafes and independent computer shops offering Linux support in "
+"touch with us"
 msgstr ""
 "Afegeix tallers de reparació i botigues independents d'ordinadors que "
 "ofereixen GNU/Linux al nostre lloc web"
 
-#: content/contribute.md:26
-msgid "Organize installation events"
+#: content/contribute.md:29
+#, fuzzy
+#| msgid "Organize installation events"
+msgid "Organize an installation event and let us know about it"
 msgstr "Organitza esdeveniments d'instal·lació"
 
-#: content/contribute.md:27
-msgid "Train volunteers at repair cafes in your area"
-msgstr "Forma voluntaris als tallers de reparació de la teva zona"
-
-#: content/contribute.md:28
-msgid "Design materials for new users like how-tos, promotional flyers, etc."
+#: content/contribute.md:30
+#, fuzzy
+#| msgid ""
+#| "Design materials for new users like how-tos, promotional flyers, etc."
+msgid "Design materials for new users such as guides, promotional flyers, etc."
 msgstr ""
 "Dissenya materials per a usuaris nous com guies, fulls de mà promocionals, "
 "etc."
 
-#: content/contribute.md:29
+#: content/contribute.md:31
+#, fuzzy
+#| msgid ""
+#| "Distribute materials in cafes, shops, universities, schools, and so on in "
+#| "your area"
 msgid ""
-"Distribute materials in cafes, shops, universities, schools, and so on in "
-"your area"
+"Distribute materials in cafes, shops, universities, schools in your area"
 msgstr ""
 "Distribueix materials en cafès, botigues, universitats, escoles, etc. a la "
 "teva zona"
 
-#: content/contribute.md:30
-msgid "Help with our online presence (social media promotion, website, etc.)"
-msgstr ""
-"Ajuda la nostra presència en línia (promoció de mitjans socials, web, etc.)"
-
-#: content/contribute.md:31
-msgid "Translate materials like the website, infoflyers, etc. (more below)"
-msgstr ""
-"Tradueix materials com el lloc web, fulls de mà informatius, etc. (més a "
-"sota)"
-
 #: content/contribute.md:32
+msgid "Boost the campaign's online presence by sharing our social media posts"
+msgstr ""
+
+#: content/contribute.md:33
+msgid "Translate the website (more below), campaign materials, etc."
+msgstr ""
+
+#: content/contribute.md:34
 msgid ""
 "Volunteer with FOSS communities participating in the campaign (improving "
 "documentation, software debugging, design)"
@@ -273,18 +302,16 @@ msgstr ""
 "Fes de voluntari a les comunitats FOSS que participen en la campanya "
 "(millora de documentació, depuració de programari, disseny)"
 
-#: content/contribute.md:34
-msgid "Your ideas!"
+#: content/contribute.md:36
+#, fuzzy
+#| msgid "Your ideas!"
+msgid "\\<your ideas\\>"
 msgstr "Altres idees teves!"
 
-#: content/contribute.md:36
-msgid "Please contact us so we can coordinate your efforts with ours."
-msgstr ""
-"Si us plau, contacta amb nosaltres per a poder coordinar els teus esforços "
-"amb els nostres."
-
 #: content/contribute.md:38
-msgid "Which communication platforms does the End of 10 campaign use?"
+#, fuzzy
+#| msgid "Which communication platforms does the End of 10 campaign use?"
+msgid "Which communication platforms does the End Of 10 campaign use?"
 msgstr "Quines plataformes de comunicació utilitza la campanya «Final del 10»?"
 
 #: content/contribute.md:40
@@ -296,7 +323,9 @@ msgstr ""
 "t'agradaria col·laborar:"
 
 #: content/contribute.md:43
-msgid "Matrix: https://matrix.to/#/#win2linux:kde.org"
+#, fuzzy
+#| msgid "Matrix: https://matrix.to/#/#win2linux:kde.org"
+msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
 msgstr "Matrix: https://matrix.to/#/#win2linux:kde.org"
 
 #: content/contribute.md:44
@@ -308,60 +337,69 @@ msgid "How can I help with the translation of the endof10.org website?"
 msgstr "Com puc ajudar amb la traducció del lloc web endof10.org?"
 
 #: content/contribute.md:48
+#, fuzzy
+#| msgid ""
+#| "The website is hosted by KDE and follows the translation workflow used "
+#| "for all of KDE's websites. You can learn more here:"
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
-"all of KDE's websites. You can learn more here:"
+"all of KDE's websites."
 msgstr ""
 "El lloc web està allotjat per KDE i segueix el flux de treball de traducció "
 "utilitzat a tots els llocs web de KDE. Pots obtenir més informació aquí:"
 
 #: content/contribute.md:51
-msgid "https://community.kde.org/Get_Involved/translation"
+msgid "Find your language team: https://l10n.kde.org/."
+msgstr ""
+
+#: content/contribute.md:54
+#, fuzzy
+#| msgid "https://community.kde.org/Get_Involved/translation"
+msgid ""
+"Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr "https://community.kde.org/Get_Involved/translation"
 
-#: content/contribute.md:53
-msgid ""
-"Please see the individual teams for language-specific information (e.g., "
-"here for German: https://community.kde.org/KDE_Localization/de)"
-msgstr ""
-"Consulta els equips individuals per a informació específica de l'idioma (p. "
-"ex., aquí per a l'alemany: https://community.kde.org/KDE_Localization/de)"
-
-#: content/contribute.md:56
-msgid "Do you already have a flyer/poster advertising the End of 10 campaign?"
+#: content/contribute.md:57
+#, fuzzy
+#| msgid ""
+#| "Do you already have a flyer/poster advertising the End of 10 campaign?"
+msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
 msgstr ""
 "Ja tens un full de mà/poster publicitari de la campanya «Final del 10»?"
 
-#: content/contribute.md:58
-msgid "You can find our information flyers in various languages here:"
+#: content/contribute.md:59
+#, fuzzy
+#| msgid "You can find our information flyers in various languages here:"
+msgid "You can find a leaflet in various languages here:"
 msgstr ""
 "Pots trobar els nostres fulls de mà informatius en diversos idiomes aquí:"
 
-#: content/contribute.md:60
+#: content/contribute.md:61
 msgid ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 msgstr ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 
-#: content/contribute.md:62
-msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
+#: content/contribute.md:63
+msgid "We are working on posters. Check here again soon."
+msgstr ""
+
+#: content/contribute.md:65
+#, fuzzy
+#| msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
+msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
 msgstr ""
 "Per què no es promociona \\<insereix aquí la distribució favorita\\> al lloc "
 "web?"
 
-#: content/contribute.md:64
+#: content/contribute.md:67
 msgid ""
-"The End Of 10 website as well as campaign press releases, campaign info-"
-"flyers, etc. are purposefully distro-agnostic. We want it to be possible for "
-"campaign materials and activities to be adopted and referred to by all FOSS "
-"communities."
+"The End Of 10 website and outreach are intentionally distro-agnostic. The "
+"goal is to speak as a big FOSS family. We want the campaign and activities "
+"to represent all of our communities."
 msgstr ""
-"El lloc web «Final del 10», així com els comunicats de premsa de campanya, "
-"els fulls de mà informatius de campanya, etc. són expressament independents "
-"de les distribucions. Volem que sigui possible que totes les comunitats FOSS "
-"adoptin i facin referència als materials i les activitats de campanya."
 
-#: content/contribute.md:66
+#: content/contribute.md:69
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
@@ -369,14 +407,20 @@ msgstr ""
 "promoure el seu treball propi?"
 
 # skip-rule: t-acc_obe
-#: content/contribute.md:68
+#: content/contribute.md:71
+#, fuzzy
+#| msgid ""
+#| "Individual FOSS communities are welcome to promote their own work in the "
+#| "context of the campaign, with two caveats: (i) it must be clear you are "
+#| "speaking for your community and not the campaign, and (ii) you do not "
+#| "speak negatively about the work of other communities. For example, one of "
+#| "the planned activities is a \"10 reasons to …\" social media campaign "
+#| "with the hashtag `#EndOf10`. In this context:"
 msgid ""
 "Individual FOSS communities are welcome to promote their own work in the "
 "context of the campaign, with two caveats: (i) it must be clear you are "
-"speaking for your community and not the campaign, and (ii) you do not speak "
-"negatively about the work of other communities. For example, one of the "
-"planned activities is a \"10 reasons to …\" social media campaign with the "
-"hashtag `#EndOf10`. In this context:"
+"speaking for your community and not the campaign, and (ii) you must not "
+"speak negatively about the work of other communities."
 msgstr ""
 "Les comunitats FOSS individuals són benvingudes a promoure el seu treball "
 "propi en el context de la campanya, amb dues condicions: (i) ha de quedar "
@@ -385,30 +429,39 @@ msgstr ""
 "de les activitats previstes és una campanya de «10 raons per…» a les xarxes "
 "socials amb l'etiqueta `#EndOf10`. En aquest context:"
 
-# skip-rule: t-acc_obe
-#: content/contribute.md:70
+#: content/contribute.md:73
 msgid ""
-"A community may do outreach to end-users from their own social media account "
-"with a \"10 reasons to switch to \\<insert favorite distro here\\>\" while "
-"including the `#EndOf10` hashtag. However, in the list of reasons it would "
-"be unacceptable to disparage any other distro or FOSS community."
+"For example, one of the planned activities is a \"Lists of 10\" social media "
+"campaign with the hashtag `#EndOf10`. In this context:"
+msgstr ""
+
+#: content/contribute.md:75
+msgid ""
+"The official End Of 10 social media account remains as neutral as possible "
+"(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
+"distro."
+msgstr ""
+
+# skip-rule: t-acc_obe
+#: content/contribute.md:76
+#, fuzzy
+#| msgid ""
+#| "A community may do outreach to end-users from their own social media "
+#| "account with a \"10 reasons to switch to \\<insert favorite distro here\\>"
+#| "\" while including the `#EndOf10` hashtag. However, in the list of "
+#| "reasons it would be unacceptable to disparage any other distro or FOSS "
+#| "community."
+msgid ""
+"Your community does outreach on social media with a \"10 reasons to switch "
+"to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
+"you promote your own work. However, it would be unacceptable to speak "
+"negatively about any other FOSS community's work."
 msgstr ""
 "Una comunitat pot fer divulgació als usuaris finals des del seu compte de "
 "xarxes socials amb «10 raons per canviar a \\<insereix aquí la distribució "
 "favorita\\>» mentre s'inclou l'etiqueta `#EndOf10`. No obstant això, en la "
 "llista de raons seria inacceptable menysprear qualsevol altra distribució o "
 "comunitat FOSS."
-
-#: content/contribute.md:71
-msgid ""
-"By contrast, activity from the official End of 10 social media account will "
-"*not* promote any specific distro, and instead remain distro-neutral (e.g., "
-"\"10 reasons to switch to GNU/Linux\")."
-msgstr ""
-"Per contra, l'activitat a xarxes socials del compte oficial de «Final del "
-"10» *no* promourà cap distribució específica, i en el seu lloc seguirà una "
-"neutralitat de distribució (per exemple, «10 raons per a canviar a GNU/"
-"Linux»)."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -419,9 +472,14 @@ msgid "Events"
 msgstr "Esdeveniments"
 
 #: content/events/_index.md:12
+#, fuzzy
+#| msgid ""
+#| "Here is a list of events that can help you installing Linux on your "
+#| "device. You can also look in [places](/places/) who provide help more "
+#| "regularly."
 msgid ""
-"Here is a list of events that can help you installing Linux on your device. "
-"You can also look in [places](/places/) who provide help more regularly."
+"Here is a list of events where you can get help with Linux. You can also "
+"look for [places](/places/) that provide help more regularly."
 msgstr ""
 "Aquí hi ha una llista d'esdeveniments a on et poden ajudar a instal·lar el "
 "Linux al teu dispositiu. També pots veure [llocs](/places/) que proporcionen "
@@ -462,9 +520,16 @@ msgstr ""
 "important de l'ordinador que estàs a punt de reinstal·lar!{{< /box >}}"
 
 #: content/install.md:19
+#, fuzzy
+#| msgid ""
+#| "**Download a new OS**{{< br >}} Download the operating system you want to "
+#| "install. If you don't know which one you want yet, this website can help: "
+#| "{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
+#| "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /"
+#| "buttonLink >}}"
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
-"install. If you don't know which one you want yet, this website can help: "
+"install. If you don't know which one you want yet, this website may help: "
 "{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
 "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink "
 ">}}"
@@ -490,10 +555,18 @@ msgstr ""
 "\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 
 #: content/install.md:30
+#, fuzzy
+#| msgid ""
+#| "**Boot and install on your computer**{{< br >}} Boot your computer from "
+#| "USB you will need to know the correct keyboard combination beforehand. "
+#| "Then follow the instructions, and voilà! Welcome to your new, old "
+#| "computer!"
 msgid ""
-"**Boot and install on your computer**{{< br >}} Boot your computer from USB "
-"you will need to know the correct keyboard combination beforehand. Then "
-"follow the instructions, and voilà! Welcome to your new, old computer!"
+"**Boot and install on your computer**{{< br >}} Boot your computer from your "
+"USB stick. You will need to know the correct keyboard combination "
+"beforehand. At this point you will overwrite all data on the computer, so "
+"have a back up of the files you want to keep. Follow the instructions, and "
+"voilà! Welcome to your new, old computer!"
 msgstr ""
 "**Arrenca i instal·la al teu ordinador**{{< br >}} Per a arrencar el teu "
 "ordinador des d'USB necessitaràs conèixer prèviament la combinació correcta "
@@ -509,10 +582,16 @@ msgid "Places"
 msgstr "Llocs"
 
 #: content/places/_index.md:12
+#, fuzzy
+#| msgid ""
+#| "Here is a list of repair cafes, independent shops, organizations, groups "
+#| "and collectives that can help you installing Linux on your device. Also "
+#| "take a look at the [events](/events/) that can help you with installing "
+#| "Linux."
 msgid ""
 "Here is a list of repair cafes, independent shops, organizations, groups and "
-"collectives that can help you installing Linux on your device. Also take a "
-"look at the [events](/events/) that can help you with installing Linux."
+"collectives where you can get help with Linux on a regular basis. Also take "
+"a look at the [events](/events/)."
 msgstr ""
 "Aquí tens una llista de tallers de reparació, botigues independents, "
 "organitzacions, grups i col·lectius que us poden ajudar a instal·lar el "
@@ -573,12 +652,12 @@ msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (Divulgació a Llatinoamèrica)"
 
 #: content/team.md:18
-msgid "Geoffrey Teale (Website)"
-msgstr "Geoffrey Teale (Lloc web)"
-
-#: content/team.md:19
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (Opció verda de KDE)"
+
+#: content/team.md:19
+msgid "Geoffrey Teale (Website)"
+msgstr "Geoffrey Teale (Lloc web)"
 
 #: content/team.md:20
 msgid "Gerardo Zamudio (Outreach)"
@@ -645,3 +724,66 @@ msgstr ""
 "la web de KDE](mailto:kde-www@kde.org) (llista de correu pública) o vegeu la "
 "[Política de privadesa](https://kde.org/privacypolicy/) i els [Avisos legals]"
 "(https://kde.org/community/whatiskde/impressum/) per a més informació."
+
+#~ msgid ""
+#~ "You can add your location right now if you offer GNU/Linux installation! "
+#~ "The easiest way is to send as much of the following information as "
+#~ "possible by email to endof10 [at] lists.posteo.de. You can find a "
+#~ "description of the information we need [for places](https://invent.kde."
+#~ "org/websites/endof10-org#places) and [for events](https://invent.kde.org/"
+#~ "websites/endof10-org#events) at the Git repo's readme."
+#~ msgstr ""
+#~ "Pots afegir la teva ubicació ara mateix si ofereixes la instal·lació de "
+#~ "GNU/Linux! La manera més fàcil és enviar tanta informació com sigui "
+#~ "possible de la informació següent per correu electrònic a endof10 [at] "
+#~ "lists.posteo.de. Pots trobar una descripció de la informació que "
+#~ "necessitem [dels llocs](https://invent.kde.org/websites/endof10-org."
+#~ "places) i [dels esdeveniments](https://invent.kde.org/websites/endof10-"
+#~ "org.events) al «readme» del repositori Git."
+
+#~ msgid "There are many ways to get involved:"
+#~ msgstr "Hi ha moltes maneres de col·laborar-hi:"
+
+#~ msgid "Train volunteers at repair cafes in your area"
+#~ msgstr "Forma voluntaris als tallers de reparació de la teva zona"
+
+#~ msgid ""
+#~ "Help with our online presence (social media promotion, website, etc.)"
+#~ msgstr ""
+#~ "Ajuda la nostra presència en línia (promoció de mitjans socials, web, "
+#~ "etc.)"
+
+#~ msgid "Translate materials like the website, infoflyers, etc. (more below)"
+#~ msgstr ""
+#~ "Tradueix materials com el lloc web, fulls de mà informatius, etc. (més a "
+#~ "sota)"
+
+#~ msgid ""
+#~ "Please see the individual teams for language-specific information (e.g., "
+#~ "here for German: https://community.kde.org/KDE_Localization/de)"
+#~ msgstr ""
+#~ "Consulta els equips individuals per a informació específica de l'idioma "
+#~ "(p. ex., aquí per a l'alemany: https://community.kde.org/KDE_Localization/"
+#~ "de)"
+
+#~ msgid ""
+#~ "The End Of 10 website as well as campaign press releases, campaign info-"
+#~ "flyers, etc. are purposefully distro-agnostic. We want it to be possible "
+#~ "for campaign materials and activities to be adopted and referred to by "
+#~ "all FOSS communities."
+#~ msgstr ""
+#~ "El lloc web «Final del 10», així com els comunicats de premsa de "
+#~ "campanya, els fulls de mà informatius de campanya, etc. són expressament "
+#~ "independents de les distribucions. Volem que sigui possible que totes les "
+#~ "comunitats FOSS adoptin i facin referència als materials i les activitats "
+#~ "de campanya."
+
+#~ msgid ""
+#~ "By contrast, activity from the official End of 10 social media account "
+#~ "will *not* promote any specific distro, and instead remain distro-neutral "
+#~ "(e.g., \"10 reasons to switch to GNU/Linux\")."
+#~ msgstr ""
+#~ "Per contra, l'activitat a xarxes socials del compte oficial de «Final del "
+#~ "10» *no* promourà cap distribució específica, i en el seu lloc seguirà "
+#~ "una neutralitat de distribució (per exemple, «10 raons per a canviar a "
+#~ "GNU/Linux»)."
