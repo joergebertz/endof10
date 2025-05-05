@@ -1,6 +1,6 @@
 a.btn {
     display: inline-block;
-    padding: 0.6rem 2rem;
+    padding: 0.6em 2em;
     border-radius: 99999px;
     text-decoration: none;
     background-color: #0d2c54;
@@ -12,6 +12,11 @@ a.btn {
         margin: 1rem 0 0;
         padding: 0.8rem 2.6rem;
         font-size: 1.2em;
+    }
+
+    &.btn_mt {
+        margin-top: 0.5rem;
+        padding: 0.3em 1em;
     }
 
     &:hover {
