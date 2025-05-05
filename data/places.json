@@ -125,6 +125,21 @@
     "openingHours": "Jeden 3. Mittwoch im Monat, 18:00-20:00 CET/CEST"
   },
   {
+    "name": "Technik Café im Stadtteiltreff",
+    "url": "https://www.nbhs.de/aktiv-im-stadtteil/nachbarschaft/mobile-stadtteilarbeit/gruppen-mobile-stadtteilarbeit#c1226",
+    "streetAddress": "Cranachstr. 7",
+    "postalCode": "12157",
+    "addressLocality": "Berlin",
+    "addressRegion": "Germany",
+    "addressCountry": "DE",
+    "latitude": 52.46822530896373,
+    "longitude": 13.341824682574094,
+    "email": "technik-cafe@nbhs.de",
+    "telephone": "+493032501297",
+    "openingHours": "Beratung/Vorgespräch Donnerstag nachmittags, Anmeldung notwendig",
+    "estimatedCost": "auf Spendenbasis"
+  },
+  {
     "name": "Topio e.V.",
     "url": "https://www.topio.info/",
     "streetAddress": "Arminiusmarkthalle, Arminiusstraße 2-4",
