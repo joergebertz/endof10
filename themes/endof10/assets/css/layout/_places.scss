@@ -44,6 +44,11 @@ ul.events {
         margin-bottom: 1.5rem;
         h3 {
             margin-top: 0;
+            margin-bottom: 0.2em;
+            font-size: 1.4em;
+            a {
+                text-decoration: none;
+            }
         }
         :last-child {
             margin-bottom: 0;
