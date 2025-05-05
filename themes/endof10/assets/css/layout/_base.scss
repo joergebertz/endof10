@@ -23,13 +23,13 @@ html {
 
 @media (min-width: 400px) {
     html {
-        font-size: 140%;
+        font-size: 120%;
     }
 }
 
 @media (min-width: 700px) {
     html {
-        font-size: 180%;
+        font-size: 150%;
     }
 }
 
@@ -152,4 +152,17 @@ a:focus {
     width: 1px;
     height: 1px;
     overflow: hidden;
+}
+
+// Centered layout for the top section on pages with a title/subtitle
+main {
+	h1 {
+		margin-bottom: 0.6em;
+		text-align: center;
+		max-width: 30rem;
+	}
+	h1 + p {
+		text-align: center;
+		max-width: 30rem;
+	}
 }
