@@ -324,6 +324,21 @@
     "openingHours": "Ca. en gang per måned. Se vores facebook for tidspunkter."
   },
   {
+    "name":"AGU3L - Annecy Groupe Utilisateurs Linux et Logiciels Libres",
+    "url":"https://agu3l.org",
+    "streetAddress":"6 rue de l'aérodrome",
+    "postalCode":"74960",
+    "addressLocality":"Annecy (Meythet)",
+    "addressRegion":"Haute-Savoie, Auvergne-Rhône-Alpes",
+    "addressCountry":"FR",
+    "latitude": 45.915480,
+    "longitude": 6.092887,
+    "email":"contact@agu3l.org",
+    "telephone":"+33768052622",
+    "openingHours":"Fr 20:00-01:00",
+    "estimatedCost":"Free/Gratuit, cotisation optionnelle 20€"
+  },
+  {
     "name": "Club Informatique Lassourie",
     "url": "http://lasourie29380.free.fr/",
     "streetAddress": "Passage Auguste Brizeux",
