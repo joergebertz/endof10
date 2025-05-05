@@ -167,6 +167,21 @@
     "estimatedCost": "Free / Spende"
   },
   {
+    "name": "Linux User Group Bremen im Hackerspace Bremen",
+    "url": "https://www.lug-bremen.de/",
+    "streetAddress": "Bornstraße 14/15",
+    "postalCode": "28195",
+    "addressLocality": "Bremen",
+    "addressRegion": "Germany",
+    "addressCountry": "DE",
+    "latitude": 53,0819249,
+    "longitude": 8,8057277,
+    "email": "content@lug-bremen.de",
+    "telephone": "+4942114629215",
+    "openingHours": "Su 19:00-23:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux-Café Esslingen",
     "url": "https://www.linuxcafe-esslingen.de",
     "streetAddress": "Küferstraße 46",
