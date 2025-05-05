@@ -28,6 +28,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Le Goût du Libre Inc.",
+    "url": "https://legoutdulibre.com/en/services-informatiques-pme-particuliers-montreal/",
+    "postalCode": "H2V 4B6",
+    "addressLocality": "Montreal",
+    "addressRegion": "Quebec",
+    "addressCountry": "CA",
+    "latitude": 45.522176,
+    "longitude": -73.604868,
+    "email": "info+endof10@legoutdulibre.com",
+    "telephone": "+15148806322",
+    "openingHours": "Mo, Tu, We, Th, Fri 09h00-18h00",
+    "estimatedCost": "130$ CAD, free for teachers and others under certain conditions. Guaranteed service including data backup and 1Y tech support."
+  },
+  {
     "name": "brmlab, z.s.",
     "url": "https://brmlab.cz/",
     "streetAddress": "Pod Kapličkou 3155/20",
