@@ -633,5 +633,22 @@
     "latitude": 48.59425418252043,
     "longitude": 8.873392539866835,
     "estimatedCost": "59,00 €"
-  }
+  },
+  {
+    "name": "Zen Family Dental + Linux Install Party",
+    "startDate": "2025-06-07T19:00:00.869Z",
+    "endDate": "2025-06-07T22:00:00.013Z",
+    "description": "Come visit Zen Family Dental and we can help you install Linux to your laptop!",
+    "inLanguage": "en",
+    "url": "https://zenfamily.dental/",
+    "streetAddress": "5 Homer Ave.",
+    "postalCode": "01721",
+    "addressLocality": "Ashland",
+    "addressRegion": "Massachusetts",
+    "addressCountry": "US",
+    "latitude": 42.25952082261973,
+    "longitude": -71.46379166680404,
+    "telephone": "+15083873733",
+    "estimatedCost": "Free"
+ }
 ]
