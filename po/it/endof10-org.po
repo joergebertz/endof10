@@ -86,7 +86,7 @@ msgid ""
 "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
 "computer alive after Windows&nbsp;10?{{< /p >}}"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}Ti piacerebbe aiutare gli altri a tenere "
+"{{< div class=\"card\" >}} {{< p >}}Ti piacerebbe aiutare gli altri a tenere "
 "in vita il loro computer dopo Windows&nbsp;10?{{< /p >}}"
 
 #: content/_index.md:33

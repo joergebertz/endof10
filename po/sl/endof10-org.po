@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-04 02:05+0000\n"
-"PO-Revision-Date: 2025-04-30 06:35+0200\n"
+"PO-Revision-Date: 2025-05-04 07:07+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -13,11 +13,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
-msgstr "Konec 10"
+msgstr "End of 10/Konec desetke"
 
 #: content/_index.md:5
 msgid ""
@@ -43,32 +43,23 @@ msgstr ""
 "div >}} {{< /div >}}"
 
 #: content/_index.md:18
-#, fuzzy
-#| msgid ""
-#| "If you bought your computer after 2010, there's most likely no reason to "
-#| "throw it out. By just installing an up-to-date GNU/Linux operating system "
-#| "you can keep using it for years to come."
 msgid ""
 "If you bought your computer after 2010, there's most likely no reason to "
 "throw it out. By just installing an up-to-date Linux operating system you "
 "can keep using it for years to come."
 msgstr ""
-"Če ste računalnik kupili po letu 2010, verjetno ni razloga, da bi ga "
-"zavrgli. Če samo namestite posodobljen operacijski sistem GNU/Linux, ga "
-"lahko uporabljate še leta."
+"Če ste računalnik kupili po letu 2010, najverjetneje ni razloga, da bi ga "
+"zavrgli. Z namestitvijo posodobljenega operacijskega sistema Linux ga lahko "
+"uporabljate še vrsto let."
 
 #: content/_index.md:22
-#, fuzzy
-#| msgid ""
-#| "Installing an OS may sound difficult, but you don't have to go it alone! "
-#| "With any luck, there are people in your area ready to help!"
 msgid ""
 "Installing an operating system may sound difficult, but you don't have to do "
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
-"Namestitev operacijskega sistema se morda sliši težko, vendar vam tega ni "
-"treba storiti sam! Z malo sreče so na vašem območju ljudje pripravljeni "
-"pomagati!"
+"Namestitev operacijskega sistema se morda sliši težka, vendar vam tega ni "
+"treba storiti sami. Z malo sreče so v vaši bližini ljudje, ki vam bodo "
+"pripravljeni pomagati!"
 
 #: content/_index.md:26
 msgid ""
@@ -103,10 +94,8 @@ msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
 msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
 #: content/_index.md:38
-#, fuzzy
-#| msgid "**5 Reasons** to upgrade your old computer to GNU/Linux"
 msgid "**5 Reasons** to upgrade your old computer to Linux"
-msgstr "**5 razlogov** za nadgradnjo vašega starega računalnika na GNU/Linux"
+msgstr "**5 razlogov** za nadgradnjo vašega starega računalnika na Linux"
 
 #: content/_index.md:40
 msgid ""
@@ -139,11 +128,6 @@ msgstr ""
 "dlje časa je zelo učinkovit način za zmanjšanje emisij."
 
 #: content/_index.md:51
-#, fuzzy
-#| msgid ""
-#| "**Community support**{{< br >}} If you have any issues with your "
-#| "computer, the local repair cafe and independent computer shop are there "
-#| "for you. You can often find community support in online forums, too."
 msgid ""
 "**Community support**{{< br >}} If you have any issues with your computer, "
 "the local repair cafe and independent computer shop are there for you. You "
@@ -200,7 +184,7 @@ msgstr ""
 
 #: content/contribute.md:11
 msgid "If you offer Linux help, you can add your location right now!"
-msgstr ""
+msgstr "Če vi ponujate pomoč pri Linuxu, lahko svojo lokacijo dodate takoj!"
 
 #: content/contribute.md:13
 msgid ""
@@ -210,81 +194,68 @@ msgid ""
 "Send the information by email to endof10 [at] lists.posteo.de. If you can, "
 "help us out by providing that information in JSON format."
 msgstr ""
+"Opis informacij, ki jih potrebujemo [za kraje](https://invent.kde.org/"
+"websites/endof10-org#places) in [za dogodke](https://invent.kde.org/websites/"
+"endof10-org#events), najdete v datoteki README repozitorija Git. Informacije "
+"pošljite po e-pošti na endof10 [at] lists.posteo.de. Če lahko, nam pomagajte "
+"tako, da te informacije posredujete v formatu JSON."
 
 #: content/contribute.md:20
-#, fuzzy
-#| msgid ""
-#| "If you have the technical know-how, you can help us out by providing that "
-#| "information in a [Merge Request changing the JSON of the End of 10 "
-#| "website's repository](https://invent.kde.org/websites/endof10-org/-/tree/"
-#| "master/data)."
 msgid ""
 "If you have the technical know-how, you can also make a [Merge Request]"
 "(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
 "the End Of 10 website's repository."
 msgstr ""
-"Če imate tehnično znanje, nam lahko pomagate tako, da posredujete te "
-"informacije v [Zahtevi za združitev, ki spreminja JSON repozitorija "
-"spletnega mesta End of 10](https://invent.kde.org/websites/endof10-org/-/"
-"tree/master/data)."
+"Če imate tehnično znanje, lahko [zahtevo za združitev](https://invent.kde."
+"org/websites/endof10-org/-/tree/master/data) oddate tudi sami v repozitoriju "
+"spletnega mesta End Of 10/Konec desetke."
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
 msgstr "Kako lahko sodelujem v kampanji?"
 
 #: content/contribute.md:26
-#, fuzzy
-#| msgid "Please contact us so we can coordinate your efforts with ours."
 msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
-msgstr "Obrnite se na nas, da bomo lahko uskladili vaša prizadevanja z našimi."
+msgstr ""
+"Obstaja veliko načinov, kako se vključiti! Obrnite se na nas, da bomo lahko "
+"uskladili vaša prizadevanja z našimi."
 
 #: content/contribute.md:28
-#, fuzzy
-#| msgid ""
-#| "Add repair cafes and independent computer shops offering GNU/Linux to our "
-#| "website"
 msgid ""
 "Put repair cafes and independent computer shops offering Linux support in "
 "touch with us"
 msgstr ""
-"Na naše spletno mesto dodajte servisne kavarne in neodvisne računalniške "
-"trgovine, ki ponujajo GNU/Linux"
+"Povežite se z nami s servisnimi centri in neodvisnimi računalniškimi "
+"trgovinami, ki ponujajo podporo za Linux"
 
 #: content/contribute.md:29
-#, fuzzy
-#| msgid "Organize installation events"
 msgid "Organize an installation event and let us know about it"
-msgstr "Organizirajte namestitvene dogodke"
+msgstr "Organizirajte dogodek montaže in nas o tem obvestite"
 
 #: content/contribute.md:30
-#, fuzzy
-#| msgid ""
-#| "Design materials for new users like how-tos, promotional flyers, etc."
 msgid "Design materials for new users such as guides, promotional flyers, etc."
 msgstr ""
-"Oblikujte gradiva za nove uporabnike, kot so navodila, promocijski letaki "
+"Oblikujte gradiva za nove uporabnike, kot so priročniki, promocijski letaki "
 "itd."
 
 #: content/contribute.md:31
-#, fuzzy
-#| msgid ""
-#| "Distribute materials in cafes, shops, universities, schools, and so on in "
-#| "your area"
 msgid ""
 "Distribute materials in cafes, shops, universities, schools in your area"
 msgstr ""
-"Razdelite materiale v kavarnah, trgovinah, univerzah, šolah in tako naprej "
-"na vašem območju"
+"Razdelite gradiva v kavarnah, trgovinah, na univerzah in v šolah v vaši "
+"bližini"
 
 #: content/contribute.md:32
 msgid "Boost the campaign's online presence by sharing our social media posts"
 msgstr ""
+"Okrepite spletno prisotnost kampanje z deljenjem naših objav na družbenih "
+"omrežjih"
 
 #: content/contribute.md:33
 msgid "Translate the website (more below), campaign materials, etc."
-msgstr ""
+msgstr "Prevedite spletno stran (več spodaj), gradiva kampanje itd."
 
 #: content/contribute.md:34
 msgid ""
@@ -295,16 +266,13 @@ msgstr ""
 "dokumentacije, odpravljanje napak programske opreme, oblikovanje)"
 
 #: content/contribute.md:36
-#, fuzzy
-#| msgid "Your ideas!"
 msgid "\\<your ideas\\>"
-msgstr "Vaše ideje!"
+msgstr "\\<Vaše ideje\\>"
 
 #: content/contribute.md:38
-#, fuzzy
-#| msgid "Which communication platforms does the End of 10 campaign use?"
 msgid "Which communication platforms does the End Of 10 campaign use?"
-msgstr "Katere komunikacijske platforme uporablja kampanja Konec 10?"
+msgstr ""
+"Katere komunikacijske platforme uporablja kampanja End Of 10/Konec desetke?"
 
 #: content/contribute.md:40
 msgid ""
@@ -315,10 +283,8 @@ msgstr ""
 "kako želite sodelovati:"
 
 #: content/contribute.md:43
-#, fuzzy
-#| msgid "Matrix: https://matrix.to/#/#win2linux:kde.org"
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
-msgstr "Matrix: https://matrix.to/#/#win2linux:kde.org"
+msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
 
 #: content/contribute.md:44
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
@@ -329,40 +295,31 @@ msgid "How can I help with the translation of the endof10.org website?"
 msgstr "Kako lahko pomagam pri prevodu spletne strani endof10.org?"
 
 #: content/contribute.md:48
-#, fuzzy
-#| msgid ""
-#| "The website is hosted by KDE and follows the translation workflow used "
-#| "for all of KDE's websites. You can learn more here:"
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
 msgstr ""
-"Spletno mesto gosti KDE in sledi poteku dela prevajanja, ki se uporablja za "
-"vsa spletna mesta KDE. Več lahko izveste tukaj:"
+"Spletno mesto gosti KDE in sledi poteku prevajanja, ki se uporablja za vsa "
+"spletna mesta KDE."
 
 #: content/contribute.md:51
 msgid "Find your language team: https://l10n.kde.org/."
-msgstr ""
+msgstr "Poiščite svojo jezikovno ekipo: https://l10n.kde.org/."
 
 #: content/contribute.md:54
-#, fuzzy
-#| msgid "https://community.kde.org/Get_Involved/translation"
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
-msgstr "https://community.kde.org/Get_Involved/translation"
+msgstr ""
+"Poučite se o postopku: https://community.kde.org/Get_Involved/translation"
 
 #: content/contribute.md:57
-#, fuzzy
-#| msgid ""
-#| "Do you already have a flyer/poster advertising the End of 10 campaign?"
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr "Ali že imate letak/plakat, ki oglašuje kampanjo Konec 10?"
+msgstr ""
+"Ali že imate letak/plakat, ki oglašuje kampanjo End Of 10/Konec desetke?"
 
 #: content/contribute.md:59
-#, fuzzy
-#| msgid "You can find our information flyers in various languages here:"
 msgid "You can find a leaflet in various languages here:"
-msgstr "Naše informativne letake v različnih jezikih najdete tukaj:"
+msgstr "Letak v različnih jezikih najdete tukaj:"
 
 #: content/contribute.md:61
 msgid ""
@@ -372,15 +329,13 @@ msgstr ""
 
 #: content/contribute.md:63
 msgid "We are working on posters. Check here again soon."
-msgstr ""
+msgstr "Pripravljamo plakate. Kmalu spet obiščite to stran."
 
 #: content/contribute.md:65
-#, fuzzy
-#| msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
 msgstr ""
-"Zakaj \\<tu vstavite najljubšo distribucijo\\> ni promovirana na spletnem "
-"mestu?"
+"Zakaj se \\<VSTAVITE NAJLJUBŠO DISTRIBUCIJO\\> ne promovira na spletni "
+"strani?"
 
 #: content/contribute.md:67
 msgid ""
@@ -388,6 +343,10 @@ msgid ""
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
+"Spletna stran in ozaveščanje o kampanji End Of 10/Konec desetke sta namerno "
+"neodvisna od distribucije. Cilj je nastopati kot velika družina prostega in "
+"odprtokodnega programja. Želimo, da kampanja in dejavnosti predstavljajo vse "
+"naše skupnosti."
 
 #: content/contribute.md:69
 msgid ""
@@ -397,32 +356,24 @@ msgstr ""
 "odprtokodnega programja ne morejo promovirati svojega dela?"
 
 #: content/contribute.md:71
-#, fuzzy
-#| msgid ""
-#| "Individual FOSS communities are welcome to promote their own work in the "
-#| "context of the campaign, with two caveats: (i) it must be clear you are "
-#| "speaking for your community and not the campaign, and (ii) you do not "
-#| "speak negatively about the work of other communities. For example, one of "
-#| "the planned activities is a \"10 reasons to …\" social media campaign "
-#| "with the hashtag `#EndOf10`. In this context:"
 msgid ""
 "Individual FOSS communities are welcome to promote their own work in the "
 "context of the campaign, with two caveats: (i) it must be clear you are "
 "speaking for your community and not the campaign, and (ii) you must not "
 "speak negatively about the work of other communities."
 msgstr ""
-"Posamezne skupnosti prostega in odprtokodnega programja so dobrodošle, da "
-"promovirajo svoje delo v okviru kampanje, z dvema opozoriloma: (i) jasno "
-"mora biti, da govorite v imenu svoje skupnosti in ne v imenu kampanje, in "
-"(ii) ne govorijo negativno o delu drugih skupnosti. Ena od načrtovanih "
-"aktivnosti je na primer kampanja na družbenih omrežjih »10 razlogov za …« s "
-"ključnikom `#EndOf10`. V tem kontekstu:"
+"Posamezne skupnosti proste in odprtokodne programske opreme lahko v okviru "
+"kampanje promovirajo svoje delo, vendar z dvema pogojema: (i) jasno mora "
+"biti, da govorite v imenu svoje skupnosti in ne kampanje, in (ii) ne smete "
+"negativno govoriti o delu drugih skupnosti."
 
 #: content/contribute.md:73
 msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Na primer, ena od načrtovanih dejavnosti je kampanja na družbenih omrežjih "
+"\"Seznami 10\" z oznako »#EndOf10«. V tem kontekstu:"
 
 #: content/contribute.md:75
 msgid ""
@@ -430,26 +381,21 @@ msgid ""
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
 "distro."
 msgstr ""
+"Uradni račun družbenih medijev End Of 10/Konec desetke ostaja čim bolj "
+"nevtralen (npr. \"10 razlogov za prehod na Linux\") in ne promovira nobene "
+"specifične distribucije."
 
 #: content/contribute.md:76
-#, fuzzy
-#| msgid ""
-#| "A community may do outreach to end-users from their own social media "
-#| "account with a \"10 reasons to switch to \\<insert favorite distro here\\>"
-#| "\" while including the `#EndOf10` hashtag. However, in the list of "
-#| "reasons it would be unacceptable to disparage any other distro or FOSS "
-#| "community."
 msgid ""
 "Your community does outreach on social media with a \"10 reasons to switch "
 "to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
 "you promote your own work. However, it would be unacceptable to speak "
 "negatively about any other FOSS community's work."
 msgstr ""
-"Skupnost se lahko obrne na končne uporabnike iz lastnega računa družabnih "
-"medijev z \"10 razlogi za prehod na \\<tu vstavite priljubljeno distribucijo"
-"\\>\", pri tem pa vključi ključnik `#EndOf10`. Vendar bi bilo na seznamu "
-"razlogov nesprejemljivo omalovaževati katero koli drugo distribucijo ali "
-"skupnost prostega in odprtokodnega programja."
+"Vaša skupnost na družbenih omrežjih objavlja »10 razlogov za prehod na "
+"\\<VAŠ PROJEKT\\>« z oznako '#EndOf10'. Na seznamu razlogov promovirate "
+"svoje delo. Vendar pa bi bilo nesprejemljivo negativno govoriti o delu "
+"katere koli druge skupnosti prostega in odprtokodnega programja."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -460,17 +406,12 @@ msgid "Events"
 msgstr "Dogodki"
 
 #: content/events/_index.md:12
-#, fuzzy
-#| msgid ""
-#| "Here is a list of events that can help you installing Linux on your "
-#| "device. You can also look in [places](/places/) who provide help more "
-#| "regularly."
 msgid ""
 "Here is a list of events where you can get help with Linux. You can also "
 "look for [places](/places/) that provide help more regularly."
 msgstr ""
-"Tukaj je seznam dogodkov, ki vam lahko pomagajo pri namestitvi Linuxa v vašo "
-"napravo.Lahko pogledate tudi na [mesta](/places/), ki redno nudijo pomoč."
+"Tukaj je seznam dogodkov, kjer lahko dobite pomoč za Linux. Poiščete lahko "
+"tudi [mesta](/places/), ki nudijo pomoč bolj redno."
 
 #: content/events/_index.md:17
 msgid ""
@@ -507,13 +448,6 @@ msgstr ""
 "pred nameravanim ponovnim nameščanjem operacijskega sistema!{{< /box >}}"
 
 #: content/install.md:19
-#, fuzzy
-#| msgid ""
-#| "**Download a new OS**{{< br >}} Download the operating system you want to "
-#| "install. If you don't know which one you want yet, this website can help: "
-#| "{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
-#| "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /"
-#| "buttonLink >}}"
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. If you don't know which one you want yet, this website may help: "
@@ -521,11 +455,11 @@ msgid ""
 "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink "
 ">}}"
 msgstr ""
-"**Prenesite nov OS**{{< br >}} Prenesite operacijski sistem, ki ga "
-"želitenamestiti. Če še ne veste, katerega izbrati, vam lahko pomaga to "
-"spletno mesto:{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" "
-"class=\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /"
-"buttonLink >}}"
+"**Prenesite nov OS**{{< br >}} Prenesite operacijski sistem, ki ga želite "
+"namestiti. Če še ne veste, katerega izbrati, vam lahko pomaga to spletno "
+"mesto:{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
+"\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink "
+">}}"
 
 #: content/install.md:24
 msgid ""
@@ -543,12 +477,6 @@ msgstr ""
 ">}}"
 
 #: content/install.md:30
-#, fuzzy
-#| msgid ""
-#| "**Boot and install on your computer**{{< br >}} Boot your computer from "
-#| "USB you will need to know the correct keyboard combination beforehand. "
-#| "Then follow the instructions, and voilà! Welcome to your new, old "
-#| "computer!"
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -556,9 +484,9 @@ msgid ""
 "have a back up of the files you want to keep. Follow the instructions, and "
 "voilà! Welcome to your new, old computer!"
 msgstr ""
-"**Zaženite in namestite v računalnik**{{< br >}} Zaženite računalnik z USB-"
-"ja, a prej boste morali poznati pravilno kombinacijo tipkovnice za zagon. "
-"Potem sledite navodilom in voilà! Dobrodošli v vašem novem, starem "
+"**Zaženite in namestite na vaš računalnik**{{< br >}} Zaženite računalnik z "
+"USB-ja, a prej boste morali poznati pravilno kombinacijo tipkovnice za "
+"zagon. Potem sledite navodilom in voilà! Dobrodošli v vašem novem, starem "
 "računalniku!"
 
 #: content/places/_index.md:0
@@ -570,21 +498,14 @@ msgid "Places"
 msgstr "Mesta"
 
 #: content/places/_index.md:12
-#, fuzzy
-#| msgid ""
-#| "Here is a list of repair cafes, independent shops, organizations, groups "
-#| "and collectives that can help you installing Linux on your device. Also "
-#| "take a look at the [events](/events/) that can help you with installing "
-#| "Linux."
 msgid ""
 "Here is a list of repair cafes, independent shops, organizations, groups and "
 "collectives where you can get help with Linux on a regular basis. Also take "
 "a look at the [events](/events/)."
 msgstr ""
-"Tukaj je seznam servisnih kavarn, samostojnih delavnic, organizacij, skupin "
-"inskupine, ki vam lahko pomagajo pri namestitvi Linuxa v vašo napravo. "
-"Vzemite tudi apoglejte [dogodke](/events/), ki vam lahko pomagajo pri "
-"namestitvi Linuxa."
+"Tukaj je seznam servisnih kavarn, neodvisnih delavnic, organizacij, skupin "
+"in kolektivov, kjer lahko redno dobite pomoč pri Linuxu. Oglejte si tudi "
+"[dogodke](/events/)."
 
 #: content/places/_index.md:18
 msgid ""
@@ -597,7 +518,7 @@ msgstr ""
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr "Ekipa za Koncem 10"
+msgstr "Ekipa za End of 10/Konec desetke"
 
 #: content/team.md:0
 msgid "Team"
@@ -693,7 +614,7 @@ msgstr "konec"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr "Konec vsebine spletišča 10"
+msgstr "Vsebina spletišča End of 10/Konec desetke"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
