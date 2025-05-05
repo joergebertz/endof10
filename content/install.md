@@ -18,7 +18,7 @@ steps needed for installing Linux. Once you have
 picked a distribution, their website will have more
 detailed guides you can follow.
 
-{{< box severity="warning" >}}⚠️ **Do Backups!** ⚠️ Before you start, make sure to back up any important
+{{< box severity="warning" >}}Before you start, make sure to back up any important
 data from the computer you're about to reinstall!{{< /box >}}
 
 1. **Download a new OS**{{< br >}}
