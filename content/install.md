@@ -10,12 +10,11 @@ menu:
 ---
 
 We recommend getting in-person support for the best
-experience.
+experience. However, if you feel you're technically versed
+enough to do it yourself, here's a general guide with the three main
+steps needed to install Linux.
 
-If you feel you're technically versed enough to do
-it yourself, here's a general guide with the three
-steps needed for installing Linux. Once you have
-picked a distribution, their website will have more
+Once you have picked a distribution, their website will have more
 detailed guides you can follow.
 
 {{< box severity="warning" >}}Before you start, make sure to back up any important
