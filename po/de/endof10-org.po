@@ -401,7 +401,7 @@ msgid ""
 msgstr ""
 "{{< box severity=\"warning\" >}}⚠️ **Machen Sie einen Backup!** ⚠️ Sichern Sie "
 "unbedingt alle wichtigen Daten von Ihrem Computer, bevor Sie mit der "
-"Neuinstallation beginnen!{< /box >}}"
+"Neuinstallation beginnen!{{< /box >}}"
 
 #: content/install.md:24
 msgid ""
