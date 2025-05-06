@@ -238,6 +238,21 @@
     "estimatedCost": "Spende - Was es Ihnen wert ist"
   },
   {
+    "name": "guteIT",
+    "url": "https://guteIT.info",
+    "streetAddress": "Klein Witzeetze 14",
+    "postalCode": "29482",
+    "addressLocality": "Küsten",
+    "addressRegion": "Wendland",
+    "addressCountry": "DE",
+    "latitude": 53.027427,
+    "longitude": 11.012874,
+    "email": "post@guteIT.info",
+    "telephone": "+4958643229891",
+    "openingHours": "nach Absprache",
+    "estimatedCost": "ungefähr 80 €"
+  },
+  {
     "name": "Ingenieurbüro Dr. Ostlender",
     "url": "http://www.ostlender-consulting.de",
     "streetAddress": "Kaltenbrunnenstrasse 9",
