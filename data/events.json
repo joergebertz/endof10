@@ -192,6 +192,24 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "BYU-I Linux-Open-Source Team Demo and Install Night",
+    "startDate": "2025-05-07T23:30:00Z",
+    "endDate": "2025-05-08T01:00:00Z",
+    "description": "We will have several Linux options available for demo and will help with installs",
+    "inLanguage": "en",
+    "extendedAddress": "Room 347",
+    "streetAddress": "510 S Center St",
+    "postalCode": "83460",
+    "addressLocality": "Rexburg",
+    "addressRegion": "Idaho",
+    "addressCountry": "US",
+    "latitude": 43.81472,
+    "longitude": -111.78431,
+    "email": "bla19022@byui.edu",
+    "telephone": "+15095818165",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux Party",
     "startDate": "2025-05-10T12:00:00Z",
     "endDate": "2025-05-10T16:00:00Z",
