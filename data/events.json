@@ -449,6 +449,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Install Party",
+    "startDate": "2025-06-14T12:00:00Z",
+    "endDate": "2025-06-14T15:00:00Z",
+    "description": "Linux ausprobieren und installieren",
+    "inLanguage": "de",
+    "url": "https://guteIT.info/aktion.php#installJune",
+    "streetAddress": "Platenlaase Nr. 15",
+    "postalCode": "29479",
+    "addressLocality": "Jameln",
+    "addressRegion": "Wendland",
+    "addressCountry": "DE",
+    "latitude": 53.033533,
+    "longitude": 11.080887,
+    "email": "post@guteit.info",
+    "telephone": "+4958643229891",
+    "estimatedCost": "Hutkasse",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Betriebssystem Linux, die sichere Alternative zu Windows (Teil 1) (25F54330)",
     "startDate": "2025-06-17T18:00:00Z",
     "endDate": "2025-06-17T21:00:00Z",
