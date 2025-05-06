@@ -497,5 +497,20 @@
     "telephone": "+19702368632",
     "openingHours": "Mornings and afternoons, local time",
     "estimatedCost": "Varies based on quantity, typically Free"
+  },
+  {
+    "name": "Brigham Young University-Idaho Science and Technology Center (STC)",
+    "extendedAddress": "Room 347",
+    "streetAddress": "510 S Center St",
+    "postalCode": "83460",
+    "addressLocality": "Rexburg",
+    "addressRegion": "Idaho",
+    "addressCountry": "US",
+    "latitude": 43.81472,
+    "longitude": -111.78431,
+    "email": "bla19022@byui.edu",
+    "telephone": "+15095818165",
+    "openingHours": "Wednesday 5:30pm-7:00pm (17:30-19:00)",
+    "estimatedCost": "Free"
   }
 ]
