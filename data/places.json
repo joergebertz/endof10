@@ -268,20 +268,6 @@
     "estimatedCost":"Frei"
   },
   {
-    "name":"Linux User Group Frankfurt",
-    "url":"https://www.lugfrankfurt.de/en/Home",
-    "streetAddress":"Landgrafenring 14b",
-    "postalCode":"63073",
-    "addressLocality":"Offenbach",
-    "addressRegion":"Hessen",
-    "addressCountry":"DE",
-    "latitude":50.09940,
-    "longitude":8.78228,
-    "email":"info@lugfrankfurt.de",
-    "openingHours":"2. Montag und 4. Dienstag im Monat, 19:00 Uhr",
-    "estimatedCost":"Frei"
-  },
-  {
     "name":"Linux User Group Nürnberg",
     "url":"https://www.lug-noris.de/",
     "streetAddress":"Schnepfenreuther Hauptstr. 19",
@@ -292,7 +278,6 @@
     "latitude":49.48109,
     "longitude":11.05462,
     "email":"kontakt@lug-noris.de",
-    "telephone":"-",
     "openingHours":"1. und 3. Donnerstag im Monat, 18:00 Uhr",
     "estimatedCost":"Frei"
   },
@@ -310,6 +295,20 @@
     "telephone": "089/15 92 38 37 10",
     "openingHours": "Mo-Do.: 9-14 Uhr CET/CEST",
     "estimatedCost": "Vortrag: gebührenfrei / Linux-Installationsworkshop: 10 Euro"
+  },
+  {
+    "name":"Linux User Group Frankfurt",
+    "url":"https://www.lugfrankfurt.de/en/Home",
+    "streetAddress":"Landgrafenring 14b",
+    "postalCode":"63073",
+    "addressLocality":"Offenbach",
+    "addressRegion":"Hessen",
+    "addressCountry":"DE",
+    "latitude":50.09940,
+    "longitude":8.78228,
+    "email":"info@lugfrankfurt.de",
+    "openingHours":"2. Montag und 4. Dienstag im Monat, 19:00 Uhr",
+    "estimatedCost":"Frei"
   },
   {
     "name": "Offener Computerraum im TiP",
