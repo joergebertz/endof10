@@ -225,6 +225,20 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "Repair Cafe Hemmingen",
+    "url": "https://www.reparatur-initiativen.de/repair-cafe-hemmingen-nds",
+    "streetAddress": "Rathausplatz 1",
+    "postalCode": "30966",
+    "addressLocality": "Hemmingen",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 52.325745,
+    "longitude": 9.725599,
+    "email": "rc@directbox.com",
+    "openingHours": "Termine siehe Website",
+    "estimatedCost": "Spende - Was es Ihnen wert ist"
+  },
+  {
     "name": "Ingenieurbüro Dr. Ostlender",
     "url": "http://www.ostlender-consulting.de",
     "streetAddress": "Kaltenbrunnenstrasse 9",
