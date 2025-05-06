@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-04 02:05+0000\n"
+"POT-Creation-Date: 2025-05-06 01:59+0000\n"
 "PO-Revision-Date: 2025-04-03 19:44\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -230,58 +230,68 @@ msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgstr ""
 
 #: content/contribute.md:46
-msgid "How can I help with the translation of the endof10.org website?"
+msgid "Is the campaign active on social media?"
 msgstr ""
 
 #: content/contribute.md:48
+msgid ""
+"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+"https://floss.social/@endof10"
+msgstr ""
+
+#: content/contribute.md:50
+msgid "How can I help with the translation of the endof10.org website?"
+msgstr ""
+
+#: content/contribute.md:52
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
 msgstr ""
 
-#: content/contribute.md:51
+#: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
 msgstr ""
 
-#: content/contribute.md:54
+#: content/contribute.md:58
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr ""
 
-#: content/contribute.md:57
+#: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
 msgstr ""
 
-#: content/contribute.md:59
+#: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
 msgstr ""
 
-#: content/contribute.md:61
+#: content/contribute.md:65
 msgid ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 msgstr ""
 
-#: content/contribute.md:63
+#: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
 msgstr ""
 
-#: content/contribute.md:65
+#: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
 msgstr ""
 
-#: content/contribute.md:67
+#: content/contribute.md:71
 msgid ""
 "The End Of 10 website and outreach are intentionally distro-agnostic. The "
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
 
-#: content/contribute.md:69
+#: content/contribute.md:73
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
 
-#: content/contribute.md:71
+#: content/contribute.md:75
 msgid ""
 "Individual FOSS communities are welcome to promote their own work in the "
 "context of the campaign, with two caveats: (i) it must be clear you are "
@@ -289,20 +299,20 @@ msgid ""
 "speak negatively about the work of other communities."
 msgstr ""
 
-#: content/contribute.md:73
+#: content/contribute.md:77
 msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
 
-#: content/contribute.md:75
+#: content/contribute.md:79
 msgid ""
 "The official End Of 10 social media account remains as neutral as possible "
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
 "distro."
 msgstr ""
 
-#: content/contribute.md:76
+#: content/contribute.md:80
 msgid ""
 "Your community does outreach on social media with a \"10 reasons to switch "
 "to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
@@ -339,28 +349,32 @@ msgid "DIY Install"
 msgstr ""
 
 #: content/install.md:12
-msgid ""
-"If you feel you're technically versed enough to do it yourself, here's a "
-"general guide to replace Windows 10 on your laptop."
+msgid "We recommend getting in-person support for the best experience."
 msgstr ""
 
-#: content/install.md:16
+#: content/install.md:15
+msgid ""
+"If you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three steps needed for installing Linux. Once you "
+"have picked a distribution, their website will have more detailed guides you "
+"can follow."
+msgstr ""
+
+#: content/install.md:21
 msgid ""
 "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
 "sure to back up any important data from the computer you're about to "
 "reinstall!{{< /box >}}"
 msgstr ""
 
-#: content/install.md:19
+#: content/install.md:24
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
-"install. If you don't know which one you want yet, this website may help: "
-"{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
-"\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink "
-">}}"
+"install. Search for Linux distributions for beginners to get some "
+"suggestions."
 msgstr ""
 
-#: content/install.md:24
+#: content/install.md:27
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -369,7 +383,7 @@ msgid ""
 "target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
 
-#: content/install.md:30
+#: content/install.md:33
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "

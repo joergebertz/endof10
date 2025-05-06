@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-04 02:05+0000\n"
+"POT-Creation-Date: 2025-05-06 01:59+0000\n"
 "PO-Revision-Date: 2025-05-01 16:17+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
@@ -333,11 +333,21 @@ msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgstr "Liste de diffusion : https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
+msgid "Is the campaign active on social media?"
+msgstr ""
+
+#: content/contribute.md:48
+msgid ""
+"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+"https://floss.social/@endof10"
+msgstr ""
+
+#: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
 msgstr ""
 "Comment puis-je aider à la traduction du site Internet « endof10.org » ?"
 
-#: content/contribute.md:48
+#: content/contribute.md:52
 #, fuzzy
 #| msgid ""
 #| "The website is hosted by KDE and follows the translation workflow used "
@@ -349,18 +359,18 @@ msgstr ""
 "Le site Internet est hébergé par KDE et suit le flux de traduction utilisé "
 "pour tous les sites Internet de KDE. Vous pouvez en savoir plus ici :"
 
-#: content/contribute.md:51
+#: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
 msgstr ""
 
-#: content/contribute.md:54
+#: content/contribute.md:58
 #, fuzzy
 #| msgid "https://community.kde.org/Get_Involved/translation"
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr "https://community.kde.org/Get_Involved/translation"
 
-#: content/contribute.md:57
+#: content/contribute.md:61
 #, fuzzy
 #| msgid ""
 #| "Do you already have a flyer/poster advertising the End of 10 campaign?"
@@ -369,24 +379,24 @@ msgstr ""
 "Avez-vous déjà un dépliant / affiche annonçant la campagne « Fin de Windows "
 "10 » ?"
 
-#: content/contribute.md:59
+#: content/contribute.md:63
 #, fuzzy
 #| msgid "You can find our information flyers in various languages here:"
 msgid "You can find a leaflet in various languages here:"
 msgstr ""
 "Vous pouvez trouver nos dépliants d'informations en plusieurs langues ici :"
 
-#: content/contribute.md:61
+#: content/contribute.md:65
 msgid ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 msgstr ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 
-#: content/contribute.md:63
+#: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
 msgstr ""
 
-#: content/contribute.md:65
+#: content/contribute.md:69
 #, fuzzy
 #| msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
@@ -394,21 +404,21 @@ msgstr ""
 "Pourquoi les distributions  \\<Kubuntu ou Neon\\> ne sont pas recommandées "
 "sur le site Internet ?"
 
-#: content/contribute.md:67
+#: content/contribute.md:71
 msgid ""
 "The End Of 10 website and outreach are intentionally distro-agnostic. The "
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
 
-#: content/contribute.md:69
+#: content/contribute.md:73
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
 "Est ce que être neutre vis-à-vis des distributions signifie-t-il que les "
 "communautés FOSS ne peuvent pas  faire la promotion de leur propre travail ?"
 
-#: content/contribute.md:71
+#: content/contribute.md:75
 #, fuzzy
 #| msgid ""
 #| "Individual FOSS communities are welcome to promote their own work in the "
@@ -431,20 +441,20 @@ msgstr ""
 "activités prévues est une campagne de médias sociaux « 10 raisons de… » avec "
 "le hashtag « #EndOf10 ». Dans ce cadre :"
 
-#: content/contribute.md:73
+#: content/contribute.md:77
 msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
 
-#: content/contribute.md:75
+#: content/contribute.md:79
 msgid ""
 "The official End Of 10 social media account remains as neutral as possible "
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
 "distro."
 msgstr ""
 
-#: content/contribute.md:76
+#: content/contribute.md:80
 #, fuzzy
 #| msgid ""
 #| "A community may do outreach to end-users from their own social media "
@@ -503,15 +513,25 @@ msgid "DIY Install"
 msgstr "Guide d'installation « DIY » (Do It Yourself)"
 
 #: content/install.md:12
+msgid "We recommend getting in-person support for the best experience."
+msgstr ""
+
+#: content/install.md:15
+#, fuzzy
+#| msgid ""
+#| "If you feel you're technically versed enough to do it yourself, here's a "
+#| "general guide to replace Windows 10 on your laptop."
 msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
-"general guide to replace Windows 10 on your laptop."
+"general guide with the three steps needed for installing Linux. Once you "
+"have picked a distribution, their website will have more detailed guides you "
+"can follow."
 msgstr ""
 "Si vous sentez que vous êtes techniquement assez expérimenté pour le faire "
 "vous-même, voici un guide général pour remplacer Windows 10 sur votre "
 "ordinateur portable."
 
-#: content/install.md:16
+#: content/install.md:21
 msgid ""
 "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
 "sure to back up any important data from the computer you're about to "
@@ -522,28 +542,14 @@ msgstr ""
 "importantes de l'ordinateur que vous êtes sur le point de réinstaller ! {{< /"
 "box >}}"
 
-#: content/install.md:19
-#, fuzzy
-#| msgid ""
-#| "**Download a new OS**{{< br >}} Download the operating system you want to "
-#| "install. If you don't know which one you want yet, this website can help: "
-#| "{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
-#| "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /"
-#| "buttonLink >}}"
+#: content/install.md:24
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
-"install. If you don't know which one you want yet, this website may help: "
-"{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
-"\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink "
-">}}"
+"install. Search for Linux distributions for beginners to get some "
+"suggestions."
 msgstr ""
-"**Téléchargez un nouveau système d'exploitation**{{< br >}} Téléchargez le "
-"système d'exploitation que vous souhaitez installer. Si vous ne savez pas "
-"encore lequel vous voulez, ce site Internet peut vous aider : {{< br >}} {{< "
-"buttonLink href=\"https://distrochooser.de/\" class=\"btn_small btn_mt\" "
-"target=\"_blank\" >}}distrochooser.de →{{< /buttonLink >}}"
 
-#: content/install.md:24
+#: content/install.md:27
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -558,7 +564,7 @@ msgstr ""
 "href=\"https://etcher.balena.io/\" class=\"btn_small btn_mt\" target=\"_blank"
 "\" >}}Télécharger Rufus →{{< /buttonLink >}}"
 
-#: content/install.md:30
+#: content/install.md:33
 #, fuzzy
 #| msgid ""
 #| "**Boot and install on your computer**{{< br >}} Boot your computer from "
@@ -733,6 +739,26 @@ msgstr ""
 "[politique de confidentialité](https://kde.org/privacypolicy/) et les "
 "[mentions légales](https://kde.org/community/whatiskde/impressum/) pour plus "
 "d'informations."
+
+#, fuzzy
+#~| msgid ""
+#~| "**Download a new OS**{{< br >}} Download the operating system you want "
+#~| "to install. If you don't know which one you want yet, this website can "
+#~| "help: {{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
+#~| "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /"
+#~| "buttonLink >}}"
+#~ msgid ""
+#~ "**Download a new OS**{{< br >}} Download the operating system you want to "
+#~ "install. If you don't know which one you want yet, this website may help: "
+#~ "{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
+#~ "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /"
+#~ "buttonLink >}}"
+#~ msgstr ""
+#~ "**Téléchargez un nouveau système d'exploitation**{{< br >}} Téléchargez "
+#~ "le système d'exploitation que vous souhaitez installer. Si vous ne savez "
+#~ "pas encore lequel vous voulez, ce site Internet peut vous aider : {{< br "
+#~ ">}} {{< buttonLink href=\"https://distrochooser.de/\" class=\"btn_small "
+#~ "btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink >}}"
 
 #~ msgid ""
 #~ "You can add your location right now if you offer GNU/Linux installation! "

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-04 02:05+0000\n"
+"POT-Creation-Date: 2025-05-06 01:59+0000\n"
 "PO-Revision-Date: 2025-05-04 19:52+0300\n"
 "Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -294,10 +294,20 @@ msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgstr "Posta listesi: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
+msgid "Is the campaign active on social media?"
+msgstr ""
+
+#: content/contribute.md:48
+msgid ""
+"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+"https://floss.social/@endof10"
+msgstr ""
+
+#: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
 msgstr "endof10.org web sitesinin çevirisine nasıl katkıda bulunabilirim?"
 
-#: content/contribute.md:48
+#: content/contribute.md:52
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
@@ -305,40 +315,40 @@ msgstr ""
 "Web sitesi KDE tarafından barındırılır ve çeviri iş akışı, diğer KDE web "
 "siteleriyle aynıdır."
 
-#: content/contribute.md:51
+#: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
 msgstr "Dil takımınızı bulun: https://l10n.kde.org/."
 
-#: content/contribute.md:54
+#: content/contribute.md:58
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr ""
 "Süreç hakkında buradan bilgi alın: https://community.kde.org/Get_Involved/"
 "translation"
 
-#: content/contribute.md:57
+#: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
 msgstr "10’un Sonu kampanyasını tanıtan bir broşürünüz vb. halihazırda var mı?"
 
-#: content/contribute.md:59
+#: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
 msgstr "Çeşitli dillerdeki broşürleri burada bulabilirsiniz:"
 
-#: content/contribute.md:61
+#: content/contribute.md:65
 msgid ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 msgstr ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 
-#: content/contribute.md:63
+#: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
 msgstr "Posterler üzerinde çalışıyoruz. Yakın zamanda yeniden bakın."
 
-#: content/contribute.md:65
+#: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
 msgstr "Neden \\<buraya en sevdiğiniz dağıtımı yazın\\> burada tanıtılmıyor?"
 
-#: content/contribute.md:67
+#: content/contribute.md:71
 msgid ""
 "The End Of 10 website and outreach are intentionally distro-agnostic. The "
 "goal is to speak as a big FOSS family. We want the campaign and activities "
@@ -348,14 +358,14 @@ msgstr ""
 "Ereğimiz, bir bütün olarak FOSS topluluğu adına konuşmaktır. Kampanyamızın "
 "ve etkinliklerimizin tüm topluluklarımızı temsil etmesini istiyoruz."
 
-#: content/contribute.md:69
+#: content/contribute.md:73
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
 "Dağıtımlardan bağımsız olması, toplulukların kendi çalışmalarının reklâmını "
 "yapamayacakları anlamına mı geliyor?"
 
-#: content/contribute.md:71
+#: content/contribute.md:75
 msgid ""
 "Individual FOSS communities are welcome to promote their own work in the "
 "context of the campaign, with two caveats: (i) it must be clear you are "
@@ -367,7 +377,7 @@ msgstr ""
 "topluluğunuz adına konuşmalısınız; (ii) Başka topluluklar adına kötü sözler "
 "sarf etmemelisiniz."
 
-#: content/contribute.md:73
+#: content/contribute.md:77
 msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
@@ -375,7 +385,7 @@ msgstr ""
 "Örneğin, planlanan etkinliklerimizden bir tanesi `#EndOf10` etiketiyle bir "
 "“10’un Listeleri” sosyal medya kampanyası düzenlemek. Bu bağlamda:"
 
-#: content/contribute.md:75
+#: content/contribute.md:79
 msgid ""
 "The official End Of 10 social media account remains as neutral as possible "
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
@@ -385,7 +395,7 @@ msgstr ""
 "“Linux’a geçiş yapmak için 10 neden” gibi) ve hiçbir dağıtımı özel olarak "
 "tanıtmaz."
 
-#: content/contribute.md:76
+#: content/contribute.md:80
 msgid ""
 "Your community does outreach on social media with a \"10 reasons to switch "
 "to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
@@ -431,15 +441,25 @@ msgid "DIY Install"
 msgstr "Kendin kur"
 
 #: content/install.md:12
+msgid "We recommend getting in-person support for the best experience."
+msgstr ""
+
+#: content/install.md:15
+#, fuzzy
+#| msgid ""
+#| "If you feel you're technically versed enough to do it yourself, here's a "
+#| "general guide to replace Windows 10 on your laptop."
 msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
-"general guide to replace Windows 10 on your laptop."
+"general guide with the three steps needed for installing Linux. Once you "
+"have picked a distribution, their website will have more detailed guides you "
+"can follow."
 msgstr ""
 "Teknik olarak bunu kendi başınıza yapacak kadar bilgili olduğunuzu "
 "düşünüyorsanız dizüstü bilgisayarınızda Windows 10’u değiştirmek için genel "
 "bir kılavuz burada."
 
-#: content/install.md:16
+#: content/install.md:21
 msgid ""
 "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
 "sure to back up any important data from the computer you're about to "
@@ -449,21 +469,14 @@ msgstr ""
 "kurmak üzere olduğunuz bilgisayardaki tüm önemli verileri yedeklediğinizden "
 "emin olun!{{< /box >}}"
 
-#: content/install.md:19
+#: content/install.md:24
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
-"install. If you don't know which one you want yet, this website may help: "
-"{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
-"\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink "
-">}}"
+"install. Search for Linux distributions for beginners to get some "
+"suggestions."
 msgstr ""
-"**Yeni bir işletim sistemi indirin**{{< br >}} Kurmak istediğiniz işletim "
-"sistemini indirin. Henüz hangisini istediğinizi bilmiyorsanız bu web sitesi "
-"size yardımcı olabilir: {{< br >}} {{< buttonLink href=\"https://"
-"distrochooser.de/tr\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
-"distrochooser →{{< /buttonLink >}}"
 
-#: content/install.md:24
+#: content/install.md:27
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -478,7 +491,7 @@ msgstr ""
 "ie/tr/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Rufus’u indirin "
 "→{{< /buttonLink >}}"
 
-#: content/install.md:30
+#: content/install.md:33
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -637,6 +650,19 @@ msgstr ""
 "www@kde.org) (genel posta listesi) ile iletişime geçebilir veya [gizlilik "
 "politikasına](https://kde.org/privacypolicy/) ve [yasal tebligata](https://"
 "kde.org/community/whatiskde/impressum/) bakabilirsiniz."
+
+#~ msgid ""
+#~ "**Download a new OS**{{< br >}} Download the operating system you want to "
+#~ "install. If you don't know which one you want yet, this website may help: "
+#~ "{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
+#~ "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /"
+#~ "buttonLink >}}"
+#~ msgstr ""
+#~ "**Yeni bir işletim sistemi indirin**{{< br >}} Kurmak istediğiniz işletim "
+#~ "sistemini indirin. Henüz hangisini istediğinizi bilmiyorsanız bu web "
+#~ "sitesi size yardımcı olabilir: {{< br >}} {{< buttonLink href=\"https://"
+#~ "distrochooser.de/tr\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
+#~ "distrochooser →{{< /buttonLink >}}"
 
 #~ msgid ""
 #~ "You can add your location right now if you offer GNU/Linux installation! "
