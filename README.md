@@ -36,7 +36,7 @@ The places are stored in `data/places.json` and an entry in that array looks lik
 }
 ```
 
-Use alphabetical ordering when adding a place: `addressCountry` > `addressLocality` > `name`.
+Use alphabetical ordering when adding a place: `addressCountry` < (`addressRegion`) < `addressLocality` < `name`.
 
 Allowed are the field from the
 [Schema.org PostalAddress](https://schema.org/PostalAddress):
