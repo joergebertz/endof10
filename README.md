@@ -117,8 +117,8 @@ And the following fields from the
 - `name`: The name of the event.
 - `description`: The name of the event.
 - `url`: The URL of the event.
-- `startDate`: The start date and time of the event as ISO 8601 string.
-- `endDate`: The end date and time of the event as ISO 8601 string.
+- `startDate`: The start date and time in UTC of the event as ISO 8601 string.
+- `endDate`: The end date and time in UTC of the event as ISO 8601 string.
 - `inLanguage`: The language of the event in 2-letter ISO 639-1 format.
 - `eventAttendanceMode`: The attendance mode of the event. Can be
   `https://schema.org/OfflineEventAttendanceMode` or
