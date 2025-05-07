@@ -225,6 +225,20 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "Linux-Sprechstunde in der essembly",
+    "url": "https://linuxcafe-esslingen.de/",
+    "streetAddress": "Milchstrasse 17",
+    "postalCode": "73728",
+    "addressLocality": "Esslingen",
+    "addressRegion": "Deutschland",
+    "addressCountry": "DE",
+    "latitude": 48.7415023,
+    "longitude": 9.3118772,
+    "email": "info@linuxcafe-esslingen.de",
+    "openingHours": "Mo 17:00-19:00, Sa 10:00-12:00",
+    "estimatedCost": "auf Spendenbasis"
+  },
+  {
     "name": "Repair Cafe Hemmingen",
     "url": "https://www.reparatur-initiativen.de/repair-cafe-hemmingen-nds",
     "streetAddress": "Rathausplatz 1",
