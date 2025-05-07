@@ -354,8 +354,8 @@
   },
   {
     "name": "Repair Caf\u00e9 Bern",
-    "startDate": "2025-05-24T10:00:00+01:00",
-    "endDate": "2025-05-24T16:00:00+01:00",
+    "startDate": "2025-05-24T10:00:00+02:00",
+    "endDate": "2025-05-24T16:00:00+02:00",
     "description": "Linux-Installation und -Support mit der Linux User Group Bern, im Rahmen des Repair Caf\u00e9",
     "inLanguage": "de",
     "url": "https://lugbe.ch/repair",
