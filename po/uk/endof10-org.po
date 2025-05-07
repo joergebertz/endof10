@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-06 01:59+0000\n"
-"PO-Revision-Date: 2025-05-05 18:54+0300\n"
+"PO-Revision-Date: 2025-05-06 20:49+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -294,13 +294,15 @@ msgstr "Список листування: https://lists.posteo.de/listinfo/endo
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "Чи активна кампанія у соціальних мережах?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"Ми працюємо у Fediverse! Стежте за нашим обліковим записом у Mastodon і "
+"підсилюйте наші дописи: https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -441,13 +443,9 @@ msgstr "Самостійне встановлення"
 
 #: content/install.md:12
 msgid "We recommend getting in-person support for the best experience."
-msgstr ""
+msgstr "Найкращим, на нашу думку, є особистий формат підтримки."
 
 #: content/install.md:15
-#, fuzzy
-#| msgid ""
-#| "If you feel you're technically versed enough to do it yourself, here's a "
-#| "general guide to replace Windows 10 on your laptop."
 msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three steps needed for installing Linux. Once you "
@@ -455,8 +453,9 @@ msgid ""
 "can follow."
 msgstr ""
 "Якщо ви вважаєте себе досить обізнаним з технічного боку, щоб виконати усі "
-"дії самостійно, ось загальні настанови щодо заміни Windows 10 на вашому "
-"ноутбуці."
+"дії самостійно, ось загальні настанови із трьома кроками, які потрібні для "
+"встановлення Linux. Після вибору дистрибутива ви зможете знайти докладні "
+"настанови на сайті цього дистрибутива."
 
 #: content/install.md:21
 msgid ""
@@ -474,6 +473,9 @@ msgid ""
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**Отримайте нову ОС**{{< br >}} Отримайте образ операційної системи, яку ви "
+"хочете встановити. Пошукайте дистрибутиви Linux для початківців, щоб "
+"ознайомитися і з можливими варіантами."
 
 #: content/install.md:27
 msgid ""

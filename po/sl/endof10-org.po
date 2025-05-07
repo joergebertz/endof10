@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-06 01:59+0000\n"
-"PO-Revision-Date: 2025-05-04 07:07+0200\n"
+"PO-Revision-Date: 2025-05-06 09:12+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Poedit 3.6\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -292,13 +292,15 @@ msgstr "Dopisni seznam: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "Je kampanja aktivna na družbenih omrežjih?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"Smo na Fediverseu! Sledite našemu Mastodon računu in ojačajte naše objave: "
+"https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -441,13 +443,9 @@ msgstr "\"Naredi sam\" namestitev"
 
 #: content/install.md:12
 msgid "We recommend getting in-person support for the best experience."
-msgstr ""
+msgstr "Za najboljšo izkušnjo priporočamo osebno podporo."
 
 #: content/install.md:15
-#, fuzzy
-#| msgid ""
-#| "If you feel you're technically versed enough to do it yourself, here's a "
-#| "general guide to replace Windows 10 on your laptop."
 msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three steps needed for installing Linux. Once you "
@@ -455,7 +453,9 @@ msgid ""
 "can follow."
 msgstr ""
 "Če menite, da ste dovolj tehnično podkovani, da to storite sami, je tukaj "
-"asplošni vodnik za zamenjavo sistema Windows 10 na prenosnem računalniku."
+"splošen vodnik s tremi koraki, potrebnimi za namestitev Linuxa. Ko izberete "
+"distribucijo, bo na njihovi spletni strani na voljo podrobnejša navodila, ki "
+"jim lahko sledite."
 
 #: content/install.md:21
 msgid ""
@@ -473,6 +473,9 @@ msgid ""
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**Prenesite nov operacijski sistem**{{< br >}} Prenesite operacijski sistem, "
+"ki ga želite namestiti. Za nekaj predlogov poiščite distribucije Linuxa za "
+"začetnike."
 
 #: content/install.md:27
 msgid ""

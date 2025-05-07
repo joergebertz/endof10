@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-06 01:59+0000\n"
-"PO-Revision-Date: 2025-05-04 15:50+0200\n"
+"PO-Revision-Date: 2025-05-06 20:37+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -293,13 +293,15 @@ msgstr "E-maillijst: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "Is de campagne actief op sociale media?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"We zijn op de Fediverse! Volg ons Mastodon-account en boost onze posts: "
+"https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -440,13 +442,9 @@ msgstr "DIY installatie"
 
 #: content/install.md:12
 msgid "We recommend getting in-person support for the best experience."
-msgstr ""
+msgstr "We bevelen in-person ondersteuning aan voor de beste ervaring."
 
 #: content/install.md:15
-#, fuzzy
-#| msgid ""
-#| "If you feel you're technically versed enough to do it yourself, here's a "
-#| "general guide to replace Windows 10 on your laptop."
 msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three steps needed for installing Linux. Once you "
@@ -454,7 +452,9 @@ msgid ""
 "can follow."
 msgstr ""
 "Als denkt dat u technisch ver genoeg bent om het zelf te doen, dan is hier "
-"een algemene gids om Windows 10 op uw laptop te vervangen."
+"een algemene gids met drie stappen die nodig zijn om Linux te installeren. "
+"Nadat u een distributie hebt gekozen dan zal hun website meer gedetailleerde "
+"handleidingen hebben die u kunt volgen."
 
 #: content/install.md:21
 msgid ""
@@ -472,6 +472,9 @@ msgid ""
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**Download een nieuw OS**{{< br >}} Download het besturingssysteem dat u "
+"wilt installeren. Zoek naar Linux distributies voor beginners om enige "
+"suggesties te krijgen."
 
 #: content/install.md:27
 msgid ""

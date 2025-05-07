@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-06 01:59+0000\n"
-"PO-Revision-Date: 2025-05-04 19:52+0300\n"
+"PO-Revision-Date: 2025-05-06 22:18+0300\n"
 "Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -295,13 +295,15 @@ msgstr "Posta listesi: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "Kampanya sosyal medyada etkin mi?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"Fedi evrenindeyiz! Mastodon hesabımızı takip edin ve gönderilerimizi "
+"boostlayın: https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -442,13 +444,9 @@ msgstr "Kendin kur"
 
 #: content/install.md:12
 msgid "We recommend getting in-person support for the best experience."
-msgstr ""
+msgstr "En iyi deneyim için yüz yüze destek almanızı öneririz."
 
 #: content/install.md:15
-#, fuzzy
-#| msgid ""
-#| "If you feel you're technically versed enough to do it yourself, here's a "
-#| "general guide to replace Windows 10 on your laptop."
 msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three steps needed for installing Linux. Once you "
@@ -456,8 +454,9 @@ msgid ""
 "can follow."
 msgstr ""
 "Teknik olarak bunu kendi başınıza yapacak kadar bilgili olduğunuzu "
-"düşünüyorsanız dizüstü bilgisayarınızda Windows 10’u değiştirmek için genel "
-"bir kılavuz burada."
+"düşünüyorsanız Linux kurmak için gerekli olabilecek üç adımı içeren bir "
+"kılavuz burada. Bir dağıtım seçtikten sonra, dağıtımın web sitesinde daha "
+"ayrıntılı kılavuzlar bulabilirsiniz."
 
 #: content/install.md:21
 msgid ""
@@ -475,6 +474,9 @@ msgid ""
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**Yeni bir işletim sistemi indirin**{{< br >}} Kurmak istediğiniz işletim "
+"sistemini indirin. Öneriler almak için yeni başlayanlara yönelik olabilecek "
+"Linux dağıtımlarına bir bakın."
 
 #: content/install.md:27
 msgid ""

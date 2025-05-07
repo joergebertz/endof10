@@ -10,15 +10,15 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-06 01:59+0000\n"
-"PO-Revision-Date: 2025-05-04 20:50+0200\n"
-"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
+"PO-Revision-Date: 2025-05-06 20:13+0200\n"
+"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.12.3\n"
+"X-Generator: Lokalize 22.12.3\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -297,13 +297,15 @@ msgstr "Llista de correu: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "La campanya està activa a les xarxes socials?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"Estem al Fedivers! Seguiu el nostre compte del Mastodon i impulseu les "
+"nostres publicacions: https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -330,7 +332,7 @@ msgstr ""
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
 msgstr ""
-"Ja tens un full de mà/poster publicitari de la campanya «Final del 10»?"
+"Ja tens un full de mà/cartell publicitari de la campanya «Final del 10»?"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
@@ -398,7 +400,7 @@ msgid ""
 "distro."
 msgstr ""
 "El compte oficial de «Final del 10» de les xarxes socials continua sent el "
-"més neutral possible (per exemple, «10 raons per canviar a Linux») i no "
+"més neutral possible (per exemple, «10 raons per a canviar al Linux») i no "
 "promou cap distribució específica."
 
 # skip-rule: t-acc_obe
@@ -449,13 +451,9 @@ msgstr "Instal·lació «fes-t'ho tu»"
 
 #: content/install.md:12
 msgid "We recommend getting in-person support for the best experience."
-msgstr ""
+msgstr "Recomanem obtenir suport presencial per a una experiència millor."
 
 #: content/install.md:15
-#, fuzzy
-#| msgid ""
-#| "If you feel you're technically versed enough to do it yourself, here's a "
-#| "general guide to replace Windows 10 on your laptop."
 msgid ""
 "If you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three steps needed for installing Linux. Once you "
@@ -463,7 +461,9 @@ msgid ""
 "can follow."
 msgstr ""
 "Si et sents tècnicament preparat per a fer-ho tu mateix, aquí hi ha una guia "
-"general per a reemplaçar el Windows 10 en el teu ordinador portàtil."
+"general amb els tres passos necessaris per a instal·lar el Linux. Un cop "
+"hagis triat una distribució, la seva web tindrà guies més detallades que "
+"podràs seguir."
 
 #: content/install.md:21
 msgid ""
@@ -481,6 +481,9 @@ msgid ""
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**Baixa un SO nou**{{< br >}} Baixa el sistema operatiu que vols instal·lar. "
+"Cerca distribucions Linux per a principiants per a obtenir alguns "
+"suggeriments."
 
 #: content/install.md:27
 msgid ""
@@ -656,15 +659,3 @@ msgstr ""
 "la web de KDE](mailto:kde-www@kde.org) (llista de correu pública) o vegeu la "
 "[Política de privadesa](https://kde.org/privacypolicy/) i els [Avisos legals]"
 "(https://kde.org/community/whatiskde/impressum/) per a més informació."
-
-#~ msgid ""
-#~ "**Download a new OS**{{< br >}} Download the operating system you want to "
-#~ "install. If you don't know which one you want yet, this website may help: "
-#~ "{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
-#~ "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /"
-#~ "buttonLink >}}"
-#~ msgstr ""
-#~ "**Baixa un SO nou**{{< br >}} Baixa el sistema operatiu que vols "
-#~ "instal·lar. Si encara no saps quin vols, aquest web et pot ajudar: {{< br "
-#~ ">}} {{< buttonLink href=\"https://distrochooser.de/\" class=\"btn_small "
-#~ "btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /buttonLink >}}"
