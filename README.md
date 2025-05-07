@@ -118,10 +118,10 @@ And the following fields from the
 - `description`: The name of the event.
 - `url`: The URL of the event.
 - `startDate`: The start date and local time of the event with
-  [UTC offset}(https://en.wikipedia.org/wiki/UTC_offset) as ISO 8601 string
+  [UTC offset](https://en.wikipedia.org/wiki/UTC_offset) as ISO 8601 string
   (see example above).
 - `endDate`: The end date and local time of the event with
-  [UTC offset}(https://en.wikipedia.org/wiki/UTC_offset) as ISO 8601 string
+  [UTC offset](https://en.wikipedia.org/wiki/UTC_offset) as ISO 8601 string
   (see example above).
 - `inLanguage`: The language of the event in 2-letter ISO 639-1 format.
 - `eventAttendanceMode`: The attendance mode of the event. Can be
