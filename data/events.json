@@ -455,8 +455,8 @@
   },
   {
     "name": "Tag des Umstiegs - Computerclub Itzehoe e.V.",
-    "startDate": "2025-05-31T09:00:00Z",
-    "endDate": "2025-05-31T15:00:00Z",
+    "startDate": "2025-05-31T11:00:00+02:00",
+    "endDate": "2025-05-31T17:00:00+02:00",
     "description": "Wir helfen Menschen von Windows auf Linux umzusteigen.",
     "inLanguage": "de",
     "url": "https://www.cciz.de/2025/05/tag-des-umstiegs/",
