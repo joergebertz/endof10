@@ -253,6 +253,20 @@
     "estimatedCost": "Spende - Was es Ihnen wert ist"
   },
   {
+    "name": "Computerclub Itzehoe e.V.",
+    "url": "https://www.cciz.de/",
+    "streetAddress": "Carl-Stein-Straße 32",
+    "postalCode": "25524",
+    "addressLocality": "Itzehoe",
+    "addressRegion": "Schleswig-Holstein",
+    "addressCountry": "DE",
+    "latitude": 53.938027,
+    "longitude": 9.501935,
+    "email": "info@cciz.de",
+    "openingHours": "Th 19:00-00:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "guteIT",
     "url": "https://guteIT.info",
     "streetAddress": "Klein Witzeetze 14",
