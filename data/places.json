@@ -512,6 +512,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Repair Cafe - Arcata, CA, USA",
+    "url": "https://www.facebook.com/profile.php?id=61574214775147",
+    "extendedAddress": "Arcata Community Center",
+    "streetAddress": "321 Dr. Martin Luther King Jr. Parkway",
+    "postalCode": "95521",
+    "addressLocality": "Arcata",
+    "addressRegion": "California",
+    "addressCountry": "US",
+    "latitude": 40.8644473,
+    "longitude": -124.0804256,
+    "openingHours": "Monthly 10:00-13:00, see website for details",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Mundane Data LLC",
     "url": "https://mundanedata.com",
     "streetAddress": "on-site/remote support",
