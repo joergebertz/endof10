@@ -1,4 +1,7 @@
+<link rel='stylesheet' href='https://unpkg.com/maplibre-gl@5.5.0/dist/maplibre-gl.css' />
+<script src='https://unpkg.com/maplibre-gl@5.5.0/dist/maplibre-gl.js'></script>
 {{ $filterCountry := .Get "country" }}
+<div id="map"></div>
 <ul class="events searchable" data-placeholder="{{ i18n "search.placeholder" }}">
 {{ range $place := .Site.Data.events }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}{{ if ge (time.AsTime .startDate) time.Now.UTC }}
 {{ $titleDateTimeStart := (time.Format ":time_long" .startDate) | printf "%s %s" (time.Format ":date_full" .startDate) }}
@@ -33,3 +36,14 @@
   </li>
 {{ end }}{{ end }}{{ end }}
 </ul>
+{{- with resources.Get "js/map.js" }}
+  <script type="module" src="{{ .RelPermalink }}"></script>
+{{- end }}
+<script type="module">
+{{- with resources.Get "js/map.js" }}
+import { addMap } from "{{ .RelPermalink }}";
+{{- end }}
+
+const events = {{ .Site.Data.events }};
+addMap(events, "map", "events");
+</script>

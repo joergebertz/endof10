@@ -1,0 +1,21 @@
+#map {
+    margin: 1em auto;
+    height: 500px;
+    max-width: 36rem;
+}
+
+.maplibregl-popup {
+    max-width: 400px;
+    font: 12px/20px 'Helvetica Neue', Arial, Helvetica, sans-serif;
+    color: black;
+    overflow: scroll;
+}
+
+.maplibregl-popup h2 {
+    margin-top: 1em;
+}
+
+.maplibregl-popup p {
+    line-height: 1.2;
+    margin: 0.5em auto;
+}
