@@ -248,8 +248,8 @@
   },
   {
     "name": "VHS Bad Aibling",
-    "startDate": "2025-05-13T15:00:00Z",
-    "endDate": "2025-05-13T18:00:00Z",
+    "startDate": "2025-05-13T15:00:00+02:00",
+    "endDate": "2025-05-13T18:00:00+02:00",
     "description": "Der Windows-10-Support läuft im Oktober aus! Was tun?",
     "inLanguage": "de",
     "url": "https://www.vhs-bad-aibling.de/kurse/edv-und-digitales/kurs/Der-Windows-10-Support-laeuft-im-Oktober-aus-Was-tun/W185",
