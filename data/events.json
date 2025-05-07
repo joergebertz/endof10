@@ -267,8 +267,8 @@
   },
   {
     "name": "Repair-Cafe Scharnstein (AT)",
-    "startDate": "2025-05-17T07:00:00Z",
-    "endDate": "2025-05-17T10:00:00Z",
+    "startDate": "2025-05-17T09:00:00+02:00",
+    "endDate": "2025-05-17T12:00:00+02:00",
     "description": "Modernisiere deinen ‚alten‘ Computer mit Linux",
     "inLanguage": "de",
     "url": "https://repaircafe-scharnstein.at/",
