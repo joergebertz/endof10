@@ -77,9 +77,9 @@ The places are stored in `data/events.json` and an entry in that array looks lik
 
 ```json
 {
-  "name": "Example Event",
-  "startDate": "2025-05-01T19:00:00Z",
-  "endDate": "2025-05-01T22:00:00Z",
+  "name": "Example Event in Germany, 10am to 1pm CEST (UTC+2)",
+  "startDate": "2025-05-01T10:00:00+02:00",
+  "endDate": "2025-05-01T13:00:00+02:00",
   "description": "We install Linux together.",
   "inLanguage": "de",
   "url": "https://example.com/",
@@ -117,8 +117,12 @@ And the following fields from the
 - `name`: The name of the event.
 - `description`: The name of the event.
 - `url`: The URL of the event.
-- `startDate`: The start date and time in UTC of the event as ISO 8601 string.
-- `endDate`: The end date and time in UTC of the event as ISO 8601 string.
+- `startDate`: The start date and local time of the event with
+  [UTC offset}(https://en.wikipedia.org/wiki/UTC_offset) as ISO 8601 string
+  (see example above).
+- `endDate`: The end date and local time of the event with
+  [UTC offset}(https://en.wikipedia.org/wiki/UTC_offset) as ISO 8601 string
+  (see example above).
 - `inLanguage`: The language of the event in 2-letter ISO 639-1 format.
 - `eventAttendanceMode`: The attendance mode of the event. Can be
   `https://schema.org/OfflineEventAttendanceMode` or
