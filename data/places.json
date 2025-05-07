@@ -552,7 +552,7 @@
   },
   {
     "name": "Scandinavian Hacking",
-    "url": "https://scandinavianhacking.se/",
+    "url": "https://scandinavianhacking.se",
     "streetAddress": "on-site/remote support",
     "postalCode": "43244",
     "addressLocality": "Varberg",
@@ -564,7 +564,7 @@
     "telephone": "+46708890727",
     "openingHours": "Booking only",
     "estimatedCost": "Free basics, other options upon agreement"
-  },
+  },
   {
     "name": "Thai Linux User Community",
     "url": "https://thailinux.techtransthai.org",
