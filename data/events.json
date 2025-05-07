@@ -335,6 +335,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linuxfika",
+    "startDate": "2025-05-24T09:30:00Z",
+    "endDate": "2025-05-24T14:00:00Z",
+    "description": "Installerar Linux på din dator med vår hjälp under en fika.",
+    "inLanguage": "SV",
+    "url": "https://defenestrera.hackrnspace.se",
+    "streetAddress": "Stadshustorget 10",
+    "postalCode": "98185",
+    "addressLocality": "Kiruna",
+    "addressRegion": "Norrbotten",
+    "addressCountry": "SE",
+    "latitude": 67.8490,
+    "longitude": 20.3043,
+    "email": "events+endof10@hackrnspace.se",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Quartiersmanagement Lannesdorf/Mehlem",
     "startDate": "2025-05-24T14:00:00Z",
     "endDate": "2025-05-24T18:00:00Z",
