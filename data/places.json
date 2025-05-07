@@ -551,6 +551,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Scandinavian Hacking",
+    "url": "https://scandinavianhacking.se/",
+    "streetAddress": "on-site/remote support",
+    "postalCode": "43244",
+    "addressLocality": "Varberg",
+    "addressRegion": "Halland",
+    "addressCountry": "SE",
+    "latitude": 57.108534,
+    "longitude": 12.243977,
+    "email": "ScandinavianHacking@protonmail.com",
+    "telephone": "+46708890727",
+    "openingHours": "Booking only",
+    "estimatedCost": "Free basics, other options upon agreement"
+  },
+  {
     "name": "Thai Linux User Community",
     "url": "https://thailinux.techtransthai.org",
     "streetAddress": "Jojo Café, 1359 Rama 4 Rd.",
@@ -593,20 +608,5 @@
     "telephone": "+19702368632",
     "openingHours": "Mornings and afternoons, local time",
     "estimatedCost": "Varies based on quantity, typically Free"
-  },
-  {
-    "name": "Scandinavian Hacking",
-    "url": "https://scandinavianhacking.se/",
-    "streetAddress": "on-site/remote support",
-    "postalCode": "432 44",
-    "addressLocality": "Varberg",
-    "addressRegion": "Halland",
-    "addressCountry": "SE",
-    "latitude": 57.108534,
-    "longitude": 12.243977,
-    "email": "ScandinavianHacking@protonmail.com",
-    "telephone": "+46708890727",
-    "openingHours": "Booking only",
-    "estimatedCost": "Free basics, other options upon agreement"
-  }
+  }
 ]
