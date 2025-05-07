@@ -593,6 +593,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Fablab Amersfoort",
+    "startDate": "2025-07-08T19:00:00Z",
+    "endDate": "2025-07-08T22:00:00Z",
+    "description": "Linux Install Fest",
+    "inLanguage": "NL",
+    "url": "https://www.fablabamersfoort.nl/2025/05/07/linux-install-fest/",
+    "streetAddress": "Heiligenbergerweg 34",
+    "postalCode": "3816AK",
+    "addressLocality": "Amersfoort",
+    "addressRegion": "Utrecht",
+    "addressCountry": "NL",
+    "latitude": 52.15430239330182,
+    "longitude": 5.397514412153294,
+    "estimatedCost": "Gratis"
+  },
+  {
     "name": "CCC + LUG Frankfurt",
     "startDate": "2025-08-30T10:00:00Z",
     "endDate": "2025-08-30T17:00:00Z",
