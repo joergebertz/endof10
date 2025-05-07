@@ -401,23 +401,6 @@
     "estimatedCost": "kostenlos (5€, falls USB-Stick mitgenommen werden soll)"
   },
   {
-    "name": "Tag des Umstiegs - Computerclub Itzehoe e.V.",
-    "startDate": "2025-05-31T11:00:00Z",
-    "endDate": "2025-05-31T17:00:00Z",
-    "description": "Wir helfen Menschen von Windows auf Linux umzusteigen.",
-    "inLanguage": "de",
-    "url": "https://www.cciz.de/2025/05/tag-des-umstiegs/",
-    "streetAddress": "Carl-Stein-Straße 32",
-    "postalCode": "25524",
-    "addressLocality": "Itzehoe",
-    "addressRegion": "Schleswig-Holstein",
-    "addressCountry": "DE",
-    "latitude": 53.938027,
-    "longitude": 9.501935,
-    "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-  },
-  {
     "name": "Taller de instalación y ayuda de GNU/Linux València",
     "startDate": "2025-05-30T15:00:00Z",
     "endDate": "2025-05-30T16:30:00Z",
@@ -449,6 +432,23 @@
     "longitude": 100.5256649,
     "email": "thailinuxusercommunity@pm.me",
     "telephone": "+66835267462",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Tag des Umstiegs - Computerclub Itzehoe e.V.",
+    "startDate": "2025-05-31T11:00:00Z",
+    "endDate": "2025-05-31T17:00:00Z",
+    "description": "Wir helfen Menschen von Windows auf Linux umzusteigen.",
+    "inLanguage": "de",
+    "url": "https://www.cciz.de/2025/05/tag-des-umstiegs/",
+    "streetAddress": "Carl-Stein-Straße 32",
+    "postalCode": "25524",
+    "addressLocality": "Itzehoe",
+    "addressRegion": "Schleswig-Holstein",
+    "addressCountry": "DE",
+    "latitude": 53.938027,
+    "longitude": 9.501935,
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
