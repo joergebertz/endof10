@@ -353,6 +353,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Repair Caf\u00e9 Bern",
+    "startDate": "2025-05-24T10:00:00+01:00",
+    "endDate": "2025-05-24T16:00:00+01:00",
+    "description": "Linux-Installation und -Support mit der Linux User Group Bern, im Rahmen des Repair Caf\u00e9",
+    "inLanguage": "de",
+    "url": "https://lugbe.ch/repair",
+    "streetAddress": "Speichergasse 4",
+    "postalCode": "3011",
+    "addressLocality": "Bern",
+    "addressRegion": "BE",
+    "addressCountry": "CH",
+    "latitude": 46.95055,
+    "longitude": 7.443441,
+    "email": "info@lugbe.ch",
+    "estimatedCost": "Kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Quartiersmanagement Lannesdorf/Mehlem",
     "startDate": "2025-05-24T14:00:00Z",
     "endDate": "2025-05-24T18:00:00Z",
