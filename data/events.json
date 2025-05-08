@@ -153,6 +153,8 @@
     "addressLocality": "Lima Metropolitana",
     "addressRegion": "Lima",
     "addressCountry": "Perú",
+    "latitude": "-12.13514764916559",
+    "longitude": "-77.02208939510359",
     "email": " csl@utec.edu.pe, acm@utec.edu.pe",
     "estimatedCost": "Gratuito (inscripciones cerradas)"
   },
@@ -517,6 +519,8 @@
     "addressLocality": "Guayaquil",
     "addressRegion": "Guayas",
     "addressCountry": "Ecuador",
+    "latitude": "-2.1811774705963103",
+    "longitude": "-79.90491247543991",
     "email": "contacto@flisolguayaquil.org",
     "estimatedCost": "Gratuito"
   },
