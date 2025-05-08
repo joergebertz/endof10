@@ -558,8 +558,8 @@
   },
   {
     "name": "VHS Köln",
-    "startDate": "2025-06-21T09:00:00Z",
-    "endDate": "2025-06-21T16:30:00Z",
+    "startDate": "2025-06-21T09:00:00+02:00",
+    "endDate": "2025-06-21T16:30:00+02:00",
     "description": "Linux für Eilige A-548005 ",
     "inLanguage": "de",
     "url": "https://vhs-koeln.de/Veranstaltung/titel-Linux+f%C3%BCr+Eilige/cmx68009edf1e430.html",
