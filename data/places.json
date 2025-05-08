@@ -409,6 +409,21 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "Port39 e.V.",
+    "url":"https://port39.de/",
+    "streetAddress": "Hafenstraße 20",
+    "postalCode": "18439",
+    "addressLocality": "Stralsund",
+    "addressRegion": "Mecklenburg-Vorpommern",
+    "addressCountry": "DE",
+    "latitude": 54.31250442735831,
+    "longitude": 13.10025693475415,
+    "email":"info@port39.de",
+    "telephone": "+4938316719593",
+    "openingHours": "Jeden Donnerstag ab 19.00 Uhr; jeden 2. und 4. Samstag im Monat ab 14 Uhr; Dauer variabel, meist min. ~4 Stunden. Zeitzone: CET/CEST",
+    "estimatedCost": "Free / Spende"
+  },
+  {
     "name": "Linux User Group",
     "url": "https://lug-vs.org",
     "streetAddress": "Am Krebsgraben 15",
