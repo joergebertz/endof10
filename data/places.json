@@ -495,6 +495,18 @@
     "estimatedCost": "Séance découverte gratuite, 12€ carte de membre Espace110 + 18 € inscription annuelle"
   },
   {
+    "name": "Sys IT DI Carlo Casoria",
+    "url": "https://www.sysit.it",
+    "streetAddress": "Via Roccarainola, 22",
+    "postalCode": "80033",
+    "addressLocality": "Cicciano",
+    "addressRegion": "Campania",
+    "addressCountry": "IT",
+    "email": "info@sysit.it",
+    "openingHours": "Su Appuntamento",
+    "estimatedCost": "Offerta libera"
+  },
+  {
     "name": "Associazione PCOfficina",
     "url": "https://pcofficina.org",
     "streetAddress": "via Pimentel 5",
