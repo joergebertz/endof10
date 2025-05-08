@@ -811,5 +811,23 @@
     "latitude": 48.59425418252043,
     "longitude": 8.873392539866835,
     "estimatedCost": "59,00 €"
+  },
+  {
+    "name": "Repair Caf\u00e9 Bern",
+    "startDate": "2025-12-06T10:00:00+02:00",
+    "endDate": "2025-12-06T16:00:00+02:00",
+    "description": "Linux-Installation und -Support mit der Linux User Group Bern, im Rahmen des Repair Caf\u00e9",
+    "inLanguage": "de",
+    "url": "https://lugbe.ch/repair",
+    "streetAddress": "Speichergasse 4",
+    "postalCode": "3011",
+    "addressLocality": "Bern",
+    "addressRegion": "BE",
+    "addressCountry": "CH",
+    "latitude": 46.95055,
+    "longitude": 7.443441,
+    "email": "info@lugbe.ch",
+    "estimatedCost": "Kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
 ]
