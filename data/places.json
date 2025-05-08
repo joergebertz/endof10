@@ -495,6 +495,21 @@
     "estimatedCost": "Séance découverte gratuite, 12€ carte de membre Espace110 + 18 € inscription annuelle"
   },
   {
+    "name": "association l'Artifaille",
+    "url": "https://artifaille.fr/",
+    "streetAddress": "Boulevard Aristide Briand",
+    "postalCode": "14000",
+    "addressLocality": "CAEN",
+    "addressRegion": "Normandie",
+    "addressCountry": "FR",
+    "latitude": 49.178412,
+    "longitude": -0.362269,
+    "email": "contact@artifaille.fr",
+    "telephone": "+33767179636",
+    "openingHours": "sur inscription à https://attendee.artifaille.fr/?page=calendar ; créneaux Lu,Me,Ve entre 13:30 et 19:00",
+    "estimatedCost": "cotisation annuelle 20€"
+  },
+  {
     "name": "Sys IT DI Carlo Casoria",
     "url": "https://www.sysit.it",
     "streetAddress": "Via Roccarainola, 22",
