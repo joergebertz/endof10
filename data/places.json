@@ -593,6 +593,21 @@
     "estimatedCost": "Donation"
   },
   {
+    "name": "Hakierspejs Łódź Hackerspace",
+    "url": "https://hs-ldz.pl",
+    "streetAddress": "Zielona 30 L.U. 3, 90-604 Łódź",
+    "postalCode": "90-604",
+    "addressLocality": "Centrum",
+    "addressRegion": "łódzkie",
+    "addressCountry": "PL",
+    "latitude": 51.769495331662185,
+    "longitude": 19.445205805582642,
+    "email": "info@hakierspejs.pl",
+    "telephone": "+48422032050",
+    "openingHours": "Typically 7-9PM on Tuesdays",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "hacKRNspace",
     "url": "https://hackrnspace.se",
     "streetAddress": "Midnattssolsvägen 23",
