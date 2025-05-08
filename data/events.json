@@ -593,8 +593,8 @@
   },
   {
     "name": "VHS Duisburg",
-    "startDate": "2025-06-28T11:00:00Z",
-    "endDate": "2025-06-28T15:00:00Z",
+    "startDate": "2025-06-28T11:00:00+02:00",
+    "endDate": "2025-06-28T15:00:00+02:00",
     "description": "Veranstaltung: Digitaltag – Nachhaltig digital",
     "inLanguage": "de",
     "url": "https://digitaltag.eu/aktion/nachhaltig-digital",
