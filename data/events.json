@@ -577,8 +577,8 @@
   },
   {
     "name": "VHS Herrenberg",
-    "startDate": "2025-06-28T09:00:00Z",
-    "endDate": "2025-06-28T15:00:00Z",
+    "startDate": "2025-06-28T09:00:00+02:00",
+    "endDate": "2025-06-28T15:00:00+02:00",
     "description": "Linux-Schnuppertag: Linux - eine Alternative zu Windows?!",
     "inLanguage": "de",
     "url": "https://www.vhs.herrenberg.de/programm/beruf.html?action%5B89%5D=course&courseId=481-C-6115050&rowIndex=0",
