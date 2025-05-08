@@ -712,22 +712,6 @@
     "estimatedCost": "kostenlos"
   },
   {
-    "name": "Repair-Café Oberhaching",
-    "startDate": "2025-10-22T18:00:00Z",
-    "endDate": "2025-10-22T20:00:00Z",
-    "description": "Der geht doch noch! Alte Computer und Laptops sicher nutzen!",
-    "inLanguage": "de",
-    "url": "https://www.vhs-oberhaching.de/programm/gesellschaft-leben/kategorie/Repair-Caf/13#inhalt",
-    "streetAddress": "Raiffeisenallee 6",
-    "postalCode": "82041",
-    "addressLocality": "Oberhaching",
-    "addressRegion": "Bayern",
-    "addressCountry": "DE",
-    "latitude": 48.030380843247556,
-    "longitude": 11.582784126927596,
-    "estimatedCost": "kostenlos"
-  },
-  {
     "name": "VHS Köln",
     "startDate": "2025-10-06T09:00:00Z",
     "endDate": "2025-10-08T16:30:00Z",
@@ -761,6 +745,22 @@
     "latitude": 48.59425418252043,
     "longitude": 8.873392539866835,
     "estimatedCost": "12,00 €"
+  },
+  {
+    "name": "Repair-Café Oberhaching",
+    "startDate": "2025-10-22T18:00:00Z",
+    "endDate": "2025-10-22T20:00:00Z",
+    "description": "Der geht doch noch! Alte Computer und Laptops sicher nutzen!",
+    "inLanguage": "de",
+    "url": "https://www.vhs-oberhaching.de/programm/gesellschaft-leben/kategorie/Repair-Caf/13#inhalt",
+    "streetAddress": "Raiffeisenallee 6",
+    "postalCode": "82041",
+    "addressLocality": "Oberhaching",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.030380843247556,
+    "longitude": 11.582784126927596,
+    "estimatedCost": "kostenlos"
   },
   {
     "name": "Repair-Café Oberhaching",
