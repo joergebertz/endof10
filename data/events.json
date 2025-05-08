@@ -17,7 +17,7 @@
   },
   {
     "name": "FLISoL Veracruz",
-    "startDate": "2025-04-24T9:00-06:00",
+    "startDate": "2025-04-24T09:00-06:00",
     "endDate": "2025-04-25T14:00-06:00",
     "description": "Festival Latinoamericano de Instalación de Software Libre. Evento de Difusión de Software Libre, en el cual contaremos con Ponencias, Talleres, Competencia de Programación, GameJam de Godot, y mucho más...",
     "inLanguage": "es",
@@ -82,7 +82,7 @@
   },
   {
     "name": "FLISoL CABA",
-    "startDate": "2025-04-26T9:00-03:00",
+    "startDate": "2025-04-26T09:00-03:00",
     "endDate": "2025-04-26T18:00-03:00",
     "description": "Festival Latinoamericano de Instalación de Software Libre",
     "inLanguage": "es",
@@ -100,7 +100,7 @@
   },
   {
     "name": "FLISoL San Juan",
-    "startDate": "2025-04-26T9:00-03:00",
+    "startDate": "2025-04-26T09:00-03:00",
     "endDate": "2025-04-26T14:00-03:00",
     "description": "Festival Latinoamercano de Instalación de Software Libre. Charlas, talleres e instalaciones de Software Libre.",
     "inLanguage": "es",
@@ -114,7 +114,7 @@
   },
   {
     "name": "FLISoL Córdoba",
-    "startDate": "2025-04-26T9:30-03:00",
+    "startDate": "2025-04-26T09:30-03:00",
     "endDate": "2025-04-26T19:00-03:00",
     "description": "Esta es la edición Córdoba Capital, Argentina del Flisol. El FLISoL (Festival Latinoamericano de Instalación de Software Libre) es el evento de difusión de software libre más grande de Latinoamérica. Se realiza desde 2005 y, desde 2008, tiene lugar el cuarto sábado de abril de cada año de manera simultánea en numerosas ciudades de América Latina y España.",
     "inLanguage": "es",
@@ -472,7 +472,7 @@
   },
   {
     "name": "FLISoL Ecuador - Guayaquil 2025",
-    "startDate": "2025-05-31T9:00-05:00",
+    "startDate": "2025-05-31T09:00-05:00",
     "endDate": "2025-05-31T17:00-05:00",
     "description": "Llegó el momento! 🚀 FLISoL Guayaquil 2025 abre sus puertas para ti, en el evento de tecnología libre más grande de Latinoamérica.",
     "inLanguage": "es",
