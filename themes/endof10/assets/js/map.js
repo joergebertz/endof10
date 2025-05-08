@@ -1,9 +1,23 @@
-const TILESET_URL = 'https://a.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png'
+let locale;
+let regionNames;
+
+function localizeCountry(country) {
+    if (!locale) {
+        locale = document.querySelector("html")?.getAttribute("lang") ?? navigator.language ?? "en";
+        regionNames = new Intl.DisplayNames(locale, { type: "region" });
+    }
+
+    try {
+        return regionNames?.of(country) || country;
+    } catch (error) {
+        return country;
+    }
+}
 
 function popupContentPlace(place) {
     return `
     <h2>${place.name ?? "-"}</h2>
-    <p>${place.streetAddress}, ${place.postalCode} ${place.addressLocality}, ${place.addressCountry}</p>
+    <p>${place.streetAddress}, ${place.postalCode} ${place.addressLocality}, ${localizeCountry(place.addressCountry)}</p>
     <p><strong>Open</strong>: ${place.openingHours}</p>
     <p><strong>Link</strong>: <a href="${place.url}">${place.url}</a></p>
     <p><strong>Email</strong>: <a href="mailto:${place.email ?? '-'}">${place.email ?? '-'}</a></p>
@@ -14,7 +28,7 @@ function popupContentEvent(place) {
     return `
     <h2>${place.name ?? "-"}</h2>
     <p>${place.description}</p>
-    <p>${place.streetAddress}, ${place.postalCode} ${place.addressLocality}, ${place.addressCountry}</p>
+    <p>${place.streetAddress}, ${place.postalCode} ${place.addressLocality}, ${localizeCountry(place.addressCountry)}</p>
     <p><strong>Start</strong>: ${place.startDate}</p>
     <p><strong>End</strong>: ${place.endDate}</p>
     <p><strong>Link</strong>: <a href="${place.url}">${place.url}</a></p>
@@ -45,7 +59,7 @@ export function addMap(places, containerId, type) {
             'sources': {
                 'raster-tiles': {
                     'type': 'raster',
-                    'tiles': [TILESET_URL],
+                    'tiles': ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
                     'tileSize': 256,
                     'attribution':
                         'Map data &copy; <a href="https://www.openstreetmap.org/about" target="_blank">OpenStreetMap</a> contributors'
@@ -113,7 +127,7 @@ export function addMap(places, containerId, type) {
         const search = document.querySelector(".search > input");
         if (search) {
             search.addEventListener("input", (event) => {
-                const needle = event.target.value;
+                const needle = event.target.value.toLowerCase();
                 const filtered = features.filter((feature) =>
                     feature.properties.description.toLowerCase().includes(needle));
                 map.getSource("places").setData({
