@@ -609,4 +609,18 @@
     "openingHours": "Mornings and afternoons, local time",
     "estimatedCost": "Varies based on quantity, typically Free"
   }
+   {
+    "name": "Sys IT DI Carlo Casoria",
+    "url": "https://www.sysit.it",
+    "streetAddress": "Via Roccarainola, 22",
+    "postalCode": "80033",
+    "addressLocality": "Cicciano",
+    "addressRegion": "Campania",
+    "addressCountry": "IT",
+    "latitude": 440.9610024,
+    "longitude": 15.14.5414798,
+    "email": "info@sysit.it",
+    "openingHours": "Su Appuntamento",
+    "estimatedCost": "Offerta libera"
+  },
 ]
