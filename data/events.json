@@ -612,8 +612,8 @@
   },
   {
     "name": "Fablab Amersfoort",
-    "startDate": "2025-07-08T19:00:00Z",
-    "endDate": "2025-07-08T22:00:00Z",
+    "startDate": "2025-07-08T19:00:00+02:00",
+    "endDate": "2025-07-08T22:00:00+02:00",
     "description": "Linux Install Fest",
     "inLanguage": "NL",
     "url": "https://www.fablabamersfoort.nl/2025/05/07/linux-install-fest/",
