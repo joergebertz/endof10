@@ -1,7 +1,7 @@
 <link rel='stylesheet' href='https://unpkg.com/maplibre-gl@5.5.0/dist/maplibre-gl.css' />
-<script src='https://unpkg.com/maplibre-gl@5.5.0/dist/maplibre-gl.js'></script>
 {{ $filterCountry := .Get "country" }}
 <div id="map"></div>
+<a href="#" id="loadMap">Show map</a>
 <ul class="places searchable" data-placeholder="{{ i18n "search.placeholder" }}">
 {{ range $place := .Site.Data.places }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}
   <li>
@@ -34,5 +34,9 @@ import { addMap } from "{{ .RelPermalink }}";
 {{- end }}
 
 const places = {{ .Site.Data.places }};
-addMap(places, "map", "place");
+
+document.querySelector("#loadMap").addEventListener("click", (event) => {
+    addMap(places, "map", "loadMap", "place")
+    event.preventDefault();
+});
 </script>
