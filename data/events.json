@@ -521,9 +521,9 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
-    "name": "Install Party",
-    "startDate": "2025-06-14T12:00:00Z",
-    "endDate": "2025-06-14T15:00:00Z",
+    "name": "Install Party in Platenlaase",
+    "startDate": "2025-06-14T14:00:00+02:00",
+    "endDate": "2025-06-14T17:00:00+02:00",
     "description": "Linux ausprobieren und installieren",
     "inLanguage": "de",
     "url": "https://guteIT.info/aktion.php#installJune",
