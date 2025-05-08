@@ -713,8 +713,8 @@
   },
   {
     "name": "VHS Köln",
-    "startDate": "2025-10-06T09:00:00Z",
-    "endDate": "2025-10-08T16:30:00Z",
+    "startDate": "2025-10-06T09:00:00+02:00",
+    "endDate": "2025-10-08T16:30:00+02:00",
     "description": "Linux proffesionell anwenden A-548002 BU ",
     "inLanguage": "de",
     "url": "https://vhs-koeln.de/Veranstaltung/titel-Linux+professionell+anwenden%3A+Einf%C3%BChrung/cmx66eaa73151f0b.html",
