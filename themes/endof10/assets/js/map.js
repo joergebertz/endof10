@@ -158,6 +158,8 @@ export function addMap(places, containerId, linkId, type) {
                 });
             }
         });
+    }).catch((error) => {
+        console.log(error);
+        toggleVisibility(containerId, linkId);
     });
-
 }

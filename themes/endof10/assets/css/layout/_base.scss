@@ -172,7 +172,6 @@ a:focus {
     overflow: hidden;
 }
 
-// Centered layout for the top section on pages with a title/subtitle
 main {
     h1 {
         margin-bottom: 0.6em;
@@ -195,4 +194,10 @@ main {
         display: block;
         margin: 1em auto;
     }
+}
+
+.center {
+    margin: 0em auto;
+    width: 100%;
+    text-align: center;
 }
