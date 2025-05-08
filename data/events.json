@@ -678,6 +678,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "LugBE Turrican Days",
+    "startDate": "2025-09-19T14:00:00+02:00",
+    "endDate": "2025-10-21T15:00:00+02:00",
+    "description": "Im Rahmen der Turrican Days, unserem j\u00e4hrlichen dreit\u00e4gigen Linux-Camp am Neuenburger See, ist jede:r willkommen, mit dem eigenen Computer vorbeizukommen. Wir installieren vor Ort Linux, geben Support und weiterf\u00fchrende Tipps.",
+    "inLanguage": "de",
+    "url": "https://lugbe.ch/turrican-days",
+    "streetAddress": "Centre scout Le Moulin, Chemin du Moulin 12",
+    "postalCode": "1588",
+    "addressLocality": "Cudrefin",
+    "addressRegion": "VD",
+    "addressCountry": "CH",
+    "latitude": 46.94955,
+    "longitude": 7.0199,
+    "email": "info@lugbe.ch",
+    "estimatedCost": "Kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Hannover",
     "startDate": "2025-09-20T10:00:00Z",
     "endDate": "2025-09-20T16:00:00Z",
