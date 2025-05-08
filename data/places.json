@@ -608,6 +608,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name":"Domin Software",
+    "url":"https://*dominsoftware.it*/",
+    "streetAddress":"Bartodzieje 51",
+    "postalCode":"97-515",
+    "addressLocality":"Masłowice",
+    "addressRegion":"Łódzkie",
+    "addressCountry":"PL",
+    "latitude":51.16934492412492,
+    "longitude":19.700801083795593,
+    "email":"*biuro@* <mailto:biuro@dso.biz.pl>*dominsoftware.it*",
+    "telephone":"+48666605081",
+    "openingHours":"Su,Mo,Tu,We,Th,Fr 09:00-16:00",
+    "estimatedCost":"50PLN+, free for teachers."
+  },
+  {
     "name": "hacKRNspace",
     "url": "https://hackrnspace.se",
     "streetAddress": "Midnattssolsvägen 23",
