@@ -42,6 +42,20 @@
     "estimatedCost": "130$ CAD, free for teachers and others under certain conditions. Guaranteed service including data backup and 1Y tech support."
   },
   {
+    "name": "Linux User Group Bern",
+    "url": "https://lugbe.ch/",
+    "streetAddress": "B\u00fchlstr. 57",
+    "postalCode": "3012",
+    "addressLocality": "Bern",
+    "addressRegion": "BE",
+    "addressCountry": "CH",
+    "latitude": 46.952724,
+    "longitude": 7.431921,
+    "email": "info@lugbe.ch",
+    "openingHours": "1. Donnerstag im Monat, 19-23 Uhr, im Rest. Casa d'Italia, 1. Stock",
+    "estimatedCost": "Kostenlos"
+  },
+  {
     "name": "brmlab, z.s.",
     "url": "https://brmlab.cz/",
     "streetAddress": "Pod Kapličkou 3155/20",
