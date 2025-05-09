@@ -253,6 +253,19 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "FabLab Nürnberg",
+    "url": "https://fablab-nuernberg.de/veranstaltungen/repaircafe",
+    "streetAddress": "Schwabacher  Str. 512",
+    "postalCode": "90763",
+    "addressLocality": "Fürth",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 49.437663,
+    "longitude": 10.992543,
+    "email": "kontakt@fablab-nuernberg.de",
+    "openingHours": "Jeden 2. Samstag in den geradzahligen Monaten (Februar, April, …)"
+  },
+  {
     "name": "Repair Cafe Hemmingen",
     "url": "https://www.reparatur-initiativen.de/repair-cafe-hemmingen-nds",
     "streetAddress": "Rathausplatz 1",
