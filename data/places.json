@@ -535,21 +535,6 @@
     "estimatedCost": "Free"
   },
   {
-    "name": "Atelier Linux Mulhouse",
-    "url": "https://linux-mulhouse.fr",
-    "streetAddress": "1 Avenue des Rives de l’Ill",
-    "postalCode": "68110",
-    "addressLocality": "Illzach",
-    "addressRegion": "Haut-Rhin",
-    "addressCountry": "FR",
-    "latitude": 47.77795,
-    "longitude": 7.35458,
-    "email": "contact@linux-mulhouse.fr",
-    "telephone": "+33389521881",
-    "openingHours": "SA 14:00-17:00",
-    "estimatedCost": "Séance découverte gratuite, 12€ carte de membre Espace110 + 18 € inscription annuelle"
-  },
-  {
     "name": "association l'Artifaille",
     "url": "https://artifaille.fr/",
     "streetAddress": "Boulevard Aristide Briand",
@@ -563,6 +548,21 @@
     "telephone": "+33767179636",
     "openingHours": "Lu, Me, Ve entre 13:30 et 19:00; Créneaux d'entre-aide sur inscription: https://attendee.artifaille.fr/?page=calendar",
     "estimatedCost": "cotisation annuelle 20€"
+  },
+  {
+    "name": "Atelier Linux Mulhouse",
+    "url": "https://linux-mulhouse.fr",
+    "streetAddress": "1 Avenue des Rives de l’Ill",
+    "postalCode": "68110",
+    "addressLocality": "Illzach",
+    "addressRegion": "Haut-Rhin",
+    "addressCountry": "FR",
+    "latitude": 47.77795,
+    "longitude": 7.35458,
+    "email": "contact@linux-mulhouse.fr",
+    "telephone": "+33389521881",
+    "openingHours": "SA 14:00-17:00",
+    "estimatedCost": "Séance découverte gratuite, 12€ carte de membre Espace110 + 18 € inscription annuelle"
   },
   {
     "name": "Libre à Quimperlé",
