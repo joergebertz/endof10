@@ -299,6 +299,24 @@
     "estimatedCost": "Gratuito"
   },
   {
+    "name": "Repair-Café Itzehoe",
+    "startDate": "2025-05-17T14:00:00+02:00",
+    "endDate": "2025-05-07T17:00:00+02:00",
+    "description": "Wir installieren Linux zusammen.",
+    "inLanguage": "de",
+    "url": "https://zero-waste-itzehoe.de/",
+    "streetAddress": "Adolf-Rohde-Str. 7",
+    "postalCode": "25524",
+    "addressLocality": "Itzehoe",
+    "addressRegion": "Deutschland",
+    "addressCountry": "DE",
+    "latitude": 48.13726,
+    "longitude": 11.57558,
+    "email": "info@zero-waste-itzehoe.de",
+    "estimatedCost": "kostenlos, gerne Spende",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Journées du Logiciel Libre 2025",
     "startDate": "2025-05-24T10:00:00+02:00",
     "endDate": "2025-05-25T18:00:00+02:00",
