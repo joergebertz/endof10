@@ -565,6 +565,21 @@
     "estimatedCost": "cotisation annuelle 20€"
   },
   {
+    "name": "Libre à Quimperlé",
+    "url": "https://libreaquimperle.netlib.re/",
+    "streetAddress": "Médiathèque de Quimperlé, place Saint Michel",
+    "postalCode": "29300",
+    "addressLocality": "Quimperlé",
+    "addressRegion": "Bretagne",
+    "addressCountry": "FR",
+    "latitude": 47.870082,
+    "longitude": -3.549139,
+    "email": "libreaquimperle@free.fr",
+    "telephone": "+33298988660",
+    "openingHours": "Fr,Sa 13:30-17:30",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "De.Mi. Consulting Srls",
     "url": "https://demicons.it/",
     "streetAddress": "Via della Grazia 18",
