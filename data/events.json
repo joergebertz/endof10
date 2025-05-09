@@ -328,8 +328,8 @@
     "addressLocality": "Lyon",
     "addressRegion": "Auvergne-Rhône-Alpes",
     "addressCountry": "FR",
-    "latitude":"45.732410",
-    "longitude":"4.831973",
+    "latitude": 45.732410,
+    "longitude": 4.831973,
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
