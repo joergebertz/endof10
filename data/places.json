@@ -465,6 +465,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux Usergroup Wilhelmshaven",
+    "url": "https://linux-whv.de",
+    "streetAddress": "Ubbostraße 1 (Ruscherei)",
+    "postalCode": "26386",
+    "addressLocality": "Wilhelmshaven",
+    "addressRegion": "Germany",
+    "addressCountry": "DE",
+    "latitude": 53.556990,
+    "longitude": 8.094160,
+    "email": "moin@linux-whv.de",
+    "openingHours": "1. Mittwoch im Monat 18:00-22:00 (Ruscherei), Termine Videokonferenzen auf der Website",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Kanthaus",
     "url": "https://kanthaus.online",
     "streetAddress": "Kantstraße 20",
