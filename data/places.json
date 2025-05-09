@@ -548,7 +548,7 @@
     "longitude": -0.362269,
     "email": "contact@artifaille.fr",
     "telephone": "+33767179636",
-    "openingHours": "sur inscription à https://attendee.artifaille.fr/?page=calendar ; créneaux Lu,Me,Ve entre 13:30 et 19:00",
+    "openingHours": "<a href=https://attendee.artifaille.fr/?page=calendar>Créneaux d'entre-aide sur inscription ; Lu, Me, Ve entre 13:30 et 19:00</a>",
     "estimatedCost": "cotisation annuelle 20€"
   },
   {
