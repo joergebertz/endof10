@@ -520,6 +520,21 @@
     "estimatedCost":"Free/Gratuit, cotisation optionnelle 20€"
   },
   {
+    "name": "GPUL - Grupo de Programadores e Usuarios de Linux",
+    "url": "https://gpul.org",
+    "streetAddress": "Facultade de Informática, Campus de Elviña, s/n",
+    "postalCode": "15071",
+    "addressLocality": "A Coruña",
+    "addressRegion": "Galicia",
+    "addressCountry": "ES",
+    "latitude": 43.332944,
+    "longitude": -8.411028,
+    "email": "info@gpul.org",
+    "telephone": "+34 881 01 1369",
+    "openingHours": "Mo-Fr 9:00-21:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Club Informatique Lassourie",
     "url": "http://lasourie29380.free.fr/",
     "streetAddress": "Passage Auguste Brizeux",
