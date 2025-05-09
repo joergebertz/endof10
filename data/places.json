@@ -566,6 +566,21 @@
     "estimatedCost": "cotisation annuelle 20€"
   },
   {
+    "name": "De.Mi. Consulting Srls",
+    "url": "https://demicons.it/",
+    "streetAddress": "Via della Grazia 18",
+    "postalCode": "40134",
+    "addressLocality": "Bologna",
+    "addressRegion": "Emilia Romagna",
+    "addressCountry": "IT",
+    "latitude": 44.5082,
+    "longitude": 11.3065,
+    "email": "demiconsultingx@gmail.com",
+    "telephone": "+393519474127",
+    "openingHours": "Mo-Sa 09:00-18:00",
+    "estimatedCost": "100€+"
+  },
+  {
     "name": "Sys IT DI Carlo Casoria",
     "url": "https://www.sysit.it",
     "streetAddress": "Via Roccarainola, 22",
