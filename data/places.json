@@ -558,8 +558,11 @@
     "postalCode": "80033",
     "addressLocality": "Cicciano",
     "addressRegion": "Campania",
-    "addressCountry": "IT",
+    "addressCountry": "NA",
+    "latitude": 40.9611556,
+    "longitude": 14.5418274,
     "email": "info@sysit.it",
+    "telephone": "+390818261548",
     "openingHours": "Su Appuntamento",
     "estimatedCost": "Offerta libera"
   },
