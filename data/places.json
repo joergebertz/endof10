@@ -567,6 +567,21 @@
     "estimatedCost": "Offerta libera"
   },
   {
+    "name": "Studio STAB",
+    "url": "https://www.studiostab.it/",
+    "streetAddress": "via Nazionale 79 Piano di Coreglia",
+    "postalCode": "55025",
+    "addressLocality": "Coreglia Antelminelli",
+    "addressRegion": "Toscana",
+    "addressCountry": "IT",
+    "latitude": 44.03434858154707,
+    "longitude": 10.496425111760587,
+    "email": "stefanoturri@studiostab.it",
+    "telephone": "+393470944742",
+    "openingHours": "Mo-Fr  08:30-12:00, 14:00-17:30",
+    "estimatedCost": "Offerta libera"
+  },
+  {
     "name": "Associazione PCOfficina",
     "url": "https://pcofficina.org",
     "streetAddress": "via Pimentel 5",
