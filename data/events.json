@@ -299,6 +299,24 @@
     "estimatedCost": "Gratuito"
   },
   {
+    "name": "Linux Repair Café in de Maakplaats van de Openbare Bibliotheek",
+    "startDate": "2025-05-17T13:00:00+02:00",
+    "endDate": "2025-05-17T16:00:00+02:00",
+    "description": "Geef je laptop een langer leven",
+    "inLanguage": "nl",
+    "url": "https://www.repaircafe.org/linux-repair-cafe/",
+    "streetAddress": "Makeplace OBA, Javaplein 2, Amsterdam-Oost",
+    "postalCode": "1094HW",
+    "addressLocality": "Amsterdam",
+    "addressRegion": "Noord-Holland",
+    "addressCountry": "NL",
+    "latitude": 52.3641781,
+    "longitude": 4.9388300,
+    "email": "linux @ repaircafe.org",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Café Itzehoe",
     "startDate": "2025-05-17T14:00:00+02:00",
     "endDate": "2025-05-07T17:00:00+02:00",
