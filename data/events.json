@@ -557,6 +557,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Party @ Chateauneuf-du-Faou (Bretagne)",
+    "startDate": "2025-06-14T12:00:00+02:00",
+    "endDate": "2025-05-14T16:00:00+02:00",
+    "description": "Découvrir, tester, installer Linux avec l'aide des bénévoles de Linux Quimper.",
+    "inLanguage": "fr",
+    "url": "https://linuxquimper.org/",
+    "streetAddress": "6, rue de Morlaix",
+    "postalCode": "12345",
+    "addressLocality": "Châteauneuf-du-Faou",
+    "addressRegion": "Bretagne",
+    "addressCountry": "FR",
+    "latitude": 48.199317,
+    "longitude": -3.822320,
+    "email": "contact@linuxquimper.org",
+    "telephone": "+33744611061",
+    "estimatedCost": "Gratuit",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Install Party in Platenlaase",
     "startDate": "2025-06-14T14:00:00+02:00",
     "endDate": "2025-06-14T17:00:00+02:00",
