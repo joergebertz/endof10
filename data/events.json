@@ -697,8 +697,8 @@
   },
   {
     "name": "Windows 10 End of Life Install Fest",
-    "startDate": "2025-09-13T11:00:00Z",
-    "endDate": "2025-09-13T16:30:00Z",
+    "startDate": "2025-09-13T11:00:00+01:00",
+    "endDate": "2025-09-13T16:30:00+01:00",
     "description": "Let's have fun installing Linux :)",
     "inLanguage": "en",
     "url": "https://www.meetup.com/dublin-linux-community/events/305751148/",
