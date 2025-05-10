@@ -550,6 +550,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Breizh Entropy",
+    "url": "https://wiki.breizh-entropy.org/",
+    "streetAddress": "134 Avenue Général Leclerc",
+    "postalCode": "35000",
+    "addressLocality": "Rennes",
+    "addressRegion": "Britanny",
+    "addressCountry": "FR",
+    "latitude": 48.113374,
+    "longitude": -1.637124,
+    "email": "contact@breizh-entropy.org",
+    "openingHours": "We 18:30-21:00",
+    "estimatedCost": "Prix libre"
+  },
+  {
     "name": "association l'Artifaille",
     "url": "https://artifaille.fr/",
     "streetAddress": "Boulevard Aristide Briand",
