@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-06 01:59+0000\n"
-"PO-Revision-Date: 2025-05-05 09:25+0200\n"
+"POT-Creation-Date: 2025-05-10 02:00+0000\n"
+"PO-Revision-Date: 2025-05-07 12:48+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
 "Language: fr\n"
@@ -302,13 +302,15 @@ msgstr "Liste de diffusion : https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "La campagne est-elle active sur les réseaux sociaux ?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"Nous sommes sur le Fediverse ! Suivez notre compte sur Mastodon et boostez "
+"nos messages : https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -459,43 +461,45 @@ msgid "DIY Install"
 msgstr "Guide d'installation « DIY » (Do It Yourself)"
 
 #: content/install.md:12
-msgid "We recommend getting in-person support for the best experience."
+msgid ""
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
 msgstr ""
 
-#: content/install.md:15
+#: content/install.md:17
+msgid ""
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
+msgstr ""
+
+#: content/install.md:20
 #, fuzzy
 #| msgid ""
-#| "If you feel you're technically versed enough to do it yourself, here's a "
-#| "general guide to replace Windows 10 on your laptop."
+#| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
+#| "make sure to back up any important data from the computer you're about to "
+#| "reinstall!{{< /box >}}"
 msgid ""
-"If you feel you're technically versed enough to do it yourself, here's a "
-"general guide with the three steps needed for installing Linux. Once you "
-"have picked a distribution, their website will have more detailed guides you "
-"can follow."
-msgstr ""
-"Si vous sentez que vous êtes techniquement assez expérimenté pour le faire "
-"vous-même, voici un guide général pour remplacer Windows 10 sur votre "
-"ordinateur portable."
-
-#: content/install.md:21
-msgid ""
-"{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
-"sure to back up any important data from the computer you're about to "
-"reinstall!{{< /box >}}"
+"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
+"important data from the computer you're about to reinstall!{{< /box >}}"
 msgstr ""
 "{{< box severity=\"warning\" >}}⚠️ **Effectuez des sauvegardes !** ⚠️ Avant de "
 "commencer, veuillez vous assurez d'avoir sauvegarder toutes les données "
 "importantes de l'ordinateur que vous êtes sur le point de réinstaller ! {{< /"
 "box >}}"
 
-#: content/install.md:24
+#: content/install.md:23
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**Téléchargez un nouveau système d'exploitation**{{< br >}} Téléchargez le "
+"système d'exploitation que vous souhaitez installer. Recherchez des "
+"distributions Linux pour les personnes débutantes afin d'obtenir des "
+"suggestions."
 
-#: content/install.md:27
+#: content/install.md:26
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -510,7 +514,7 @@ msgstr ""
 "href=\"https://rufus.ie/fr/\" class=\"btn_small btn_mt\" target=\"_blank\" "
 ">}}Télécharger Rufus →{{< /buttonLink >}}"
 
-#: content/install.md:33
+#: content/install.md:32
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -675,6 +679,23 @@ msgstr ""
 "[politique de confidentialité](https://kde.org/privacypolicy/) et les "
 "[mentions légales](https://kde.org/community/whatiskde/impressum/) pour plus "
 "d'informations."
+
+#~ msgid "We recommend getting in-person support for the best experience."
+#~ msgstr ""
+#~ "Nous vous recommandons d'obtenir une aide en personne pour une expérience "
+#~ "optimale."
+
+#~ msgid ""
+#~ "If you feel you're technically versed enough to do it yourself, here's a "
+#~ "general guide with the three steps needed for installing Linux. Once you "
+#~ "have picked a distribution, their website will have more detailed guides "
+#~ "you can follow."
+#~ msgstr ""
+#~ "Si vous sentez que vous êtes techniquement assez expérimenté pour le "
+#~ "faire vous-même, voici un guide général avec trois étapes nécessaires à "
+#~ "l'installation de Linux. Une fois que vous avez sélectionné une "
+#~ "distribution, leur site Internet vous présentera des guides plus "
+#~ "détaillés que vous pourrez suivre."
 
 #, fuzzy
 #~| msgid ""

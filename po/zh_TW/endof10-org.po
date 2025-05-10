@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-06 01:59+0000\n"
+"POT-Creation-Date: 2025-05-10 02:00+0000\n"
 "PO-Revision-Date: 2025-05-05 23:36+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -377,32 +377,32 @@ msgid "DIY Install"
 msgstr "自行安裝"
 
 #: content/install.md:12
-msgid "We recommend getting in-person support for the best experience."
-msgstr ""
-
-#: content/install.md:15
 msgid ""
-"If you feel you're technically versed enough to do it yourself, here's a "
-"general guide with the three steps needed for installing Linux. Once you "
-"have picked a distribution, their website will have more detailed guides you "
-"can follow."
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
 msgstr ""
 
-#: content/install.md:21
+#: content/install.md:17
 msgid ""
-"{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
-"sure to back up any important data from the computer you're about to "
-"reinstall!{{< /box >}}"
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
 msgstr ""
 
-#: content/install.md:24
+#: content/install.md:20
+msgid ""
+"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
+"important data from the computer you're about to reinstall!{{< /box >}}"
+msgstr ""
+
+#: content/install.md:23
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
 
-#: content/install.md:27
+#: content/install.md:26
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -411,7 +411,7 @@ msgid ""
 "target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
 
-#: content/install.md:33
+#: content/install.md:32
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-06 01:59+0000\n"
+"POT-Creation-Date: 2025-05-10 02:00+0000\n"
 "PO-Revision-Date: 2025-05-06 20:37+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -441,32 +441,33 @@ msgid "DIY Install"
 msgstr "DIY installatie"
 
 #: content/install.md:12
-msgid "We recommend getting in-person support for the best experience."
-msgstr "We bevelen in-person ondersteuning aan voor de beste ervaring."
-
-#: content/install.md:15
 msgid ""
-"If you feel you're technically versed enough to do it yourself, here's a "
-"general guide with the three steps needed for installing Linux. Once you "
-"have picked a distribution, their website will have more detailed guides you "
-"can follow."
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
 msgstr ""
-"Als denkt dat u technisch ver genoeg bent om het zelf te doen, dan is hier "
-"een algemene gids met drie stappen die nodig zijn om Linux te installeren. "
-"Nadat u een distributie hebt gekozen dan zal hun website meer gedetailleerde "
-"handleidingen hebben die u kunt volgen."
 
-#: content/install.md:21
+#: content/install.md:17
 msgid ""
-"{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
-"sure to back up any important data from the computer you're about to "
-"reinstall!{{< /box >}}"
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
+msgstr ""
+
+#: content/install.md:20
+#, fuzzy
+#| msgid ""
+#| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
+#| "make sure to back up any important data from the computer you're about to "
+#| "reinstall!{{< /box >}}"
+msgid ""
+"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
+"important data from the computer you're about to reinstall!{{< /box >}}"
 msgstr ""
 "{{< box severity=\"warning\" >}}⚠️ **Maak reservekopieën!** ⚠️ Zorg voordat u "
 "begint dat u een reservekopie maakt van alle belangrijke gegevens op de "
 "computer waarvan u op het punt staat deze opnieuw te installeren!{{< /box >}}"
 
-#: content/install.md:24
+#: content/install.md:23
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
@@ -476,7 +477,7 @@ msgstr ""
 "wilt installeren. Zoek naar Linux distributies voor beginners om enige "
 "suggesties te krijgen."
 
-#: content/install.md:27
+#: content/install.md:26
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -491,7 +492,7 @@ msgstr ""
 "ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Rufus ophalen→{{< /"
 "buttonLink >}}"
 
-#: content/install.md:33
+#: content/install.md:32
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -651,6 +652,20 @@ msgstr ""
 "Engels) of zie het [Privacybeleid (Engelstalig)](https://kde.org/"
 "privacypolicy/) en [Impressum](https://kde.org/community/whatiskde/"
 "impressum/) voor meer informatie."
+
+#~ msgid "We recommend getting in-person support for the best experience."
+#~ msgstr "We bevelen in-person ondersteuning aan voor de beste ervaring."
+
+#~ msgid ""
+#~ "If you feel you're technically versed enough to do it yourself, here's a "
+#~ "general guide with the three steps needed for installing Linux. Once you "
+#~ "have picked a distribution, their website will have more detailed guides "
+#~ "you can follow."
+#~ msgstr ""
+#~ "Als denkt dat u technisch ver genoeg bent om het zelf te doen, dan is "
+#~ "hier een algemene gids met drie stappen die nodig zijn om Linux te "
+#~ "installeren. Nadat u een distributie hebt gekozen dan zal hun website "
+#~ "meer gedetailleerde handleidingen hebben die u kunt volgen."
 
 #~ msgid ""
 #~ "**Download a new OS**{{< br >}} Download the operating system you want to "

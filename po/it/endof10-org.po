@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-06 01:59+0000\n"
+"POT-Creation-Date: 2025-05-10 02:00+0000\n"
 "PO-Revision-Date: 2025-05-02 08:52+0200\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -499,41 +499,40 @@ msgid "DIY Install"
 msgstr "Installazione fai da te"
 
 #: content/install.md:12
-msgid "We recommend getting in-person support for the best experience."
+msgid ""
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
 msgstr ""
 
-#: content/install.md:15
+#: content/install.md:17
+msgid ""
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
+msgstr ""
+
+#: content/install.md:20
 #, fuzzy
 #| msgid ""
-#| "If you feel you're technically versed enough to do it yourself, here's a "
-#| "general guide to replace Windows 10 on your laptop."
+#| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
+#| "make sure to back up any important data from the computer you're about to "
+#| "reinstall!{{< /box >}}"
 msgid ""
-"If you feel you're technically versed enough to do it yourself, here's a "
-"general guide with the three steps needed for installing Linux. Once you "
-"have picked a distribution, their website will have more detailed guides you "
-"can follow."
-msgstr ""
-"Se pensi di essere abbastanza esperto da poterlo fare da solo, ecco una "
-"guida generale per sostituire Windows 10 sul tuo computer portatile."
-
-#: content/install.md:21
-msgid ""
-"{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
-"sure to back up any important data from the computer you're about to "
-"reinstall!{{< /box >}}"
+"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
+"important data from the computer you're about to reinstall!{{< /box >}}"
 msgstr ""
 "{{< box severity=\"warning\" >}}⚠️ **Fai le copie di sicurezza!** ⚠️ Prima di "
 "iniziare, assicurati di aver creato delle copie di sicurezza di ogni dato "
 "importante presente sul computer su cui stai per reinstallare!{{< /box >}}"
 
-#: content/install.md:24
+#: content/install.md:23
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
 
-#: content/install.md:27
+#: content/install.md:26
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -548,7 +547,7 @@ msgstr ""
 "\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
 "Scarica Rufus →{{< /buttonLink >}}"
 
-#: content/install.md:33
+#: content/install.md:32
 #, fuzzy
 #| msgid ""
 #| "**Boot and install on your computer**{{< br >}} Boot your computer from "
@@ -720,6 +719,19 @@ msgstr ""
 "pubblica), oppure visionare la [politica di riservatezza](https://kde.org/"
 "privacypolicy/) e gli [avvisi legali](https://kde.org/community/whatiskde/"
 "impressum/)."
+
+#, fuzzy
+#~| msgid ""
+#~| "If you feel you're technically versed enough to do it yourself, here's a "
+#~| "general guide to replace Windows 10 on your laptop."
+#~ msgid ""
+#~ "If you feel you're technically versed enough to do it yourself, here's a "
+#~ "general guide with the three steps needed for installing Linux. Once you "
+#~ "have picked a distribution, their website will have more detailed guides "
+#~ "you can follow."
+#~ msgstr ""
+#~ "Se pensi di essere abbastanza esperto da poterlo fare da solo, ecco una "
+#~ "guida generale per sostituire Windows 10 sul tuo computer portatile."
 
 #, fuzzy
 #~| msgid ""

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-06 01:59+0000\n"
+"POT-Creation-Date: 2025-05-10 02:00+0000\n"
 "PO-Revision-Date: 2025-05-06 20:49+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -442,32 +442,33 @@ msgid "DIY Install"
 msgstr "Самостійне встановлення"
 
 #: content/install.md:12
-msgid "We recommend getting in-person support for the best experience."
-msgstr "Найкращим, на нашу думку, є особистий формат підтримки."
-
-#: content/install.md:15
 msgid ""
-"If you feel you're technically versed enough to do it yourself, here's a "
-"general guide with the three steps needed for installing Linux. Once you "
-"have picked a distribution, their website will have more detailed guides you "
-"can follow."
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
 msgstr ""
-"Якщо ви вважаєте себе досить обізнаним з технічного боку, щоб виконати усі "
-"дії самостійно, ось загальні настанови із трьома кроками, які потрібні для "
-"встановлення Linux. Після вибору дистрибутива ви зможете знайти докладні "
-"настанови на сайті цього дистрибутива."
 
-#: content/install.md:21
+#: content/install.md:17
 msgid ""
-"{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
-"sure to back up any important data from the computer you're about to "
-"reinstall!{{< /box >}}"
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
+msgstr ""
+
+#: content/install.md:20
+#, fuzzy
+#| msgid ""
+#| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
+#| "make sure to back up any important data from the computer you're about to "
+#| "reinstall!{{< /box >}}"
+msgid ""
+"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
+"important data from the computer you're about to reinstall!{{< /box >}}"
 msgstr ""
 "{{< box severity=\"warning\" >}}⚠️ **Створіть резервні копії!** ⚠️ Перш ніж "
 "почнете, не забудьте створити резервні копії усіх важливих даних з "
 "комп'ютера, систему на якому ви перевстановлюватимете!{{< /box >}}"
 
-#: content/install.md:24
+#: content/install.md:23
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
@@ -477,7 +478,7 @@ msgstr ""
 "хочете встановити. Пошукайте дистрибутиви Linux для початківців, щоб "
 "ознайомитися і з можливими варіантами."
 
-#: content/install.md:27
+#: content/install.md:26
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -492,7 +493,7 @@ msgstr ""
 "\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
 "Отримати Rufus →{{< /buttonLink >}}"
 
-#: content/install.md:33
+#: content/install.md:32
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -651,6 +652,20 @@ msgstr ""
 "org) (загальнодоступний список листування) або переглянути [Правила "
 "конфіденційності](https://kde.org/privacypolicy/) та [Юридичні повідомлення]"
 "(https://kde.org/community/whatiskde/impressum/), щоб дізнатися більше."
+
+#~ msgid "We recommend getting in-person support for the best experience."
+#~ msgstr "Найкращим, на нашу думку, є особистий формат підтримки."
+
+#~ msgid ""
+#~ "If you feel you're technically versed enough to do it yourself, here's a "
+#~ "general guide with the three steps needed for installing Linux. Once you "
+#~ "have picked a distribution, their website will have more detailed guides "
+#~ "you can follow."
+#~ msgstr ""
+#~ "Якщо ви вважаєте себе досить обізнаним з технічного боку, щоб виконати "
+#~ "усі дії самостійно, ось загальні настанови із трьома кроками, які "
+#~ "потрібні для встановлення Linux. Після вибору дистрибутива ви зможете "
+#~ "знайти докладні настанови на сайті цього дистрибутива."
 
 #~| msgid ""
 #~| "**Download a new OS**{{< br >}} Download the operating system you want "

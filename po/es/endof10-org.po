@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-06 01:59+0000\n"
+"POT-Creation-Date: 2025-05-10 02:00+0000\n"
 "PO-Revision-Date: 2025-05-07 17:56+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -445,33 +445,34 @@ msgid "DIY Install"
 msgstr "Instalación «Hazlo tú mismo»"
 
 #: content/install.md:12
-msgid "We recommend getting in-person support for the best experience."
-msgstr "Recomendamos obtener asistencia en persona para una mejor experiencia."
-
-#: content/install.md:15
 msgid ""
-"If you feel you're technically versed enough to do it yourself, here's a "
-"general guide with the three steps needed for installing Linux. Once you "
-"have picked a distribution, their website will have more detailed guides you "
-"can follow."
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
 msgstr ""
-"Si crees que tienes conocimientos técnicos suficientes para hacerlo por ti "
-"mismo, aquí tienes una guía general con los tres pasos necesarios para "
-"instalar Linux. Una vez que hayas elegido una distribución, podrás seguir "
-"guías más detalladas disponibles en su sitio web."
 
-#: content/install.md:21
+#: content/install.md:17
 msgid ""
-"{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
-"sure to back up any important data from the computer you're about to "
-"reinstall!{{< /box >}}"
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
+msgstr ""
+
+#: content/install.md:20
+#, fuzzy
+#| msgid ""
+#| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
+#| "make sure to back up any important data from the computer you're about to "
+#| "reinstall!{{< /box >}}"
+msgid ""
+"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
+"important data from the computer you're about to reinstall!{{< /box >}}"
 msgstr ""
 "{{< box severity=\"warning\" >}}⚠️ **¡Haz copias de seguridad!** ⚠️ Antes de "
 "empezar, ¡asegúrate de hacer una copia de seguridad de cualquier dato "
 "importante que exista en el equipo donde vas a hacer la instalación!{{< /box "
 ">}}"
 
-#: content/install.md:24
+#: content/install.md:23
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
@@ -481,7 +482,7 @@ msgstr ""
 "operativo que quieras instalar. Busca distribuciones de Linux para "
 "principiantes para obtener algunas sugerencias."
 
-#: content/install.md:27
+#: content/install.md:26
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -496,7 +497,7 @@ msgstr ""
 ">}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
 "target=\"_blank\" >}}Obtener Rufus →{{< /buttonLink >}}"
 
-#: content/install.md:33
+#: content/install.md:32
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -654,3 +655,18 @@ msgstr ""
 "(mailto:kde-www@kde.org) (lista de correo pública) o consultar la [Política "
 "de privacidad](https://kde.org/privacypolicy/) y las [Noticias legales]"
 "(https://kde.org/community/whatiskde/impressum/) para más información."
+
+#~ msgid "We recommend getting in-person support for the best experience."
+#~ msgstr ""
+#~ "Recomendamos obtener asistencia en persona para una mejor experiencia."
+
+#~ msgid ""
+#~ "If you feel you're technically versed enough to do it yourself, here's a "
+#~ "general guide with the three steps needed for installing Linux. Once you "
+#~ "have picked a distribution, their website will have more detailed guides "
+#~ "you can follow."
+#~ msgstr ""
+#~ "Si crees que tienes conocimientos técnicos suficientes para hacerlo por "
+#~ "ti mismo, aquí tienes una guía general con los tres pasos necesarios para "
+#~ "instalar Linux. Una vez que hayas elegido una distribución, podrás seguir "
+#~ "guías más detalladas disponibles en su sitio web."

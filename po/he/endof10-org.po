@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-06 01:59+0000\n"
-"PO-Revision-Date: 2025-05-05 15:41+0300\n"
+"POT-Creation-Date: 2025-05-10 02:00+0000\n"
+"PO-Revision-Date: 2025-05-09 16:52+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
 "Language: he\n"
@@ -42,31 +42,22 @@ msgstr ""
 "laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 
 #: content/_index.md:18
-#, fuzzy
-#| msgid ""
-#| "If you bought your computer after 2010, there's most likely no reason to "
-#| "throw it out. By just installing an up-to-date GNU/Linux operating system "
-#| "you can keep using it for years to come."
 msgid ""
 "If you bought your computer after 2010, there's most likely no reason to "
 "throw it out. By just installing an up-to-date Linux operating system you "
 "can keep using it for years to come."
 msgstr ""
 "אם קנית את המחשב שלך אחרי 2010, סביר להניח שאין סיבה לזרוק אותו. על ידי "
-"התקנת מערכת הפעלה עדכנית תואמת גנו/לינוקס אפשר להמשיך להשתמש בו עוד שנים "
-"רבות בעתיד."
+"התקנת מערכת הפעלה עדכנית תואמת לינוקס אפשר להמשיך להשתמש בו עוד שנים רבות "
+"בעתיד."
 
 #: content/_index.md:22
-#, fuzzy
-#| msgid ""
-#| "Installing an OS may sound difficult, but you don't have to go it alone! "
-#| "With any luck, there are people in your area ready to help!"
 msgid ""
 "Installing an operating system may sound difficult, but you don't have to do "
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
 "התקנת מערכת הפעלה עלולה להישמע כמו משימה מורכבת אבל אין סיבה להתמודד עם זה "
-"לבד! עם קצת מזל יתכן שיש אנשים בסביבתך שיוכלו לסייע!"
+"לבד. עם קצת מזל יתכן שיש אנשים בסביבתך שיוכלו לסייע!"
 
 #: content/_index.md:26
 msgid ""
@@ -184,7 +175,7 @@ msgstr "מתי אוכל לפרסם את המעבדה השכונתית או הח�
 
 #: content/contribute.md:11
 msgid "If you offer Linux help, you can add your location right now!"
-msgstr ""
+msgstr "אם יש לך דרך לספק עזרה עם לינוקס, אפשר להוסיף את המקום שלך כבר עכשיו!"
 
 #: content/contribute.md:13
 msgid ""
@@ -194,44 +185,38 @@ msgid ""
 "Send the information by email to endof10 [at] lists.posteo.de. If you can, "
 "help us out by providing that information in JSON format."
 msgstr ""
+"תיאור המידע שאנחנו צריכים [על מקומות](https://invent.kde.org/websites/"
+"endof10-org#places) ו[על אירועים](https://invent.kde.org/websites/endof10-"
+"org#events) נמצא בקובץ README במאגר ה־Git. אפשר לשלוח את הפרטים בדוא״ל אל "
+"endof10 [at] lists.posteo.de. אם אפשר, יסייע לנו מאוד אם הפרטים האלו יסופקו "
+"בתבנית JSON."
 
 #: content/contribute.md:20
-#, fuzzy
-#| msgid ""
-#| "If you have the technical know-how, you can help us out by providing that "
-#| "information in a [Merge Request changing the JSON of the End of 10 "
-#| "website's repository](https://invent.kde.org/websites/endof10-org/-/tree/"
-#| "master/data)."
 msgid ""
 "If you have the technical know-how, you can also make a [Merge Request]"
 "(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
 "the End Of 10 website's repository."
 msgstr ""
-"אם יש לך מיומנות טכנית בסיסית, אפשר לסייע לנו על ידי שליחת הפרטים האלה דרך "
-"[בקשת מיזוג/Merge Request לשינוי ה־JSON של מאגר אתר תום עידן ה־10](https://"
-"invent.kde.org/websites/endof10-org/-/tree/master/data)."
+"אם יש לך מיומנות טכנית, אפשר להגיש לנו [בקשת מיזוג/Merge Request](https://"
+"invent.kde.org/websites/endof10-org/-/tree/master/data) בעצמך למאגר אתר תום "
+"עידן ה־10."
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
 msgstr "איך אפשר להשתתף במסע הפרסום?"
 
 #: content/contribute.md:26
-#, fuzzy
-#| msgid "Please contact us so we can coordinate your efforts with ours."
 msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
-msgstr "נא ליצור קשר איתנו כדי שנוכל לתאם את המאמצים שלך עם שלנו."
+msgstr ""
+"יש מגוון דרכים להשתתף! נא ליצור איתנו כדי שנוכל לתאם את המאמצים שלך עם שלנו."
 
 #: content/contribute.md:28
-#, fuzzy
-#| msgid ""
-#| "Add repair cafes and independent computer shops offering GNU/Linux to our "
-#| "website"
 msgid ""
 "Put repair cafes and independent computer shops offering Linux support in "
 "touch with us"
-msgstr "להוסיף מעבדות שכונתיות וחנויות עצמאיות שמציעות גנו/לינוקס לאתר שלנו"
+msgstr "לקשר מעבדות שכונתיות וחנויות עצמאיות שמציעות תמיכה בלינוקס אלינו"
 
 #: content/contribute.md:29
 msgid "Organize an installation event and let us know about it"
@@ -249,10 +234,11 @@ msgstr "להפיץ חומרים בבתי קפה, חנויות, אוניברסי�
 #: content/contribute.md:32
 msgid "Boost the campaign's online presence by sharing our social media posts"
 msgstr ""
+"הגברת הנוכחות המקוונת של מסע הפרסום על ידי שיתוף הרשומות שלנו ברשתות החברתיות"
 
 #: content/contribute.md:33
 msgid "Translate the website (more below), campaign materials, etc."
-msgstr ""
+msgstr "תרגום האתר (פרטים נוספים להלן), חומרי פרסום וכו׳."
 
 #: content/contribute.md:34
 msgid ""
@@ -288,13 +274,15 @@ msgstr "רשימת דיוור: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "האם מסע הפרסום פעיל ברשתות החברתיות?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"אנחנו בפדיברס! אפשר לעקוב אחר חשבון המסטודון שלנו ולהפיץ את הרשומות שלנו: "
+"https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -310,7 +298,7 @@ msgstr ""
 
 #: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
-msgstr ""
+msgstr "לאיתור צוות השפה שלך: https://l10n.kde.org/team-infos.php?teamcode=he."
 
 #: content/contribute.md:58
 msgid ""
@@ -333,7 +321,7 @@ msgstr ""
 
 #: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
-msgstr ""
+msgstr "אנו עובדים על כרזות. יהיה כאן מידע על כך בקרוב."
 
 #: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
@@ -345,6 +333,9 @@ msgid ""
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
+"אתר תום עידן ה־10 ויחסי הציבור נשארים בכוונה לא מוכווני הפצה מסוימת. המטרה "
+"היא לפנות לציבור כמשפחת FOSS (תוכנה פתוחה וחופשית). אנו רוצים שמסע הפרסום "
+"והפעילויות ייצגו את כל הקהילות שלנו."
 
 #: content/contribute.md:73
 msgid ""
@@ -368,6 +359,8 @@ msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
+"למשל, אחת הפעילויות המתוכננות היא מסע הפרסום „רשימות ה־10” ברשתות החברתיות, "
+"עם תגית ההקבץ ‎`#EndOf10`. בהקשר הזה:"
 
 #: content/contribute.md:79
 msgid ""
@@ -375,24 +368,20 @@ msgid ""
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
 "distro."
 msgstr ""
+"החשבון הרשמי של תום עידן ה־10 נשאר נייטרלי ככל הניתן (למשל: „10 סיבות לעבור "
+"ללינוקס”) ולא מקדם אף הפצה מסוימת."
 
 #: content/contribute.md:80
-#, fuzzy
-#| msgid ""
-#| "A community may do outreach to end-users from their own social media "
-#| "account with a \"10 reasons to switch to \\<insert favorite distro here\\>"
-#| "\" while including the `#EndOf10` hashtag. However, in the list of "
-#| "reasons it would be unacceptable to disparage any other distro or FOSS "
-#| "community."
 msgid ""
 "Your community does outreach on social media with a \"10 reasons to switch "
 "to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
 "you promote your own work. However, it would be unacceptable to speak "
 "negatively about any other FOSS community's work."
 msgstr ""
-"קהילה יכולה לפנות למשתמשי הקצה דרך חשבונות הרשתות החברתיות שלה עם המסר „10 "
-"סיבות לעבור ל\\<הפצה כלשהי שחשובה לך\\>” בצירוף תגית ההקבץ ‚‎#EndOf10’. עם "
-"זאת, ברשימת הסיבות אין זה מקובל להלין על הפצה או קהילת קוד פתוח אחרות."
+"הקהילה שלך פונה למשתמשי הקצה דרך חשבונות הרשתות החברתיות שלה עם המסר „10 "
+"סיבות לעבור ל\\<מיזם שלך\\>” בצירוף תגית ההקבץ ‚‎#EndOf10’. ברשימת הסיבות "
+"מוטב לקדם את היצירה שלך. חשוב לציין שאין זה מקובל להלין על הפצה או עבודה של "
+"קהילת קוד פתוח אחרת."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -403,17 +392,12 @@ msgid "Events"
 msgstr "אירועים"
 
 #: content/events/_index.md:12
-#, fuzzy
-#| msgid ""
-#| "Here is a list of events that can help you installing Linux on your "
-#| "device. You can also look in [places](/places/) who provide help more "
-#| "regularly."
 msgid ""
 "Here is a list of events where you can get help with Linux. You can also "
 "look for [places](/places/) that provide help more regularly."
 msgstr ""
-"הנה רשימה של אירועים שיכולים לסייע לך להתקין לינוקס במכשיר שלך. אפשר גם "
-"לפנות אל [מקומות](/places/) שם מספקים סיוע באופן יותר שוטף."
+"הנה רשימה של אירועים שבהם אפשר לקבל עזרה עם לינוקס. אפשר גם לחפש [מקומות](/"
+"places/) שם מספקים סיוע באופן יותר שוטף."
 
 #: content/events/_index.md:17
 msgid ""
@@ -432,40 +416,41 @@ msgid "DIY Install"
 msgstr "התקנה בעצמך"
 
 #: content/install.md:12
-msgid "We recommend getting in-person support for the best experience."
+msgid ""
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
 msgstr ""
 
-#: content/install.md:15
+#: content/install.md:17
+msgid ""
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
+msgstr ""
+
+#: content/install.md:20
 #, fuzzy
 #| msgid ""
-#| "If you feel you're technically versed enough to do it yourself, here's a "
-#| "general guide to replace Windows 10 on your laptop."
+#| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
+#| "make sure to back up any important data from the computer you're about to "
+#| "reinstall!{{< /box >}}"
 msgid ""
-"If you feel you're technically versed enough to do it yourself, here's a "
-"general guide with the three steps needed for installing Linux. Once you "
-"have picked a distribution, their website will have more detailed guides you "
-"can follow."
-msgstr ""
-"אם לדעתך יש לך את הכישורים הנדרשים להתקין לבד, הנה מדריך כללי להחלפת Windows "
-"10 במחשב הנייד שלך."
-
-#: content/install.md:21
-msgid ""
-"{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, make "
-"sure to back up any important data from the computer you're about to "
-"reinstall!{{< /box >}}"
+"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
+"important data from the computer you're about to reinstall!{{< /box >}}"
 msgstr ""
 "{{< box severity=\"warning\" >}}⚠️ **חשוב לגבות!** ⚠️ לפני שמתחילים, חשוב "
 "לוודא שגיבית את כל הנתונים החשובים מהמחשב שמיועד להתקנה מחדש!{{< /box >}}"
 
-#: content/install.md:24
+#: content/install.md:23
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**הורדת מערכת הפעלה חדשה**{{< br >}} נא להוריד את מערכת ההפעלה שברצונך "
+"להתקין. כדאי לחפש אחר הפצות לינוקס למתחילים כדי לקבל הצעות בנושא."
 
-#: content/install.md:27
+#: content/install.md:26
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -479,13 +464,7 @@ msgstr ""
 "\" class=\"btn_small btn_mt\" target=\"_blank\" >}}להורדת Rufus ←{{< /"
 "buttonLink >}}"
 
-#: content/install.md:33
-#, fuzzy
-#| msgid ""
-#| "**Boot and install on your computer**{{< br >}} Boot your computer from "
-#| "USB you will need to know the correct keyboard combination beforehand. "
-#| "Then follow the instructions, and voilà! Welcome to your new, old "
-#| "computer!"
+#: content/install.md:32
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -493,9 +472,10 @@ msgid ""
 "have a back up of the files you want to keep. Follow the instructions, and "
 "voilà! Welcome to your new, old computer!"
 msgstr ""
-"**להפעיל מחדש ולהתקין על המחשב**{{< br >}} יש להעלות את המחשב מה־USB רצוי "
-"להכיר את צירוף המקשים המתאים לפני כן. לאחר מכן לעקוב אחר ההוראות והיאח! ברוך "
-"בואך למחשב החדש-ישן שלך!"
+"**להפעיל מחדש ולהתקין על המחשב**{{< br >}} יש להעלות את המחשב מכונן ה־USB "
+"שלך. חשוב להכיר את צירוף המקשים המתאים לפני כן. בנקודה הזאת כל הנתונים "
+"שבמחשב שלך ישוכתבו, לכן חשוב לגבות את הקבצים שחשוב לך לשמור. להמשיך לעקוב "
+"אחר ההוראות והיאח! ברוך בואך למחשב החדש-ישן שלך!"
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
@@ -506,20 +486,13 @@ msgid "Places"
 msgstr "מקומות"
 
 #: content/places/_index.md:12
-#, fuzzy
-#| msgid ""
-#| "Here is a list of repair cafes, independent shops, organizations, groups "
-#| "and collectives that can help you installing Linux on your device. Also "
-#| "take a look at the [events](/events/) that can help you with installing "
-#| "Linux."
 msgid ""
 "Here is a list of repair cafes, independent shops, organizations, groups and "
 "collectives where you can get help with Linux on a regular basis. Also take "
 "a look at the [events](/events/)."
 msgstr ""
 "הנה רשימה של מעבדות שכונתיות, חנויות עצמאיות, ארגונים, קבוצות ועמותות "
-"שיכולים לסייע לך להתקין לינוקס במכשיר שלך. כדאי גם לעיין ב[אירועים](/"
-"events/) שיכולים לסייע לך להתקין לינוקס."
+"שיכולים לסייע לך עם לינוקס באופן שוטף. כדאי גם לעיין ב[אירועים](/events/)."
 
 #: content/places/_index.md:18
 msgid ""
@@ -645,6 +618,22 @@ msgstr ""
 "עם [מנהלי האתרים של KDE](mailto:kde-www@kde.org) (רשימת דיוור ציבורים) או "
 "לפנות אל [מדיניות הפרטיות](https://kde.org/privacypolicy/) וה[הכרזות "
 "המשפטיות](https://kde.org/community/whatiskde/impressum/) לקבלת מידע נוסף."
+
+#~ msgid "We recommend getting in-person support for the best experience."
+#~ msgstr "אנו ממליצים לקבל תמיכה אנושית לחווייה מיטבית."
+
+#~| msgid ""
+#~| "If you feel you're technically versed enough to do it yourself, here's a "
+#~| "general guide to replace Windows 10 on your laptop."
+#~ msgid ""
+#~ "If you feel you're technically versed enough to do it yourself, here's a "
+#~ "general guide with the three steps needed for installing Linux. Once you "
+#~ "have picked a distribution, their website will have more detailed guides "
+#~ "you can follow."
+#~ msgstr ""
+#~ "אם המיומנות הטכנית שלך מספקת כדי לעשות זאת בעצמך, הנה מדריך כללי עם שלושה "
+#~ "צעדים שנחוצים להתקנת לינוקס. לאחר שבחרת הפצה, באתר שלה יופיעו פרטים "
+#~ "נוספים שינחו אותך מה יש לבצע."
 
 #~| msgid ""
 #~| "**Download a new OS**{{< br >}} Download the operating system you want "
