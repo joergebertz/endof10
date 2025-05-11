@@ -4,13 +4,13 @@
 # version 3 or later versions approved by the membership of KDE e.V.
 #
 # SPDX-FileCopyrightText: 2025 Antoni Bella Pérez <antonibella5@yahoo.com>
-# SPDX-FileCopyrightText: 2025 Josep M. Ferrer <txemaq@gmail.com>
+# Josep M. Ferrer <txemaq@gmail.com>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-10 02:00+0000\n"
-"PO-Revision-Date: 2025-05-06 20:13+0200\n"
+"PO-Revision-Date: 2025-05-10 11:07+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -455,26 +455,27 @@ msgid ""
 "you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three main steps needed to install Linux."
 msgstr ""
+"Recomanem obtenir suport presencial per a una experiència millor. No obstant "
+"això, si et sents tècnicament prou capaç de fer-ho tu mateix, aquí hi ha una "
+"guia general amb els tres passos principals necessaris per a instal·lar el "
+"Linux."
 
 #: content/install.md:17
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
 msgstr ""
+"Un cop hagis triat una distribució, la seva web tindrà guies més detallades "
+"que podràs seguir."
 
 #: content/install.md:20
-#, fuzzy
-#| msgid ""
-#| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
-#| "make sure to back up any important data from the computer you're about to "
-#| "reinstall!{{< /box >}}"
 msgid ""
 "{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
 "important data from the computer you're about to reinstall!{{< /box >}}"
 msgstr ""
-"{{< box severity=\"warning\" >}}⚠️ **Fes una còpia de seguretat!** ⚠️ Abans de "
-"començar, assegura't de fer una còpia de seguretat de qualsevol dada "
-"important de l'ordinador que estàs a punt de reinstal·lar!{{< /box >}}"
+"{{< box severity=\"warning\" >}}Abans de començar, assegura't de fer una "
+"còpia de seguretat de qualsevol dada important de l'ordinador que estàs a "
+"punt de reinstal·lar!{{< /box >}}"
 
 #: content/install.md:23
 msgid ""
@@ -660,17 +661,3 @@ msgstr ""
 "la web de KDE](mailto:kde-www@kde.org) (llista de correu pública) o vegeu la "
 "[Política de privadesa](https://kde.org/privacypolicy/) i els [Avisos legals]"
 "(https://kde.org/community/whatiskde/impressum/) per a més informació."
-
-#~ msgid "We recommend getting in-person support for the best experience."
-#~ msgstr "Recomanem obtenir suport presencial per a una experiència millor."
-
-#~ msgid ""
-#~ "If you feel you're technically versed enough to do it yourself, here's a "
-#~ "general guide with the three steps needed for installing Linux. Once you "
-#~ "have picked a distribution, their website will have more detailed guides "
-#~ "you can follow."
-#~ msgstr ""
-#~ "Si et sents tècnicament preparat per a fer-ho tu mateix, aquí hi ha una "
-#~ "guia general amb els tres passos necessaris per a instal·lar el Linux. Un "
-#~ "cop hagis triat una distribució, la seva web tindrà guies més detallades "
-#~ "que podràs seguir."

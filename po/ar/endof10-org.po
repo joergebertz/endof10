@@ -1,0 +1,621 @@
+#
+# SPDX-FileCopyrightText: 2025 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: websites-endof10-org 1.0\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-05-10 02:00+0000\n"
+"PO-Revision-Date: 2025-05-10 12:22+0400\n"
+"Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
+"Language-Team: ar\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"X-Generator: Lokalize 23.08.5\n"
+
+#: config.yaml:0 content/_index.md:0
+msgid "End of 10"
+msgstr "نهاية ويندوز 10"
+
+#: content/_index.md:5
+msgid ""
+"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for Windows "
+"10 ends on October 14, 2025."
+msgstr ""
+"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} سينتهي دعم ويندوز 10 "
+"في الرابع عشر من أكتوبر 2025."
+
+#: content/_index.md:9
+msgid "Microsoft wants you to buy a new computer."
+msgstr "ترغب مايكروسوفت في أن تشتري حاسوبًا جديدًا."
+
+#: content/_index.md:11
+msgid ""
+"But what if you could make your current one fast and secure again? {{< /md "
+">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
+"new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+msgstr ""
+"ولكن، ماذا لو أمكنك جعل حاسوبك الحالي سريعًا وآمنًا من جديد؟ {{< /md >}}{{< /"
+"div >}} {{< div >}}{{< md >}} ![استعمل حاسوبك القديم ولكن ببرمجيات جديدة "
+"وحديثة.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+
+#: content/_index.md:18
+msgid ""
+"If you bought your computer after 2010, there's most likely no reason to "
+"throw it out. By just installing an up-to-date Linux operating system you "
+"can keep using it for years to come."
+msgstr ""
+"إن اشتريت حاسوبك بعد عام 2010، فغالبًا لا مبرر للتخلص منه. يمكنك أن تواصل "
+"استعماله لسنوات طوال بمجرد أن تنصّب نظام تشغيل لينكس مُحدّثًا."
+
+#: content/_index.md:22
+msgid ""
+"Installing an operating system may sound difficult, but you don't have to do "
+"it alone. With any luck, there are people in your area ready to help!"
+msgstr ""
+"قد يبدو تنصيب نظام تشغيل أمرًا عسيرًا، ولكن لا يتعيّن عليك أن تقوم به وحدك. "
+"لعلّك تجدُ في محيطك من هم على أهبة الاستعداد ليساعدوك!"
+
+#: content/_index.md:26
+msgid ""
+"{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
+"you&nbsp;→{{< /buttonLink >}}"
+msgstr ""
+"{{< buttonLink class=\"large\" href=\"/places\" >}}ابحث عمن يساعدك&nbsp;"
+"→{{< /buttonLink >}}"
+
+#: content/_index.md:28
+msgid "[Install Linux yourself →](/install)"
+msgstr "[نصّب لينكس بنفسك →](/install)"
+
+#: content/_index.md:30
+msgid ""
+"{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
+"computer alive after Windows&nbsp;10?{{< /p >}}"
+msgstr ""
+"{{< div class=\"card\" >}} {{< p >}}هل تود أن تساعد الآخرين ليبقوا حواسيبهم "
+"عاملة بعد توقف دعم ويندوز&nbsp;10؟{{< /p >}}"
+
+#: content/_index.md:33
+msgid ""
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
+"collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+msgstr ""
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}سجّل مبادرتك للإصلاح&nbsp;"
+"→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#: content/_index.md:36
+msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
+msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
+
+#: content/_index.md:38
+msgid "**5 Reasons** to upgrade your old computer to Linux"
+msgstr "**خمسة أسباب** تدعوك لترقية حاسوبك القديم إلى لينكس"
+
+#: content/_index.md:40
+msgid ""
+"**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. Repair "
+"cafes will often help you for free. Software updates are also free, forever. "
+"You can of course show your support for both with donations!"
+msgstr ""
+"**أقل كلفةً بكثير**{{< br >}} يُكلّف الحاسوب المحمول الجديد مالًا وفيرًا، وأما "
+"مقاهي الإصلاح فغالبًا ما تساعدك مجانًا. كما أن تحديثات البرامج مجانية هي "
+"الأخرى، وإلى الأبد، وبالطبع يمكنك أن تُعرب عن دعمك لكليهما بالتبرع!"
+
+#: content/_index.md:44
+msgid ""
+"**No ads, no spying**{{< br >}} Windows comes with lots of ads and spyware "
+"nowadays, slowing down your computer and increasing your energy bill."
+msgstr ""
+"**لا إعلانات ولا تجسس**{{< br >}} يأتي ويندوز في أيامنا هذه مثقلًا بالإعلانات "
+"وبرامج التجسس، مما يُبطئ حاسوبك ويرفع فاتورة استهلاكك للطاقة."
+
+#: content/_index.md:47
+msgid ""
+"**Good for the planet**{{< br >}} Production of a computer accounts for 75+% "
+"of carbon emissions over its lifecycle. Keeping a functioning device longer "
+"is a hugely effective way to reduce emissions."
+msgstr ""
+"**نافعٌ لكوكبنا**{{< br >}} يستأثر إنتاج الحاسوب الواحد بأكثر من 75٪ من "
+"انبعاثات الكربون طوال دورة حياته، لذا فإن إبقاءك على جهاز صالح للعمل مدة "
+"أطول يُعدّ وسيلة فعّالة لخفض الانبعاثات."
+
+#: content/_index.md:51
+msgid ""
+"**Community support**{{< br >}} If you have any issues with your computer, "
+"the local repair cafe and independent computer shop are there for you. You "
+"can find community support in online forums, too."
+msgstr ""
+"**دعمٌ مجتمعي**{{< br >}} إن واجهتك أي مشكلات في حاسوبك، تجد مقهى الإصلاح "
+"المحلي ومتجر الحواسيب المستقل في خدمتك. كما يمكنك أن تلتمس الدعم المجتمعي في "
+"المنتديات المتوفرة عبر الإنترنت."
+
+#: content/_index.md:55
+msgid ""
+"**User control**{{< br >}} You are in control of the software, not "
+"companies. Use your computer how you want, for as long as you want."
+msgstr ""
+"**التحكم للمستخدم**{{< br >}} أنت من يتحكم في البرنامج، لا الشركات. استعمل "
+"حاسوبك كيفما تشاء، وللمدة التي تشاء."
+
+#: content/_index.md:59
+msgid "Convinced?"
+msgstr "هل اقتنعت؟"
+
+#: content/_index.md:61
+msgid ""
+"Then find your closest repair cafe or independent computer shop and enjoy "
+"your brand-new, old computer!"
+msgstr ""
+"إذن ابحث عن أقرب مقهى إصلاح أو متجر حواسيب مستقل إليك، واستمتع بحاسوبك "
+"القديم وقد عاد جديدًا!"
+
+#: content/_index.md:64
+msgid ""
+"{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
+"buttonLink >}}"
+msgstr ""
+"{{< buttonLink href=\"/places\" >}}أصلِح حاسوبك القديم&nbsp;→{{< /buttonLink "
+">}}"
+
+#: content/contribute.md:0
+msgid "Contribute"
+msgstr "ساهم"
+
+#: content/contribute.md:0
+msgid "Add a place or event"
+msgstr "أضِف مكانًا أو فعالية"
+
+#: content/contribute.md:9
+msgid ""
+"When can I publish our repair café or independent computer shop at endof10."
+"org?"
+msgstr ""
+"متى يمكنني أن أنشر معلومات عن مقهى الإصلاح أو متجر الحواسيب المستقل التابع "
+"لنا على موقع endof10.org؟"
+
+#: content/contribute.md:11
+msgid "If you offer Linux help, you can add your location right now!"
+msgstr "إن كنت تقدم مساعدة متعلقة بلينكس، يمكنك أن تضيف موقعك فورًا!"
+
+#: content/contribute.md:13
+msgid ""
+"A description of the information we need [for places](https://invent.kde.org/"
+"websites/endof10-org#places) and [for events](https://invent.kde.org/"
+"websites/endof10-org#events) can be found at the Git repository's README. "
+"Send the information by email to endof10 [at] lists.posteo.de. If you can, "
+"help us out by providing that information in JSON format."
+msgstr ""
+"تجدُ وصفًا للمعلومات التي نطلبها [للأماكن](https://invent.kde.org/websites/"
+"endof10-org#places) و[للفعاليات](https://invent.kde.org/websites/endof10-"
+"org#events) في ملف README الخاص بمستودع جِت. أرسل لنا هذه المعلومات عبر "
+"البريد الإلكتروني إلى endof10 [at] lists.posteo.de. وإن أمكنك، ساعدنا "
+"بتزويدنا بتلك المعلومات بصيغة JSON."
+
+#: content/contribute.md:20
+msgid ""
+"If you have the technical know-how, you can also make a [Merge Request]"
+"(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
+"the End Of 10 website's repository."
+msgstr ""
+"إن كانت لديك الخبرة التقنية، يمكنك أيضًا أن تُقدّم [طلب دمج](https://invent.kde."
+"org/websites/endof10-org/-/tree/master/data) بنفسك إلى مستودع موقع «نهاية "
+"ويندوز 10»."
+
+#: content/contribute.md:24
+msgid "How can I get involved with the campaign?"
+msgstr "كيف لي أن أشارك في الحملة؟"
+
+#: content/contribute.md:26
+msgid ""
+"There are many ways to get involved! Contact us so we can coordinate your "
+"efforts with ours."
+msgstr "سبل المشاركة عديدة! تواصل معنا حتى ننسق جهودك مع جهودنا."
+
+#: content/contribute.md:28
+msgid ""
+"Put repair cafes and independent computer shops offering Linux support in "
+"touch with us"
+msgstr "صِلنا بمقاهي الإصلاح ومتاجر الحواسيب المستقلة التي تقدم دعمًا للينكس"
+
+#: content/contribute.md:29
+msgid "Organize an installation event and let us know about it"
+msgstr "نظّم فعالية تنصيب وأعلمنا بها"
+
+#: content/contribute.md:30
+msgid "Design materials for new users such as guides, promotional flyers, etc."
+msgstr ""
+"صمّم موادًا للمستخدمين الجدد كالأدلة الإرشادية والمنشورات الترويجية وغيرها."
+
+#: content/contribute.md:31
+msgid ""
+"Distribute materials in cafes, shops, universities, schools in your area"
+msgstr "وزّع هذه المواد في المقاهي، والمتاجر، والجامعات، والمدارس في محيطك"
+
+#: content/contribute.md:32
+msgid "Boost the campaign's online presence by sharing our social media posts"
+msgstr ""
+"عزّز حضور الحملة على الإنترنت، وذلك بمشاركة منشوراتنا على وسائل التواصل "
+"الاجتماعي"
+
+#: content/contribute.md:33
+msgid "Translate the website (more below), campaign materials, etc."
+msgstr "ترجم موقع الوِب (تفاصيل أوفى أدناه)، ومواد الحملة، وغيرها."
+
+#: content/contribute.md:34
+msgid ""
+"Volunteer with FOSS communities participating in the campaign (improving "
+"documentation, software debugging, design)"
+msgstr ""
+"تطوّع مع مجتمعات البرمجيات الحرة والمفتوحة المصدر المشاركة في الحملة (لتحسين "
+"التوثيق، وتنقيح البرمجيات، والتصميم)"
+
+#: content/contribute.md:36
+msgid "\\<your ideas\\>"
+msgstr "\\<أفكارك الخاصة\\>"
+
+#: content/contribute.md:38
+msgid "Which communication platforms does the End Of 10 campaign use?"
+msgstr "ما هي منصات التواصل التي تعتمدها حملة «نهاية ويندوز 10»؟"
+
+#: content/contribute.md:40
+msgid ""
+"Write us at one of these public channels, introduce yourself, and let us "
+"know how you'd like to get involved:"
+msgstr ""
+"راسلنا عبر إحدى هذه القنوات العامة، وعرّف بنفسك، وأخبرنا كيف تود أن تشارك:"
+
+#: content/contribute.md:43
+msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
+msgstr "ماتركس: https://matrix.to/#/#endof10:kde.org"
+
+#: content/contribute.md:44
+msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
+msgstr "القائمة البريدية: https://lists.posteo.de/listinfo/endof10"
+
+#: content/contribute.md:46
+msgid "Is the campaign active on social media?"
+msgstr "هل للحملة نشاط على وسائل التواصل الاجتماعي؟"
+
+#: content/contribute.md:48
+msgid ""
+"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+"https://floss.social/@endof10"
+msgstr ""
+"نحن على الفديفرس! تابع حسابنا على ماستدون، وعزّز منشوراتنا: https://floss."
+"social/@endof10"
+
+#: content/contribute.md:50
+msgid "How can I help with the translation of the endof10.org website?"
+msgstr "كيف يمكنني أن أساعد في ترجمة موقع endof10.org؟"
+
+#: content/contribute.md:52
+msgid ""
+"The website is hosted by KDE and follows the translation workflow used for "
+"all of KDE's websites."
+msgstr ""
+"يستضيف كِيدِي هذا الموقع، وهو يتبع مسار عمل الترجمة المعتمد لمواقع كِيدِي كافة."
+
+#: content/contribute.md:55
+msgid "Find your language team: https://l10n.kde.org/."
+msgstr "ابحث عن فريق لغتك: https://l10n.kde.org/."
+
+#: content/contribute.md:58
+msgid ""
+"Learn about the process: https://community.kde.org/Get_Involved/translation"
+msgstr ""
+"اعرف المزيد عن العملية: https://community.kde.org/Get_Involved/translation"
+
+#: content/contribute.md:61
+msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
+msgstr "هل لديكم بالفعل منشورات أو ملصقات إعلانية لحملة «نهاية ويندوز 10»؟"
+
+#: content/contribute.md:63
+msgid "You can find a leaflet in various languages here:"
+msgstr "تجدُ كتيّبًا متوفرًا بشتى اللغات هنا:"
+
+#: content/contribute.md:65
+msgid ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
+msgstr ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
+
+#: content/contribute.md:67
+msgid "We are working on posters. Check here again soon."
+msgstr "نعمل حاليًا على إعداد ملصقات. تفضل بزيارة هذا الرابط مجددًا عمّا قريب."
+
+#: content/contribute.md:69
+msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
+msgstr "لماذا لا يُروَّج لـ \\<أدخل اسم توزيعتك المفضلة\\> على الموقع؟"
+
+#: content/contribute.md:71
+msgid ""
+"The End Of 10 website and outreach are intentionally distro-agnostic. The "
+"goal is to speak as a big FOSS family. We want the campaign and activities "
+"to represent all of our communities."
+msgstr ""
+"يتجنب موقع «نهاية ويندوز 10» وأنشطته التوعوية الترويج لتوزيعة بعينها عن قصد، "
+"فغاية ما نصبو إليه هو أن نتحدث بصفتنا عائلة واحدة كبيرة للبرمجيات الحرة "
+"ومفتوحة المصدر. نحن نرغب في أن تمثل هذه الحملة وفعالياتها مجتمعاتنا كافة."
+
+#: content/contribute.md:73
+msgid ""
+"Does distro-agnostic mean FOSS communities cannot promote their own work?"
+msgstr ""
+"هل هذا الحياد تجاه التوزيعات يعني أنه لا يمكن لمجتمعات البرمجيات الحرة "
+"والمفتوحة المصدر أن تروّج لأعمالها الخاصة؟"
+
+#: content/contribute.md:75
+msgid ""
+"Individual FOSS communities are welcome to promote their own work in the "
+"context of the campaign, with two caveats: (i) it must be clear you are "
+"speaking for your community and not the campaign, and (ii) you must not "
+"speak negatively about the work of other communities."
+msgstr ""
+"نرحّب بمجتمعات البرمجيات الحرة والمفتوحة المصدر فرادى لتروّج لأعمالها الخاصة "
+"في سياق هذه الحملة، شريطة الالتزام بأمرين: (أ) أن يكون واضحًا أنك تتحدث باسم "
+"مجتمعك وليس باسم الحملة، و(ب) ألا تنتقص من قدر أعمال المجتمعات الأخرى."
+
+#: content/contribute.md:77
+msgid ""
+"For example, one of the planned activities is a \"Lists of 10\" social media "
+"campaign with the hashtag `#EndOf10`. In this context:"
+msgstr ""
+"على سبيل المثال، من بين الأنشطة المخطط لها إطلاق حملة على وسائل التواصل "
+"الاجتماعي بعنوان «قوائم الـ10“ باستخدام وسم `#EndOf10`. وفي هذا السياق:"
+
+#: content/contribute.md:79
+msgid ""
+"The official End Of 10 social media account remains as neutral as possible "
+"(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
+"distro."
+msgstr ""
+"يلتزم الحساب الرسمي لحملة «نهاية ويندوز 10» على وسائل التواصل الاجتماعي "
+"الحياد التام قدر المستطاع (كأن ينشر مثلًا: «10 أسباب للتحول إلى لينكس»)، ولا "
+"يروّج لأي توزيعة بعينها."
+
+#: content/contribute.md:80
+msgid ""
+"Your community does outreach on social media with a \"10 reasons to switch "
+"to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
+"you promote your own work. However, it would be unacceptable to speak "
+"negatively about any other FOSS community's work."
+msgstr ""
+"بإمكان مجتمعك أن ينظّم حملة توعية على وسائل التواصل الاجتماعي بعنوان «10 "
+"أسباب للتحول إلى \\<اسم مشروعك\\>» مع استخدام الوسم `#EndOf10`، وفي قائمة "
+"الأسباب، روّج لعملك الخاص. لا يُقبل أبدًا أن تنتقص من قدر عمل أي مجتمع آخر من "
+"مجتمعات البرمجيات الحرة والمفتوحة المصدر."
+
+#: content/events/_index.md:0
+msgid "Upcoming Events"
+msgstr "الفعاليات القادمة"
+
+#: content/events/_index.md:0
+msgid "Events"
+msgstr "الفعاليات"
+
+#: content/events/_index.md:12
+msgid ""
+"Here is a list of events where you can get help with Linux. You can also "
+"look for [places](/places/) that provide help more regularly."
+msgstr ""
+"إليك قائمة بالفعاليات التي يمكنك أن تحصل فيها على مساعدة بخصوص لينكس. كما "
+"يمكنك أن تبحث عن [أماكن](/places/) تقدم المساعدة بصورة أكثر انتظامًا."
+
+#: content/events/_index.md:17
+msgid ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
+"event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}أضِف فعاليتك&nbsp;"
+"→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#: content/install.md:0
+msgid "DIY Install Guide"
+msgstr "دليل التنصيب الذاتي"
+
+#: content/install.md:0
+msgid "DIY Install"
+msgstr "التنصيب الذاتي"
+
+#: content/install.md:12
+msgid ""
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
+msgstr ""
+
+#: content/install.md:17
+msgid ""
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
+msgstr ""
+
+#: content/install.md:20
+msgid ""
+"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
+"important data from the computer you're about to reinstall!{{< /box >}}"
+msgstr ""
+
+#: content/install.md:23
+msgid ""
+"**Download a new OS**{{< br >}} Download the operating system you want to "
+"install. Search for Linux distributions for beginners to get some "
+"suggestions."
+msgstr ""
+"**نزّل نظام تشغيل جديد**{{< br >}} نزّل نظام التشغيل الذي ترغب في تنصيبه. ابحث "
+"عن توزيعات لينكس المناسبة للمبتدئين لتحصل على بعض المقترحات."
+
+#: content/install.md:26
+msgid ""
+"**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
+"using a standard tool, such as Rufus. This will overwrite all data on the "
+"USB stick, so make sure to back up the files you want to keep. {{< br >}} "
+"{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
+msgstr ""
+"**انسخه إلى مفتاح الناقل التسلسي العام (USB)**{{< br >}} انسخ نظام التشغيل "
+"إلى مفتاح الناقل التسلسي العام باستخدام أداة معيارية مثل Rufus. ستُصفَّر جميع "
+"البيانات المخزنة على مفتاح الناقل التسلسي العام جراء هذه العملية، لذا احرص "
+"على أن تنسخ أي ملفات تود الاحتفاظ بها احتياطيًا. {{< br >}} {{< buttonLink "
+"href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" "
+">}}احصل على Rufus ←{{< /buttonLink >}}"
+
+#: content/install.md:32
+msgid ""
+"**Boot and install on your computer**{{< br >}} Boot your computer from your "
+"USB stick. You will need to know the correct keyboard combination "
+"beforehand. At this point you will overwrite all data on the computer, so "
+"have a back up of the files you want to keep. Follow the instructions, and "
+"voilà! Welcome to your new, old computer!"
+msgstr ""
+"**أقلع ونصّب على حاسوبك**{{< br >}} أقلع حاسوبك من مفتاح الناقل التسلسلي "
+"العام. ستحتاج إلى أن تعرف مسبقًا تركيبة المفاتيح الصحيحة للقيام بذلك. عند هذه "
+"النقطة ستصفَّر كافة البيانات من على الحاسوب، لذا تأكد من وجود نسخة احتياطية "
+"للملفات التي ترغب في الاحتفاظ بها. اتبع التعليمات، وها أنت ذا! مرحبًا بك في "
+"حاسوبك القديم، وقد عاد جديدًا!"
+
+#: content/places/_index.md:0
+msgid "Where can I find Linux support?"
+msgstr "أين يمكنني أن أجد دعمًا للينكس؟"
+
+#: content/places/_index.md:0
+msgid "Places"
+msgstr "الأماكن"
+
+#: content/places/_index.md:12
+msgid ""
+"Here is a list of repair cafes, independent shops, organizations, groups and "
+"collectives where you can get help with Linux on a regular basis. Also take "
+"a look at the [events](/events/)."
+msgstr ""
+"إليك قائمة بمقاهي الإصلاح، والمتاجر المستقلة، والمنظمات، والمجموعات، "
+"والمبادرات التي يمكنك أن تحصل منها على مساعدة بخصوص لينكس بصورة منتظمة. ألقِ "
+"نظرة أيضًا على [الفعاليات](/events/)."
+
+#: content/places/_index.md:18
+msgid ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
+"collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}أضف مبادرتك "
+"للإصلاح أو مكانًا آخر&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#: content/team.md:0
+msgid "Team behind End of 10"
+msgstr "فريق عمل «نهاية ويندوز 10»"
+
+#: content/team.md:0
+msgid "Team"
+msgstr "الفريق"
+
+#: content/team.md:9
+msgid ""
+"This campaign has been made possible by the enthusiastic contributions of "
+"the following people (listed in alphabetical order by last name):"
+msgstr "قامت هذه الحملة بفضل الإسهامات المتحمسة من الأشخاص التالية أسماؤهم:"
+
+#: content/team.md:11
+msgid "Tobias Bernard (GNOME Design Team)"
+msgstr "توبياس برنارد (فريق تصميم جنوم)"
+
+#: content/team.md:12
+msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
+msgstr "جوزيف پ. دي فو-جايس (مبادرة كِيدِي البيئية KDE Eco)"
+
+#: content/team.md:13
+msgid "Tobias Diekershoff (FSFE)"
+msgstr "توبياس ديكرشوف (مؤسسة البرمجيات الحرة الأوروبية FSFE)"
+
+#: content/team.md:14
+msgid "Nico Düsing (Web Development)"
+msgstr "نيكو دوزينغ (تطوير الوِب)"
+
+#: content/team.md:15
+msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
+msgstr "بيتينا لويس (التوعية، والفعاليات، والتعلم المستمر)"
+
+#: content/team.md:16
+msgid "Bernard Sadaka (Outreach)"
+msgstr "برنارد ساداكا (التوعية)"
+
+#: content/team.md:17
+msgid "Carolina Silva Rode (Outreach Latin America)"
+msgstr "كارولينا سيلفا رودي (التوعية في أمريكا اللاتينية)"
+
+#: content/team.md:18
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr "نيكول تيل (مبادرة Opt Green من كِيدِي)"
+
+#: content/team.md:19
+msgid "Geoffrey Teale (Website)"
+msgstr "جيفري تيل (موقع الوِب)"
+
+#: content/team.md:20
+msgid "Gerardo Zamudio (Outreach)"
+msgstr "جيراردو زاموديو (التوعية)"
+
+#: i18n/en.yaml:0
+msgid "Languages"
+msgstr "اللغات"
+
+#: i18n/en.yaml:0
+msgid "Website"
+msgstr "موقع الوِب"
+
+#: i18n/en.yaml:0
+msgid "Telephone"
+msgstr "الهاتف"
+
+#: i18n/en.yaml:0
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#: i18n/en.yaml:0
+msgid "costs"
+msgstr "التكلفة"
+
+#: i18n/en.yaml:0
+msgid "offline"
+msgstr "غير متّصل"
+
+#: i18n/en.yaml:0
+msgid "online"
+msgstr "متّصل"
+
+#: i18n/en.yaml:0
+msgid "online or offline"
+msgstr "حضوري أو عبر الإنترنت"
+
+#: i18n/en.yaml:0
+msgid "start"
+msgstr "البداية"
+
+#: i18n/en.yaml:0
+msgid "end"
+msgstr "النهاية"
+
+#: i18n/en.yaml:0
+msgid "End of 10 website content"
+msgstr "محتوى موقع «نهاية ويندوز 10»"
+
+#: i18n/en.yaml:0
+msgid "is licensed under"
+msgstr "مرخّص بموجب"
+
+#: i18n/en.yaml:0
+msgid ""
+" Thanks to KDE for supporting the project by hosting the website and "
+"providing the infrastructure. You can contact the [KDE Webmasters](mailto:"
+"kde-www@kde.org) (public mailing list) or see the [Privacy Policy](https://"
+"kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
+"whatiskde/impressum/) for more information."
+msgstr ""
+" شكرًا لمجتمع كِيدِي على دعمه المشروع باستضافة موقع الوِب وتوفير البنية التحتية. "
+"يمكنك أن تتصل [بمسؤولي وِب كِيدِي](mailto:kde-www@kde.org) (قائمة بريدية عامة) "
+"أو أن تطّلع على [سياسة الخصوصية](https://kde.org/privacypolicy/) و[الإشعارات "
+"القانونية](https://kde.org/community/whatiskde/impressum/) لمزيد من "
+"المعلومات."

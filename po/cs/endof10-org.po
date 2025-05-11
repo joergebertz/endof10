@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-10 02:00+0000\n"
-"PO-Revision-Date: 2025-04-23 17:54+0200\n"
+"PO-Revision-Date: 2025-05-09 22:12+0200\n"
 "Last-Translator: Jan Papez (honyczek) <honyczek@centrum.cz>\n"
 "Language-Team: Czech <kde-i18n-cs@kde.org>\n"
 "Language: cs\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 25.03.70\n"
+"X-Generator: Lokalize 23.08.5\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -182,11 +182,11 @@ msgstr ""
 
 #: content/contribute.md:0
 msgid "Contribute"
-msgstr ""
+msgstr "Přispět"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "Přidat místo nebo událost"
 
 #: content/contribute.md:9
 msgid ""
@@ -396,6 +396,8 @@ msgstr ""
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"Znamená nezávislost na distribucích to, že FOSS komunity nemohou propagovat "
+"svou vlastní práci?"
 
 #: content/contribute.md:75
 msgid ""
@@ -428,11 +430,11 @@ msgstr ""
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
-msgstr ""
+msgstr "Nadcházející události"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "Události"
 
 #: content/events/_index.md:12
 msgid ""
@@ -445,14 +447,16 @@ msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
 "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Přidejte vaši "
+"událost&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
-msgstr ""
+msgstr "Instalační příručka Udělej si sám"
 
 #: content/install.md:0
 msgid "DIY Install"
-msgstr ""
+msgstr "Udělej si sám instalaci"
 
 #: content/install.md:12
 msgid ""
@@ -488,6 +492,12 @@ msgid ""
 "{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
 "target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
+"**Nahrajte to na  USB flash disk**{{< br >}} Nahrejte vybraný operační "
+"systém na USB flash disk pomocí standardního nástoje, jako je Rufus. Ten "
+"přepíše všechna data na USB disku, takže se ujistěte, že máte zazálohované "
+"všechny soubory, které si chcete nechat. {{< br >}} {{< buttonLink href="
+"\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
+"Získat Rufus →{{< /buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -500,11 +510,11 @@ msgstr ""
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
-msgstr ""
+msgstr "Kde mohu najít podporu Linuxu?"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "Místa"
 
 #: content/places/_index.md:12
 msgid ""
@@ -518,6 +528,8 @@ msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
 "collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Přidat opravný "
+"kolektiv nebo další místo&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -525,7 +537,7 @@ msgstr ""
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Tým"
 
 #: content/team.md:9
 msgid ""
@@ -575,19 +587,19 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "Jazyky"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "Webová stránka"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "Telefon"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "E-mail"
 
 #: i18n/en.yaml:0
 msgid "costs"
@@ -595,11 +607,11 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "odpojen"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "připojen"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
@@ -607,11 +619,11 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr ""
+msgstr "start"
 
 #: i18n/en.yaml:0
 msgid "end"
-msgstr ""
+msgstr "konec"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
