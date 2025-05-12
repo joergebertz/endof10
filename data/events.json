@@ -684,6 +684,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "ComputerCafe Stuttgart Kaltental",
+    "startDate": "2025-07-05T13:00:00+02:00",
+    "endDate": "2025-07-05T17:30:00+02:00",
+    "description": "Start des ComputerCafes Stuttgart-Kaltental Windows 10 Ende - was nun?",
+    "inLanguage": "de",
+    "url": "https://www.linuxcafe-stuttgart.de/",
+    "streetAddress": "Schwarzwaldstr. 7",
+    "postalCode": "70569",
+    "addressLocality": "Stuttgart",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.74037,
+    "longitude": 9.12912,
+    "email": "kaltental@linuxcafe-stuttgart.de",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Fablab Amersfoort",
     "startDate": "2025-07-08T19:00:00+02:00",
     "endDate": "2025-07-08T22:00:00+02:00",
@@ -747,6 +765,24 @@
     "latitude": 53.330154,
     "longitude": -6.346136,
     "email": "info@dublinlinux.org",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "ComputerCafe Stuttgart Kaltental",
+    "startDate": "2025-09-13T12:00:00+02:00",
+    "endDate": "2025-09-13T17:30:00+02:00",
+    "description": "ComputerCafe Stuttgart-Kaltental - Linux Hilfe und Installation",
+    "inLanguage": "de",
+    "url": "https://www.linuxcafe-stuttgart.de/",
+    "streetAddress": "Schwarzwaldstr. 7",
+    "postalCode": "70569",
+    "addressLocality": "Stuttgart",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.74037,
+    "longitude": 9.12912,
+    "email": "kaltental@linuxcafe-stuttgart.de",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
@@ -870,6 +906,24 @@
     "estimatedCost": "10 Euro"
   },
   {
+    "name": "ComputerCafe Stuttgart Kaltental",
+    "startDate": "2025-10-25T12:00:00+02:00",
+    "endDate": "2025-10-25T17:30:00+02:00",
+    "description": "ComputerCafe Stuttgart-Kaltental - Linux Hilfe und Installation",
+    "inLanguage": "de",
+    "url": "https://www.linuxcafe-stuttgart.de/",
+    "streetAddress": "Schwarzwaldstr. 7",
+    "postalCode": "70569",
+    "addressLocality": "Stuttgart",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.74037,
+    "longitude": 9.12912,
+    "email": "kaltental@linuxcafe-stuttgart.de",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Herrenberg",
     "startDate": "2025-11-08T09:00:00Z",
     "endDate": "2025-11-08T15:00:00Z",
@@ -901,6 +955,24 @@
     "longitude": 7.443441,
     "email": "info@lugbe.ch",
     "estimatedCost": "Kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "ComputerCafe Stuttgart Kaltental",
+    "startDate": "2025-12-13T12:00:00+01:00",
+    "endDate": "2025-12-13T17:30:00+01:00",
+    "description": "ComputerCafe Stuttgart-Kaltental - Linux Hilfe und Installation",
+    "inLanguage": "de",
+    "url": "https://www.linuxcafe-stuttgart.de/",
+    "streetAddress": "Schwarzwaldstr. 7",
+    "postalCode": "70569",
+    "addressLocality": "Stuttgart",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.74037,
+    "longitude": 9.12912,
+    "email": "kaltental@linuxcafe-stuttgart.de",
+    "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
 ]
