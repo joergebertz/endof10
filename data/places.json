@@ -141,6 +141,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux-Cafe Stuttgart-Kaltental",
+    "url": "https://www.linuxcafe-stuttgart.de/",
+    "streetAddress": "Schwarzwaldstr. 7",
+    "postalCode": "70569",
+    "addressLocality": "Stuttgart",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.74037,
+    "longitude": 9.12912,
+    "email": "kaltental@linuxcafe-stuttgart.de",
+    "openingHours": "siehe Webseite",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux User Group",
     "url": "https://lug-vs.org",
     "streetAddress": "Am Krebsgraben 15",
