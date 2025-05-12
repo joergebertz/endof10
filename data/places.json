@@ -1,5 +1,20 @@
 [
   {
+    "name":"Repair Cafe Otelo Linz",
+    "url":"https://www.otelolinz.at/",
+    "streetAddress":"Wüstenrotplatz 2",
+    "postalCode":"4030",
+    "addressLocality":"Linz",
+    "addressRegion": "Oberösterreich",
+    "addressCountry": "AT",
+    "latitude": 48.2498002,
+    "longitude": 14.3082337,
+    "email": "info@otelolinz.at",
+    "telephone": "+436607336620",
+    "openingHours": "nach Vereinbarung",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Invented Waldviertel",
     "url": "http://invented.at/",
     "streetAddress": "Rafings 2",
