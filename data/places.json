@@ -37,11 +37,24 @@
     "addressRegion": "Victoria",
     "addressCountry": "AU",
     "latitude": -37.661225,
-    "longitude":  145.510542,
+    "longitude": 145.510542,
     "email": "andrew@sericyb.com.au",
     "telephone": "+61421775358",
     "openingHours": "Mo-Sa 10:00-18:00",
     "estimatedCost": "AU$30+"
+  },
+  {
+    "name": "Bruxelles Linux User Group (BxLUG)",
+    "url": "https://www.bxlug.be/",
+    "streetAddress": "on-site support",
+    "addressLocality": "Bruxelles/Brussel/Brussels",
+    "addressRegion": "Bruxelles/Brussel/Brussels",
+    "addressCountry": "BE",
+    "latitude": 50.8552,
+    "longitude": 4.3755,
+    "email": "linux-bruxelles@lists.bxlug.be",
+    "openingHours": "Dates : cf. website/zie website/see website",
+    "estimatedCost": "Free"
   },
   {
     "name": "GELOS (Grupo de Extensão em Livre & Open Source - USP)",
