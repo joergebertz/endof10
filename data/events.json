@@ -683,8 +683,8 @@
   },
   {
     "name": "CCC + LUG Frankfurt",
-    "startDate": "2025-08-30T10:00:00Z",
-    "endDate": "2025-08-30T17:00:00Z",
+    "startDate": "2025-08-30T11:00:00+02:00",
+    "endDate": "2025-08-30T17:00:00+02:00",
     "description": "Linux Introduction Party",
     "inLanguage": "de",
     "url": "https://lugfrankfurt.de/en/Home",
