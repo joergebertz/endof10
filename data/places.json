@@ -199,6 +199,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Repaircafe Bayreuth",
+    "url": "https://transition-bayreuth.de/repaircafe/",
+    "streetAddress": "Schulstr. 7",
+    "postalCode": "95444",
+    "addressLocality": "Bayreuth",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 49.947771,
+    "longitude": 11.575007,
+    "email": "repaircafe@transition-bayreuth.de",
+    "openingHours": "https://transition-bayreuth.de/kalender - usually Thursdays / gewöhnlich Donnerstags",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "FabLab Nürnberg",
     "url": "https://fablab-nuernberg.de/veranstaltungen/repaircafe",
     "streetAddress": "Schwabacher  Str. 512",
