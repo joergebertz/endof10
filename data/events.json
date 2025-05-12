@@ -423,6 +423,24 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Linux Day Palermo by Sputnix.it",
+    "startDate": "2025-05-25T09:00:00+02:00",
+    "endDate": "2025-05-25T19:00:00+02:00",
+    "description": "We install Linux together.",
+    "inLanguage": "it",
+    "url": "https://www.sputnix.it/",
+    "streetAddress": "Viale delle Scienze",
+    "postalCode": "I90128",
+    "addressLocality": "Palermo",
+    "addressRegion": "Sicilia",
+    "addressCountry": "IT",
+    "latitude": 38.1018168,
+    "longitude": 13.3612986,
+    "email": "info@sputnix.it",
+    "telephone": "+393924261415",
+    "estimatedCost": "Free; see https://forms.gle/sYTWBnYEAijAkV2o6"
+  },
+  {
     "name": "CryptoParty @ Amerika-Gedenkbibliothek",
     "startDate": "2025-05-25T14:00:00+02:00",
     "endDate": "2025-05-25T16:00:00+02:00",
