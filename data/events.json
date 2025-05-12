@@ -718,6 +718,24 @@
     "estimatedCost": "Gratis"
   },
   {
+    "name": "FediCamp in Gedelitz, Germany",
+    "startDate": "2025-07-18T12:00:00+02:00",
+    "endDate": "2025-07-18T15:00:00+02:00",
+    "description": "Workshop (in German/English): Linux install party and securing your laptop!",
+    "inLanguage": "de, en",
+    "url": "https://fedi.camp/",
+    "streetAddress": "Gedelitz 21",
+    "postalCode": "29494",
+    "addressLocality": "Trebel (Wendland)",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 53.03011,
+    "longitude": 11.30815,
+    "email": "info@fedi.camp",
+    "estimatedCost": "Tickets for Camp is needed. See website!",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "CCC + LUG Frankfurt",
     "startDate": "2025-08-30T11:00:00+02:00",
     "endDate": "2025-08-30T17:00:00+02:00",
