@@ -16,7 +16,7 @@
         box-shadow: none;
     }
     input:focus {
-    	outline: 2px solid #fff8;
+        outline: 2px solid #fff8;
     }
 }
 
@@ -50,9 +50,6 @@ ul.events {
                 text-decoration: none;
             }
         }
-        :last-child {
-            margin-bottom: 0;
-        }
         ul {
             margin: 0;
             padding: 0;
@@ -65,6 +62,23 @@ ul.events {
                 list-style: none;
                 margin: 0;
                 padding: 0;
+            }
+        }
+    }
+    .pe_icblock {
+        display: flex;
+        gap: 0.5rem;
+        .pe_icon,
+        .pe_content,
+        .pe_content a {
+            display: block;
+        }
+    }
+    @media (min-width: 57rem) {
+        .pe_leftright {
+            display: flex;
+            p {
+                width: 50%;
             }
         }
     }
