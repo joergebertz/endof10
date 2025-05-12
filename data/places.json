@@ -625,6 +625,21 @@
     "estimatedCost": "Séance découverte gratuite, 12€ carte de membre Espace110 + 18 € inscription annuelle"
   },
   {
+    "name": "Club Linux de la MJC-EVS du Cheval Blanc",
+    "url": "https://mjc-chevalblanc.fr/club-linux/",
+    "streetAddress": "1 faubourg des Vosges",
+    "postalCode": "68920",
+    "addressLocality": "Wintzenheim",
+    "addressRegion": "Haut-Rhin",
+    "addressCountry": "FR",
+    "latitude": 48.64268793749149,
+    "longitude": 7.497017807747832,
+    "email": "linux@mjc-chevalblanc.fr",
+    "telephone": "+33 3 9 52 85 94 79",
+    "openingHours": "1 samedi sur 3, voir site",
+    "estimatedCost": "Cotisation annuelle 15€ (carte de membre MJC) + 15€ (Club Linux)"
+  },
+  {
     "name": "AGU3L - Annecy Groupe Utilisateurs Linux et Logiciels Libres",
     "url": "https://agu3l.org",
     "streetAddress": "6 rue de l'aérodrome",
