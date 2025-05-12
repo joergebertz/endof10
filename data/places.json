@@ -859,6 +859,21 @@
     "estimatedCost":"50PLN+, free for teachers."
   },
   {
+    "name": "FTIT service",
+    "url": "https://ftit.ru/",
+    "streetAddress": "Lenskaya 28k1",
+    "postalCode": "129327",
+    "addressLocality": "Moscow",
+    "addressRegion": "Moscow",
+    "addressCountry": "RU",
+    "latitude": 55.868960,
+    "longitude": 37.654326,
+    "email": "renikrenik@gmail.com",
+    "telephone": "+74956417528",
+    "openingHours": "Mo-Su 09:00-21:00",
+    "estimatedCost": "Donation"
+  },
+  {
     "name": "Scandinavian Hacking",
     "url": "https://scandinavianhacking.se",
     "streetAddress": "on-site/remote support",
