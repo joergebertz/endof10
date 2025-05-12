@@ -14,6 +14,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Serious Cybernetics",
+    "url": "https://sericyb.com.au/",
+    "streetAddress": "3/12 Smith Street",
+    "postalCode": "3777",
+    "addressLocality": "Healesville",
+    "addressRegion": "Victoria",
+    "addressCountry": "AU",
+    "latitude": -37.661225,
+    "longitude":  145.510542,
+    "email": "andrew@sericyb.com.au",
+    "telephone": "+61421775358",
+    "openingHours": "Mo-Sa 10:00-18:00",
+    "estimatedCost": "AU$30+"
+  },
+  {
     "name": "GELOS (Grupo de Extensão em Livre & Open Source - USP)",
     "url": "https://gelos.club",
     "streetAddress": "Av. Trabalhador São Carlense, 400. ICMC, Sala 3-155 (Localizada no bloco 3)",
