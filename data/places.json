@@ -741,20 +741,6 @@
     "estimatedCost":"50PLN+, free for teachers."
   },
   {
-    "name": "hacKRNspace",
-    "url": "https://hackrnspace.se",
-    "streetAddress": "Midnattssolsvägen 23",
-    "postalCode": "98130",
-    "addressLocality": "Kiruna",
-    "addressRegion": "Norrbotten",
-    "addressCountry": "SE",
-    "latitude": 67.8519,
-    "longitude": 20.3011,
-    "email": "events+endof10@hackrnspace.se",
-    "openingHours": "Mo, Th 17:00-19:00",
-    "estimatedCost": "Free"
-  },
-  {
     "name": "Scandinavian Hacking",
     "url": "https://scandinavianhacking.se",
     "streetAddress": "on-site/remote support",
@@ -768,6 +754,20 @@
     "telephone": "+46708890727",
     "openingHours": "Booking only",
     "estimatedCost": "Free basics, other options upon agreement"
+  },
+  {
+    "name": "hacKRNspace",
+    "url": "https://hackrnspace.se",
+    "streetAddress": "Midnattssolsvägen 23",
+    "postalCode": "98130",
+    "addressLocality": "Kiruna",
+    "addressRegion": "Norrbotten",
+    "addressCountry": "SE",
+    "latitude": 67.8519,
+    "longitude": 20.3011,
+    "email": "events+endof10@hackrnspace.se",
+    "openingHours": "Mo, Th 17:00-19:00",
+    "estimatedCost": "Free"
   },
   {
     "name": "Thai Linux User Community",
