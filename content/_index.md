@@ -1,5 +1,8 @@
 ---
 title: End of 10
+description: Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's fast, secure, and help is available to get you started.
+images:
+  - /laptop-thumbnail.png
 ---
 
 {{< teaser img="/laptop.svg" alt="Use your old computer but with fresh new software." >}}

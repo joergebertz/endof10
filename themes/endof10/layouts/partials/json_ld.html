@@ -1,0 +1,21 @@
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "WebSite",
+  "url": "{{ "/" | absURL }}",
+  "name": "{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}",
+  "inLanguage": {
+      "@type": "Language",
+      "name": "{{ .Site.Language.LanguageName }}"
+  },
+  "availableLanguage": [
+    {{ $len := (len .Translations) }}
+    {{ range $index, $element := .Translations }}
+    {
+      "@type": "Language",
+      "name": "{{ $element.Language.LanguageName }}"
+    }{{ if not (eq (add $index 1) $len) }},{{ end }}
+    {{ end }}
+  ]
+}
+</script>

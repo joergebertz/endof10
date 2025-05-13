@@ -2,6 +2,11 @@
   <meta name="viewport" content="width=device-width" />
   <link rel="icon" href="/icon-blue.svg" type="image/svg+xml">
   {{ hugo.Generator }}
-  {{ range .Site.Params.meLinks }}<link rel="me" href="{{ . }}">{{ end }}
+  {{ partial "json_ld.html" . }}
+  {{ template "_internal/opengraph.html" . }}
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
+  {{ range .Site.Params.meLinks }}
+    <link rel="me" href="{{ . }}">
+    <meta name="fediverse:creator" content="{{ . }}" />
+  {{ end }}
 {{ partialCached "css.html" . }}
