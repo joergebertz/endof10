@@ -19,17 +19,19 @@ msgstr ""
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
-msgstr ""
+msgstr "告别 Win10"
 
 #: content/_index.md:5
 msgid ""
 "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for Windows "
 "10 ends on October 14, 2025."
 msgstr ""
+"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Windows 10 的支持将于 "
+"2025 年 10 月 14 日结束。"
 
 #: content/_index.md:9
 msgid "Microsoft wants you to buy a new computer."
-msgstr ""
+msgstr "Microsoft 想让你掏钱买新电脑。"
 
 #: content/_index.md:11
 msgid ""
@@ -37,6 +39,9 @@ msgid ""
 ">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
 "new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 msgstr ""
+"但有没有一种可能，你现在的电脑还可以重拾速度与安全？ {{< /md >}}{{< /div >}} "
+"{{< div >}}{{< md >}} ![使用旧电脑，但仍然使用全新的软件。](/laptop.svg) "
+"{{< /md >}}{{< /div >}} {{< /div >}}"
 
 #: content/_index.md:18
 msgid ""
@@ -44,42 +49,50 @@ msgid ""
 "throw it out. By just installing an up-to-date Linux operating system you "
 "can keep using it for years to come."
 msgstr ""
+"如果你是在 2010 年后买的电脑，那它多半还没到淘汰的时候。仅需安装最新的 Linux "
+"操作系统，即可让它继续服役数年。"
 
 #: content/_index.md:22
 msgid ""
 "Installing an operating system may sound difficult, but you don't have to do "
 "it alone. With any luck, there are people in your area ready to help!"
-msgstr ""
+msgstr "装系统听上去可能很难，但你可以不用独自完成！也许你身边就有人愿意帮忙！"
 
 #: content/_index.md:26
 msgid ""
 "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
 "you&nbsp;→{{< /buttonLink >}}"
 msgstr ""
+"{{< buttonLink class=\"large\" href=\"/places\" >}}寻求他人帮助&nbsp;→{{< /"
+"buttonLink >}}"
 
 #: content/_index.md:28
 msgid "[Install Linux yourself →](/install)"
-msgstr ""
+msgstr "[自己动手安装 Linux →](/install)"
 
 #: content/_index.md:30
 msgid ""
 "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
 "computer alive after Windows&nbsp;10?{{< /p >}}"
 msgstr ""
+"{{< div class=\"card\" >}} {{< p >}}你愿意在 Windows 10 结束支持后，帮助别人"
+"复活 Ta 们的旧电脑吗？{{< /p >}}"
 
 #: content/_index.md:33
 msgid ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
 "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}登记维修点&nbsp;→{{< /"
+"buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/_index.md:36
 msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
-msgstr ""
+msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
 #: content/_index.md:38
 msgid "**5 Reasons** to upgrade your old computer to Linux"
-msgstr ""
+msgstr "**5 大理由** 为旧电脑升级 Linux"
 
 #: content/_index.md:40
 msgid ""
@@ -87,12 +100,17 @@ msgid ""
 "cafes will often help you for free. Software updates are also free, forever. "
 "You can of course show your support for both with donations!"
 msgstr ""
+"**省下不止一点**{{< br >}} 买台新笔记本要花不少钱。而维修点通常会免费提供帮"
+"助，软件更新更是永久免费。当然，如果愿意，你也可以通过捐助来支持维修点和软件"
+"开发者！"
 
 #: content/_index.md:44
 msgid ""
 "**No ads, no spying**{{< br >}} Windows comes with lots of ads and spyware "
 "nowadays, slowing down your computer and increasing your energy bill."
 msgstr ""
+"**无广告，无追踪**{{< br >}} 现在的 Windows 捆绑了大量广告和间谍软件，不仅白"
+"白消耗电费，还会拖慢你的电脑速度。"
 
 #: content/_index.md:47
 msgid ""
@@ -100,6 +118,8 @@ msgid ""
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
 "is a hugely effective way to reduce emissions."
 msgstr ""
+"**对地球好**{{< br >}} 一台电脑生命周期中 75% 以上的碳排放来自生产环节。延长"
+"设备的使用寿命是极为有效的减排方式。"
 
 #: content/_index.md:51
 msgid ""
@@ -107,46 +127,51 @@ msgid ""
 "the local repair cafe and independent computer shop are there for you. You "
 "can find community support in online forums, too."
 msgstr ""
+"**社区支持**{{< br >}} 如果你的电脑遇到任何问题，本地的维修点和独立的电脑店都"
+"能提供帮助。你也能在互联网找到社区中其他人的支持。"
 
 #: content/_index.md:55
 msgid ""
 "**User control**{{< br >}} You are in control of the software, not "
 "companies. Use your computer how you want, for as long as you want."
 msgstr ""
+"**用户说了算**{{< br >}} 你自己来控制软件，而不是商业公司控制软件。你可以按自"
+"己喜欢的方式使用电脑，想用多久就用多久。"
 
 #: content/_index.md:59
 msgid "Convinced?"
-msgstr ""
+msgstr "心动了吗？"
 
 #: content/_index.md:61
 msgid ""
 "Then find your closest repair cafe or independent computer shop and enjoy "
 "your brand-new, old computer!"
-msgstr ""
+msgstr "那就去找找离你最近的维修点或电脑店，然后享受你焕然一新的旧电脑吧！"
 
 #: content/_index.md:64
 msgid ""
 "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
 "buttonLink >}}"
 msgstr ""
+"{{< buttonLink href=\"/places\" >}}修复你的旧电脑&nbsp;→{{< /buttonLink >}}"
 
 #: content/contribute.md:0
 msgid "Contribute"
-msgstr ""
+msgstr "参与贡献"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "添加地点或活动"
 
 #: content/contribute.md:9
 msgid ""
 "When can I publish our repair café or independent computer shop at endof10."
 "org?"
-msgstr ""
+msgstr "我何时可以在 endof10.org 发布我的维修点或独立电脑店？"
 
 #: content/contribute.md:11
 msgid "If you offer Linux help, you can add your location right now!"
-msgstr ""
+msgstr "如果你能提供有关 Linux 的支持，现在即可添加你的位置！"
 
 #: content/contribute.md:13
 msgid ""
@@ -156,6 +181,10 @@ msgid ""
 "Send the information by email to endof10 [at] lists.posteo.de. If you can, "
 "help us out by providing that information in JSON format."
 msgstr ""
+"所需信息说明可在 Git 仓库 的 README 文件中找到，包括[地点信息](https://"
+"invent.kde.org/websites/endof10-org#places)和[活动信息](https://invent.kde."
+"org/websites/endof10-org#events)。请将信息通过电子邮件发送至 endof10 [at] "
+"lists.posteo.de。如果可以，请尽量以 JSON 格式提供相关信息。"
 
 #: content/contribute.md:20
 msgid ""
@@ -163,121 +192,125 @@ msgid ""
 "(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
 "the End Of 10 website's repository."
 msgstr ""
+"如果你具备技术知识，也可以自己在告别 Win10 网站的代码库中创建合并请求。"
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
-msgstr ""
+msgstr "我如何参与到这项活动中来？"
 
 #: content/contribute.md:26
 msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
-msgstr ""
+msgstr "有很多方法可以参与进来！联系我们，以便我们协调你的工作与我们的工作。"
 
 #: content/contribute.md:28
 msgid ""
 "Put repair cafes and independent computer shops offering Linux support in "
 "touch with us"
-msgstr ""
+msgstr "提交能提供 Linux 支持的维修点和独立电脑店"
 
 #: content/contribute.md:29
 msgid "Organize an installation event and let us know about it"
-msgstr ""
+msgstr "组织一场安装活动并告知我们"
 
 #: content/contribute.md:30
 msgid "Design materials for new users such as guides, promotional flyers, etc."
-msgstr ""
+msgstr "设计面向新用户的材料，如上手指南、宣传单页等。"
 
 #: content/contribute.md:31
 msgid ""
 "Distribute materials in cafes, shops, universities, schools in your area"
-msgstr ""
+msgstr "在你所在地区的咖啡馆、商店、高校和其它院校分发相关材料"
 
 #: content/contribute.md:32
 msgid "Boost the campaign's online presence by sharing our social media posts"
-msgstr ""
+msgstr "分享我们在社交媒体上的贴文，以提高活动在互联网上的曝光率"
 
 #: content/contribute.md:33
 msgid "Translate the website (more below), campaign materials, etc."
-msgstr ""
+msgstr "翻译网站（详见下文），活动材料等。"
 
 #: content/contribute.md:34
 msgid ""
 "Volunteer with FOSS communities participating in the campaign (improving "
 "documentation, software debugging, design)"
-msgstr ""
+msgstr "与参与活动的FOSS社区志愿者合作（改进文档、软件调试、设计）"
 
 #: content/contribute.md:36
 msgid "\\<your ideas\\>"
-msgstr ""
+msgstr "\\<你的方案\\>"
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End Of 10 campaign use?"
-msgstr ""
+msgstr "“告别 Win10”活动使用哪个交流平台？"
 
 #: content/contribute.md:40
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
-msgstr ""
+msgstr "请通过以下公共渠道之一联系我们，进行自我介绍，并告知您想如何参与："
 
 #: content/contribute.md:43
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
-msgstr ""
+msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
 
 #: content/contribute.md:44
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
-msgstr ""
+msgstr "邮件列表： https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "这项活动是否有活跃的社交媒体账号？"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"我们有联邦宇宙账号！请关注我们的 Mastodon 账户并转发我们的贴文： https://"
+"floss.social/@Endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
-msgstr ""
+msgstr "我应该如何协助翻译 endof10.org 网站？"
 
 #: content/contribute.md:52
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
-msgstr ""
+msgstr "本站由 KDE 管理，遵循所有 KDE 网站使用的翻译工作流程。"
 
 #: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
-msgstr ""
+msgstr "可以在此找到你使用的语言的本地化团队: https://l10n.kde.org/ 。"
 
 #: content/contribute.md:58
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
-msgstr ""
+msgstr "了解翻译流程： https://community.kde.org/Get_Involved/translation"
 
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr ""
+msgstr "已经制作了宣传“告别 Win10”的传单/海报了吗？"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
-msgstr ""
+msgstr "你可以在这里找到各种语言的传单："
 
 #: content/contribute.md:65
 msgid ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 msgstr ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 
 #: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
-msgstr ""
+msgstr "我们正在制作海报。请稍后再试。"
 
 #: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
-msgstr ""
+msgstr "为什么这个站点没有推广\\<在此插入你推的发行版\\>？"
 
 #: content/contribute.md:71
 msgid ""
@@ -285,11 +318,13 @@ msgid ""
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
+"告别 Win10 网站及相关外链活动刻意保持与发行版无关。活动的目标是为整个 FOSS 大"
+"家庭发生。我们希望宣传活动和各项活动能哦谷代表我们所有的社区。"
 
 #: content/contribute.md:73
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
-msgstr ""
+msgstr "发行版无关是否意味着 FOSS 社区不能推广自己的作品？"
 
 #: content/contribute.md:75
 msgid ""
@@ -298,12 +333,17 @@ msgid ""
 "speaking for your community and not the campaign, and (ii) you must not "
 "speak negatively about the work of other communities."
 msgstr ""
+"各 FOSS 社区可以推广其在本次活动框架下进行的各项工作，但有两点需要注意：(i) "
+"推广时必须明确声明你代表的是你的社区，而不是本次活动；(ii) 不得对其他社区的工"
+"作进行负面评价。"
 
 #: content/contribute.md:77
 msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
+"例如，计划开展的活动之一是名为\"10 清单\"的社交媒体宣传活动，并使用标签 "
+"`#EndOf10`。在此语境下："
 
 #: content/contribute.md:79
 msgid ""
@@ -311,6 +351,8 @@ msgid ""
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
 "distro."
 msgstr ""
+"告别 Win10 官方社交媒体账号尽量保持中立（例如，“改用 Linux的 10 个理由”），并"
+"且不推广任何特定的发行版。"
 
 #: content/contribute.md:80
 msgid ""
@@ -319,34 +361,41 @@ msgid ""
 "you promote your own work. However, it would be unacceptable to speak "
 "negatively about any other FOSS community's work."
 msgstr ""
+"你的开源社区可以通过社交媒体进行外联活动，发布 “切换到 <你到项目> 的 10 个理"
+"由”系列内容，并带上 `#EndOf10` 标签。在理由列表中，可以宣传自己的工作。但是，"
+"绝不允许对任何其他 FOSS 社区的工作发表负面评论。"
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
-msgstr ""
+msgstr "近期活动"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "活动"
 
 #: content/events/_index.md:12
 msgid ""
 "Here is a list of events where you can get help with Linux. You can also "
 "look for [places](/places/) that provide help more regularly."
 msgstr ""
+"以下是一些可以获得有关 Linux 的帮助的活动列表。你也可以寻找能够更为经常地提供"
+"帮助的[地点](/places/)。"
 
 #: content/events/_index.md:17
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
 "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}添加你的活动"
+"&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
-msgstr ""
+msgstr "DIY 安装指南"
 
 #: content/install.md:0
 msgid "DIY Install"
-msgstr ""
+msgstr "DIY 安装"
 
 #: content/install.md:12
 msgid ""
@@ -354,18 +403,22 @@ msgid ""
 "you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three main steps needed to install Linux."
 msgstr ""
+"我们建议你寻求线下支持，以获得最佳体验。但是，如果你认为自己在技术方面有足够"
+"的经验，可以自己动手，以下是一个关于安装 Linux 所需的三个主要步骤的一般指南。"
 
 #: content/install.md:17
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
-msgstr ""
+msgstr "选定要安装的发行版之后，对应发行版的网站将提供更详细的指南供你参考。"
 
 #: content/install.md:20
 msgid ""
 "{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
 "important data from the computer you're about to reinstall!{{< /box >}}"
 msgstr ""
+"{{< box severity=\"warning\" >}}在开始之前，请务必从将要重装系统的电脑中备份"
+"所有重要数据！{{< /box >}}"
 
 #: content/install.md:23
 msgid ""
@@ -373,6 +426,8 @@ msgid ""
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**下载一个新系统**{{< br >}} 下载你想要安装的操作系统。搜索“适合初学者的 "
+"Linux 发行版”以获得一些建议。"
 
 #: content/install.md:26
 msgid ""
@@ -382,6 +437,10 @@ msgid ""
 "{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
 "target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
+"**刷入 U盘**{{< br >}} 使用标准工具（如 Rufus）将系统刷写到 U盘。这会覆盖 U盘"
+"上的所有数据，因此请务必备份您想保留的文件。{{< br >}} {{< buttonLink href="
+"\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}获"
+"取 Rufus →{{< /buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -391,14 +450,17 @@ msgid ""
 "have a back up of the files you want to keep. Follow the instructions, and "
 "voilà! Welcome to your new, old computer!"
 msgstr ""
+"**重启并在电脑上安装系统**{{< br >}} 从U盘启动电脑。你需要事先知晓正确的键盘"
+"组合键。此时你将覆盖电脑上的所有数据，因此请备份你要保留的文件。按照说明操"
+"作，然后就能大功告成！你的旧电脑从此焕然一新！"
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
-msgstr ""
+msgstr "我可以在哪里找到Linux支持？"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "地点"
 
 #: content/places/_index.md:12
 msgid ""
@@ -406,114 +468,118 @@ msgid ""
 "collectives where you can get help with Linux on a regular basis. Also take "
 "a look at the [events](/events/)."
 msgstr ""
+"以下是定期提供有关 Linux 帮助的维修点、独立店铺、组织、团体和集体列表。你也可"
+"以看看有关的[活动](/events/)。"
 
 #: content/places/_index.md:18
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
 "collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}添加你的维修点或"
+"其它地点&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr ""
+msgstr "“告别 Win10”背后的团队"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "团队"
 
 #: content/team.md:9
 msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
-msgstr ""
+msgstr "本活动的举办归功于以下人员的热情贡献（按英文姓氏首字母顺序排列）："
 
 #: content/team.md:11
 msgid "Tobias Bernard (GNOME Design Team)"
-msgstr ""
+msgstr "Tobias Bernard (GNOME 设计团队)"
 
 #: content/team.md:12
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:13
 msgid "Tobias Diekershoff (FSFE)"
-msgstr ""
+msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:14
 msgid "Nico Düsing (Web Development)"
-msgstr ""
+msgstr "Nico Düsing （网页开发）"
 
 #: content/team.md:15
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
-msgstr ""
+msgstr "Bettina Louis （外联、活动、终身学习）"
 
 #: content/team.md:16
 msgid "Bernard Sadaka (Outreach)"
-msgstr ""
+msgstr "Bernard Sadaka （外联）"
 
 #: content/team.md:17
 msgid "Carolina Silva Rode (Outreach Latin America)"
-msgstr ""
+msgstr "Carolina Silva Rode （拉丁美洲外联）"
 
 #: content/team.md:18
 msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
+msgstr "Nicole Teale (KDE 绿色选择)"
 
 #: content/team.md:19
 msgid "Geoffrey Teale (Website)"
-msgstr ""
+msgstr "Geoffrey Teale (网站)"
 
 #: content/team.md:20
 msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgstr "Gerardo Zamudio（外联）"
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "语言"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "网站"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "电话"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "Email"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "费用"
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "线下"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "线上"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
-msgstr ""
+msgstr "线上或线下"
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr ""
+msgstr "开始"
 
 #: i18n/en.yaml:0
 msgid "end"
-msgstr ""
+msgstr "结束"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "告别 Win10 的站点内容"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "采用的许可为"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -523,3 +589,7 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+" 感谢 KDE 通过托管网站和提供基础设施来支持该项目。你可以联系[KDE 网站管理员]"
+"(mailto:kde-www@kde.org)(公开邮件列表)或查看[隐私政策](https://kde.org/"
+"privacypolicy/)和[法律通知](https://kde.org/community/whatiskde/impressum/)获"
+"取更多信息。"

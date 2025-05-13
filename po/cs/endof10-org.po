@@ -43,31 +43,17 @@ msgstr ""
 "{{</div>}}"
 
 #: content/_index.md:18
-#, fuzzy
-#| msgid ""
-#| "If you bought your computer after 2010, there's most likely no reason to "
-#| "throw it out. By just installing an up-to-date GNU/Linux operating system "
-#| "you can keep using it for years to come."
 msgid ""
 "If you bought your computer after 2010, there's most likely no reason to "
 "throw it out. By just installing an up-to-date Linux operating system you "
 "can keep using it for years to come."
 msgstr ""
-"Pokud jste si koupili svůj počítač po roce 2010, pravděpodobně není důvod "
-"jej vyhazovat. Můžete jej nadále léta používat, pokud si na něj "
-"nainstalujete aktuální operační systém GNU/Linux."
 
 #: content/_index.md:22
-#, fuzzy
-#| msgid ""
-#| "Installing an OS may sound difficult, but you don't have to go it alone! "
-#| "With any luck, there are people in your area ready to help!"
 msgid ""
 "Installing an operating system may sound difficult, but you don't have to do "
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
-"Instalace OS může vypadat obtížně, ale nemusíte na to být sami! Ve vašem "
-"okolí můžete najít lidi, kteří jsou připravení vám pomoci!"
 
 #: content/_index.md:26
 msgid ""
@@ -102,10 +88,8 @@ msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
 msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
 #: content/_index.md:38
-#, fuzzy
-#| msgid "**5 Reasons** to upgrade your old computer to GNU/Linux"
 msgid "**5 Reasons** to upgrade your old computer to Linux"
-msgstr "**5 důvodů** proč přejít se starým počítačem na GNU/Linux"
+msgstr ""
 
 #: content/_index.md:40
 msgid ""
@@ -138,19 +122,11 @@ msgstr ""
 "delší dobu je velmi účinným způsobem, jak snížit emise."
 
 #: content/_index.md:51
-#, fuzzy
-#| msgid ""
-#| "**Community support**{{< br >}} If you have any issues with your "
-#| "computer, the local repair cafe and independent computer shop are there "
-#| "for you. You can often find community support in online forums, too."
 msgid ""
 "**Community support**{{< br >}} If you have any issues with your computer, "
 "the local repair cafe and independent computer shop are there for you. You "
 "can find community support in online forums, too."
 msgstr ""
-"**Komunitní podpora**{{<br>}} Pokud máte nějaké problémy s vaším počítačem, "
-"jsou tu pro vás místní opravářské kavárny a nezávislé obchody s počítači. "
-"Obvykle také můžete najít komunitní podporu na online fórech."
 
 #: content/_index.md:55
 msgid ""
@@ -210,70 +186,40 @@ msgid ""
 msgstr ""
 
 #: content/contribute.md:20
-#, fuzzy
-#| msgid ""
-#| "If you have the technical know-how, you can help us out by providing that "
-#| "information in a [Merge Request changing the JSON of the End of 10 "
-#| "website's repository](https://invent.kde.org/websites/endof10-org/-/tree/"
-#| "master/data)."
 msgid ""
 "If you have the technical know-how, you can also make a [Merge Request]"
 "(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
 "the End Of 10 website's repository."
 msgstr ""
-"Pokud máš technické know-how, můžeš nám vypomoci poskytnutím těchto "
-"informací v [Merge requestu se změnou JSONu v repozitáři stránky End of 10]"
-"(https://invent.kde.org/websites/endof10-org/-/tree/master/data)."
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
 msgstr "Jak se mohu zapojit do kampaně?"
 
 #: content/contribute.md:26
-#, fuzzy
-#| msgid "Please contact us so we can coordinate your efforts with ours."
 msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
-msgstr "Kontaktujte nás, prosím, abychom mohli vaši snahu zkoordinovat s námi."
+msgstr ""
 
 #: content/contribute.md:28
-#, fuzzy
-#| msgid ""
-#| "Add repair cafes and independent computer shops offering GNU/Linux to our "
-#| "website"
 msgid ""
 "Put repair cafes and independent computer shops offering Linux support in "
 "touch with us"
 msgstr ""
-"Přidávat na náš web opravářské kavárny a nezávislé obchody s počítači "
-"nabízející GNU/Linux"
 
 #: content/contribute.md:29
-#, fuzzy
-#| msgid "Organize installation events"
 msgid "Organize an installation event and let us know about it"
-msgstr "Organizovat instalační akce"
+msgstr ""
 
 #: content/contribute.md:30
-#, fuzzy
-#| msgid ""
-#| "Design materials for new users like how-tos, promotional flyers, etc."
 msgid "Design materials for new users such as guides, promotional flyers, etc."
 msgstr ""
-"Navrhovat materiály pro nové uživatele jako příručky jak na to, propagační "
-"letáky, atd."
 
 #: content/contribute.md:31
-#, fuzzy
-#| msgid ""
-#| "Distribute materials in cafes, shops, universities, schools, and so on in "
-#| "your area"
 msgid ""
 "Distribute materials in cafes, shops, universities, schools in your area"
 msgstr ""
-"Distribuovat materiály v kavárnách, obchodech, univerzitách, školách apod. "
-"ve vaší oblasti"
 
 #: content/contribute.md:32
 msgid "Boost the campaign's online presence by sharing our social media posts"
@@ -292,16 +238,12 @@ msgstr ""
 "ladění softwaru, návrh)"
 
 #: content/contribute.md:36
-#, fuzzy
-#| msgid "Your ideas!"
 msgid "\\<your ideas\\>"
-msgstr "Vaše nápady!"
+msgstr ""
 
 #: content/contribute.md:38
-#, fuzzy
-#| msgid "Which communication platforms does the End of 10 campaign use?"
 msgid "Which communication platforms does the End Of 10 campaign use?"
-msgstr "Které komunikační platformy v End of 10 používáme?"
+msgstr ""
 
 #: content/contribute.md:40
 msgid ""
@@ -312,10 +254,8 @@ msgstr ""
 "nám vědět, jak byste se chtěli zapojit:"
 
 #: content/contribute.md:43
-#, fuzzy
-#| msgid "Matrix: https://matrix.to/#/#win2linux:kde.org"
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
-msgstr "Matrix: https://matrix.to/#/#win2linux:kde.org"
+msgstr ""
 
 #: content/contribute.md:44
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
@@ -336,40 +276,27 @@ msgid "How can I help with the translation of the endof10.org website?"
 msgstr "Jak vám mohu pomoci s překladem stránek endof10.org?"
 
 #: content/contribute.md:52
-#, fuzzy
-#| msgid ""
-#| "The website is hosted by KDE and follows the translation workflow used "
-#| "for all of KDE's websites. You can learn more here:"
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
 msgstr ""
-"Tato webová stránka je hostována KDE a používá překladatelské workflow "
-"používané na všech KDE stránkách. Pro více informací navštivte:"
 
 #: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
 msgstr ""
 
 #: content/contribute.md:58
-#, fuzzy
-#| msgid "https://community.kde.org/Get_Involved/translation"
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
-msgstr "https://community.kde.org/Get_Involved/translation"
+msgstr ""
 
 #: content/contribute.md:61
-#, fuzzy
-#| msgid ""
-#| "Do you already have a flyer/poster advertising the End of 10 campaign?"
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr "Máte už leták/plakát upozorňující na kampaň End of 10?"
+msgstr ""
 
 #: content/contribute.md:63
-#, fuzzy
-#| msgid "You can find our information flyers in various languages here:"
 msgid "You can find a leaflet in various languages here:"
-msgstr "Naše informace o letácích v různých jazycích najdete zde:"
+msgstr ""
 
 #: content/contribute.md:65
 msgid ""
@@ -641,41 +568,3 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
-
-#~ msgid ""
-#~ "You can add your location right now if you offer GNU/Linux installation! "
-#~ "The easiest way is to send as much of the following information as "
-#~ "possible by email to endof10 [at] lists.posteo.de. You can find a "
-#~ "description of the information we need [for places](https://invent.kde."
-#~ "org/websites/endof10-org#places) and [for events](https://invent.kde.org/"
-#~ "websites/endof10-org#events) at the Git repo's readme."
-#~ msgstr ""
-#~ "Pokud nabízíte svou pomoc s instalací GNU/Linuxu, můžete teď přidat svou "
-#~ "lokalitu! Nejjednodušší cestou je zaslání co nejvíce následujících "
-#~ "informací na e-mail endof10 [zavináč] lists.posteo.de. Popis informací, "
-#~ "které potřebujeme [pro místa](https://invent.kde.org/websites/endof10-"
-#~ "org#places) a [pro události](https://invent.kde.org/websites/endof10-"
-#~ "org#events), najdeš v readme našeho git repozitáře."
-
-#~ msgid "There are many ways to get involved:"
-#~ msgstr "K vašemu zapojení existuje mnoho způsobů:"
-
-#~ msgid "Train volunteers at repair cafes in your area"
-#~ msgstr "Trénovat dobrovolníky v opravářské kavárně ve vaší oblasti"
-
-#~ msgid ""
-#~ "Help with our online presence (social media promotion, website, etc.)"
-#~ msgstr ""
-#~ "Pomáhat s naší přítomností online (propagace na sociálních sítích, webu "
-#~ "apod.)"
-
-#~ msgid "Translate materials like the website, infoflyers, etc. (more below)"
-#~ msgstr ""
-#~ "Překládat materiály jako tato webová stránka, info letáky atd. (více níže)"
-
-#~ msgid ""
-#~ "Please see the individual teams for language-specific information (e.g., "
-#~ "here for German: https://community.kde.org/KDE_Localization/de)"
-#~ msgstr ""
-#~ "Navštivte prosím jednotlivé týmu pro jazykové specifické informace (např. "
-#~ "pro češtinu: https://community.kde.org/KDE_Localization/cs)"
