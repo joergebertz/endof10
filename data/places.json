@@ -1002,4 +1002,17 @@
     "openingHours": "Mo-Fr 09:00-18:00",
     "estimatedCost": "ROI-return-based. Free with donations to Free Software providers."
   }
+  {
+    "name": "datenkollektiv.net GmbH & Co. KG",
+    "url": "https://www.datenkollektiv.net/angebote/administration/linux_desktop",
+    "postalCode": "01099",
+    "addressLocality": "Dresden",
+    "addressRegion": "Sachsen",
+    "addressCountry": "DE",
+    "latitude": 51,0650582,
+    "longitude": 13,7523923,
+    "email": "anfragen@datenkollektiv.net",
+    "openingHours": "Mo-Fr 09:00-16:00",
+    "estimatedCost": "Depends on amount of work"
+  }
 ]
