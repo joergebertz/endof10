@@ -593,6 +593,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Savon Diginatiivit",
+    "url": "https://diginatiivit.fi/",
+    "streetAddress": "Kauppakatu 44",
+    "postalCode": "70110",
+    "addressLocality": "Kuopio",
+    "addressRegion": "Pohjois-Savo",
+    "addressCountry": "FI",
+    "latitude": 62.8911177,
+    "longitude": 27.6730623,
+    "email": "kevin@diginatiivit.fi",
+    "openingHours": "Th 17:00-21:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Club Informatique Lassourie",
     "url": "http://lasourie29380.free.fr/",
     "streetAddress": "Passage Auguste Brizeux",
