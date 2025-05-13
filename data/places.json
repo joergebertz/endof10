@@ -771,6 +771,21 @@
     "estimatedCost": "50€+"
   },
   {
+    "name": "Velletri LUG",
+    "url": "https://www.velletrilug.org/",
+    "streetAddress": "Via Filippo Turati, 5",
+    "postalCode": "00049",
+    "addressLocality": "Velletri",
+    "addressRegion": "Lazio",
+    "addressCountry": "IT",
+    "latitude": 41.6893719,
+    "longitude": 12.7839071,
+    "email": "info@velletrilug.org",
+    "telephone": "+393409155060",
+    "openingHours": "Su appuntamento",
+  "estimatedCost": "Free"
+  },
+  {
     "name": "Associazione PCOfficina",
     "url": "https://pcofficina.org",
     "streetAddress": "via Pimentel 5",
