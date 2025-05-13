@@ -974,5 +974,18 @@
     "telephone": "+19702368632",
     "openingHours": "Mornings and afternoons, local time",
     "estimatedCost": "Varies based on quantity, typically Free"
+  },
+  {
+    "name": "Lavojo: We move Windows Code to Linux",
+    "url": "https://lavojo.org/",
+    "postalCode": "24503",
+    "addressLocality": "Lynchburg",
+    "addressRegion": "VA",
+    "addressCountry": "US",
+    "latitude": 37.412762,
+    "longitude": -79.146042,
+    "email": "endof10@lavojo.org",
+    "openingHours": "Mo-Fr 09:00-18:00",
+    "estimatedCost": "ROI-return-based. Free with donations to Free Software providers."
   }
 ]
