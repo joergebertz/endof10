@@ -537,6 +537,19 @@
     "estimatedCost": "Free / Spende"
   },
   {
+    "name": "datenkollektiv.net GmbH & Co. KG",
+    "url": "https://www.datenkollektiv.net/angebote/administration/linux_desktop",
+    "postalCode": "01099",
+    "addressLocality": "Dresden",
+    "addressRegion": "Sachsen",
+    "addressCountry": "DE",
+    "latitude": 51.0650582,
+    "longitude": 13.7523923,
+    "email": "anfragen@datenkollektiv.net",
+    "openingHours": "Mo-Fr 09:00-16:00",
+    "estimatedCost": "Depends on amount of work"
+  },
+  {
     "name": "Kanthaus",
     "url": "https://kanthaus.online",
     "streetAddress": "Kantstraße 20",
