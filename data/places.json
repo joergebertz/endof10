@@ -578,6 +578,20 @@
     "openingHours": "Ca. en gang per måned. Se vores facebook for tidspunkter."
   },
   {
+    "name":"sl1200",
+    "url":"https://dystopic.world",
+    "streetAddress":"carrer Rita Boldú 2",
+    "postalCode":"25335",
+    "addressLocality":"Penelles",
+    "addressRegion": "Catalunya",
+    "addressCountry": "ES",
+    "latitude": 41.75821,
+    "longitude": 0.965866,
+    "email": "sl1200@nixnet.email",
+    "openingHours": "Mo-Fr 9:00-20:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "GPUL - Grupo de Programadores e Usuarios de Linux",
     "url": "https://gpul.org",
     "streetAddress": "Facultade de Informática, Campus de Elviña, s/n",
