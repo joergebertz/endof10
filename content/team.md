@@ -10,7 +10,7 @@ This campaign has been made possible by the enthusiastic contributions of the fo
 
 * Tobias Bernard (GNOME Design Team)
 * Joseph P. De Veaugh-Geiss (KDE Eco)
-* Tobias Diekershoff (FSFE)
+* Tobias Diekershoff (Outreach, Events)
 * Nico Düsing (Web Development)
 * Bettina Louis (Outreach, Events, Lifelong learning)
 * Bernard Sadaka (Outreach)
