@@ -1,19 +1,20 @@
 #
 # SPDX-FileCopyrightText: 2025 nic <nicole.teale@kde.org>
+# SPDX-FileCopyrightText: 2025 Alois Spitzbart <spitz234@hotmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-10 02:00+0000\n"
-"PO-Revision-Date: 2025-05-02 09:03+0200\n"
-"Last-Translator: nic <nicole.teale@kde.org>\n"
+"PO-Revision-Date: 2025-05-12 21:25+0200\n"
+"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 24.12.3\n"
+"X-Generator: Lokalize 25.07.70\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -48,18 +49,27 @@ msgid ""
 "throw it out. By just installing an up-to-date Linux operating system you "
 "can keep using it for years to come."
 msgstr ""
+"Wenn Sie Ihren Computer nach 2010 gekauft haben, gibt es "
+"höchstwahrscheinlich keinen Grund diesen zu entsorgen. Wenn Sie einfach ein "
+"aktuelles Linux-Betriebssystem installieren, können Sie es über Jahre hinweg "
+"verwenden."
 
 #: content/_index.md:22
 msgid ""
 "Installing an operating system may sound difficult, but you don't have to do "
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
+"Die Installation eines Betriebssystems mag zunächst kompliziert erscheinen. "
+"Aber keine Sorge, Sie sind nicht allein! Oft gibt es in Ihrer Nähe "
+"hilfsbereite Menschen, die Ihnen dabei unter die Arme greifen können."
 
 #: content/_index.md:26
 msgid ""
 "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
 "you&nbsp;→{{< /buttonLink >}}"
 msgstr ""
+"{{< buttonLink class=\"large\" href=\"/places\" >}}Hier finden Sie jemanden "
+"der oder die helfen kann&nbsp;→{{< /buttonLink >}}"
 
 #: content/_index.md:28
 msgid "[Install Linux yourself →](/install)"
@@ -70,12 +80,16 @@ msgid ""
 "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
 "computer alive after Windows&nbsp;10?{{< /p >}}"
 msgstr ""
+"{{< div class=\"card\" >}} {{< p >}}Möchten Sie anderen helfen, ihre "
+"Computer nach dem Ende von Windows 10 am Laufen zu halten?{{< /p >}}"
 
 #: content/_index.md:33
 msgid ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
 "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{\"< p >}}{{< buttonLink href=\"/contribute\" >}}Registrieren Sie sich als "
+"Reparaturgemeinschaft&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/_index.md:36
 msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
@@ -83,7 +97,7 @@ msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
 #: content/_index.md:38
 msgid "**5 Reasons** to upgrade your old computer to Linux"
-msgstr ""
+msgstr "**5 Gründe** Ihren alten Computer auf Linux umzustellen"
 
 #: content/_index.md:40
 msgid ""
@@ -122,6 +136,10 @@ msgid ""
 "the local repair cafe and independent computer shop are there for you. You "
 "can find community support in online forums, too."
 msgstr ""
+"**Hilfe aus der Community**{{< br >}} Wenn Ihr Computer Probleme macht, "
+"können Sie sich an das lokale Repair Café oder ein unabhängiges "
+"Computergeschäft wenden. Auch in Online-Foren gibt es Hilfe aus der "
+"Gemeinschaft."
 
 #: content/_index.md:55
 msgid ""
@@ -149,6 +167,8 @@ msgid ""
 "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
 "buttonLink >}}"
 msgstr ""
+"{{< buttonLink href=\"/places\" >}}Reparieren Sie Ihren alten Computer&nbsp;"
+"→{{< /buttonLink >}}"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -156,7 +176,7 @@ msgstr "Beitragen"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "Ort oder Veranstaltung hinzufügen"
 
 #: content/contribute.md:9
 msgid ""
@@ -169,6 +189,8 @@ msgstr ""
 #: content/contribute.md:11
 msgid "If you offer Linux help, you can add your location right now!"
 msgstr ""
+"Falls Sie Unterstützung für Linux anbieten, können Sie Ihren Standort sofort "
+"hinzufügen!"
 
 #: content/contribute.md:13
 msgid ""
@@ -178,6 +200,12 @@ msgid ""
 "Send the information by email to endof10 [at] lists.posteo.de. If you can, "
 "help us out by providing that information in JSON format."
 msgstr ""
+"Eine Beschreibung der benötigten Informationen [für Orte](https://invent.kde."
+"org/websites/endof10-org#places) und [für Veranstaltungen](https://invent."
+"kde.org/websites/endof10-org#events) finden Sie in der Readme-Datei des Git-"
+"Repositorys. Senden Sie die Informationen per E-Mail an endof10 [at] lists."
+"posteo. Falls möglich, helfen Sie uns indem Sie die Informationen im JSON-"
+"Format bereitstellen."
 
 #: content/contribute.md:20
 msgid ""
@@ -185,6 +213,9 @@ msgid ""
 "(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
 "the End Of 10 website's repository."
 msgstr ""
+"Wenn Sie über technisches Know-how verfügen, können Sie auch selbst einen "
+"[Merge Request](https://invent.kde.org/websites/endof10-org/-/tree/master/"
+"data) im Repository der End Of 10-Website eröffnen."
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
@@ -195,33 +226,45 @@ msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
 msgstr ""
+"Es gibt viele Möglichkeiten mitzumachen! Kontaktieren Sie uns, damit wir "
+"unsere Bemühungen koordinieren können."
 
 #: content/contribute.md:28
 msgid ""
 "Put repair cafes and independent computer shops offering Linux support in "
 "touch with us"
 msgstr ""
+"Stellen Sie Kontakt zwischen uns und Repair Cafés oder unabhängigen "
+"Computergeschäften her, damit wir gemeinsam Unterstützung für Linux anbieten "
+"können"
 
 #: content/contribute.md:29
 msgid "Organize an installation event and let us know about it"
-msgstr ""
+msgstr "Organisieren Sie Installationsevents und geben Sie uns Bescheid"
 
 #: content/contribute.md:30
 msgid "Design materials for new users such as guides, promotional flyers, etc."
 msgstr ""
+"Entwerfen Sie Materialien für neue Benutzer, wie zum Beispiel Anleitungen, "
+"Werbeflyer usw."
 
 #: content/contribute.md:31
 msgid ""
 "Distribute materials in cafes, shops, universities, schools in your area"
 msgstr ""
+"Verteilen Sie Materialien in Cafés, Geschäften, Universitäten oder Schulen "
+"in Ihrer Umgebung."
 
 #: content/contribute.md:32
 msgid "Boost the campaign's online presence by sharing our social media posts"
 msgstr ""
+"Unterstützen Sie unsere Online-Präsenz indem Sie unsere Social-Media-Posts "
+"teilen"
 
 #: content/contribute.md:33
 msgid "Translate the website (more below), campaign materials, etc."
 msgstr ""
+"Übersetzen Sie die Website (mehr dazu weiter unten), Kampagnenmaterial, usw."
 
 #: content/contribute.md:34
 msgid ""
@@ -233,11 +276,11 @@ msgstr ""
 
 #: content/contribute.md:36
 msgid "\\<your ideas\\>"
-msgstr ""
+msgstr "\\<Ihre Ideen\\>"
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End Of 10 campaign use?"
-msgstr ""
+msgstr "Welche Kommunikationsplattformen nutzt die Kampagne „End Of 10“?"
 
 #: content/contribute.md:40
 msgid ""
@@ -249,7 +292,7 @@ msgstr ""
 
 #: content/contribute.md:43
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
-msgstr ""
+msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
 
 #: content/contribute.md:44
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
@@ -274,23 +317,28 @@ msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
 msgstr ""
+"Die Website wird von KDE gehostet und folgt dem Übersetzungsablauf, der für "
+"alle KDE-Websites verwendet wird."
 
 #: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
-msgstr ""
+msgstr "Finden Sie das Team für Ihre Sprache: https://l10n.kde.org/."
 
 #: content/contribute.md:58
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr ""
+"Lernen Sie mehr über den Ablauf: https://community.kde.org/Get_Involved/"
+"translation"
 
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
 msgstr ""
+"Haben Sie bereits einen Flyer/ein Plakat, das die End Of 10-Kampagne bewirbt?"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
-msgstr ""
+msgstr "Eine Broschüre in verschiedenen Sprachen finden Sie hier:"
 
 #: content/contribute.md:65
 msgid ""
@@ -300,11 +348,12 @@ msgstr ""
 
 #: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
-msgstr ""
+msgstr "Wir arbeiten an Plakaten. Schauen Sie in Kürze nochmal vorbei."
 
 #: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
 msgstr ""
+"Warum wird \\<LIEBLINGS-DISTRO EINFÜGEN\\> nicht auf der Website beworben?"
 
 #: content/contribute.md:71
 msgid ""
@@ -312,11 +361,16 @@ msgid ""
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
+"Die End Of 10 Website und Öffentlichkeitsarbeit sind absichtlich Distro-"
+"agnostisch. Das Ziel ist, als eine große FOSS-Familie zu sprechen. Die "
+"Kampagne und Aktivitäten sollen alle unsere Communities repräsentieren."
 
 #: content/contribute.md:73
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"Heißt Distro-agnostisch, dass FOSS-Communities ihre eigene Arbeit nicht "
+"bewerben dürfen?"
 
 #: content/contribute.md:75
 msgid ""
@@ -325,12 +379,20 @@ msgid ""
 "speaking for your community and not the campaign, and (ii) you must not "
 "speak negatively about the work of other communities."
 msgstr ""
+"Individuelle FOSS-Communities können im Kontext der Kampagne gerne ihre "
+"eigene Arbeit bewerben, unter zwei Bedingungen: (i) Es muss eindeutig "
+"hervorgehen, dass Sie nicht im Namen der Kampagne, sondern ihrer eigenen "
+"Community sprechen, und (ii) Sie dürfen nicht im Negativen über die Arbeit "
+"anderer Communities sprechen."
 
 #: content/contribute.md:77
 msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Nehmen wir an, eine der geplanten Aktivitäten wäre eine Kampagne \"Liste von "
+"10 Gründen\" auf sozialen Medien unter dem Hashtag `#EndOf10`. In diesem "
+"Kontext:"
 
 #: content/contribute.md:79
 msgid ""
@@ -338,6 +400,9 @@ msgid ""
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
 "distro."
 msgstr ""
+"Der offizielle End Of 10 Social-Media-Account verhält sich so neutral wie "
+"möglich (zum Beispiel \"10 Gründe, zu Linux zu wechseln\") und bewirbt keine "
+"bestimmte Distro."
 
 #: content/contribute.md:80
 msgid ""
@@ -346,6 +411,11 @@ msgid ""
 "you promote your own work. However, it would be unacceptable to speak "
 "negatively about any other FOSS community's work."
 msgstr ""
+"Ihre Community betreibt Öffentlichkeitsarbeit auf sozialen Medien mit einem "
+"\"10 Gründe, zu \\<IHR PROJEKT\\> zu wechseln\" mit dem `#EndOf10` Hashtag. "
+"In der Liste der Gründe bewerben Sie Ihre eigene Arbeit. Es wäre jedoch "
+"inakzeptabel, Negatives über die Arbeit einer anderen FOSS-Community zu "
+"sagen."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -353,19 +423,24 @@ msgstr "Kommende Veranstaltungen"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "Veranstaltungen"
 
 #: content/events/_index.md:12
 msgid ""
 "Here is a list of events where you can get help with Linux. You can also "
 "look for [places](/places/) that provide help more regularly."
 msgstr ""
+"Hier ist eine Liste von Veranstaltungen, wo Sie Untestützung für Linux "
+"erhalten. Sie können auch nach [Orten](/places/) schauen, welche regelmäßig "
+"Hilfe anbieten."
 
 #: content/events/_index.md:17
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
 "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Fügen Sie Ihre "
+"Veranstaltung hinzu&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -373,7 +448,7 @@ msgstr "Anleitung zur Selbstinstallation"
 
 #: content/install.md:0
 msgid "DIY Install"
-msgstr ""
+msgstr "Selbstständige Installation"
 
 #: content/install.md:12
 msgid ""
@@ -417,6 +492,12 @@ msgid ""
 "{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
 "target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
+"**Flash auf einen USB Stick**{{< br >}} Schreiben Sie das Betriebssystem mit "
+"einem Standardwerkzeug wie Rufus auf einen USB-Stick. Dadurch werden alle "
+"Daten auf dem USB-Stick überschrieben. Sichern Sie daher unbedingt alle "
+"Dateien, die Sie behalten möchten. {{< br >}} {{< buttonLink href=\"https://"
+"rufus.ie/de/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Rufus holen "
+"→{{< /buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -426,6 +507,12 @@ msgid ""
 "have a back up of the files you want to keep. Follow the instructions, and "
 "voilà! Welcome to your new, old computer!"
 msgstr ""
+"**Starten und installieren auf ihrem Computer**{{< br >}} Starten Sie Ihren "
+"Computer vom USB-Stick. Sie müssen die richtige Tastenkombination vorher "
+"kennen. Nun werden Sie alle Daten auf ihrem Computer überschreiben, also "
+"bereiten sie vorher eine Sicherheitskopie vor von allen Dateien die Sie "
+"behalten wollen. Folgen Sie dann den Anweisungen, und voilà! Willkommen auf "
+"Ihrem neuen, alten Computer!"
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
@@ -433,7 +520,7 @@ msgstr "Wo finde ich Linux Support?"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "Orte"
 
 #: content/places/_index.md:12
 msgid ""
@@ -441,12 +528,18 @@ msgid ""
 "collectives where you can get help with Linux on a regular basis. Also take "
 "a look at the [events](/events/)."
 msgstr ""
+"Hier ist eine Liste von Repair Cafés, unabhängigen Läden, Organisationen, "
+"Gruppen und Kollektiven, wo regelmäßig Unterstützung für Linux angeboten "
+"wird. Schauen Sie sich auch die [Veranstaltungen](/events/) an."
 
 #: content/places/_index.md:18
 msgid ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
 "collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Fügen Sie Ihr "
+"Repair Café oder anderen Ort hinzu&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /"
+"div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -454,101 +547,104 @@ msgstr "Das Team hinter End of 10"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Team"
 
 #: content/team.md:9
 msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
 msgstr ""
+"Diese Kampagne wurde ermöglicht durch die enthusiastische Unterstützung der "
+"folgenden Personen (alphabetisch nach Nachnamen sortiert):"
 
 #: content/team.md:11
 msgid "Tobias Bernard (GNOME Design Team)"
-msgstr ""
+msgstr "Tobias Bernard (GNOME Design Team)"
 
 #: content/team.md:12
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:13
 msgid "Tobias Diekershoff (FSFE)"
-msgstr ""
+msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:14
 msgid "Nico Düsing (Web Development)"
-msgstr ""
+msgstr "Nico Düsing (Webentwicklung)"
 
 #: content/team.md:15
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr ""
+"Bettina Louis (Öffentlichkeitsarbeit, Veranstaltungen, Lebenslanges Lernen)"
 
 #: content/team.md:16
 msgid "Bernard Sadaka (Outreach)"
-msgstr ""
+msgstr "Bernard Sadaka (Öffentlichkeitsarbeit)"
 
 #: content/team.md:17
 msgid "Carolina Silva Rode (Outreach Latin America)"
-msgstr ""
+msgstr "Carolina Silva Rode (Öffentlichkeitsarbeit Lateinamerika)"
 
 #: content/team.md:18
 msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
+msgstr "Nicole Teale (KDEs Opt Green)"
 
 #: content/team.md:19
 msgid "Geoffrey Teale (Website)"
-msgstr ""
+msgstr "Geoffrey Teale (Website)"
 
 #: content/team.md:20
 msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgstr "Gerardo Zamudio (Öffentlichkeitsarbeit)"
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "Sprachen"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "Website"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "Telefon"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "E-Mail"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "Kosten"
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "Offline"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "Online"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
-msgstr ""
+msgstr "Online oder offline"
 
 #: i18n/en.yaml:0
 msgid "start"
-msgstr ""
+msgstr "Anfang"
 
 #: i18n/en.yaml:0
 msgid "end"
-msgstr ""
+msgstr "Schluss"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "Inhalte der Website End of 10"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "sind lizensiert unter"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -558,6 +654,12 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+"Vielen Dank an KDE für die Unterstützung des Projektes durch das Hosten der "
+"Website und Bereitstellung der Infrastruktur. Für weitere Informationen "
+"können Sie die [KDE Webmaster](mailto:kde-www@kde.org) (öffentliche Mail-"
+"Liste) kontaktieren, sowie die [Datenschutzrichtlinien](https://kde.org/"
+"privacypolicy/) und [rechtliche Hinweise](https://kde.org/community/"
+"whatiskde/impressum/) einsehen."
 
 #, fuzzy
 #~| msgid ""
