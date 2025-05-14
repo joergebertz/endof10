@@ -26,7 +26,7 @@
     "postalCode": "94294",
     "addressLocality": "Boca del Río",
     "addressRegion": "Boca del Río",
-    "addressCountry": "México",
+    "addressCountry": "MX",
     "email": "flisol.boca@gmail.com",
     "estimatedCost": "Gratuito"
   },
@@ -108,7 +108,7 @@
     "streetAddress": "Av. Ignacio de la Roza y Meglioli",
     "addressLocality": "Rivadavia",
     "addressRegion": "San Juan",
-    "addressCountry": "Argentina",
+    "addressCountry": "AR",
     "email": "flisol.arg@gmail.com",
     "estimatedCost": "Gratuito"
   },
@@ -123,7 +123,7 @@
     "postalCode": "X5000",
     "addressLocality": "Capital",
     "addressRegion": "Córdoba",
-    "addressCountry": "Argentina",
+    "addressCountry": "AR",
     "email": "flisol@librebase.org.ar",
     "estimatedCost": "Gratuito"
   },
@@ -138,7 +138,7 @@
     "postalCode": "X5111XAA",
     "addressLocality": "Río Ceballos",
     "addressRegion": "Córdoba",
-    "addressCountry": "Argentina",
+    "addressCountry": "AR",
     "email": "flisolsc@protonmail.com",
     "estimatedCost": "Gratuito"
   },
@@ -152,7 +152,7 @@
     "streetAddress": "Jr. Medrano Silva, 165 Barranco",
     "addressLocality": "Lima Metropolitana",
     "addressRegion": "Lima",
-    "addressCountry": "Perú",
+    "addressCountry": "PE",
     "email": " csl@utec.edu.pe, acm@utec.edu.pe",
     "estimatedCost": "Gratuito (inscripciones cerradas)"
   },
@@ -293,7 +293,7 @@
     "postalCode": "2001",
     "addressLocality": "Valencia",
     "addressRegion": "Carabobo",
-    "addressCountry": "Venezuela",
+    "addressCountry": "VE",
     "latitude": 10.222402411786701,
     "longitude": -68.00996706131062,
     "estimatedCost": "Gratuito"
@@ -516,7 +516,7 @@
     "streetAddress": "Universidad Católica de Santiago de Guayaquil, Facultad de Ingeniería",
     "addressLocality": "Guayaquil",
     "addressRegion": "Guayas",
-    "addressCountry": "Ecuador",
+    "addressCountry": "EC",
     "email": "contacto@flisolguayaquil.org",
     "estimatedCost": "Gratuito"
   },
