@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-10 02:00+0000\n"
+"POT-Creation-Date: 2025-05-15 02:03+0000\n"
 "PO-Revision-Date: 2025-04-03 19:44\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -397,7 +397,7 @@ msgstr "DIY 安装指南"
 msgid "DIY Install"
 msgstr "DIY 安装"
 
-#: content/install.md:12
+#: content/install.md:9
 msgid ""
 "We recommend getting in-person support for the best experience. However, if "
 "you feel you're technically versed enough to do it yourself, here's a "
@@ -406,13 +406,13 @@ msgstr ""
 "我们建议你寻求线下支持，以获得最佳体验。但是，如果你认为自己在技术方面有足够"
 "的经验，可以自己动手，以下是一个关于安装 Linux 所需的三个主要步骤的一般指南。"
 
-#: content/install.md:17
+#: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
 msgstr "选定要安装的发行版之后，对应发行版的网站将提供更详细的指南供你参考。"
 
-#: content/install.md:20
+#: content/install.md:17
 msgid ""
 "{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
 "important data from the computer you're about to reinstall!{{< /box >}}"
@@ -420,7 +420,7 @@ msgstr ""
 "{{< box severity=\"warning\" >}}在开始之前，请务必从将要重装系统的电脑中备份"
 "所有重要数据！{{< /box >}}"
 
-#: content/install.md:23
+#: content/install.md:20
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
@@ -429,7 +429,7 @@ msgstr ""
 "**下载一个新系统**{{< br >}} 下载你想要安装的操作系统。搜索“适合初学者的 "
 "Linux 发行版”以获得一些建议。"
 
-#: content/install.md:26
+#: content/install.md:23
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -442,7 +442,7 @@ msgstr ""
 "\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}获"
 "取 Rufus →{{< /buttonLink >}}"
 
-#: content/install.md:32
+#: content/install.md:29
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -502,7 +502,9 @@ msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:13
-msgid "Tobias Diekershoff (FSFE)"
+#, fuzzy
+#| msgid "Tobias Diekershoff (FSFE)"
+msgid "Tobias Diekershoff (Outreach Events)"
 msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:14
@@ -514,22 +516,26 @@ msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis （外联、活动、终身学习）"
 
 #: content/team.md:16
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
+msgstr ""
+
+#: content/team.md:17
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka （外联）"
 
-#: content/team.md:17
+#: content/team.md:18
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode （拉丁美洲外联）"
 
-#: content/team.md:18
+#: content/team.md:19
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (KDE 绿色选择)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (网站)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio（外联）"
 
@@ -566,12 +572,16 @@ msgid "online or offline"
 msgstr "线上或线下"
 
 #: i18n/en.yaml:0
-msgid "start"
-msgstr "开始"
+msgid "opening hours: "
+msgstr ""
 
 #: i18n/en.yaml:0
-msgid "end"
-msgstr "结束"
+msgid "The event starts at {{ . }}."
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "The event ends at {{ . }}."
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -593,3 +603,9 @@ msgstr ""
 "(mailto:kde-www@kde.org)(公开邮件列表)或查看[隐私政策](https://kde.org/"
 "privacypolicy/)和[法律通知](https://kde.org/community/whatiskde/impressum/)获"
 "取更多信息。"
+
+#~ msgid "start"
+#~ msgstr "开始"
+
+#~ msgid "end"
+#~ msgstr "结束"

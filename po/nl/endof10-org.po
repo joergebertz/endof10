@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-10 02:00+0000\n"
+"POT-Creation-Date: 2025-05-15 02:03+0000\n"
 "PO-Revision-Date: 2025-05-10 23:20+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -440,7 +440,7 @@ msgstr "DIY Installatiegids"
 msgid "DIY Install"
 msgstr "DIY installatie"
 
-#: content/install.md:12
+#: content/install.md:9
 msgid ""
 "We recommend getting in-person support for the best experience. However, if "
 "you feel you're technically versed enough to do it yourself, here's a "
@@ -450,7 +450,7 @@ msgstr ""
 "echter technisch bekwaam genoeg vindt om het zelf te doen dan is hier een "
 "gids met drie hoofdstappen die nodig zijn om Linux te installeren."
 
-#: content/install.md:17
+#: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
@@ -458,7 +458,7 @@ msgstr ""
 "Nadat u een distributie hebt gekozen, zal hun website meer gedetailleerde "
 "handleidingen bevatten die u kunt volgen."
 
-#: content/install.md:20
+#: content/install.md:17
 msgid ""
 "{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
 "important data from the computer you're about to reinstall!{{< /box >}}"
@@ -467,7 +467,7 @@ msgstr ""
 "maakt van alle belangrijke gegevens op de computer waarvan u op het punt "
 "staat deze opnieuw te installeren!{{< /box >}}"
 
-#: content/install.md:23
+#: content/install.md:20
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
@@ -477,7 +477,7 @@ msgstr ""
 "wilt installeren. Zoek naar Linux distributies voor beginners om enige "
 "suggesties te krijgen."
 
-#: content/install.md:26
+#: content/install.md:23
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -492,7 +492,7 @@ msgstr ""
 "ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Rufus ophalen→{{< /"
 "buttonLink >}}"
 
-#: content/install.md:32
+#: content/install.md:29
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -559,7 +559,9 @@ msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:13
-msgid "Tobias Diekershoff (FSFE)"
+#, fuzzy
+#| msgid "Tobias Diekershoff (FSFE)"
+msgid "Tobias Diekershoff (Outreach Events)"
 msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:14
@@ -571,22 +573,26 @@ msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (Outreach, gebeurtenissen, levenslang leren)"
 
 #: content/team.md:16
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
+msgstr ""
+
+#: content/team.md:17
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (Outreach)"
 
-#: content/team.md:17
+#: content/team.md:18
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (Outreach Latijns Amerika)"
 
-#: content/team.md:18
+#: content/team.md:19
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (Kies voor Groen van KDE)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (Website)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Outreach)"
 
@@ -623,12 +629,16 @@ msgid "online or offline"
 msgstr "online of offline"
 
 #: i18n/en.yaml:0
-msgid "start"
-msgstr "begin"
+msgid "opening hours: "
+msgstr ""
 
 #: i18n/en.yaml:0
-msgid "end"
-msgstr "einde"
+msgid "The event starts at {{ . }}."
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "The event ends at {{ . }}."
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -652,6 +662,12 @@ msgstr ""
 "Engels) of zie het [Privacybeleid (Engelstalig)](https://kde.org/"
 "privacypolicy/) en [Impressum](https://kde.org/community/whatiskde/"
 "impressum/) voor meer informatie."
+
+#~ msgid "start"
+#~ msgstr "begin"
+
+#~ msgid "end"
+#~ msgstr "einde"
 
 #~ msgid "We recommend getting in-person support for the best experience."
 #~ msgstr "We bevelen in-person ondersteuning aan voor de beste ervaring."

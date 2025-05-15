@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-10 02:00+0000\n"
+"POT-Creation-Date: 2025-05-15 02:03+0000\n"
 "PO-Revision-Date: 2025-05-12 13:50+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
@@ -460,7 +460,7 @@ msgstr "Guide d'installation « DIY » (Do It Yourself)"
 msgid "DIY Install"
 msgstr "Guide d'installation « DIY » (Do It Yourself)"
 
-#: content/install.md:12
+#: content/install.md:9
 msgid ""
 "We recommend getting in-person support for the best experience. However, if "
 "you feel you're technically versed enough to do it yourself, here's a "
@@ -471,7 +471,7 @@ msgstr ""
 "assez expérimenté pour le faire vous-même, voici un guide général avec les "
 "trois principales étapes nécessaires pour l'installation de Linux."
 
-#: content/install.md:17
+#: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
@@ -479,7 +479,7 @@ msgstr ""
 "Une fois que vous aurez sélectionné une distribution, leur site Internet "
 "vous fournira des guides plus détaillés que vous pourrez suivre."
 
-#: content/install.md:20
+#: content/install.md:17
 msgid ""
 "{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
 "important data from the computer you're about to reinstall!{{< /box >}}"
@@ -488,7 +488,7 @@ msgstr ""
 "d'avoir sauvegarder toutes les données importantes de l'ordinateur que vous "
 "êtes sur le point de réinstaller ! {{< /box >}}"
 
-#: content/install.md:23
+#: content/install.md:20
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
@@ -499,7 +499,7 @@ msgstr ""
 "distributions Linux pour les personnes débutantes afin d'obtenir des "
 "suggestions."
 
-#: content/install.md:26
+#: content/install.md:23
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -514,7 +514,7 @@ msgstr ""
 "href=\"https://rufus.ie/fr/\" class=\"btn_small btn_mt\" target=\"_blank\" "
 ">}}Télécharger Rufus →{{< /buttonLink >}}"
 
-#: content/install.md:32
+#: content/install.md:29
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -584,7 +584,9 @@ msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:13
-msgid "Tobias Diekershoff (FSFE)"
+#, fuzzy
+#| msgid "Tobias Diekershoff (FSFE)"
+msgid "Tobias Diekershoff (Outreach Events)"
 msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:14
@@ -598,22 +600,26 @@ msgstr ""
 "vie)"
 
 #: content/team.md:16
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
+msgstr ""
+
+#: content/team.md:17
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (Communication)"
 
-#: content/team.md:17
+#: content/team.md:18
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (Communication pour Amérique latine)"
 
-#: content/team.md:18
+#: content/team.md:19
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (Opt Green de KDE)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (Site Internet)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Outreach)"
 
@@ -650,12 +656,16 @@ msgid "online or offline"
 msgstr "En ligne ou hors ligne"
 
 #: i18n/en.yaml:0
-msgid "start"
-msgstr "début"
+msgid "opening hours: "
+msgstr ""
 
 #: i18n/en.yaml:0
-msgid "end"
-msgstr "fin"
+msgid "The event starts at {{ . }}."
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "The event ends at {{ . }}."
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -679,6 +689,12 @@ msgstr ""
 "[politique de confidentialité](https://kde.org/privacypolicy/) et les "
 "[mentions légales](https://kde.org/community/whatiskde/impressum/) pour plus "
 "d'informations."
+
+#~ msgid "start"
+#~ msgstr "début"
+
+#~ msgid "end"
+#~ msgstr "fin"
 
 #~ msgid "We recommend getting in-person support for the best experience."
 #~ msgstr ""

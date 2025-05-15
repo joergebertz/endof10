@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-10 02:00+0000\n"
-"PO-Revision-Date: 2025-05-09 22:12+0200\n"
+"POT-Creation-Date: 2025-05-15 02:03+0000\n"
+"PO-Revision-Date: 2025-05-14 22:34+0200\n"
 "Last-Translator: Jan Papez (honyczek) <honyczek@centrum.cz>\n"
 "Language-Team: Czech <kde-i18n-cs@kde.org>\n"
 "Language: cs\n"
@@ -37,10 +37,10 @@ msgid ""
 ">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
 "new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 msgstr ""
-"Ale co když bychom dokázali udělat ten váš současný znovu rychlým a "
-"bezpečným? {{</md>}}{{</div>}}{{<div>}}{{<md>}} ![Používejte váš starý "
-"počítač, ale s čerstvě vydaným softwarem.](/laptop.svg) {{</md>}}{{</div>}}"
-"{{</div>}}"
+"Ale co byste řekli tomu, kdybychom dokázali zajistit, aby ten váš současný "
+"byl zase rychlý a bezpečný? {{</md>}}{{</div>}}{{<div>}}{{<md>}} !"
+"[Používejte váš starý počítač, ale s čerstvě vydaným softwarem.](/laptop."
+"svg) {{</md>}}{{</div>}}{{</div>}}"
 
 #: content/_index.md:18
 msgid ""
@@ -48,20 +48,25 @@ msgid ""
 "throw it out. By just installing an up-to-date Linux operating system you "
 "can keep using it for years to come."
 msgstr ""
+"Pokud jste si koupili svůj počítač po roce 2010, pravděpodobně není důvod "
+"jej vyhazovat. Stačí si na něj nainstalovat aktuální operační systém Linux a "
+"můžete jej roky používat dál."
 
 #: content/_index.md:22
 msgid ""
 "Installing an operating system may sound difficult, but you don't have to do "
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
+"Instalace operačního systému může vypadat obtížně, ale nemusíte na to být "
+"sami! Ve vašem okolí můžete najít lidi, kteří jsou připravení vám pomoci!"
 
 #: content/_index.md:26
 msgid ""
 "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
 "you&nbsp;→{{< /buttonLink >}}"
 msgstr ""
-"{{< buttonLink class=\"large\" href=\"/places\" >}}Najít někoho, kdo "
-"mipomůže&nbsp;→{{< /buttonLink >}}"
+"{{< buttonLink class=\"large\" href=\"/places\" >}}Najít někoho, kdo mi "
+"pomůže&nbsp;→{{< /buttonLink >}}"
 
 #: content/_index.md:28
 msgid "[Install Linux yourself →](/install)"
@@ -73,7 +78,7 @@ msgid ""
 "computer alive after Windows&nbsp;10?{{< /p >}}"
 msgstr ""
 "{{< div class=\"card\" >}} {{< p >}}Chtěli byste pomoci ostatním, aby si "
-"mohli ponechat počítač naživu i po konci Windows&nbsp;10?{{< /p >}}"
+"mohli ponechat stávající počítač i po konci Windows&nbsp;10?{{< /p >}}"
 
 #: content/_index.md:33
 msgid ""
@@ -89,7 +94,7 @@ msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
 #: content/_index.md:38
 msgid "**5 Reasons** to upgrade your old computer to Linux"
-msgstr ""
+msgstr "**5 důvodů** proč přejít se starým počítačem na Linux"
 
 #: content/_index.md:40
 msgid ""
@@ -127,6 +132,9 @@ msgid ""
 "the local repair cafe and independent computer shop are there for you. You "
 "can find community support in online forums, too."
 msgstr ""
+"**Komunitní podpora**{{<br>}} Pokud máte nějaké problémy s vaším počítačem, "
+"jsou tu pro vás místní opravářské kavárny a nezávislé obchody s počítači. "
+"Také můžete najít komunitní podporu na online fórech."
 
 #: content/_index.md:55
 msgid ""
@@ -174,7 +182,7 @@ msgstr ""
 
 #: content/contribute.md:11
 msgid "If you offer Linux help, you can add your location right now!"
-msgstr ""
+msgstr "Pokud nabízíte pomoc s Linuxem, můžete vaše umístění zadat právě teď!"
 
 #: content/contribute.md:13
 msgid ""
@@ -184,6 +192,11 @@ msgid ""
 "Send the information by email to endof10 [at] lists.posteo.de. If you can, "
 "help us out by providing that information in JSON format."
 msgstr ""
+"Popis informací, které potřebujeme [pro místa](https://invent.kde.org/"
+"websites/endof10-org#places) a [události](https://invent.kde.org/websites/"
+"endof10-org#events) můžete najít v README našeho git repozitáře. Pošlete "
+"tyto informace na e-mail endof10 [at] lists.posteo.de. Pokud víte jak na to, "
+"poskytněte nám tyto informace ve formátu JSON."
 
 #: content/contribute.md:20
 msgid ""
@@ -191,6 +204,9 @@ msgid ""
 "(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
 "the End Of 10 website's repository."
 msgstr ""
+"Pokud máš technické know-how, můžeš nám vypomoci vytvořením [Merge requestu]"
+"(https://invent.kde.org/websites/endof10-org/-/tree/master/data) do  "
+"repozitáře stránky End Of 10."
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
@@ -201,33 +217,42 @@ msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
 msgstr ""
+"Máte mnoho způsobů, jak se zapojit! Kontaktujte nás, abychom mohli vaši "
+"snahu zkoordinovat s námi."
 
 #: content/contribute.md:28
 msgid ""
 "Put repair cafes and independent computer shops offering Linux support in "
 "touch with us"
 msgstr ""
+"Zprostředkovat nám kontakt opravářské kavárny nebo nezávislého obchodu s "
+"počítači nabízející Linux"
 
 #: content/contribute.md:29
 msgid "Organize an installation event and let us know about it"
-msgstr ""
+msgstr "Zorganizovat instalační akci a dát nám o tom vědět"
 
 #: content/contribute.md:30
 msgid "Design materials for new users such as guides, promotional flyers, etc."
 msgstr ""
+"Navrhovat materiály pro nové uživatele jako příručky, propagační letáky, atd."
 
 #: content/contribute.md:31
 msgid ""
 "Distribute materials in cafes, shops, universities, schools in your area"
 msgstr ""
+"Distribuovat materiály v kavárnách, obchodech, univerzitách a školách ve "
+"vaší oblasti"
 
 #: content/contribute.md:32
 msgid "Boost the campaign's online presence by sharing our social media posts"
 msgstr ""
+"Posílit přítomnost naší online kampaně sdílením našich příspěvků na "
+"sociálních sítích"
 
 #: content/contribute.md:33
 msgid "Translate the website (more below), campaign materials, etc."
-msgstr ""
+msgstr "Překládat tuto webovou stránku (víc níže), materiály kampaně, atd."
 
 #: content/contribute.md:34
 msgid ""
@@ -239,11 +264,11 @@ msgstr ""
 
 #: content/contribute.md:36
 msgid "\\<your ideas\\>"
-msgstr ""
+msgstr "\\<vaše nápady\\>"
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End Of 10 campaign use?"
-msgstr ""
+msgstr "Které komunikační platformy v End Of 10 používáme?"
 
 #: content/contribute.md:40
 msgid ""
@@ -255,7 +280,7 @@ msgstr ""
 
 #: content/contribute.md:43
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
-msgstr ""
+msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
 
 #: content/contribute.md:44
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
@@ -263,13 +288,15 @@ msgstr "E-mailová konference: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "Je tato kampaň aktivní na sociálních sítích?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"Jsme na Fediversu! Sledujte náš účet na Mastodonu a boostněte naše "
+"příspěvky: https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -280,23 +307,27 @@ msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
 msgstr ""
+"Tato webová stránka je hostována KDE a používá překladatelské workflow "
+"používané na všech KDE stránkách."
 
 #: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
-msgstr ""
+msgstr "Najděte si váš překladatelský tým: https://l10n.kde.org/."
 
 #: content/contribute.md:58
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr ""
+"Pro více informací o našem procesu: https://community.kde.org/Get_Involved/"
+"translation"
 
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr ""
+msgstr "Máte už leták/plakát upozorňující na kampaň End Of 10?"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
-msgstr ""
+msgstr "Naše letáky v různých jazycích najdete zde:"
 
 #: content/contribute.md:65
 msgid ""
@@ -306,11 +337,13 @@ msgstr ""
 
 #: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
-msgstr ""
+msgstr "Také pracujeme na plakátech. Brzy se sem přijďte podívat znovu."
 
 #: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
 msgstr ""
+"Proč na této stránce není propagována distribuce \\<SEM VLOŽTE OBLÍBENOU "
+"DISTRIBUCI\\>?"
 
 #: content/contribute.md:71
 msgid ""
@@ -318,6 +351,9 @@ msgid ""
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
+"Webová stránka End Of 10 a její dosah je záměrně nezávislý na distribucích. "
+"Náš cíl je hovořit za celou velkou rodinu FOSS. Chceme tuto kampaň a "
+"související aktivity dělat tak, abychom reprezentovali všechny naše komunity."
 
 #: content/contribute.md:73
 msgid ""
@@ -333,12 +369,18 @@ msgid ""
 "speaking for your community and not the campaign, and (ii) you must not "
 "speak negatively about the work of other communities."
 msgstr ""
+"Jednotlivé FOSS komunity jsou zvány k propagování jejich vlastní práce v "
+"kontextu této kampaně za dodržení těchto podmínek: (i) musí to být jasné, že "
+"mluvíte o vaší komunitě a ne o této kampaní a (ii) nesmíte negativně hovořit "
+"o práci jiných komunit."
 
 #: content/contribute.md:77
 msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Například jedna z plánovaných aktivit je kampaň \"Seznamy desítek\" se "
+"štítkem `#EndOf10`. V tomto kontextu:"
 
 #: content/contribute.md:79
 msgid ""
@@ -346,6 +388,9 @@ msgid ""
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
 "distro."
 msgstr ""
+"Oficiální účet End Of 10 na sociálních médiích zůstává co možná nejvíce "
+"neutrální (např. \"10 důvodů proč přejít na Linux\") a nepropaguje žádnou "
+"konkrétní distribuci."
 
 #: content/contribute.md:80
 msgid ""
@@ -354,6 +399,10 @@ msgid ""
 "you promote your own work. However, it would be unacceptable to speak "
 "negatively about any other FOSS community's work."
 msgstr ""
+"Komunity mají na sociálních sítích dosah pomocí \"Deset důvodů přejít na "
+"\\<VÁŠ PROJEKT\\>\" společně se štítkem `#EndOf10`. V seznamu důvodů "
+"propagujte vaši vlastní práci. Avšak je nepřijatelné, abyste negativně "
+"mluvili o práci jiné FOSS komunity."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -368,6 +417,9 @@ msgid ""
 "Here is a list of events where you can get help with Linux. You can also "
 "look for [places](/places/) that provide help more regularly."
 msgstr ""
+"Tady je seznam událostí, na kterých vám mohou pomoci při instalaci Linuxu. "
+"Také se můžete podívat na [místa](/places/), kde je poskytována pomoc "
+"pravidelně."
 
 #: content/events/_index.md:17
 msgid ""
@@ -383,35 +435,47 @@ msgstr "Instalační příručka Udělej si sám"
 
 #: content/install.md:0
 msgid "DIY Install"
-msgstr "Udělej si sám instalaci"
+msgstr "Udělej si instalaci sám"
 
-#: content/install.md:12
+#: content/install.md:9
 msgid ""
 "We recommend getting in-person support for the best experience. However, if "
 "you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three main steps needed to install Linux."
 msgstr ""
+"Pro co nejlepší zkušenosti vám doporučujeme využít podporu při osobním "
+"setkání. Avšak pokud se cítíte dostatečně zdatní, abyste to zvládli sami, "
+"tady je obecná příručka se třemi hlavními kroky, které potřebujete pro "
+"instalaci Linuxu."
 
-#: content/install.md:17
+#: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
 msgstr ""
+"Jakmile jste si vybrali distribuci, můžete si na její webové stránce najít "
+"podrobnější příručku s postupem."
 
-#: content/install.md:20
+#: content/install.md:17
 msgid ""
 "{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
 "important data from the computer you're about to reinstall!{{< /box >}}"
 msgstr ""
+"{{< box severity=\"warning\" >}}Před tím, než začnete, ujistěte se, že máte "
+"zazálohována veškerá důležitá data na počítači, vždyť jej budete "
+"přeinstalovávat!{{< /box >}}"
 
-#: content/install.md:23
+#: content/install.md:20
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**Stažení nového operačního systému**{{< br >}} Před instalací operačního "
+"systému je třeba si jej stáhnout. Podívejte se na Linuxové distribuce pro "
+"začátečníky a tam najdete nějaké návrhy."
 
-#: content/install.md:26
+#: content/install.md:23
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -419,14 +483,14 @@ msgid ""
 "{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
 "target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgstr ""
-"**Nahrajte to na  USB flash disk**{{< br >}} Nahrejte vybraný operační "
-"systém na USB flash disk pomocí standardního nástoje, jako je Rufus. Ten "
-"přepíše všechna data na USB disku, takže se ujistěte, že máte zazálohované "
-"všechny soubory, které si chcete nechat. {{< br >}} {{< buttonLink href="
-"\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
-"Získat Rufus →{{< /buttonLink >}}"
+"**Nahrání na USB flash disk**{{< br >}} Nahrajte vybraný operační systém na "
+"USB flash disk pomocí standardního nástoje, jako je Rufus. Ten přepíše "
+"všechna data na USB disku, takže se ujistěte, že máte zazálohované všechny "
+"soubory, které si chcete nechat. {{< br >}} {{< buttonLink href=\"https://"
+"rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Získat Rufus "
+"→{{< /buttonLink >}}"
 
-#: content/install.md:32
+#: content/install.md:29
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -434,6 +498,11 @@ msgid ""
 "have a back up of the files you want to keep. Follow the instructions, and "
 "voilà! Welcome to your new, old computer!"
 msgstr ""
+"**Zavedení a instalace na váš počítač**{{< br >}} Spusťte váš počítač pomocí "
+"USB disku. K tomu budete potřebovat předem znát správnou klávesovou zkratku. "
+"V tomto bodu přepíšete všechna data na vašem počítači, takže se ujistěte, "
+"zda jste si zazálohovali soubory, které si chcete ponechat. Poté následujte "
+"instrukce a voilà! Vítejte na vašem staronovém počítači!"
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
@@ -449,6 +518,9 @@ msgid ""
 "collectives where you can get help with Linux on a regular basis. Also take "
 "a look at the [events](/events/)."
 msgstr ""
+"Tady je seznam opravárenských kaváren, nezávislých obchodů, organizací, "
+"skupin a kolektivů, které vám běžně mohou pomoci s Linuxem. Také se "
+"podívejte na [události](/events/)."
 
 #: content/places/_index.md:18
 msgid ""
@@ -460,7 +532,7 @@ msgstr ""
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr ""
+msgstr "Tým za End Of 10"
 
 #: content/team.md:0
 msgid "Team"
@@ -471,46 +543,54 @@ msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
 msgstr ""
+"Tato kampaň je umožněna díky nadšeným příspěvkům následujících lidí (jsou "
+"seřazeni v abecedním pořadí podle příjmení):"
 
 #: content/team.md:11
 msgid "Tobias Bernard (GNOME Design Team)"
-msgstr ""
+msgstr "Tobias Bernard (Designový tým GNOME)"
 
 #: content/team.md:12
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:13
-msgid "Tobias Diekershoff (FSFE)"
-msgstr ""
+#, fuzzy
+#| msgid "Tobias Diekershoff (FSFE)"
+msgid "Tobias Diekershoff (Outreach Events)"
+msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:14
 msgid "Nico Düsing (Web Development)"
-msgstr ""
+msgstr "Nico Düsing (vývoj webu)"
 
 #: content/team.md:15
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
-msgstr ""
+msgstr "Bettina Louis (dosah, události, celoživotní vzdělávání)"
 
 #: content/team.md:16
-msgid "Bernard Sadaka (Outreach)"
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr ""
 
 #: content/team.md:17
-msgid "Carolina Silva Rode (Outreach Latin America)"
-msgstr ""
+msgid "Bernard Sadaka (Outreach)"
+msgstr "Bernard Sadaka (dosah)"
 
 #: content/team.md:18
-msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
+msgid "Carolina Silva Rode (Outreach Latin America)"
+msgstr "Carolina Silva Rode (dosah v latinské Americe)"
 
 #: content/team.md:19
-msgid "Geoffrey Teale (Website)"
-msgstr ""
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr "Nicole Teale (Opt Green KDE)"
 
 #: content/team.md:20
+msgid "Geoffrey Teale (Website)"
+msgstr "Geoffrey Teale (webová stránka)"
+
+#: content/team.md:21
 msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgstr "Gerardo Zamudio (dosah)"
 
 #: i18n/en.yaml:0
 msgid "Languages"
@@ -530,35 +610,39 @@ msgstr "E-mail"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "náklady"
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr "odpojen"
+msgstr "offline"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr "připojen"
+msgstr "online"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
+msgstr "online nebo offline"
+
+#: i18n/en.yaml:0
+msgid "opening hours: "
 msgstr ""
 
 #: i18n/en.yaml:0
-msgid "start"
-msgstr "start"
+msgid "The event starts at {{ . }}."
+msgstr ""
 
 #: i18n/en.yaml:0
-msgid "end"
-msgstr "konec"
+msgid "The event ends at {{ . }}."
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "Obsah webu End Of 10"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "je licencován pod"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -568,3 +652,14 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+" Díky KDE za podporu projektu hostováním webové stránky a poskytnutím "
+"infrastruktury. Pro více informací můžete kontaktovat [správce webu KDE]"
+"(mailto:kde-www@kde.org) (veřejná e-mailová konference) nebo si přečíst "
+"[politiku soukromí](https://kde.org/privacypolicy/) a [právní poznámky]"
+"(https://kde.org/community/whatiskde/impressum/)"
+
+#~ msgid "start"
+#~ msgstr "začátek"
+
+#~ msgid "end"
+#~ msgstr "konec"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-10 02:00+0000\n"
+"POT-Creation-Date: 2025-05-15 02:03+0000\n"
 "PO-Revision-Date: 2025-05-10 11:07+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -450,7 +450,7 @@ msgstr "Guia d'instal·lació «fes-t'ho tu»"
 msgid "DIY Install"
 msgstr "Instal·lació «fes-t'ho tu»"
 
-#: content/install.md:12
+#: content/install.md:9
 msgid ""
 "We recommend getting in-person support for the best experience. However, if "
 "you feel you're technically versed enough to do it yourself, here's a "
@@ -461,7 +461,7 @@ msgstr ""
 "ha una guia general amb els tres passos principals necessaris per a "
 "instal·lar Linux."
 
-#: content/install.md:17
+#: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
@@ -469,7 +469,7 @@ msgstr ""
 "Una vegada hages triat una distribució, la seua web tindrà guies més "
 "detallades que podràs seguir."
 
-#: content/install.md:20
+#: content/install.md:17
 msgid ""
 "{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
 "important data from the computer you're about to reinstall!{{< /box >}}"
@@ -478,7 +478,7 @@ msgstr ""
 "còpia de seguretat de qualsevol dada important de l'ordinador que estàs a "
 "punt de reinstal·lar!{{< /box >}}"
 
-#: content/install.md:23
+#: content/install.md:20
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
@@ -488,7 +488,7 @@ msgstr ""
 "Busca distribucions Linux per a principiants per a obtindre alguns "
 "suggeriments."
 
-#: content/install.md:26
+#: content/install.md:23
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -503,7 +503,7 @@ msgstr ""
 "\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
 "Obtín Rufus →{{< /buttonLink >}}"
 
-#: content/install.md:32
+#: content/install.md:29
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -570,7 +570,9 @@ msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:13
-msgid "Tobias Diekershoff (FSFE)"
+#, fuzzy
+#| msgid "Tobias Diekershoff (FSFE)"
+msgid "Tobias Diekershoff (Outreach Events)"
 msgstr "Tobias Diekershoff (FSFE)"
 
 #: content/team.md:14
@@ -582,22 +584,26 @@ msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (divulgació, esdeveniments, formació contínua)"
 
 #: content/team.md:16
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
+msgstr ""
+
+#: content/team.md:17
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (divulgació)"
 
-#: content/team.md:17
+#: content/team.md:18
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (divulgació en Amèrica Llatina)"
 
-#: content/team.md:18
+#: content/team.md:19
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (opció verda de KDE)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (lloc web)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (divulgació)"
 
@@ -634,12 +640,16 @@ msgid "online or offline"
 msgstr "en línia o fora de línia"
 
 #: i18n/en.yaml:0
-msgid "start"
-msgstr "inici"
+msgid "opening hours: "
+msgstr ""
 
 #: i18n/en.yaml:0
-msgid "end"
-msgstr "final"
+msgid "The event starts at {{ . }}."
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "The event ends at {{ . }}."
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -663,3 +673,9 @@ msgstr ""
 "correu pública) o vegeu la [Política de privadesa](https://kde.org/"
 "privacypolicy/) i els [Avisos legals](https://kde.org/community/whatiskde/"
 "impressum/)."
+
+#~ msgid "start"
+#~ msgstr "inici"
+
+#~ msgid "end"
+#~ msgstr "final"
