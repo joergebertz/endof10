@@ -1226,5 +1226,21 @@
     "email": "endof10@lavojo.org",
     "openingHours": "Mo-Fr 09:00-18:00",
     "estimatedCost": "ROI-return-based. Free with donations to Free Software providers."
+  },
+  {
+    "name": "OpenQuatra Solutions",
+    "url": "https://openquatra.com/",
+    "streetAddress": "Gerena Area 268, Industrial Park Markovo",
+    "postalCode": "4108",
+    "addressLocality": "Okolovrysten Pyt, Markovo",
+    "addressRegion": "Markovo, Plovdiv",
+    "addressCountry": "BG",
+    "latitude": 42.091850,
+    "longitude": 24.726011,
+    "email": "hello@openquatra.com",
+    "telephone": "+359885470040",
+    "openingHours": "Mo-Fr 08:00-17:00",
+    "estimatedCost": "Free"
   }
+
 ]
