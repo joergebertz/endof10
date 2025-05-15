@@ -87,7 +87,9 @@ const translateLanguages = (locale) => {
       type: "language",
     });
     for (const el of list) {
-      el.innerText = "🗣️ " + languages.of(el.innerText);
+      const icon = el.innerText.split(" ")[0];
+      const langcode = el.innerText.split(" ")[1];
+      el.innerText = icon + " " + languages.of(langcode);
     }
   }
 };
