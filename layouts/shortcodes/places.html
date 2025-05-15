@@ -7,7 +7,7 @@
     {{ if or .url .telephone .email .estimatedCost }}<ul>
       {{ with .url }}<li>🔗 <a href="{{ . }}" target="_blank">{{ i18n "contact.website" }}</a></li>{{ end }}
       {{ with .telephone }}<li>📱<a href="tel:{{ . }}"><span class="sr-only">{{ i18n "contact.telephone" }}: </span>{{ . }}</a></li>{{ end }}
-      {{ with .email }}<li>📧 <a href="mailto:{{ . }}"><span class="sr-only">{{ i18n "contact.email" }}: </span>{{ . }}</a></li>{{ end }}
+      {{ with .email }}<li>✉️ <a href="mailto:{{ . }}"><span class="sr-only">{{ i18n "contact.email" }}: </span>{{ . }}</a></li>{{ end }}
       {{ with .estimatedCost }}<li>💶 <span class="sr-only">{{ i18n "contact.costs" }}: </span>{{ . }}</li>{{ end }}
     </ul>{{ end }}
 
