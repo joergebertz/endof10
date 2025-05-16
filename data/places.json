@@ -753,6 +753,20 @@
     "estimatedCost": "Free/Gratuit, cotisation optionnelle 20€"
   },
   {
+    "name": "Le Bib",
+    "url": "https://lebib.org/",
+    "streetAddress": "80 Impasse Flouch",
+    "postalCode": "34070",
+    "addressLocality": "Montpellier",
+    "addressRegion": "Herault, Occitanie",
+    "addressCountry": "FR",
+    "latitude": 43.5858533,
+    "longitude": 3.8528019,
+    "email": "https://lebib.org/wws/subscribe/infos",
+    "openingHours": "Mo 18:30-23:45, all other days, check the website for status",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "association l'Artifaille",
     "url": "https://artifaille.fr/",
     "streetAddress": "Boulevard Aristide Briand",
