@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-15 02:03+0000\n"
-"PO-Revision-Date: 2025-05-10 08:58+0300\n"
+"PO-Revision-Date: 2025-05-15 17:14+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -560,10 +560,8 @@ msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:13
-#, fuzzy
-#| msgid "Tobias Diekershoff (FSFE)"
 msgid "Tobias Diekershoff (Outreach Events)"
-msgstr "Tobias Diekershoff (FSFE)"
+msgstr "Tobias Diekershoff (події з просуванням)"
 
 #: content/team.md:14
 msgid "Nico Düsing (Web Development)"
@@ -575,7 +573,7 @@ msgstr "Bettina Louis (просування, події, навчання)"
 
 #: content/team.md:16
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
-msgstr ""
+msgstr "Harald Reingruber (Repair Cafe та спонсор FOSS)"
 
 #: content/team.md:17
 msgid "Bernard Sadaka (Outreach)"
@@ -631,15 +629,15 @@ msgstr "у мережі або поза нею"
 
 #: i18n/en.yaml:0
 msgid "opening hours: "
-msgstr ""
+msgstr "робочий час: "
 
 #: i18n/en.yaml:0
 msgid "The event starts at {{ . }}."
-msgstr ""
+msgstr "Подія починається о {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "The event ends at {{ . }}."
-msgstr ""
+msgstr "Подія завершується о {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

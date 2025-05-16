@@ -1,4 +1,6 @@
 # Spanish translations for endof10-org.po package.
+# Copyright (C) 2025 This file is copyright:
+# This file is distributed under the same license as the websites-endof10-org package.
 #
 # SPDX-FileCopyrightText: 2025 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
@@ -6,7 +8,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-15 02:03+0000\n"
-"PO-Revision-Date: 2025-05-10 16:28+0100\n"
+"PO-Revision-Date: 2025-05-15 17:11+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -14,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 25.04.1\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -563,10 +565,8 @@ msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:13
-#, fuzzy
-#| msgid "Tobias Diekershoff (FSFE)"
 msgid "Tobias Diekershoff (Outreach Events)"
-msgstr "Tobias Diekershoff (FSFE)"
+msgstr "Tobias Diekershoff (eventos de divulgación)"
 
 #: content/team.md:14
 msgid "Nico Düsing (Web Development)"
@@ -578,7 +578,7 @@ msgstr "Bettina Louis (divulgación, eventos, aprendizaje de toda la vida)"
 
 #: content/team.md:16
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
-msgstr ""
+msgstr "Harald Reingruber (café de reparación y asistencia de FOSS)"
 
 #: content/team.md:17
 msgid "Bernard Sadaka (Outreach)"
@@ -634,15 +634,15 @@ msgstr "en línea o no conectado"
 
 #: i18n/en.yaml:0
 msgid "opening hours: "
-msgstr ""
+msgstr "horario de apertura: "
 
 #: i18n/en.yaml:0
 msgid "The event starts at {{ . }}."
-msgstr ""
+msgstr "El evento empieza a las {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "The event ends at {{ . }}."
-msgstr ""
+msgstr "El evento termina a las {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -665,9 +665,3 @@ msgstr ""
 "(mailto:kde-www@kde.org) (lista de correo pública) o consultar la [Política "
 "de privacidad](https://kde.org/privacypolicy/) y las [Noticias legales]"
 "(https://kde.org/community/whatiskde/impressum/) para más información."
-
-#~ msgid "start"
-#~ msgstr "inicio"
-
-#~ msgid "end"
-#~ msgstr "fin"

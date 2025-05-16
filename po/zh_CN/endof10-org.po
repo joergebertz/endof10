@@ -502,10 +502,8 @@ msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:13
-#, fuzzy
-#| msgid "Tobias Diekershoff (FSFE)"
 msgid "Tobias Diekershoff (Outreach Events)"
-msgstr "Tobias Diekershoff (FSFE)"
+msgstr ""
 
 #: content/team.md:14
 msgid "Nico Düsing (Web Development)"
@@ -603,9 +601,3 @@ msgstr ""
 "(mailto:kde-www@kde.org)(公开邮件列表)或查看[隐私政策](https://kde.org/"
 "privacypolicy/)和[法律通知](https://kde.org/community/whatiskde/impressum/)获"
 "取更多信息。"
-
-#~ msgid "start"
-#~ msgstr "开始"
-
-#~ msgid "end"
-#~ msgstr "结束"

@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-15 02:03+0000\n"
-"PO-Revision-Date: 2025-05-10 20:01+0300\n"
+"PO-Revision-Date: 2025-05-15 12:07+0300\n"
 "Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 25.04.1\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -561,10 +561,8 @@ msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eko)"
 
 #: content/team.md:13
-#, fuzzy
-#| msgid "Tobias Diekershoff (FSFE)"
 msgid "Tobias Diekershoff (Outreach Events)"
-msgstr "Tobias Diekershoff (FSFE)"
+msgstr "Tobias Diekershoff (Sosyal yardım etkinlikleri)"
 
 #: content/team.md:14
 msgid "Nico Düsing (Web Development)"
@@ -576,7 +574,7 @@ msgstr "Bettina Louis (Sosyal yardım, etkinlikler, yaşam boyu öğrenme)"
 
 #: content/team.md:16
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
-msgstr ""
+msgstr "Harald Reingruber (Onarım dükkanı ve FOSS destekçisi)"
 
 #: content/team.md:17
 msgid "Bernard Sadaka (Outreach)"
@@ -632,15 +630,15 @@ msgstr "çevrimiçi veya çevrimdışı"
 
 #: i18n/en.yaml:0
 msgid "opening hours: "
-msgstr ""
+msgstr "açılış saatleri: "
 
 #: i18n/en.yaml:0
 msgid "The event starts at {{ . }}."
-msgstr ""
+msgstr "Etkinlik başlangıç saati {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "The event ends at {{ . }}."
-msgstr ""
+msgstr "Etkinlik bitiş saati {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
