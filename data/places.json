@@ -989,6 +989,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Sean's Technical Consulting",
+    "url": "https://consulting.smarpo.com",
+    "streetAddress": "On-Site/Remote Support",
+    "postalCode": "95677",
+    "addressLocality": "Rocklin",
+    "addressRegion": "California",
+    "addressCountry": "US",
+    "latitude": 38.79054601055097,
+    "longitude": -121.23589254382397,
+    "email": "endof10@smarpo.com",
+    "openingHours": "Appointment only",
+    "estimatedCost": "$40 USD / Free consultations"
+  },
+  {
     "name": "Mundane Data LLC",
     "url": "https://mundanedata.com",
     "streetAddress": "on-site/remote support",
