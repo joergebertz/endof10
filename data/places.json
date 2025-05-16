@@ -1131,6 +1131,21 @@
     "estimatedCost": "Varies based on quantity, typically Free"
   },
   {
+    "name":"Cohoctah Computer Help",
+    "url":"https://www.facebook.com/profile.php?id=61557567477223",
+    "streetAddress":"4917 Bruff Road",
+    "postalCode":"48836",
+    "addressLocality":"Fowlerville",
+    "addressRegion": "Michigan",
+    "addressCountry": "US",
+    "latitude": 42.76610707412178,
+    "longitude": -84.01753586052833,
+    "email": "marshallda@proton.me",
+    "telephone": "+18109866170",
+    "openingHours": "email for appointment",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Wahoo Tech Support",
     "url": "https://wahootechsupport.com",
     "streetAddress": "138 East 3rd Street",
