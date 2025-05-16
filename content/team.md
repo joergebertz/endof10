@@ -16,6 +16,7 @@ This campaign has been made possible by the enthusiastic contributions of the fo
 * Bettina Louis (Outreach, Events, Lifelong learning)
 * Harald Reingruber (Repair Cafe and FOSS Supporter)
 * Bernard Sadaka (Outreach)
+* Carl Schwan (Web Development)
 * Carolina Silva Rode (Outreach Latin America)
 * Nicole Teale (KDE's Opt Green)
 * Geoffrey Teale (Website)
