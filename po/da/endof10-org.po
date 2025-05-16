@@ -24,7 +24,7 @@ msgid ""
 "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for Windows "
 "10 ends on October 14, 2025."
 msgstr ""
-"{{< div class=\"homeTeaser\" >}} {{ < div >}}{{< md >}} Understøttelsen af "
+"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Understøttelsen af "
 "Windows 10 ophører d. 14. oktober, 2025."
 
 #: content/_index.md:9
@@ -85,7 +85,7 @@ msgid ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
 "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
-"{{< p >}}{{< buttonLink href=\"/contribute\" >}Opret jeres "
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Pret jeres "
 "reparationskollektiv&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/_index.md:36
@@ -469,7 +469,7 @@ msgid ""
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
-"**Download et nyt operativsystem**{{< br >} Download det operativsystem, du "
+"**Download et nyt operativsystem**{{< br >}} Download det operativsystem, du "
 "ønsker at installere. Søg efter begyndervenlige Linux distributioner for at "
 "få forskellige forslag."
 
