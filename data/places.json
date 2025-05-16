@@ -754,6 +754,19 @@
     "estimatedCost": "cotisation annuelle 20€"
   },
   {
+    "name": "Codemaker Limited",
+    "url": "https://www.codemaker.ie",
+    "postalCode": "A94WE28",
+    "addressLocality": "Stillorgan",
+    "addressRegion": "Dublin",
+    "addressCountry": "IE",
+    "latitude": 53.276904,
+    "longitude": -6.197221,
+    "email": "info@codemaker.ie",
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "estimatedCost": "Free for personal use only. Commercial support available."
+  },
+  {
     "name": "Sys IT DI Carlo Casoria",
     "url": "https://www.sysit.it",
     "streetAddress": "Via Roccarainola, 22",
