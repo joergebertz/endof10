@@ -650,6 +650,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Welthaus Aachen e.V.",
+    "startDate": "2025-06-27T14:00:00+02:00",
+    "endDate": "2025-06-27T19:00:00+02:00",
+    "description": "Linux Install Party",
+    "inLanguage": "de",
+    "url": "https://www.1wf.de/events/linux-installation-party-2025/",
+    "streetAddress": "An der Schanz 1",
+    "postalCode": "52064",
+    "addressLocality": "Aachen",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 50.770249,
+    "longitude": 6.0732481,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "VHS Herrenberg",
     "startDate": "2025-06-28T09:00:00+02:00",
     "endDate": "2025-06-28T15:00:00+02:00",
@@ -735,6 +751,22 @@
     "email": "info@fedi.camp",
     "estimatedCost": "Tickets for Camp is needed. See website!",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Welthaus Aachen e.V.",
+    "startDate": "2025-07-25T14:00:00+02:00",
+    "endDate": "2025-07-25T19:00:00+02:00",
+    "description": "Linux Install Party",
+    "inLanguage": "de",
+    "url": "https://www.1wf.de/events/linux-installation-party-2025/",
+    "streetAddress": "An der Schanz 1",
+    "postalCode": "52064",
+    "addressLocality": "Aachen",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 50.770249,
+    "longitude": 6.0732481,
+    "estimatedCost": "kostenlos"
   },
   {
     "name": "CCC + LUG Frankfurt",
@@ -873,6 +905,22 @@
     "latitude": 48.59425418252043,
     "longitude": 8.873392539866835,
     "estimatedCost": "12,00 €"
+  },
+  {
+    "name": "Welthaus Aachen e.V.",
+    "startDate": "2025-10-17T14:00:00+02:00",
+    "endDate": "2025-10-17T19:00:00+02:00",
+    "description": "Linux Install Party",
+    "inLanguage": "de",
+    "url": "https://www.1wf.de/events/linux-installation-party-2025/",
+    "streetAddress": "An der Schanz 1",
+    "postalCode": "52064",
+    "addressLocality": "Aachen",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 50.770249,
+    "longitude": 6.0732481,
+    "estimatedCost": "kostenlos"
   },
   {
     "name": "Repair-Café Oberhaching",
