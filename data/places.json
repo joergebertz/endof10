@@ -722,6 +722,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "LINUX-SAUNA",
+    "url": "https://t.me/linuxsauna",
+    "streetAddress": "Telegram Group (Online Support)",
+    "addressLocality": "Tampere",
+    "addressRegion": "Suomi",
+    "addressCountry": "FI",
+    "latitude": 61.6307,
+    "longitude": 23.8304,
+    "email": "linuxsauna@protonmail.com",
+    "openingHours": "24/7",
+    "estimatedCost": "Ilmainen - Suomalainen taho edistämään tietoisuutta Linux-käyttöjärjestelmistä. Suosittuja jakeluja ovat mm. Ubuntu ja Linux Mint. Jopa ilmaiskoneita (valmiiksi asennetulla Linuxilla) on lähetetty. Alkuun pääset kun lataat Telegramin ja liityt ryhmään."
+  },
+  {
     "name": "Club Informatique Lassourie",
     "url": "http://lasourie29380.free.fr/",
     "streetAddress": "Passage Auguste Brizeux",
