@@ -85,7 +85,7 @@ msgid ""
 "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
 "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
-"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Pret jeres "
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Opret jeres "
 "reparationskollektiv&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/_index.md:36
