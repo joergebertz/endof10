@@ -8,6 +8,7 @@ menu:
 
 This campaign has been made possible by the enthusiastic contributions of the following people (listed in alphabetical order by last name):
 
+* Øjvind Fritjof Arnfred (Danish Translation)
 * Albert Astals Cid (Translation)
 * Tobias Bernard (GNOME Design Team)
 * Joseph P. De Veaugh-Geiss (KDE Eco)
