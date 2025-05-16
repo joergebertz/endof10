@@ -1131,6 +1131,21 @@
     "estimatedCost": "Varies based on quantity, typically Free"
   },
   {
+    "name": "Wahoo Tech Support",
+    "url": "https://wahootechsupport.com",
+    "streetAddress": "138 East 3rd Street",
+    "postalCode": "68066",
+    "addressLocality": "Wahoo",
+    "addressRegion": "Nebraska",
+    "addressCountry": "US",
+    "latitude": 41.20826276417668,
+    "longitude": -96.6192455441185,
+    "email": "hunter@wahootechsupport.com",
+    "telephone": "402-277-6419",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "L.K. Computers",
     "url": "https://lkcomputers.com/",
     "streetAddress": "32 Tottenham St",
