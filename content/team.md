@@ -19,3 +19,5 @@ This campaign has been made possible by the enthusiastic contributions of the fo
 * Nicole Teale (KDE's Opt Green)
 * Geoffrey Teale (Website)
 * Gerardo Zamudio (Outreach)
+
+Have you contributed to the project but your name is missing from this page? Contact the End Of 10 team, include a link to confirm your contributions, and we will update it as soon as we can!
