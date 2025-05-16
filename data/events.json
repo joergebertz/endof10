@@ -559,6 +559,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "endof10 im Stadtteiltreff AGDAZ",
+    "startDate": "2025-06-03T18:00:00+02:00",
+    "endDate": "2025-06-03T22:00:00+02:00",
+    "description": "Wir installieren zusammen Linux auf Deinem Rechner.",
+    "inLanguage": "de",
+    "url": "https://agdaz.de/",
+    "streetAddress": "Gropiusring 43a",
+    "postalCode": "22309",
+    "addressLocality": "Hamburg",
+    "addressRegion": "Hamburg",
+    "addressCountry": "DE",
+    "latitude": 53.6140985,
+    "longitude": 10.0575549,
+    "email": "cloud@agdaz.de",
+    "telephone": "+4915201830120",
+    "estimatedCost": "Donation",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Zen Family Dental + Linux Install Party",
     "startDate": "2025-06-07T15:00:00-04:00",
     "endDate": "2025-06-07T18:00:00-04:00",
