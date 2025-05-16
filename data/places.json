@@ -99,6 +99,20 @@
     "estimatedCost": "Kostenlos"
   },
   {
+    "name": "Comme une Forêt",
+    "url": "https://commeuneforet.ch/",
+    "streetAddress": "Le Planuit 8",
+    "postalCode": "1923",
+    "addressLocality": "Le Trétien",
+    "addressRegion": "VS",
+    "addressCountry": "CH",
+    "latitude": 46.100367,
+    "longitude": 6.999211,
+    "email": "info@commeuneforet.ch",
+    "openingHours": "Mo,Tu,We,Th,Fr 08:00-18:00",
+    "estimatedCost": "CHF 100.- +"
+  },
+  {
     "name": "brmlab, z.s.",
     "url": "https://brmlab.cz/",
     "streetAddress": "Pod Kapličkou 3155/20",
