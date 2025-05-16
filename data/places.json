@@ -285,7 +285,7 @@
   {
     "name": "HIP Linux : Offene Werkstatt",
     "url": "https://www.repaircafe-hilpoltstein.de/offene-werkstatt/linux",
-    "streetAddress": "Patersholzer Weg 19",
+    "streetAddress": "Vor-Ort (auch: online + remote), Patersholzer Weg 19",
     "postalCode": "91161",
     "addressLocality": "Hilpoltstein",
     "addressRegion": "Bayern",
@@ -293,13 +293,13 @@
     "latitude": 49.18444,
     "longitude": 11.19889,
     "email": "linux-hip@repaircafe-hilpoltstein.de",
-    "openingHours": "Wir bieten auch Vor-Ort-/Remote-Support. Für Unterstützung in unserem Repair-Café, siehe Termine Webseite: jeden 4. Samstag im Monat 13-17 Uhr, keine Voranmeldung notwendig - einfach vorbeikommen. Für Selbermacher & Hilfesuchende bei den Ersten Schritten, Tipps & Tricks, …",
+    "openingHours": "Siehe Termine Webseite: jeden 4. Samstag im Monat 13-17 Uhr, keine Voranmeldung notwendig - einfach vorbeikommen. Für Selbermacher & Hilfesuchende bei den Ersten Schritten, Tipps & Tricks, …",
     "estimatedCost": "kostenlos, freiwillige Spenden"
   },
   {
     "name": "Repair-Café Hilpoltstein",
     "url": "https://www.repaircafe-hilpoltstein.de/linux",
-    "streetAddress": "Maria-Dorothea-Staße 8",
+    "streetAddress": "Vor-Ort (auch: online + remote), Maria-Dorothea-Staße 8",
     "postalCode": "91161",
     "addressLocality": "Hilpoltstein",
     "addressRegion": "Bayern",
@@ -307,7 +307,7 @@
     "latitude": 49.18917,
     "longitude": 11.19417,
     "email": "linux-hip@repaircafe-hilpoltstein.de",
-    "openingHours": "Wir bieten auch Vor-Ort-/Remote-Support. Für Unterstützung in unserem Repair-Café, siehe Termine+Anmeldung Webseite. Im RC-Hip schnell und einfach Linux installieren, incl. Hardware-Upgrades Wartung Reparatur für Desktops & Laptops",
+    "openingHours": "Siehe Termine+Anmeldung Webseite. Im RC-Hip schnell und einfach Linux installieren, incl. Hardware-Upgrades Wartung Reparatur für Desktops & Laptops",
     "estimatedCost": "kostenlos, freiwillige Spenden"
   },
   {
