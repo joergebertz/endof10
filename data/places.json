@@ -1054,6 +1054,21 @@
     "estimatedCost": "Donation"
   },
   {
+    "name": "Stichting IAPC",
+    "url": "https://www.iapc.nl/",
+    "streetAddress": "Hallenweg 19, Zilverling building, room E105",
+    "postalCode": "7522NH",
+    "addressLocality": "Enschede",
+    "addressRegion": "Overijssel",
+    "addressCountry": "NL",
+    "latitude": 52.238988,
+    "longitude": 6.856858,
+    "email": "info@iapc.nl",
+    "telephone": "+31 053 489 3927",
+    "openingHours": "Mo-Fr 12:30-14:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Hakierspejs Łódź Hackerspace",
     "url": "https://hs-ldz.pl",
     "streetAddress": "Zielona 30 L.U. 3, 90-604 Łódź",
