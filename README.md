@@ -31,6 +31,7 @@ The places are stored in `data/places.json` and an entry in that array looks lik
 ```json
 {
   "name": "Example Repair Cafe",
+  "description": "Further example details",
   "url": "https://example.com/",
   "streetAddress": "Musterstraße 123",
   "postalCode": "12345",
@@ -63,10 +64,11 @@ And the following fields from the
 [Schema.org Organization](https://schema.org/Organization):
 
 - `name`: The name of the organization.
+- `description`: An optional description of the place/organization.
 - `url`: The URL of the place/organization.
 - `latitude`: The latitude of the place.
 - `longitude`: The longitude of the place.
-- `email`: The email to cantact to communicate with the people doing the linux
+- `email`: The email to contact to communicate with the people doing the linux
   installation on the place.
 - `telephone`: The telephone number to contact the people doing the linux
   installation on the place.
