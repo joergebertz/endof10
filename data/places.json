@@ -997,6 +997,20 @@
     "estimatedCost": "Offerta libera"
   },
   {
+    "name": "Linux User Group Bolzano-Bozen-Bulsan",
+    "url": "https://lugbz.org/",
+    "streetAddress": "Spazio77, Via Dalmazia 77/F",
+    "postalCode": "39100",
+    "addressLocality": "Bolzano/Bozen",
+    "addressRegion": "Trentino-Alto Adige/Trentino-Südtirol",
+    "addressCountry": "IT",
+    "latitude": 46.4918974,
+    "longitude": 11.3338885,
+    "email": "info@lugbz.org",
+    "openingHours": "Montag/Lunedì 17:00-19:30",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Associazione Azza, in ricordo di Francesco",
     "streetAddress": "Via Borgo Pieve, 122",
     "postalCode": "31033",
