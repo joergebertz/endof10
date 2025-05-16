@@ -23,6 +23,10 @@ i18n:
   others:
     - title
     - strings
+  shortcodes:
+    params:
+      '*': [alt, caption, description, title, content]
+      i18n_var: [1]
 
 languages:
   en:

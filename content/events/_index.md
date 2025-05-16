@@ -14,6 +14,8 @@ can also look for [places](/places/) that provide help more regularly.
 
 {{< events >}}
 
-{{< div >}}
-{{< p >}}{{< buttonLink href="/contribute" >}}Add your event&nbsp;→{{< /buttonLink >}}{{< /p >}}
-{{< /div >}}
+{{< buttonLink href="/contribute" >}}
+
+Add your event
+
+{{< /buttonLink >}}

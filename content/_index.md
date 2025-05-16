@@ -2,18 +2,15 @@
 title: End of 10
 ---
 
-{{< div class="homeTeaser" >}}
-  {{< div >}}{{< md >}}
+{{< teaser img="/laptop.svg" alt="Use your old computer but with fresh new software." >}}
+
 Support for Windows 10 ends on October 14, 2025.
 
 Microsoft wants you to buy a new computer.
 
 But what if you could make your current one fast and secure again?
-  {{< /md >}}{{< /div >}}
-  {{< div >}}{{< md >}}
-![Use your old computer but with fresh new software.](/laptop.svg)
-  {{< /md >}}{{< /div >}}
-{{< /div >}}
+
+{{< /teaser >}}
 
 If you bought your computer after 2010, there's most likely no
 reason to throw it out. By just installing an up-to-date Linux
@@ -23,17 +20,27 @@ Installing an operating system may sound difficult, but you don't have to
 do it alone. With any luck, there are people in your area
 ready to help!
 
-{{< buttonLink class="large" href="/places" >}}Find someone to help&nbsp;you&nbsp;→{{< /buttonLink >}}
+{{< buttonLink class="large" href="/places" >}}
+
+Find someone to help&nbsp;you
+
+{{< /buttonLink >}}
 
 [Install Linux yourself →](/install)
 
 {{< div class="card" >}}
-{{< p >}}Would you like to help others keep their computer alive after Windows&nbsp;10?{{< /p >}}
 
-{{< p >}}{{< buttonLink href="/contribute" >}}Sign up as repair collective&nbsp;→{{< /buttonLink >}}{{< /p >}}
+Would you like to help others keep their computer alive after Windows&nbsp;10?
+
+{{< buttonLink href="/contribute" >}}
+
+Sign up as repair collective
+
+{{< /buttonLink >}}
+
 {{< /div >}}
 
-{{< div class="spacer" >}} {{< /div >}}
+{{< div class="spacer" />}}
 
 ## **5 Reasons** to upgrade your old computer to Linux
 
@@ -61,4 +68,8 @@ ready to help!
 Then find your closest repair cafe or independent computer shop
 and enjoy your brand-new, old computer!
 
-{{< buttonLink href="/places" >}}Repair your old computer&nbsp;→{{< /buttonLink >}}
+{{< buttonLink href="/places" >}}
+
+Repair your old computer
+
+{{< /buttonLink >}}

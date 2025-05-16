@@ -15,6 +15,8 @@ Also take a look at the [events](/events/).
 
 {{< places >}}
 
-{{< div >}}
-{{< p >}}{{< buttonLink href="/contribute" >}}Add your repair collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}}
-{{< /div >}}
+{{< buttonLink href="/contribute" >}}
+
+Add your repair collective or other place
+
+{{< /buttonLink >}}
