@@ -1201,20 +1201,5 @@
     "email": "endof10@lavojo.org",
     "openingHours": "Mo-Fr 09:00-18:00",
     "estimatedCost": "ROI-return-based. Free with donations to Free Software providers."
-  },
-  {
-    "name": "India Linux User Group - Delhi",
-    "url": "https://linuxdelhi.org/",
-    "streetAddress": "Telegram Group",
-    "postalCode": "",
-    "addressLocality": "",
-    "addressRegion": "Delhi",
-    "addressCountry": "IN",
-    "latitude": 28.612894,
-    "longitude": 77.229446,
-    "email": "",
-    "telephone": "",
-    "openingHours": "Mo,Tu,We,Th,Fr,Sa,Su 08:00-03:00",
-    "estimatedCost": "Free"
   }
 ]
