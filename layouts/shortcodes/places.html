@@ -3,7 +3,6 @@
 {{ range $place := .Site.Data.places }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}
   <li>
     <h3>{{ with .url }}<a href="{{ . }}" target="_blank">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</h3>
-
     {{ if or .url .telephone .email .estimatedCost }}<ul>
       {{ with .url }}<li>🔗 <a href="{{ . }}" target="_blank">{{ i18n "contact.website" }}</a></li>{{ end }}
       {{ with .telephone }}<li>📱<a href="tel:{{ . }}"><span class="sr-only">{{ i18n "contact.telephone" }}: </span>{{ . }}</a></li>{{ end }}
@@ -19,6 +18,7 @@
     {{ with .openingHours }}<p class="pe_icblock" title="{{ i18n "contact.opening" }}{{ . }}"><span class="pe_icon">📆</span> <span class="pe_content"><span class="sr-only">{{ i18n "contact.opening" }}</span>{{ . }}</span></p>{{ end }}
     </div>
 
+    {{ with .description }}<p>{{ . }}</p>{{ end }}
   </li>
 {{ end }}{{ end }}
 </ul>
