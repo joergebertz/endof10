@@ -299,6 +299,25 @@
     "estimatedCost": "Gratuito"
   },
   {
+      "name": "LibreLocal meetup in Switzerland",
+      "startDate": "2025-05-17T11:00:00+02:00",
+      "endDate": "2025-05-17T17:00:00+02:00",
+      "description": "Meet other free software enthusiasts, learn more about the Free Software Foundation and its campaigns, try a GNU/Linux system on the occasion of the GNU/Linux Presentation Day, and set up your local currency with GNU Taler to celebrate its launch in Switzerland.",
+      "inLanguage": "de",
+      "url": "https://www.fsf.org/events/community-meetup-zurich-switzerland",
+      "streetAddress": "Neue Hard 12",
+      "postalCode": "8005",
+      "addressLocality": "Zürich",
+      "addressRegion": "Zürich",
+      "addressCountry": "CH",
+      "latitude": 12.345678,
+      "longitude": 12.345678,
+      "email": "campaigns@fsf.org",
+      "telephone": "+1-617-542-5942",
+      "estimatedCost": "Free",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux Repair Café in de Maakplaats van de Openbare Bibliotheek",
     "startDate": "2025-05-17T13:00:00+02:00",
     "endDate": "2025-05-17T16:00:00+02:00",
