@@ -957,6 +957,20 @@
     "estimatedCost": "Offerta libera"
   },
   {
+    "name": "Associazione Azza, in ricordo di Francesco",
+    "streetAddress": "Via Borgo Pieve, 122",
+    "postalCode": "31033",
+    "addressLocality": "Castelfranco Veneto",
+    "addressRegion": "Treviso",
+    "addressCountry": "IT",
+    "latitude": 45.66704,
+    "longitude": 11.93038,
+    "email": "ricordandoazza@gmail.com",
+    "telephone": "+393289250281",
+    "openingHours": "Martedì-Giovedì (15-18) su appuntamento",
+    "estimatedCost": "Offerta libera"
+  },
+  {
     "name": "Repair Cafe Gorredijk",
     "url": "https://repaircafegorredijk.nl/",
     "streetAddress": "Schansburg 1",
