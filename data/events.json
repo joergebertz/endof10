@@ -521,6 +521,25 @@
     "estimatedCost": "Gratuito"
   },
   {
+    "name": "VHS Siebengebirge",
+    "startDate": "2025-06-01T15:00:00+02:00",
+    "endDate": "2025-06-01T18:00:00+02:00",
+    "description": "Linux, ein leichtes und sicheres Betriebssystem",
+    "inLanguage": "de",
+    "url": "https://vhs-siebengebirge.de/programm/arbeit-beruf-edv/kw/bereich/kursdetails/kurs/C70322/kursname/Linux%20-WE%20-%20Mosaik/kategorie-id/22/",
+    "streetAddress": "Boserother Straße 74",
+    "postalCode": "53639",
+    "addressLocality": "Königswinter-Oberpleis",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 50.704884,
+    "longitude": 7.265499,
+    "email": "kontakt@vhs-siebengebirge.de",
+    "telephone": "+49 2244 889 204",
+    "estimatedCost": "38,80 €",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Zen Family Dental + Linux Install Party",
     "startDate": "2025-06-07T15:00:00-04:00",
     "endDate": "2025-06-07T18:00:00-04:00",
