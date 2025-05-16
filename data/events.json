@@ -578,6 +578,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Informationsveranstaltung Windows zu Linux",
+    "startDate": "2025-06-04T19:00:00+02:00",
+    "endDate": "2025-06-04T21:00:00+02:00",
+    "description": "Für alle, die sich informieren wollen und mehr Details benötigen",
+    "inLanguage": "de",
+    "url": "https://repaircafe-ebersbach.de/linux-cafe/",
+    "streetAddress": "Marktplatz 1 Rathaus 1.OG",
+    "postalCode": "73061",
+    "addressLocality": "Ebersbach Fils",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.71557223,
+    "longitude": 9.521215632,
+    "email": "linuxcafe-ebersbach@gmx.de",
+    "telephone": "+4915112650582",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "Einfach vorbei kommen Anmeldung"
+  },
+  {
     "name": "Zen Family Dental + Linux Install Party",
     "startDate": "2025-06-07T15:00:00-04:00",
     "endDate": "2025-06-07T18:00:00-04:00",
