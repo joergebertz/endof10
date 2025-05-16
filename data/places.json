@@ -868,6 +868,17 @@
     "estimatedCost": "Free for personal use only. Commercial support available."
   },
   {
+    "name": "India Linux User Group - Delhi",
+    "url": "https://linuxdelhi.org/",
+    "streetAddress": "Telegram Group (Online Support)",
+    "addressRegion": "Delhi",
+    "addressCountry": "IN",
+    "latitude": 28.612894,
+    "longitude": 77.229446,
+    "openingHours": "Mo-Su 08:00-03:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Sys IT DI Carlo Casoria",
     "url": "https://www.sysit.it",
     "streetAddress": "Via Roccarainola, 22",
