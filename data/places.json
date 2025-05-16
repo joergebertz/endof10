@@ -1043,5 +1043,18 @@
     "email": "endof10@lavojo.org",
     "openingHours": "Mo-Fr 09:00-18:00",
     "estimatedCost": "ROI-return-based. Free with donations to Free Software providers."
+  },
+  {
+    "name": "Codemaker Limited",
+    "url": "https://www.codemaker.ie",
+    "postalCode": "A94WE28",
+    "addressLocality": "Stillorgan",
+    "addressRegion": "Dublin",
+    "addressCountry": "IE",
+    "latitude": 53.276904,
+    "longitude": -6.197221,
+    "email": "info@codemaker.ie",
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "estimatedCost": "Free for personal use only. Commercial support available."
   }
 ]
