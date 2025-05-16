@@ -495,6 +495,20 @@
     "openingHours": "Jeden ersten Samstag im Monat von 14 bis 17 Uhr."
   },
   {
+    "name": "Linux User Group Hannover",
+    "url": "https://lug-hannover.de/",
+    "streetAddress": "Schlosswender Strasse 5",
+    "postalCode": "30159",
+    "addressLocality": "Hannover",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 12.345678,
+    "longitude": 12.345678,
+    "email": "khorsmann+lugh@gmail.com",
+    "openingHours": "https://freeshell.de/~lughvr/einladung.cgi",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Cafe Hemmingen",
     "url": "https://www.reparatur-initiativen.de/repair-cafe-hemmingen-nds",
     "streetAddress": "Rathausplatz 1",
