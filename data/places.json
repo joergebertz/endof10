@@ -754,6 +754,21 @@
     "estimatedCost": "cotisation annuelle 20€"
   },
   {
+    "name": "Médiathèque Léopold Sédar Senghor",
+    "url": "https://mediatheques.saint-medard-en-jalles.fr/iguana/www.main.cls?surl=accueil",
+    "streetAddress": "Place de la République",
+    "postalCode": "33160",
+    "addressLocality": "Saint Médard en Jalles",
+    "addressRegion": "Nouvelle Aquitaine",
+    "addressCountry": "FR",
+    "latitude": 44.894104,
+    "longitude": -0.71497,
+    "email": "mediatheques@saint-medard-en-jalles.fr",
+    "telephone": "+33557931850",
+    "openingHours": "voir site",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Codemaker Limited",
     "url": "https://www.codemaker.ie",
     "postalCode": "A94WE28",
