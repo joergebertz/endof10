@@ -537,6 +537,20 @@
     "estimatedCost": "Free / Spende"
   },
   {
+    "name": "Datenburg e.V.",
+    "url": "https://datenburg.org/",
+    "streetAddress": "Bornheimer Straße 25",
+    "postalCode": "53111",
+    "addressLocality": "Bonn",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 50.7365941,
+    "longitude": 7.0896275,
+    "email": "someone@datenburg.org",
+    "openingHours": "Tu 19:00-22:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "datenkollektiv.net GmbH & Co. KG",
     "url": "https://www.datenkollektiv.net/angebote/administration/linux_desktop",
     "streetAddress": "Böhmische Str. 14",
