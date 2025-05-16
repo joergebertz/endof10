@@ -437,6 +437,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "EndOf10 im AGDAZ",
+    "url": "https://agdaz.de/",
+    "streetAddress": "Gropiusring 43a",
+    "postalCode": "22309",
+    "addressLocality": "Hamburg",
+    "addressRegion": "Hamburg",
+    "addressCountry": "DE",
+    "latitude": 53.6140985,
+    "longitude": 10.0575549,
+    "email": "cloud@agdaz.de",
+    "telephone": "+4915201830120",
+    "openingHours": "Dienstag 18:00-21:30, nach Vereinbarung",
+    "estimatedCost": "Donation"
+  },
+  {
     "name": "Linux User Group Frankfurt",
     "url": "https://www.lugfrankfurt.de/en/Home",
     "streetAddress": "Landgrafenring 14b",
