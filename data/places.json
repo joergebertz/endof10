@@ -1,10 +1,10 @@
 [
   {
-    "name":"Repair Cafe Otelo Linz",
-    "url":"https://www.otelolinz.at/",
-    "streetAddress":"Wüstenrotplatz 2",
-    "postalCode":"4030",
-    "addressLocality":"Linz",
+    "name": "Repair Cafe Otelo Linz",
+    "url": "https://www.otelolinz.at/",
+    "streetAddress": "Wüstenrotplatz 2",
+    "postalCode": "4030",
+    "addressLocality": "Linz",
     "addressRegion": "Oberösterreich",
     "addressCountry": "AT",
     "latitude": 48.2498002,
@@ -438,7 +438,7 @@
   },
   {
     "name": "Port39 e.V.",
-    "url":"https://port39.de/",
+    "url": "https://port39.de/",
     "streetAddress": "Hafenstraße 20",
     "postalCode": "18439",
     "addressLocality": "Stralsund",
@@ -446,7 +446,7 @@
     "addressCountry": "DE",
     "latitude": 54.31250442735831,
     "longitude": 13.10025693475415,
-    "email":"info@port39.de",
+    "email": "info@port39.de",
     "telephone": "+4938316719593",
     "openingHours": "Jeden Donnerstag ab 19.00 Uhr; jeden 2. und 4. Samstag im Monat ab 14 Uhr; Dauer variabel, meist min. ~4 Stunden. Zeitzone: CET/CEST",
     "estimatedCost": "Free / Spende"
@@ -592,11 +592,11 @@
     "openingHours": "Ca. en gang per måned. Se vores facebook for tidspunkter."
   },
   {
-    "name":"sl1200",
-    "url":"https://dystopic.world",
-    "streetAddress":"carrer Rita Boldú 2",
-    "postalCode":"25335",
-    "addressLocality":"Penelles",
+    "name": "sl1200",
+    "url": "https://dystopic.world",
+    "streetAddress": "carrer Rita Boldú 2",
+    "postalCode": "25335",
+    "addressLocality": "Penelles",
     "addressRegion": "Catalunya",
     "addressCountry": "ES",
     "latitude": 41.75821,
@@ -901,19 +901,19 @@
     "estimatedCost": "Free"
   },
   {
-    "name":"Domin Software",
-    "url":"https://dominsoftware.it/",
-    "streetAddress":"Bartodzieje 51",
-    "postalCode":"97-515",
-    "addressLocality":"Masłowice",
-    "addressRegion":"Łódzkie",
-    "addressCountry":"PL",
-    "latitude":51.16934492412492,
-    "longitude":19.700801083795593,
-    "email":"biuro@dominsoftware.it",
-    "telephone":"+48666605081",
-    "openingHours":"Su,Mo,Tu,We,Th,Fr 09:00-16:00",
-    "estimatedCost":"50PLN+, free for teachers."
+    "name": "Domin Software",
+    "url": "https://dominsoftware.it/",
+    "streetAddress": "Bartodzieje 51",
+    "postalCode": "97-515",
+    "addressLocality": "Masłowice",
+    "addressRegion": "Łódzkie",
+    "addressCountry": "PL",
+    "latitude": 51.16934492412492,
+    "longitude": 19.700801083795593,
+    "email": "biuro@dominsoftware.it",
+    "telephone": "+48666605081",
+    "openingHours": "Su,Mo,Tu,We,Th,Fr 09:00-16:00",
+    "estimatedCost": "50PLN+, free for teachers."
   },
   {
     "name": "FTIT service",
