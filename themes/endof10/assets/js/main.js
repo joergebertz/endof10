@@ -87,8 +87,7 @@ const translateLanguages = (locale) => {
       type: "language",
     });
     for (const el of list) {
-      const icon = el.innerText.split(" ")[0];
-      const langcode = el.innerText.split(" ")[1];
+      const [icon, langcode] = el.innerText.split(" ");
       el.innerText = icon + " " + languages.of(langcode);
     }
   }
