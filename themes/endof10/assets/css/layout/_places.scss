@@ -77,3 +77,8 @@ ul.events {
         }
     }
 }
+
+span.searchonly {
+    display: none;
+    aria-hidden: true; // Prevent screen-readers from interacting with this span.
+}

@@ -13,7 +13,7 @@
 
     <div class="pe_leftright">
     {{ if or .streetAddress .latitude }}<p class="pe_icblock">
-    <span class="pe_icon">🌍</span> <span class="pe_content">{{ if and .latitude .longitude }}<a href="http://www.openstreetmap.org/?mlat={{ .latitude }}&amp;mlon={{ .longitude }}#map=18/{{ .latitude }}/{{ .longitude }}&amp;layers=T" target="_blank">{{ end }}{{ if .streetAddress }}{{ .streetAddress }}<br/> {{ .postalCode }} {{ .addressLocality }}{{ if not $filterCountry }}, <span class="country">{{ .addressCountry }}</span>{{ end }}{{ end }}
+    <span class="pe_icon">🌍</span> <span class="pe_content">{{ if and .latitude .longitude }}<a href="http://www.openstreetmap.org/?mlat={{ .latitude }}&amp;mlon={{ .longitude }}#map=18/{{ .latitude }}/{{ .longitude }}&amp;layers=T" target="_blank">{{ end }}{{ if .streetAddress }}{{ .streetAddress }}<br/> {{ .postalCode }} {{ .addressLocality }}{{ if not $filterCountry }}, <span class="country">{{ .addressCountry }}</span><span class="searchonly"> {{ .addressRegion }} </span>{{ end }}{{ end }}
         {{ if and .latitude .longitude }}</a>{{ end }}
     </span></p>{{ end }}
     {{ with .openingHours }}<p class="pe_icblock" title="{{ i18n "contact.opening" }}{{ . }}"><span class="pe_icon">📆</span> <span class="pe_content"><span class="sr-only">{{ i18n "contact.opening" }}</span>{{ . }}</span></p>{{ end }}
