@@ -883,6 +883,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Wilde IT",
+    "url": "https://wilde-it.co.uk",
+    "streetAddress": "Staplake Road",
+    "postalCode": "EX6 8PF",
+    "addressLocality": "Starcross",
+    "addressRegion": "Devon",
+    "addressCountry": "GB",
+    "latitude": 50.630196,
+    "longitude": -3.449219,
+    "telephone": "+441392346340",
+    "email": "endof10@wilde-it.co.uk",
+    "openingHours": "get in touch and we can plan a time!",
+    "estimatedCost": "Basic Info & Chat: Free. Basic Installation £30."
+  },
+  {
     "name": "Codemaker Limited",
     "url": "https://www.codemaker.ie",
     "postalCode": "A94WE28",
@@ -1283,20 +1298,5 @@
     "email": "endof10@lavojo.org",
     "openingHours": "Mo-Fr 09:00-18:00",
     "estimatedCost": "ROI-return-based. Free with donations to Free Software providers."
-  },
-  {
-    "name": "Wilde IT",
-    "url": "https://wilde-it.co.uk",
-    "streetAddress": "Staplake Road",
-    "postalCode": "EX6 8PF",
-    "addressLocality": "Starcross",
-    "addressRegion": "Devon",
-    "addressCountry": "GB",
-    "latitude": 50.630196,
-    "longitude": -3.449219,
-    "telephone": "+441392346340",
-    "email": "endof10@wilde-it.co.uk",
-    "openingHours": "get in touch and we can plan a time!",
-    "estimatedCost": "Basic Info & Chat: Free. Basic Installation £30."
   }
 ]
