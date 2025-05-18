@@ -14,10 +14,12 @@ contact.attendance.online:
   other: "online"
 contact.attendance.mixed:
   other: "online or offline"
-contact.start:
-  other: "start"
-contact.end:
-  other: "end"
+contact.opening:
+  other: "opening hours: "
+event.start:
+  other: "The event starts at {{ . }}."
+event.end:
+  other: "The event ends at {{ . }}."
 footer.license.reference:
   other: "End of 10 website content"
 footer.license.connect:

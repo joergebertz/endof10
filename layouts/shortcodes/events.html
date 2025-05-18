@@ -1,22 +1,35 @@
 {{ $filterCountry := .Get "country" }}
 <ul class="events searchable">
 {{ range $place := .Site.Data.events }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}{{ if ge (time.AsTime .startDate) time.Now.UTC }}
+{{ $titleDateTimeStart := (time.Format ":time_long" .startDate) | printf "%s %s" (time.Format ":date_full" .startDate) }}
+{{ $titleDateTimeEnd := (time.Format ":time_long" .endDate) | printf "%s %s" (time.Format ":date_full" .endDate) }}
   <li>
-    <h3>{{ with .url }}<a href="{{ . }}" target="_blank">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}{{ with .inLanguage }} <span class="inLanguage">{{ . }}</span>{{ end }}</h3>
-    <p>⏰ <span class="sr-only">{{ i18n "contact.start" }}: </span>{{ with .startDate }}<time class="startDate" datetime="{{ . }}">{{ time.Format ":date_full" . }} {{ time.Format ":time_long" . }}</time>{{ end }}{{ with .endDate }} ({{ i18n "contact.end" }}: <time class="endDate" datetime="{{ . }}">{{ time.Format ":date_full" . }} {{ time.Format ":time_medium" . }}</time>){{ end }}</p>
+    <h3>{{ with .url }}<a href="{{ . }}" target="_blank">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</h3>
+
     {{ with .description }}<p>{{ . }}</p>{{ end }}
-    {{ if or .streetAddress .latitude }}<p>
-    🌍 {{ if .streetAddress }}{{ .streetAddress }}, {{ .postalCode }} {{ .addressLocality }}{{ if not $filterCountry }}, <span class="country">{{ .addressCountry }}</span>{{ end }}{{ end }}
-        {{ if and .latitude .longitude }}(<a href="http://www.openstreetmap.org/?mlat={{ .latitude }}&amp;mlon={{ .longitude }}#map=18/{{ .latitude }}/{{ .longitude }}&amp;layers=T" target="_blank">Map</a>){{ end }}
-    </p>{{ end }}
     {{ with .openingHours }}<p>{{ . }}</p>{{ end }}
     {{ if or .url .telephone .email .estimatedCost .eventAttendanceMode }}<ul>
       {{ with .url }}<li>🔗 <a href="{{ . }}" target="_blank">{{ i18n "contact.website" }}</a></li>{{ end }}
       {{ with .telephone }}<li>📱<a href="tel:{{ . }}"><span class="sr-only">{{ i18n "contact.telephone" }}: </span>{{ . }}</a></li>{{ end }}
-      {{ with .email }}<li>📧 <a href="mailto:{{ . }}"><span class="sr-only">{{ i18n "contact.email" }}: </span>{{ . }}</a></li>{{ end }}
+      {{ with .email }}<li>✉️ <a href="mailto:{{ . }}"><span class="sr-only">{{ i18n "contact.email" }}: </span>{{ . }}</a></li>{{ end }}
+      {{ with .inLanguage }} <li class="inLanguage">🌐 {{ . }}</span>{{ end }}
       {{ with .estimatedCost }}<li>💶 <span class="sr-only">{{ i18n "contact.costs" }}: </span>{{ . }}</li>{{ end }}
-      {{ with .eventAttendanceMode }}<li>{{ if eq . "https://schema.org/OfflineEventAttendanceMode" }}📍 {{ i18n "contact.attendance.offline" }}{{ end }}{{ if eq . "https://schema.org/OnlineEventAttendanceMode" }}🌐 {{ i18n "contact.attendance.online" }}{{ end }}{{ if eq . "https://schema.org/MixedEventAttendanceMode" }}🌐📍 {{ i18n "contact.attendance.mixed" }}{{ end }}</li>{{ end }}
+      {{ with .eventAttendanceMode }}<li>{{ if eq . "https://schema.org/OfflineEventAttendanceMode" }}📍 {{ i18n "contact.attendance.offline" }}{{ end }}{{ if eq . "https://schema.org/OnlineEventAttendanceMode" }}🖥️ {{ i18n "contact.attendance.online" }}{{ end }}{{ if eq . "https://schema.org/MixedEventAttendanceMode" }}🖥️📍 {{ i18n "contact.attendance.mixed" }}{{ end }}</li>{{ end }}
     </ul>{{ end }}
+
+    <div class="pe_leftright">
+
+    {{ if or .streetAddress .latitude }}<p class="pe_icblock">
+    <span class="pe_icon">🌍</span> <span class="pe_content">{{ if and .latitude .longitude }}<a href="http://www.openstreetmap.org/?mlat={{ .latitude }}&amp;mlon={{ .longitude }}#map=18/{{ .latitude }}/{{ .longitude }}&amp;layers=T" target="_blank">{{ end }}{{ if .streetAddress }}{{ .streetAddress }}<br/> {{ .postalCode }} {{ .addressLocality }}{{ if not $filterCountry }}, <span class="country">{{ .addressCountry }}</span>{{ end }}{{ end }}
+        {{ if and .latitude .longitude }}</a>{{ end }}
+    </span></p>{{ end }}
+
+    <p class="pe_icblock"><span class="pe_icon">📆</span><span class="pe_content">
+        {{ if eq (time.Format ":date_full" .startDate) (time.Format ":date_full" .endDate) }}{{ with .startDate }}<time class="startDate" datetime="{{ . }}" title="{{ i18n "event.start" $titleDateTimeStart }}">{{ time.Format ":date_full" . }}<br/>{{ time.Format ":time_short" . }}</time>{{ end }}{{ with .endDate }} - <time class="endDate" datetime="{{ . }}" title="{{ i18n "event.end" $titleDateTimeEnd }}">{{ time.Format ":time_short" . }}</time>{{ end }}
+        {{ else }}{{ with .startDate }}<time class="startDate" datetime="{{ . }}" title="{{ i18n "event.start" $titleDateTimeStart }}">{{ time.Format ":date_full" . }} {{ time.Format ":time_short" . }}</time>{{ end }}{{ with .endDate }}<br/><time class="endDate" datetime="{{ . }}" title="{{ i18n "event.end" $titleDateTimeEnd }}">{{ time.Format ":date_full" . }} {{ time.Format ":time_short" . }}</time>{{ end }}{{ end }}
+    </span></p>
+
+    </div>
   </li>
 {{ end }}{{ end }}{{ end }}
 </ul>

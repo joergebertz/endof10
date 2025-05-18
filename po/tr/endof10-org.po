@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-10 02:00+0000\n"
-"PO-Revision-Date: 2025-05-10 20:01+0300\n"
+"POT-Creation-Date: 2025-05-17 01:59+0000\n"
+"PO-Revision-Date: 2025-05-17 22:47+0300\n"
 "Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 25.04.1\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -442,7 +442,7 @@ msgstr "Kendin kur kılavuzu"
 msgid "DIY Install"
 msgstr "Kendin kur"
 
-#: content/install.md:12
+#: content/install.md:9
 msgid ""
 "We recommend getting in-person support for the best experience. However, if "
 "you feel you're technically versed enough to do it yourself, here's a "
@@ -452,7 +452,7 @@ msgstr ""
 "teknik bilginiz olduğunu düşünüyorsanız Linux kurmak için gereken üç temel "
 "adımı içeren bilgileri aşağıda bulabilirsiniz."
 
-#: content/install.md:17
+#: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
@@ -460,7 +460,7 @@ msgstr ""
 "Bir dağıtım seçtikten sonra, ayrıntılı bilgi için dağıtımın web sayfasına "
 "veya vikisine bakabilirsiniz."
 
-#: content/install.md:20
+#: content/install.md:17
 msgid ""
 "{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
 "important data from the computer you're about to reinstall!{{< /box >}}"
@@ -469,7 +469,7 @@ msgstr ""
 "olduğunuz bilgisayardaki tüm önemli verileri yedeklediğinizden emin olun!"
 "{{< /box >}}"
 
-#: content/install.md:23
+#: content/install.md:20
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
@@ -479,7 +479,7 @@ msgstr ""
 "sistemini indirin. Öneriler almak için yeni başlayanlara yönelik olabilecek "
 "Linux dağıtımlarına bir bakın."
 
-#: content/install.md:26
+#: content/install.md:23
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -494,7 +494,7 @@ msgstr ""
 "ie/tr/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Rufus’u indirin "
 "→{{< /buttonLink >}}"
 
-#: content/install.md:32
+#: content/install.md:29
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -553,44 +553,78 @@ msgstr ""
 "gerçekleştirilmektedir (soyadına göre abecesel olarak sıralanmıştır):"
 
 #: content/team.md:11
+msgid "Øjvind Fritjof Arnfred (Danish Translation)"
+msgstr "Øjvind Fritjof Arnfred (Danca çeviri)"
+
+#: content/team.md:12
+msgid "Albert Astals Cid (Translation)"
+msgstr "Albert Astals Cid (Çeviri)"
+
+#: content/team.md:13
 msgid "Tobias Bernard (GNOME Design Team)"
 msgstr "Tobias Bernard (GNOME Tasarım Takımı)"
 
-#: content/team.md:12
+#: content/team.md:14
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eko)"
 
-#: content/team.md:13
-msgid "Tobias Diekershoff (FSFE)"
-msgstr "Tobias Diekershoff (FSFE)"
+#: content/team.md:15
+msgid "Tobias Diekershoff (Outreach Events)"
+msgstr "Tobias Diekershoff (Sosyal yardım etkinlikleri)"
 
-#: content/team.md:14
+#: content/team.md:16
 msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (Web geliştirme)"
 
-#: content/team.md:15
+#: content/team.md:17
+msgid "Jannick Kremer (German Translation)"
+msgstr "Jannick Kremer (Almanca çeviri)"
+
+#: content/team.md:18
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (Sosyal yardım, etkinlikler, yaşam boyu öğrenme)"
 
-#: content/team.md:16
+#: content/team.md:19
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
+msgstr "Harald Reingruber (Onarım dükkanı ve FOSS destekçisi)"
+
+#: content/team.md:20
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (Sosyal yardım)"
 
-#: content/team.md:17
+#: content/team.md:21
+msgid "Carl Schwan (Web Development)"
+msgstr "Carl Schwan (Web geliştirme)"
+
+#: content/team.md:22
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (Latin Amerika sosyal yardım)"
 
-#: content/team.md:18
+#: content/team.md:23
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (KDE’nin Yeşili Seç kampanyası)"
 
-#: content/team.md:19
+#: content/team.md:24
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (Web sitesi)"
 
-#: content/team.md:20
+#: content/team.md:25
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Sosyal yardım)"
+
+#: content/team.md:26
+msgid "KDE Translation Teams"
+msgstr "KDE Çeviri Takımları"
+
+#: content/team.md:28
+msgid ""
+"Have you contributed to the project but your name is missing from this page? "
+"Contact the End Of 10 team, include a link to confirm your contributions, "
+"and we will update it as soon as we can!"
+msgstr ""
+"Projeye katkıda bulundunuz; ancak adınız sayfada yok mu? 10’un Sonu "
+"takımıyla iletişime geçin, katkılarınızı içeren bir bağlantı gönderin ve "
+"elimizden geldiğince tez eklemeye çalışalım!"
 
 #: i18n/en.yaml:0
 msgid "Languages"
@@ -625,12 +659,16 @@ msgid "online or offline"
 msgstr "çevrimiçi veya çevrimdışı"
 
 #: i18n/en.yaml:0
-msgid "start"
-msgstr "başlangıç"
+msgid "opening hours: "
+msgstr "açılış saatleri: "
 
 #: i18n/en.yaml:0
-msgid "end"
-msgstr "bitiş"
+msgid "The event starts at {{ . }}."
+msgstr "Etkinlik başlangıç saati {{ . }}."
+
+#: i18n/en.yaml:0
+msgid "The event ends at {{ . }}."
+msgstr "Etkinlik bitiş saati {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -653,6 +691,12 @@ msgstr ""
 "www@kde.org) (genel posta listesi) ile iletişime geçebilir veya [gizlilik "
 "politikasına](https://kde.org/privacypolicy/) ve [yasal tebligata](https://"
 "kde.org/community/whatiskde/impressum/) bakabilirsiniz."
+
+#~ msgid "start"
+#~ msgstr "başlangıç"
+
+#~ msgid "end"
+#~ msgstr "bitiş"
 
 #~ msgid "We recommend getting in-person support for the best experience."
 #~ msgstr "En iyi deneyim için yüz yüze destek almanızı öneririz."

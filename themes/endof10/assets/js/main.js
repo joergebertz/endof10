@@ -87,47 +87,8 @@ const translateLanguages = (locale) => {
       type: "language",
     });
     for (const el of list) {
-      el.innerText = "🗣️ " + languages.of(el.innerText);
-    }
-  }
-};
-
-const translateTimes = (locale) => {
-  const list = document.getElementsByTagName("time");
-  if (list.length > 0) {
-    const basicDateTime = {
-      year: "numeric",
-      month: "long",
-      day: "numeric",
-      hour: "2-digit",
-      minute: "2-digit",
-    };
-    const formatterStart = new Intl.DateTimeFormat(locale, {
-      ...basicDateTime,
-      weekday: "short",
-      timeZoneName: "short",
-    });
-    const formatterEndDate = new Intl.DateTimeFormat(locale, basicDateTime);
-
-    const formatterEndTime = new Intl.DateTimeFormat(locale, {
-      hour: "2-digit",
-      minute: "2-digit",
-    });
-    let lastStartDate = null;
-    for (const el of list) {
-      const value = el.getAttribute("datetime");
-      if (!value) continue;
-      const isStart = el.classList.contains("startDate");
-      let formatter;
-      if (isStart) {
-        formatter = formatterStart;
-        lastStartDate = value;
-      } else if (lastStartDate?.startsWith(value.substring(0, 10))) {
-        formatter = formatterEndTime;
-      } else {
-        formatter = formatterEndDate;
-      }
-      el.innerText = formatter.format(new Date(value));
+      const [icon, langcode] = el.innerText.split(" ");
+      el.innerText = icon + " " + languages.of(langcode);
     }
   }
 };
@@ -150,7 +111,6 @@ const init = () => {
     "en";
   executeFailSafe(() => translateCountries(locale));
   executeFailSafe(() => translateLanguages(locale));
-  executeFailSafe(() => translateTimes(locale));
 };
 
 if (document.readyState !== "loading") {

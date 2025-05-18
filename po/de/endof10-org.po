@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-10 02:00+0000\n"
-"PO-Revision-Date: 2025-05-12 21:25+0200\n"
+"POT-Creation-Date: 2025-05-17 01:59+0000\n"
+"PO-Revision-Date: 2025-05-13 21:46+0200\n"
 "Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -300,13 +300,15 @@ msgstr "Mailingliste: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "Ist diese Kampagne in den sozialen Medien aktiv?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"Wir sind im Fediverse! Folge unserem Mastodon-Account und teile unsere "
+"Beiträge: https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -390,8 +392,8 @@ msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
-"Nehmen wir an, eine der geplanten Aktivitäten wäre eine Kampagne \"Liste von "
-"10 Gründen\" auf sozialen Medien unter dem Hashtag `#EndOf10`. In diesem "
+"Nehmen wir an, eine der geplanten Aktivitäten wäre eine Kampagne „Liste von "
+"10 Gründen“ auf sozialen Medien unter dem Hashtag `#EndOf10`. In diesem "
 "Kontext:"
 
 #: content/contribute.md:79
@@ -401,7 +403,7 @@ msgid ""
 "distro."
 msgstr ""
 "Der offizielle End Of 10 Social-Media-Account verhält sich so neutral wie "
-"möglich (zum Beispiel \"10 Gründe, zu Linux zu wechseln\") und bewirbt keine "
+"möglich (zum Beispiel „10 Gründe, zu Linux zu wechseln“) und bewirbt keine "
 "bestimmte Distro."
 
 #: content/contribute.md:80
@@ -412,8 +414,8 @@ msgid ""
 "negatively about any other FOSS community's work."
 msgstr ""
 "Ihre Community betreibt Öffentlichkeitsarbeit auf sozialen Medien mit einem "
-"\"10 Gründe, zu \\<IHR PROJEKT\\> zu wechseln\" mit dem `#EndOf10` Hashtag. "
-"In der Liste der Gründe bewerben Sie Ihre eigene Arbeit. Es wäre jedoch "
+"„10 Gründe, zu \\<IHR PROJEKT\\> zu wechseln“ mit dem `#EndOf10` Hashtag. In "
+"der Liste der Gründe bewerben Sie Ihre eigene Arbeit. Es wäre jedoch "
 "inakzeptabel, Negatives über die Arbeit einer anderen FOSS-Community zu "
 "sagen."
 
@@ -450,41 +452,44 @@ msgstr "Anleitung zur Selbstinstallation"
 msgid "DIY Install"
 msgstr "Selbstständige Installation"
 
-#: content/install.md:12
+#: content/install.md:9
 msgid ""
 "We recommend getting in-person support for the best experience. However, if "
 "you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three main steps needed to install Linux."
 msgstr ""
+"Für die beste Erfahrung empfehlen wir die persönliche Unterstützung. Wenn "
+"Sie jedoch der Meinung sind, dass Sie technisch erfahren genug sind, um es "
+"selbst zu erledigen, finden Sie hier eine allgemeine Anleitung mit den drei "
+"wichtigsten Schritten, die zur Installation von Linux erforderlich sind."
 
-#: content/install.md:17
+#: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
 msgstr ""
+"Nachdem Sie sich für eine Distribution entschieden haben, finden Sie auf "
+"deren Website ausführlichere Anleitungen, die Sie befolgen können."
 
-#: content/install.md:20
-#, fuzzy
-#| msgid ""
-#| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
-#| "make sure to back up any important data from the computer you're about to "
-#| "reinstall!{{< /box >}}"
+#: content/install.md:17
 msgid ""
 "{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
 "important data from the computer you're about to reinstall!{{< /box >}}"
 msgstr ""
-"{{< box severity=\"warning\" >}}⚠️ **Machen Sie einen Backup!** ⚠️ Sichern Sie "
-"unbedingt alle wichtigen Daten von Ihrem Computer, bevor Sie mit der "
-"Neuinstallation beginnen!{{< /box >}}"
+"{{< box severity=\"warning\" >}}Sichern Sie unbedingt alle wichtigen Daten "
+"von Ihrem Computer, bevor Sie mit der Neuinstallation beginnen!{{< /box >}}"
 
-#: content/install.md:23
+#: content/install.md:20
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**Ein neues Betriebssystem herunterladen**{{< br >}} Laden Sie das "
+"Betriebssystem herunter, das Sie installieren möchten. Wenn Sie einige "
+"Vorschläge benötigen, suchen Sie nach Linux-Distributionen für Anfänger."
 
-#: content/install.md:26
+#: content/install.md:23
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -499,7 +504,7 @@ msgstr ""
 "rufus.ie/de/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Rufus holen "
 "→{{< /buttonLink >}}"
 
-#: content/install.md:32
+#: content/install.md:29
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -558,45 +563,80 @@ msgstr ""
 "folgenden Personen (alphabetisch nach Nachnamen sortiert):"
 
 #: content/team.md:11
+msgid "Øjvind Fritjof Arnfred (Danish Translation)"
+msgstr ""
+
+#: content/team.md:12
+msgid "Albert Astals Cid (Translation)"
+msgstr ""
+
+#: content/team.md:13
 msgid "Tobias Bernard (GNOME Design Team)"
 msgstr "Tobias Bernard (GNOME Design Team)"
 
-#: content/team.md:12
+#: content/team.md:14
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
-#: content/team.md:13
-msgid "Tobias Diekershoff (FSFE)"
+#: content/team.md:15
+#, fuzzy
+#| msgid "Tobias Diekershoff (FSFE)"
+msgid "Tobias Diekershoff (Outreach Events)"
 msgstr "Tobias Diekershoff (FSFE)"
 
-#: content/team.md:14
+#: content/team.md:16
 msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (Webentwicklung)"
 
-#: content/team.md:15
+#: content/team.md:17
+msgid "Jannick Kremer (German Translation)"
+msgstr ""
+
+#: content/team.md:18
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr ""
 "Bettina Louis (Öffentlichkeitsarbeit, Veranstaltungen, Lebenslanges Lernen)"
 
-#: content/team.md:16
+#: content/team.md:19
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
+msgstr ""
+
+#: content/team.md:20
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (Öffentlichkeitsarbeit)"
 
-#: content/team.md:17
+#: content/team.md:21
+#, fuzzy
+#| msgid "Nico Düsing (Web Development)"
+msgid "Carl Schwan (Web Development)"
+msgstr "Nico Düsing (Webentwicklung)"
+
+#: content/team.md:22
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (Öffentlichkeitsarbeit Lateinamerika)"
 
-#: content/team.md:18
+#: content/team.md:23
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (KDEs Opt Green)"
 
-#: content/team.md:19
+#: content/team.md:24
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (Website)"
 
-#: content/team.md:20
+#: content/team.md:25
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Öffentlichkeitsarbeit)"
+
+#: content/team.md:26
+msgid "KDE Translation Teams"
+msgstr ""
+
+#: content/team.md:28
+msgid ""
+"Have you contributed to the project but your name is missing from this page? "
+"Contact the End Of 10 team, include a link to confirm your contributions, "
+"and we will update it as soon as we can!"
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "Languages"
@@ -631,12 +671,16 @@ msgid "online or offline"
 msgstr "Online oder offline"
 
 #: i18n/en.yaml:0
-msgid "start"
-msgstr "Anfang"
+msgid "opening hours: "
+msgstr ""
 
 #: i18n/en.yaml:0
-msgid "end"
-msgstr "Schluss"
+msgid "The event starts at {{ . }}."
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "The event ends at {{ . }}."
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -660,6 +704,12 @@ msgstr ""
 "Liste) kontaktieren, sowie die [Datenschutzrichtlinien](https://kde.org/"
 "privacypolicy/) und [rechtliche Hinweise](https://kde.org/community/"
 "whatiskde/impressum/) einsehen."
+
+#~ msgid "start"
+#~ msgstr "Anfang"
+
+#~ msgid "end"
+#~ msgstr "Schluss"
 
 #, fuzzy
 #~| msgid ""

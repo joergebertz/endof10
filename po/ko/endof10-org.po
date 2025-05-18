@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-10 02:00+0000\n"
+"POT-Creation-Date: 2025-05-17 01:59+0000\n"
 "PO-Revision-Date: 2025-04-22 23:17+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -483,20 +483,20 @@ msgstr "DIY 설치 가이드"
 msgid "DIY Install"
 msgstr "DIY 설치"
 
-#: content/install.md:12
+#: content/install.md:9
 msgid ""
 "We recommend getting in-person support for the best experience. However, if "
 "you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three main steps needed to install Linux."
 msgstr ""
 
-#: content/install.md:17
+#: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
 msgstr ""
 
-#: content/install.md:20
+#: content/install.md:17
 #, fuzzy
 #| msgid ""
 #| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
@@ -510,14 +510,14 @@ msgstr ""
 "제를 다시 설치할 컴퓨터에 있는 모든 중요한 데이터를 백업해 두세요!{{< /box "
 ">}}"
 
-#: content/install.md:23
+#: content/install.md:20
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
 
-#: content/install.md:26
+#: content/install.md:23
 #, fuzzy
 #| msgid ""
 #| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
@@ -538,7 +538,7 @@ msgstr ""
 "balena.io/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Etcher 다운로드 "
 "→{{< /buttonLink >}}"
 
-#: content/install.md:32
+#: content/install.md:29
 #, fuzzy
 #| msgid ""
 #| "**Boot and install on your computer**{{< br >}} Boot your computer from "
@@ -604,46 +604,81 @@ msgstr ""
 "이 캠페인은 다음 사람들의 기여로 탄생했습니다(성의 알파벳 순서로 정렬됨):"
 
 #: content/team.md:11
-msgid "Tobias Bernard (GNOME Design Team)"
+msgid "Øjvind Fritjof Arnfred (Danish Translation)"
 msgstr ""
 
 #: content/team.md:12
+msgid "Albert Astals Cid (Translation)"
+msgstr ""
+
+#: content/team.md:13
+msgid "Tobias Bernard (GNOME Design Team)"
+msgstr ""
+
+#: content/team.md:14
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss(KDE Eco)"
 
-#: content/team.md:13
-msgid "Tobias Diekershoff (FSFE)"
+#: content/team.md:15
+#, fuzzy
+#| msgid "Tobias Diekershoff (FSFE)"
+msgid "Tobias Diekershoff (Outreach Events)"
 msgstr "Tobias Diekershoff(FSFE)"
 
-#: content/team.md:14
+#: content/team.md:16
 msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing(웹 개발)"
 
-#: content/team.md:15
+#: content/team.md:17
+msgid "Jannick Kremer (German Translation)"
+msgstr ""
+
+#: content/team.md:18
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis(홍보, 이벤트, 평생 교육)"
 
-#: content/team.md:16
+#: content/team.md:19
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
+msgstr ""
+
+#: content/team.md:20
 #, fuzzy
 #| msgid "Gerardo Zamudio (Outreach)"
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Gerardo Zamudio(홍보)"
 
-#: content/team.md:17
+#: content/team.md:21
+#, fuzzy
+#| msgid "Nico Düsing (Web Development)"
+msgid "Carl Schwan (Web Development)"
+msgstr "Nico Düsing(웹 개발)"
+
+#: content/team.md:22
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr ""
 
-#: content/team.md:18
+#: content/team.md:23
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale(KDE의 Opt Green)"
 
-#: content/team.md:19
+#: content/team.md:24
 msgid "Geoffrey Teale (Website)"
 msgstr ""
 
-#: content/team.md:20
+#: content/team.md:25
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio(홍보)"
+
+#: content/team.md:26
+msgid "KDE Translation Teams"
+msgstr ""
+
+#: content/team.md:28
+msgid ""
+"Have you contributed to the project but your name is missing from this page? "
+"Contact the End Of 10 team, include a link to confirm your contributions, "
+"and we will update it as soon as we can!"
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "Languages"
@@ -678,12 +713,16 @@ msgid "online or offline"
 msgstr "온라인 또는 오프라인"
 
 #: i18n/en.yaml:0
-msgid "start"
-msgstr "시작"
+msgid "opening hours: "
+msgstr ""
 
 #: i18n/en.yaml:0
-msgid "end"
-msgstr "끝"
+msgid "The event starts at {{ . }}."
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "The event ends at {{ . }}."
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -705,6 +744,12 @@ msgstr ""
 "드립니다. [KDE 웹마스터](mailto:kde-www@kde.org)(공개 메일링 리스트)에게 연락"
 "하거나, [개인정보취급방침](https://kde.org/privacypolicy/) 및 [법적 고지]"
 "(https://kde.org/community/whatiskde/impressum/)를 볼 수 있습니다."
+
+#~ msgid "start"
+#~ msgstr "시작"
+
+#~ msgid "end"
+#~ msgstr "끝"
 
 #, fuzzy
 #~| msgid ""

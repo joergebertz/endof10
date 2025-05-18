@@ -16,7 +16,7 @@
         box-shadow: none;
     }
     input:focus {
-    	outline: 2px solid #fff8;
+        outline: 2px solid #fff8;
     }
 }
 
@@ -24,16 +24,7 @@ ul.places,
 ul.events {
     margin: 1rem auto;
     padding: 0;
-    .inLanguage {
-        display: inline-block;
-        padding: 0.1rem 0.3rem;
-        margin-left: 0.5rem;
-        vertical-align: middle;
-        background: #bfd4ed;
-        color: #333;
-        font-size: 0.8rem;
-        border-radius: 0.5rem;
-    }
+
 
     > li {
         background: #21497a;
@@ -44,14 +35,12 @@ ul.events {
         margin-bottom: 1.5rem;
         h3 {
             margin-top: 0;
-            margin-bottom: 0.2em;
+            margin-bottom: 0.5em;
             font-size: 1.4em;
             a {
+
                 text-decoration: none;
             }
-        }
-        :last-child {
-            margin-bottom: 0;
         }
         ul {
             margin: 0;
@@ -65,6 +54,25 @@ ul.events {
                 list-style: none;
                 margin: 0;
                 padding: 0;
+            }
+        }
+    }
+    .pe_icblock {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 0.5em;
+
+        .pe_icon,
+        .pe_content,
+        .pe_content a {
+            display: block;
+        }
+    }
+    @media (min-width: 57rem) {
+        .pe_leftright {
+            display: flex;
+            p {
+                width: 50%;
             }
         }
     }

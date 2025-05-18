@@ -8,13 +8,21 @@ menu:
 
 This campaign has been made possible by the enthusiastic contributions of the following people (listed in alphabetical order by last name):
 
+* Øjvind Fritjof Arnfred (Danish Translation)
+* Albert Astals Cid (Translation)
 * Tobias Bernard (GNOME Design Team)
 * Joseph P. De Veaugh-Geiss (KDE Eco)
-* Tobias Diekershoff (FSFE)
+* Tobias Diekershoff (Outreach Events)
 * Nico Düsing (Web Development)
+* Jannick Kremer (German Translation)
 * Bettina Louis (Outreach, Events, Lifelong learning)
+* Harald Reingruber (Repair Cafe and FOSS Supporter)
 * Bernard Sadaka (Outreach)
+* Carl Schwan (Web Development)
 * Carolina Silva Rode (Outreach Latin America)
 * Nicole Teale (KDE's Opt Green)
 * Geoffrey Teale (Website)
 * Gerardo Zamudio (Outreach)
+* KDE Translation Teams
+
+Have you contributed to the project but your name is missing from this page? Contact the End Of 10 team, include a link to confirm your contributions, and we will update it as soon as we can!
