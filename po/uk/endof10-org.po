@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-17 01:59+0000\n"
-"PO-Revision-Date: 2025-05-15 17:14+0300\n"
+"PO-Revision-Date: 2025-05-17 08:55+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -553,11 +553,11 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
-msgstr ""
+msgstr "Øjvind Fritjof Arnfred (переклад данською)"
 
 #: content/team.md:12
 msgid "Albert Astals Cid (Translation)"
-msgstr ""
+msgstr "Albert Astals Cid (переклад)"
 
 #: content/team.md:13
 msgid "Tobias Bernard (GNOME Design Team)"
@@ -577,7 +577,7 @@ msgstr "Nico Düsing (веброзробка)"
 
 #: content/team.md:17
 msgid "Jannick Kremer (German Translation)"
-msgstr ""
+msgstr "Jannick Kremer (переклад німецькою)"
 
 #: content/team.md:18
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
@@ -592,10 +592,8 @@ msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (просування)"
 
 #: content/team.md:21
-#, fuzzy
-#| msgid "Nico Düsing (Web Development)"
 msgid "Carl Schwan (Web Development)"
-msgstr "Nico Düsing (веброзробка)"
+msgstr "Carl Schwan (веброзробка)"
 
 #: content/team.md:22
 msgid "Carolina Silva Rode (Outreach Latin America)"
@@ -615,7 +613,7 @@ msgstr "Gerardo Zamudio (просування)"
 
 #: content/team.md:26
 msgid "KDE Translation Teams"
-msgstr ""
+msgstr "Команди перекладу KDE"
 
 #: content/team.md:28
 msgid ""
@@ -623,6 +621,9 @@ msgid ""
 "Contact the End Of 10 team, include a link to confirm your contributions, "
 "and we will update it as soon as we can!"
 msgstr ""
+"Брали участь у проєкті, але вашого імені немає на цій сторінці? Зв'яжіться "
+"із командою «Кінець 10», вкажіть посилання, що підтверджує ваш внесок, і ми "
+"оновимо дані якомога швидше!"
 
 #: i18n/en.yaml:0
 msgid "Languages"

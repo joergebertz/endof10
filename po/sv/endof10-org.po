@@ -1,0 +1,690 @@
+#
+# SPDX-FileCopyrightText: 2025 Stefan Asserhäll <stefan.asserhall@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: websites-endof10-org 1.0\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-05-17 01:59+0000\n"
+"PO-Revision-Date: 2025-05-17 21:31+0200\n"
+"Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
+"Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 24.12.3\n"
+
+#: config.yaml:0 content/_index.md:0
+msgid "End of 10"
+msgstr "Slutet för 10"
+
+#: content/_index.md:5
+msgid ""
+"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for Windows "
+"10 ends on October 14, 2025."
+msgstr ""
+"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support för Windows "
+"10 upphör den 14 oktober 2025."
+
+#: content/_index.md:9
+msgid "Microsoft wants you to buy a new computer."
+msgstr "Microsoft vill att du ska köpa en ny dator."
+
+#: content/_index.md:11
+msgid ""
+"But what if you could make your current one fast and secure again? {{< /md "
+">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
+"new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+msgstr ""
+"Men tänk om du kunde göra din nuvarande snabb och säker igen? {{< /md >}}"
+"{{< /div >}} {{< div >}}{{< md >}} ![Använd din gamla dator men med ny "
+"programvara.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+
+#: content/_index.md:18
+msgid ""
+"If you bought your computer after 2010, there's most likely no reason to "
+"throw it out. By just installing an up-to-date Linux operating system you "
+"can keep using it for years to come."
+msgstr ""
+"Om du köpte din dator efter 2010 finns det troligtvis ingen anledning att "
+"slänga den. Genom att bara installera ett uppdaterat Linux operativsystem "
+"kan du fortsätta använda den i många år framöver."
+
+#: content/_index.md:22
+msgid ""
+"Installing an operating system may sound difficult, but you don't have to do "
+"it alone. With any luck, there are people in your area ready to help!"
+msgstr ""
+"Att installera ett operativsystem kan låta svårt, men du behöver inte göra "
+"det ensam. Med lite tur finns det personer i ditt område som är redo att "
+"hjälpa till!"
+
+#: content/_index.md:26
+msgid ""
+"{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
+"you&nbsp;→{{< /buttonLink >}}"
+msgstr ""
+"{{< buttonLink class=\"large\" href=\"/places\" >}}Hitta någon som kan "
+"hjälpa&nbsp;dig&nbsp;→{{< /buttonLink >}}"
+
+#: content/_index.md:28
+msgid "[Install Linux yourself →](/install)"
+msgstr "[Installera Linux själv →](/install)"
+
+#: content/_index.md:30
+msgid ""
+"{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
+"computer alive after Windows&nbsp;10?{{< /p >}}"
+msgstr ""
+"{{< div class=\"card\" >}} {{< p >}}Skulle du vilja hjälpa andra att hålla "
+"sina datorer vid liv efter Windows&nbsp;10?{{< /p >}}"
+
+#: content/_index.md:33
+msgid ""
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
+"collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+msgstr ""
+"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Registrera som "
+"reparationskollektiv&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#: content/_index.md:36
+msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
+msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
+
+#: content/_index.md:38
+msgid "**5 Reasons** to upgrade your old computer to Linux"
+msgstr "**5 anledningar** att uppgradera din gamla dator till Linux"
+
+#: content/_index.md:40
+msgid ""
+"**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. Repair "
+"cafes will often help you for free. Software updates are also free, forever. "
+"You can of course show your support for both with donations!"
+msgstr ""
+"**Det är mycket, mycket billigare**{{< br >}} En ny bärbar dator kostar "
+"mycket pengar. Reparationscaféer hjälper dig ofta gratis. "
+"Programuppdateringar är också gratis, för alltid. Du kan naturligtvis visa "
+"ditt stöd för båda med bidrag!"
+
+#: content/_index.md:44
+msgid ""
+"**No ads, no spying**{{< br >}} Windows comes with lots of ads and spyware "
+"nowadays, slowing down your computer and increasing your energy bill."
+msgstr ""
+"**Inga annonser, inget spionage**{{< br >}} Windows har nuförtiden massor av "
+"annonser och spionprogram, vilket saktar ner datorn och ökar din "
+"energiräkning."
+
+#: content/_index.md:47
+msgid ""
+"**Good for the planet**{{< br >}} Production of a computer accounts for 75+% "
+"of carbon emissions over its lifecycle. Keeping a functioning device longer "
+"is a hugely effective way to reduce emissions."
+msgstr ""
+"**Bra för planeten**{{< br >}} Produktionen av en dator står för över 75 % "
+"av koldioxidutsläppen under hela livscykeln. Att behålla en fungerande "
+"apparat längre är ett oerhört effektivt sätt att minska utsläpp."
+
+#: content/_index.md:51
+msgid ""
+"**Community support**{{< br >}} If you have any issues with your computer, "
+"the local repair cafe and independent computer shop are there for you. You "
+"can find community support in online forums, too."
+msgstr ""
+"**Gemenskapssupport**{{< br >}} Om du har problem med datorn finns det "
+"lokala reparationscaféer och oberoende datorbutiker där för att hjälpa dig. "
+"Du kan också hitta stöd från gemenskapen på nätforum."
+
+#: content/_index.md:55
+msgid ""
+"**User control**{{< br >}} You are in control of the software, not "
+"companies. Use your computer how you want, for as long as you want."
+msgstr ""
+"**Användarkontroll**{{< br >}} Du har själv kontroll över programvaran, inte "
+"något företag. Använd datorn som du vill, så länge du vill."
+
+#: content/_index.md:59
+msgid "Convinced?"
+msgstr "Övertygad?"
+
+#: content/_index.md:61
+msgid ""
+"Then find your closest repair cafe or independent computer shop and enjoy "
+"your brand-new, old computer!"
+msgstr ""
+"Hitta sedan det närmaste reparationscaféet eller oberoende datorbutiken och "
+"njut av din helt nya, gamla dator!"
+
+#: content/_index.md:64
+msgid ""
+"{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
+"buttonLink >}}"
+msgstr ""
+"{{< buttonLink href=\"/places\" >}}Reparera din gamla dator&nbsp;→{{< /"
+"buttonLink >}}"
+
+#: content/contribute.md:0
+msgid "Contribute"
+msgstr "Ge ett bidrag"
+
+#: content/contribute.md:0
+msgid "Add a place or event"
+msgstr "Lägg till en plats eller ett evenemang"
+
+#: content/contribute.md:9
+msgid ""
+"When can I publish our repair café or independent computer shop at endof10."
+"org?"
+msgstr ""
+"När kan jag publicera vårt reparationscafé eller vår oberoende datorbutik på "
+"endof10.org?"
+
+#: content/contribute.md:11
+msgid "If you offer Linux help, you can add your location right now!"
+msgstr "Om du erbjuder hjälp med Linux kan du lägga till platsen meddetsamma!"
+
+#: content/contribute.md:13
+msgid ""
+"A description of the information we need [for places](https://invent.kde.org/"
+"websites/endof10-org#places) and [for events](https://invent.kde.org/"
+"websites/endof10-org#events) can be found at the Git repository's README. "
+"Send the information by email to endof10 [at] lists.posteo.de. If you can, "
+"help us out by providing that information in JSON format."
+msgstr ""
+"En beskrivning av informationen vi behöver [om platser](https://invent.kde."
+"org/websites/endof10-org#places) och [evenemang](https://invent.kde.org/"
+"websites/endof10-org#events) finns i Git-arkivets README. Skicka "
+"informationen med e-post till endof10 [snabel-a] lists.posteo.de. Om du kan, "
+"hjälp oss genom att tillhandahålla informationen på JSON-format."
+
+#: content/contribute.md:20
+msgid ""
+"If you have the technical know-how, you can also make a [Merge Request]"
+"(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
+"the End Of 10 website's repository."
+msgstr ""
+"Om du har teknisk kunskap kan du också göra en [sammanslagningsbegäran]"
+"(https://invent.kde.org/websites/endof10-org/-/tree/master/data) själv på "
+"Slutet för 10 webbplatsens arkiv."
+
+#: content/contribute.md:24
+msgid "How can I get involved with the campaign?"
+msgstr "Hur kan jag engagera mig i kampanjen?"
+
+#: content/contribute.md:26
+msgid ""
+"There are many ways to get involved! Contact us so we can coordinate your "
+"efforts with ours."
+msgstr ""
+"Det finns många sätt att engagera sig! Kontakta oss så att vi kan samordna "
+"dina insatser med våra."
+
+#: content/contribute.md:28
+msgid ""
+"Put repair cafes and independent computer shops offering Linux support in "
+"touch with us"
+msgstr ""
+"Hjälp reparationscaféer och oberoende datorbutiker som erbjuder support för "
+"Linux att kontakta oss"
+
+#: content/contribute.md:29
+msgid "Organize an installation event and let us know about it"
+msgstr "Organisera ett installationsevenemang och tala om det för oss"
+
+#: content/contribute.md:30
+msgid "Design materials for new users such as guides, promotional flyers, etc."
+msgstr "Skapa material för nya användare såsom handledningar, reklamblad etc."
+
+#: content/contribute.md:31
+msgid ""
+"Distribute materials in cafes, shops, universities, schools in your area"
+msgstr ""
+"Distribuera material på kaféer, i butiker, på universitet och i skolor i "
+"ditt område"
+
+#: content/contribute.md:32
+msgid "Boost the campaign's online presence by sharing our social media posts"
+msgstr ""
+"Stärk kampanjens närvaro på nätet genom att dela våra inlägg på sociala "
+"medier"
+
+#: content/contribute.md:33
+msgid "Translate the website (more below), campaign materials, etc."
+msgstr "Översätt webbplatsen (mer om det nedan), kampanjmaterial etc."
+
+#: content/contribute.md:34
+msgid ""
+"Volunteer with FOSS communities participating in the campaign (improving "
+"documentation, software debugging, design)"
+msgstr ""
+"Arbeta frivilligt med grupper för fri och öppen programvara som deltar i "
+"kampanjen (förbättra dokumentation, felsök programvara, designa)"
+
+#: content/contribute.md:36
+msgid "\\<your ideas\\>"
+msgstr "\\<your ideas\\>"
+
+#: content/contribute.md:38
+msgid "Which communication platforms does the End Of 10 campaign use?"
+msgstr "Vilka kommunikationsplattformar använder kampanjen Slutet för 10?"
+
+#: content/contribute.md:40
+msgid ""
+"Write us at one of these public channels, introduce yourself, and let us "
+"know how you'd like to get involved:"
+msgstr ""
+"Skriv till oss på någon av de offentliga kanalerna, presentera dig och tala "
+"om hur du vill engagera dig:"
+
+#: content/contribute.md:43
+msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
+msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
+
+#: content/contribute.md:44
+msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
+msgstr "E-postlista: https://lists.posteo.de/listinfo/endof10"
+
+#: content/contribute.md:46
+msgid "Is the campaign active on social media?"
+msgstr "Är kampanjen aktiv på sociala medier?"
+
+#: content/contribute.md:48
+msgid ""
+"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+"https://floss.social/@endof10"
+msgstr ""
+"Vi finns på Fediverse! Följ vårt Mastodon-konto och förstärk våra inlägg: "
+"https://floss.social/@endof10"
+
+#: content/contribute.md:50
+msgid "How can I help with the translation of the endof10.org website?"
+msgstr "Hur kan jag hjälpa till med översättningen av webbplatsen endof10.org?"
+
+#: content/contribute.md:52
+msgid ""
+"The website is hosted by KDE and follows the translation workflow used for "
+"all of KDE's websites."
+msgstr ""
+"KDE är värd för webbplatsen och den följer arbetsflödet för översättning som "
+"används för alla KDE:s webbplatser."
+
+#: content/contribute.md:55
+msgid "Find your language team: https://l10n.kde.org/."
+msgstr "Hitta ditt språkteam: https://l10n.kde.org/."
+
+#: content/contribute.md:58
+msgid ""
+"Learn about the process: https://community.kde.org/Get_Involved/translation"
+msgstr ""
+"Lär dig mer om processen: https://community.kde.org/Get_Involved/translation"
+
+#: content/contribute.md:61
+msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
+msgstr ""
+"Har du redan ett flygblad eller en affisch som gör reklam för kampanjen "
+"Slutet för 10?"
+
+#: content/contribute.md:63
+msgid "You can find a leaflet in various languages here:"
+msgstr "Du hittar en broschyr på olika språk här:"
+
+#: content/contribute.md:65
+msgid ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
+msgstr ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
+
+#: content/contribute.md:67
+msgid "We are working on posters. Check here again soon."
+msgstr "Vi arbetar på affischer. Titta in här igen snart."
+
+#: content/contribute.md:69
+msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
+msgstr ""
+"Varför marknadsförs inte \\<INFOGA FAVORITDISTRIBUTION\\> på webbplatsen?"
+
+#: content/contribute.md:71
+msgid ""
+"The End Of 10 website and outreach are intentionally distro-agnostic. The "
+"goal is to speak as a big FOSS family. We want the campaign and activities "
+"to represent all of our communities."
+msgstr ""
+"Webbplatsen och utåtriktade verksamheten på Slutet för 10 är avsiktligt "
+"oberoende av distribution. Målet är att framstå som en stor familj med fri "
+"och öppen programvara. Vi vill att kampanjen och aktiviteterna ska "
+"representera alla våra grupper."
+
+#: content/contribute.md:73
+msgid ""
+"Does distro-agnostic mean FOSS communities cannot promote their own work?"
+msgstr ""
+"Betyder oberoende av distribution att olika grupper för fri och öppen "
+"programvara inte kan marknadsföra sitt eget arbete?"
+
+#: content/contribute.md:75
+msgid ""
+"Individual FOSS communities are welcome to promote their own work in the "
+"context of the campaign, with two caveats: (i) it must be clear you are "
+"speaking for your community and not the campaign, and (ii) you must not "
+"speak negatively about the work of other communities."
+msgstr ""
+"En enskild grupp för fri och öppen programvara är välkommen att marknadsföra "
+"sitt eget arbete i samband med kampanjen, med två förbehåll: (i) det måste "
+"vara tydligt att den talar för gruppen och inte kampanjen, och (ii) den får "
+"inte tala negativt om andra gruppers arbete."
+
+#: content/contribute.md:77
+msgid ""
+"For example, one of the planned activities is a \"Lists of 10\" social media "
+"campaign with the hashtag `#EndOf10`. In this context:"
+msgstr ""
+"Till exempel är en av de planerade aktiviteterna en kampanj på sociala "
+"medier med titeln \"Lista över 10\" och fyrkantstaggen \"#EndOf10\". I detta "
+"sammanhang:"
+
+#: content/contribute.md:79
+msgid ""
+"The official End Of 10 social media account remains as neutral as possible "
+"(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
+"distro."
+msgstr ""
+"Det officiella Slutet för 10-kontot på sociala medier förblir så neutralt "
+"som möjligt (t.ex. \"10 anledningar att byta till Linux\") och marknadsför "
+"inte någon specifik distribution."
+
+#: content/contribute.md:80
+msgid ""
+"Your community does outreach on social media with a \"10 reasons to switch "
+"to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
+"you promote your own work. However, it would be unacceptable to speak "
+"negatively about any other FOSS community's work."
+msgstr ""
+"Gruppen utför uppsökande arbete på sociala medier med \"10 anledningar att "
+"byta till \\<PROJEKT\\>\" och fyrkantstaggen `#EndOf10`. I listan över "
+"anledningar marknadsförs gruppens egna arbete. Det är dock oacceptabelt att "
+"tala negativt om arbetet utfört av andra grupper för fri och öppen "
+"programvara."
+
+#: content/events/_index.md:0
+msgid "Upcoming Events"
+msgstr "Kommande evenemang"
+
+#: content/events/_index.md:0
+msgid "Events"
+msgstr "Evenemang"
+
+#: content/events/_index.md:12
+msgid ""
+"Here is a list of events where you can get help with Linux. You can also "
+"look for [places](/places/) that provide help more regularly."
+msgstr ""
+"Här är en lista över evenemang där du kan få hjälp med Linux. Du kan också "
+"leta efter [platser](/places/) som erbjuder mer regelbunden hjälp."
+
+#: content/events/_index.md:17
+msgid ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
+"event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Lägg till ditt "
+"evenemang&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#: content/install.md:0
+msgid "DIY Install Guide"
+msgstr "Gör-det-själv installationshandledning"
+
+#: content/install.md:0
+msgid "DIY Install"
+msgstr "Gör-det-själv installation"
+
+#: content/install.md:9
+msgid ""
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
+msgstr ""
+"Vi rekommenderar att söka personlig support för bästa möjliga upplevelse. "
+"Men om du känner att du är tillräckligt tekniskt kunnig för att göra det "
+"själv, här följer en allmän handledning med de tre huvudstegen som behövs "
+"för att installera Linux."
+
+#: content/install.md:14
+msgid ""
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
+msgstr ""
+"När du väl har valt en distribution har deras webbplats mer detaljerade "
+"handledningar som du kan följa."
+
+#: content/install.md:17
+msgid ""
+"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
+"important data from the computer you're about to reinstall!{{< /box >}}"
+msgstr ""
+"{{< box severity=\"warning\" >}}Innan du börjar, se till att "
+"säkerhetskopiera all viktig data från datorn du ska installera om!{{< /box "
+">}}"
+
+#: content/install.md:20
+msgid ""
+"**Download a new OS**{{< br >}} Download the operating system you want to "
+"install. Search for Linux distributions for beginners to get some "
+"suggestions."
+msgstr ""
+"**Ladda ner ett nytt operativsystem**{{< br >}} Ladda ner operativsystemet "
+"du vill installera. Sök efter Linux-distributioner för nybörjare för att få "
+"några förslag."
+
+#: content/install.md:23
+msgid ""
+"**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
+"using a standard tool, such as Rufus. This will overwrite all data on the "
+"USB stick, so make sure to back up the files you want to keep. {{< br >}} "
+"{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
+msgstr ""
+"**Lagra på ett USB-minne**{{< br >}} Lagra operativsystemet på ett USB-minne "
+"med ett standardverktyg, till exempel Rufus. Det skriver över all data på "
+"USB-minnet, så se till att säkerhetskopiera de filer du vill behålla. {{< br "
+">}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
+"target=\"_blank\" >}}Hämta Rufus →{{< /buttonLink >}}"
+
+#: content/install.md:29
+msgid ""
+"**Boot and install on your computer**{{< br >}} Boot your computer from your "
+"USB stick. You will need to know the correct keyboard combination "
+"beforehand. At this point you will overwrite all data on the computer, so "
+"have a back up of the files you want to keep. Follow the instructions, and "
+"voilà! Welcome to your new, old computer!"
+msgstr ""
+"**Starta och installera på datorn**{{< br >}} Starta datorn från USB-minnet. "
+"Du behöver veta rätt tangentbordskombination i förväg. Nu kommer du att "
+"skriva över all data på datorn, så se till att ha en säkerhetskopia av "
+"filerna du vill behålla. Följ instruktionerna, och voilà! Välkommen till din "
+"nya, gamla dator!"
+
+#: content/places/_index.md:0
+msgid "Where can I find Linux support?"
+msgstr "Var kan jag hitta support för Linux?"
+
+#: content/places/_index.md:0
+msgid "Places"
+msgstr "Platser"
+
+#: content/places/_index.md:12
+msgid ""
+"Here is a list of repair cafes, independent shops, organizations, groups and "
+"collectives where you can get help with Linux on a regular basis. Also take "
+"a look at the [events](/events/)."
+msgstr ""
+"Här är en lista över reparationscaféer, oberoende butiker, organisationer, "
+"grupper och kollektiv där man regelbundet kan få hjälp med Linux. Ta även en "
+"titt på [evenemangen](/events/)."
+
+#: content/places/_index.md:18
+msgid ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
+"collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+msgstr ""
+"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Lägg till ditt "
+"reparationskollektiv eller annan plats&nbsp;→{{< /buttonLink >}}{{< /p >}} "
+"{{< /div >}}"
+
+#: content/team.md:0
+msgid "Team behind End of 10"
+msgstr "Teamet bakom Slutet för 10"
+
+#: content/team.md:0
+msgid "Team"
+msgstr "Teamet"
+
+#: content/team.md:9
+msgid ""
+"This campaign has been made possible by the enthusiastic contributions of "
+"the following people (listed in alphabetical order by last name):"
+msgstr ""
+"Kampanjen har möjliggjorts tack vare entusiastiska bidrag från följande "
+"personer (listade i alfabetisk ordning enligt efternamn):"
+
+#: content/team.md:11
+msgid "Øjvind Fritjof Arnfred (Danish Translation)"
+msgstr "Øjvind Fritjof Arnfred (översättning till danska)"
+
+#: content/team.md:12
+msgid "Albert Astals Cid (Translation)"
+msgstr "Albert Astals Cid (översättning)"
+
+#: content/team.md:13
+msgid "Tobias Bernard (GNOME Design Team)"
+msgstr "Tobias Bernard (GNOME designteam)"
+
+#: content/team.md:14
+msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eko)"
+
+#: content/team.md:15
+msgid "Tobias Diekershoff (Outreach Events)"
+msgstr "Tobias Diekershoff (uppsökande evenemang)"
+
+#: content/team.md:16
+msgid "Nico Düsing (Web Development)"
+msgstr "Nico Düsing (webbutveckling)"
+
+#: content/team.md:17
+msgid "Jannick Kremer (German Translation)"
+msgstr "Jannick Kremer (översättning till tyska)"
+
+#: content/team.md:18
+msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
+msgstr "Bettina Louis (uppsökande evenemang, livslångt lärande)"
+
+#: content/team.md:19
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
+msgstr ""
+"Harald Reingruber (reparationscafé och stöd för fri och öppen programvara)"
+
+#: content/team.md:20
+msgid "Bernard Sadaka (Outreach)"
+msgstr "Bernard Sadaka (uppsökande verksamhet)"
+
+#: content/team.md:21
+msgid "Carl Schwan (Web Development)"
+msgstr "Carl Schwan (webbutveckling)"
+
+#: content/team.md:22
+msgid "Carolina Silva Rode (Outreach Latin America)"
+msgstr "Carolina Silva Rode (uppsökande verksamhet i Latinamerika)"
+
+#: content/team.md:23
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr "Nicole Teale (KDE:s Välj grönt)"
+
+#: content/team.md:24
+msgid "Geoffrey Teale (Website)"
+msgstr "Geoffrey Teale (webbplats)"
+
+#: content/team.md:25
+msgid "Gerardo Zamudio (Outreach)"
+msgstr "Gerardo Zamudio (uppsökande verksamhet)"
+
+#: content/team.md:26
+msgid "KDE Translation Teams"
+msgstr "KDE:s översättningsteam"
+
+#: content/team.md:28
+msgid ""
+"Have you contributed to the project but your name is missing from this page? "
+"Contact the End Of 10 team, include a link to confirm your contributions, "
+"and we will update it as soon as we can!"
+msgstr ""
+"Har du bidragit till projektet men saknar ditt namn på den här sidan? "
+"Kontakta teamet, inkludera en länk för att visa dina bidrag, så uppdaterar "
+"vi den så snart vi kan!"
+
+#: i18n/en.yaml:0
+msgid "Languages"
+msgstr "Språk"
+
+#: i18n/en.yaml:0
+msgid "Website"
+msgstr "Webbplats"
+
+#: i18n/en.yaml:0
+msgid "Telephone"
+msgstr "Telefon"
+
+#: i18n/en.yaml:0
+msgid "Email"
+msgstr "E-post"
+
+#: i18n/en.yaml:0
+msgid "costs"
+msgstr "kostnader"
+
+#: i18n/en.yaml:0
+msgid "offline"
+msgstr "nerkopplad"
+
+#: i18n/en.yaml:0
+msgid "online"
+msgstr "uppkopplad"
+
+#: i18n/en.yaml:0
+msgid "online or offline"
+msgstr "uppkopplad eller nerkopplad"
+
+#: i18n/en.yaml:0
+msgid "opening hours: "
+msgstr "öppettider:"
+
+#: i18n/en.yaml:0
+msgid "The event starts at {{ . }}."
+msgstr "Evenemanget börjar {{ . }}."
+
+#: i18n/en.yaml:0
+msgid "The event ends at {{ . }}."
+msgstr "Evenemanget slutar {{ . }}."
+
+#: i18n/en.yaml:0
+msgid "End of 10 website content"
+msgstr "Slutet för 10 webbplatsens innehåll"
+
+#: i18n/en.yaml:0
+msgid "is licensed under"
+msgstr "är licensierat enligt"
+
+#: i18n/en.yaml:0
+msgid ""
+" Thanks to KDE for supporting the project by hosting the website and "
+"providing the infrastructure. You can contact the [KDE Webmasters](mailto:"
+"kde-www@kde.org) (public mailing list) or see the [Privacy Policy](https://"
+"kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
+"whatiskde/impressum/) for more information."
+msgstr ""
+"Tack till KDE för att de stöder projektet genom att vara värd för "
+"webbplatsen och tillhandahålla infrastrukturen. Du kan kontakta [KDE:s "
+"webbansvariga](mailto:kde-www@kde.org) (offentlig e-postlista) eller se "
+"[Integritetspolicy](https://kde.org/privacypolicy/) och [Juridiska "
+"meddelanden](https://kde.org/community/whatiskde/impressum/) för mer "
+"information."

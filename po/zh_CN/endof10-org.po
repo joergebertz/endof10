@@ -534,10 +534,8 @@ msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka （外联）"
 
 #: content/team.md:21
-#, fuzzy
-#| msgid "Nico Düsing (Web Development)"
 msgid "Carl Schwan (Web Development)"
-msgstr "Nico Düsing （网页开发）"
+msgstr ""
 
 #: content/team.md:22
 msgid "Carolina Silva Rode (Outreach Latin America)"

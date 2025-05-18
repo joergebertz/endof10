@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-17 01:59+0000\n"
-"PO-Revision-Date: 2025-05-15 06:52+0200\n"
+"PO-Revision-Date: 2025-05-17 07:41+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Lokalize 25.04.1\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -551,11 +551,11 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
-msgstr ""
+msgstr "Øjvind Fritjof Arnfred (Prevod v danščino)"
 
 #: content/team.md:12
 msgid "Albert Astals Cid (Translation)"
-msgstr ""
+msgstr "Albert Astals Cid (Prevod)"
 
 #: content/team.md:13
 msgid "Tobias Bernard (GNOME Design Team)"
@@ -575,7 +575,7 @@ msgstr "Nico Düsing (Spletni razvoj)"
 
 #: content/team.md:17
 msgid "Jannick Kremer (German Translation)"
-msgstr ""
+msgstr "Jannick Kremer (Prevod v nemščino)"
 
 #: content/team.md:18
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
@@ -585,17 +585,15 @@ msgstr "Bettina Louis (Ozaveščanje, Dogodki, Vseživljenjsko učenje)"
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr ""
 "Harald Reingruber (Kavarna s popravljalnico in podpornik prostega in "
-"odptokodnega programja)"
+"odprtokodnega programja)"
 
 #: content/team.md:20
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (Ozaveščanje)"
 
 #: content/team.md:21
-#, fuzzy
-#| msgid "Nico Düsing (Web Development)"
 msgid "Carl Schwan (Web Development)"
-msgstr "Nico Düsing (Spletni razvoj)"
+msgstr "Carl Schwan (Spletni razvoj)"
 
 #: content/team.md:22
 msgid "Carolina Silva Rode (Outreach Latin America)"
@@ -615,7 +613,7 @@ msgstr "Gerardo Zamudio (Ozaveščanje)"
 
 #: content/team.md:26
 msgid "KDE Translation Teams"
-msgstr ""
+msgstr "Ekipe prevajanja KDE"
 
 #: content/team.md:28
 msgid ""
@@ -623,6 +621,9 @@ msgid ""
 "Contact the End Of 10 team, include a link to confirm your contributions, "
 "and we will update it as soon as we can!"
 msgstr ""
+"Ste prispevali k projektu, vendar vašega imena ni na tej strani? Obrnite se "
+"na ekipo End Of 10, priložite povezavo za potrditev svojih prispevkov in "
+"posodobili jo bomo v najkrajšem možnem času!"
 
 #: i18n/en.yaml:0
 msgid "Languages"

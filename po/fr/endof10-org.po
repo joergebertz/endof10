@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-17 01:59+0000\n"
-"PO-Revision-Date: 2025-05-12 13:50+0200\n"
+"PO-Revision-Date: 2025-05-16 09:09+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
 "Language: fr\n"
@@ -592,10 +592,8 @@ msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:15
-#, fuzzy
-#| msgid "Tobias Diekershoff (FSFE)"
 msgid "Tobias Diekershoff (Outreach Events)"
-msgstr "Tobias Diekershoff (FSFE)"
+msgstr "Tobias Diekershoff (Évènement de sensibilisation)"
 
 #: content/team.md:16
 msgid "Nico Düsing (Web Development)"
@@ -613,7 +611,7 @@ msgstr ""
 
 #: content/team.md:19
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
-msgstr ""
+msgstr "Harald Reingruber (Café d'entraide et sympathisant « FOSS »)"
 
 #: content/team.md:20
 msgid "Bernard Sadaka (Outreach)"
@@ -686,15 +684,15 @@ msgstr "En ligne ou hors ligne"
 
 #: i18n/en.yaml:0
 msgid "opening hours: "
-msgstr ""
+msgstr "Horaires d’ouverture :"
 
 #: i18n/en.yaml:0
 msgid "The event starts at {{ . }}."
-msgstr ""
+msgstr "L'évènement commence à {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "The event ends at {{ . }}."
-msgstr ""
+msgstr "L'évènement se termine à {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

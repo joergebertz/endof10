@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-17 01:59+0000\n"
-"PO-Revision-Date: 2025-05-15 12:17+0200\n"
+"PO-Revision-Date: 2025-05-17 17:24+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -552,11 +552,11 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
-msgstr ""
+msgstr "Øjvind Fritjof Arnfred (Deense vertaling)"
 
 #: content/team.md:12
 msgid "Albert Astals Cid (Translation)"
-msgstr ""
+msgstr "Albert Astals Cid (vertaling)"
 
 #: content/team.md:13
 msgid "Tobias Bernard (GNOME Design Team)"
@@ -576,7 +576,7 @@ msgstr "Nico Düsing (Webontwikkeling)"
 
 #: content/team.md:17
 msgid "Jannick Kremer (German Translation)"
-msgstr ""
+msgstr "Jannick Kremer (Duitse vertaling)"
 
 #: content/team.md:18
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
@@ -591,10 +591,8 @@ msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (Outreach)"
 
 #: content/team.md:21
-#, fuzzy
-#| msgid "Nico Düsing (Web Development)"
 msgid "Carl Schwan (Web Development)"
-msgstr "Nico Düsing (Webontwikkeling)"
+msgstr "Carl Schwan (Webontwikkeling)"
 
 #: content/team.md:22
 msgid "Carolina Silva Rode (Outreach Latin America)"
@@ -614,7 +612,7 @@ msgstr "Gerardo Zamudio (Outreach)"
 
 #: content/team.md:26
 msgid "KDE Translation Teams"
-msgstr ""
+msgstr "KDE vertaalteams"
 
 #: content/team.md:28
 msgid ""
@@ -622,6 +620,9 @@ msgid ""
 "Contact the End Of 10 team, include a link to confirm your contributions, "
 "and we will update it as soon as we can!"
 msgstr ""
+"Hebt u bijgedragen aan het project maar uw naam ontbreekt op deze pagina? "
+"Neen contact op met het End Of 10-team, voeg een koppeling toe om uw "
+"bijdragen te bevestigen en we zullen het zo spoedig mogelijk bijwerken!"
 
 #: i18n/en.yaml:0
 msgid "Languages"
