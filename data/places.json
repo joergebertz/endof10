@@ -15,6 +15,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "VALUG - Voralpen Linux User Group",
+    "url": "https://valug.at/",
+    "streetAddress": "Dragonerstraße 22",
+    "postalCode": "4600",
+    "addressLocality": "Wels",
+    "addressRegion": "Oberösterreich",
+    "addressCountry": "AT",
+    "latitude": 48.1584904,
+    "longitude": 14.0171516,
+    "email": "info@valug.at",
+    "openingHours": "meist 2. Freitag im Monat, s. Webseite",
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Invented Waldviertel",
     "url": "http://invented.at/",
     "streetAddress": "Rafings 2",
