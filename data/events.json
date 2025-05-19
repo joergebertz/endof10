@@ -601,6 +601,36 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Lévis Installe-o-thon Linux",
+    "startDate": "2025-06-04T15:00:00-04:00",
+    "endDate": "2025-06-04T19:00:00-04:00",
+    "description": "Venez découvrir Linux, une solution simple et efficace pour prolonger l’utilisation de votre matériel, tout en explorant l’univers du Fab Lab Creatio. Tous les détails en suivant le lien vers l'Agenda du Libre du Québec.",
+    "inLanguage": "fr",
+    "url": "https://agendadulibre.qc.ca/events/2773",
+    "streetAddress": "6150, rue Saint-Georges",
+    "postalCode": "G6V 4V8",
+    "addressLocality": "Lévis",
+    "addressRegion": "Québec",
+    "addressCountry": "CA",
+    "email": "creatio@patrolevis.org",
+    "estimatedCost": "Gratuit"
+  },
+  {
+    "name": "Montréal InstallFest à Insertech",
+    "startDate": "2025-06-04T15:00:00-04:00",
+    "endDate": "2025-06-04T19:00:00-04:00",
+    "description": "Venez installer Linux sur votre ordinateur et de bénéficier d’un tout nouveau système d’exploitation accessible, stable et libre pour remplacer Windows. Tous les détails en suivant le lien vers l'Agenda du Libre du Québec.",
+    "inLanguage": "fr",
+    "url": "https://agendadulibre.qc.ca/events/2775",
+    "streetAddress": "4820, rue Molson",
+    "postalCode": "H1Y 3J8",
+    "addressLocality": "Montréal",
+    "addressRegion": "Québec",
+    "addressCountry": "CA",
+    "email": "insertech@insertech.ca",
+    "estimatedCost": "Gratuit"
+  },
+  {
     "name": "Informationsveranstaltung Windows zu Linux",
     "startDate": "2025-06-04T19:00:00+02:00",
     "endDate": "2025-06-04T21:00:00+02:00",
