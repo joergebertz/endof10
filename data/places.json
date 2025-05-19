@@ -113,6 +113,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "The Working Centre's Computer Recycling Project",
+    "url": "https://www.theworkingcentre.org/cr/",
+    "streetAddress": "58 Queen Street South",
+    "postalCode": "N2G 1V6",
+    "addressLocality": "Kitchener",
+    "addressRegion": "Ontario",
+    "addressCountry": "CA",
+    "latitude": 43.4491406,
+    "longitude": -80.4899014,
+    "email": "cr@theworkingcentre.org",
+    "telephone": "+15197431151",
+    "openingHours": "Tu 10:00-12:00, We 13:00-16:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Le Goût du Libre Inc.",
     "url": "https://legoutdulibre.com/en/services-informatiques-pme-particuliers-montreal/",
     "streetAddress": "on-site/remote support",
