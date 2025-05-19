@@ -531,8 +531,8 @@ msgid ""
 "collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 msgstr ""
 "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Voeg uw "
-"reparatiecollectief of andee locatie toe&nbsp;→{{< /buttonLink >}}{{< /p >}} "
-"{{< /div >}}"
+"reparatiecollectief of andere locatie toe&nbsp;→{{< /buttonLink >}}{{< /p "
+">}} {{< /div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
