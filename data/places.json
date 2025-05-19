@@ -1241,6 +1241,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "L.K. Computers",
+    "url": "https://lkcomputers.com/",
+    "streetAddress": "32 Tottenham St",
+    "postalCode": "W1T 4RL",
+    "addressLocality": "London",
+    "addressRegion": "London",
+    "addressCountry": "United Kingdom",
+    "latitude": 51.5203113235,
+    "longitude": -0.136117816086,
+    "telephone": "+442071013201",
+    "openingHours": "Mo-Su 6:30am - 7pm",
+    "estimatedCost": "£10"
+  },
+  {
     "name": "Sacramento Valley IT",
     "url": "https://sacvalit.com/",
     "streetAddress": "3594 Scotland Dr #IT",
@@ -1327,20 +1341,6 @@
     "telephone": "402-277-6419",
     "openingHours": "By Appointment",
     "estimatedCost": "Free"
-  },
-  {
-    "name": "L.K. Computers",
-    "url": "https://lkcomputers.com/",
-    "streetAddress": "32 Tottenham St",
-    "postalCode": "W1T 4RL",
-    "addressLocality": "London",
-    "addressRegion": "London",
-    "addressCountry": "United Kingdom",
-    "latitude": 51.5203113235,
-    "longitude": -0.136117816086,
-    "telephone": "+442071013201",
-    "openingHours": "Mo-Su 6:30am - 7pm",
-    "estimatedCost": "£10"
   },
   {
     "name": "Lavojo: We move Windows Code to Linux",
