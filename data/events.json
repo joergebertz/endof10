@@ -356,6 +356,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "VanLUG Linux Link @ Surrey",
+    "startDate": "2025-05-20T17:30:00-07:00",
+    "endDate": "2025-05-20T19:30:00-07:00",
+    "description": "Drop-In Session for people looking for help on Linux and Distros, with the friendliest Linux this side of Surrey.",
+    "inLanguage": "en",
+    "url": "https://www.meetup.com/vanlug-bc/events/306178171/",
+    "streetAddress": "15105 105 Avenue",
+    "postalCode": "V3R 7G8",
+    "addressLocality": "Surrey",
+    "addressRegion": "British Columbia",
+    "addressCountry": "CA",
+    "latitude": 49.1933685,
+    "longitude": -122.8034614,
+    "email": "contact@vanlug.ca",
+    "telephone": "(604) 598-7360",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Journées du Logiciel Libre 2025",
     "startDate": "2025-05-24T10:00:00+02:00",
     "endDate": "2025-05-25T18:00:00+02:00",
