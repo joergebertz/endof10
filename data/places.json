@@ -879,6 +879,20 @@
     "estimatedCost": "Prix libre"
   },
   {
+    "name": "Désobsolescence",
+    "url": "https://desobs.fr/",
+    "streetAddress": "Maison des associations -- 2, rue des corroyeurs",
+    "postalCode": "21000",
+    "addressLocality": "Dijon",
+    "addressRegion": "Côte d'Or",
+    "addressCountry": "FR",
+    "latitude": 47.315237,
+    "longitude": 5.031746,
+    "email": "contact@desobs.fr",
+    "openingHours": "Mardi 15-19h sur rendez-vous",
+    "estimatedCost": "Adhésion à prix libre, 1€ minimum"
+  },
+  {
     "name": "Atelier Linux Mulhouse",
     "url": "https://linux-mulhouse.fr",
     "streetAddress": "1 Avenue des Rives de l’Ill",
