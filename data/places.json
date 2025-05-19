@@ -791,6 +791,21 @@
     "openingHours": "Ca. en gang per måned. Se vores facebook for tidspunkter."
   },
   {
+    "name": "OSLUZ - Oficina de Software Libre de la Universidad de Zaragoza",
+    "url": "https://osluz.unizar.es",
+    "streetAddress": "Pedro Cerbuna, 12 - Edificio Servicios Centrales",
+    "postalCode": "50009",
+    "addressLocality": "Zaragoza",
+    "addressRegion": "Aragón",
+    "addressCountry": "ES",
+    "latitude": 41.641905,
+    "longitude": -0.897823,
+    "email": "osluz@unizar.es",
+    "telephone": "+34 876 553169",
+    "openingHours": "Mo-Fr 8:00-15:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "sl1200",
     "url": "https://dystopic.world",
     "streetAddress": "carrer Rita Boldú 2",
