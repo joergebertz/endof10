@@ -285,6 +285,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Ganzheitlicher Medienberater",
+    "url": "https://medienberater.info/",
+    "streetAddress": "Ziegelwiese 14",
+    "postalCode": "78333",
+    "addressLocality": "Stockach",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 47.85605238803794,
+    "longitude": 9.014443985040373,
+    "email": "kontakt@medienberater.info",
+    "telephone": "+4977719357866",
+    "openingHours": "nach Absprache",
+    "estimatedCost": "Erstberatung: 0 EUR, Installation ca. 79 EUR"
+  },
+  {
     "name": "Linux-Cafe Stuttgart-Kaltental",
     "url": "https://www.linuxcafe-stuttgart.de/",
     "streetAddress": "Schwarzwaldstr. 7",
