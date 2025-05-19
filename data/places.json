@@ -1241,6 +1241,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Sacramento Valley IT",
+    "url": "https://sacvalit.com/",
+    "streetAddress": "3594 Scotland Dr #IT",
+    "postalCode": "95483",
+    "addressLocality": "Antelope",
+    "addressRegion": "California",
+    "addressCountry": "US",
+    "latitude": 38.7048969570439,
+    "longitude": -121.38512537573433,
+    "email": "alex@sacvalit.com",
+    "telephone": "+19169006066",
+    "openingHours": "Mo-Fr 10:00-18:00",
+    "estimatedCost": "$80"
+  },
+  {
     "name": "Repair Cafe - Arcata, CA, USA",
     "url": "https://www.facebook.com/profile.php?id=61574214775147",
     "extendedAddress": "Arcata Community Center",
