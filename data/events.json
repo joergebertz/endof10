@@ -830,6 +830,23 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Bradford Linux Users Group meeting at BCB Radio",
+    "startDate": "2025-08-12T19:00:00+01:00",
+    "endDate": "2025-08-12T21:00:00+01:00",
+    "description": "BradLUG meeting to look at End of Windows 10",
+    "inLanguage": "en",
+    "url": "https://bradlug.co.uk/endof10/",
+    "streetAddress": "11 Rawson Road",
+    "postalCode": "BD1 3SH",
+    "addressLocality": "Bradford",
+    "addressRegion": "West Yorkshire",
+    "addressCountry": "GB",
+    "latitude": 53.7971818,
+    "longitude": -1.7577295,
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "CCC + LUG Frankfurt",
     "startDate": "2025-08-30T11:00:00+02:00",
     "endDate": "2025-08-30T17:00:00+02:00",
