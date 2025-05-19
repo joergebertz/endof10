@@ -49,8 +49,8 @@ Sign up as repair collective
    are available for free. Software updates are also free, forever. You can
    of course show your support with donations!
 2. **Enhanced security**{{< br >}}
-   Windows come with lots of ads and spyware. This slows down your computer,
-   let's companies spy on you, and increases your energy bills. With Linux,
+   Windows comes with lots of ads and spyware. This slows down your computer,
+   lets companies spy on you, and increases your energy bills. With Linux,
    you will be able to protect your privacy better since you will not be dependent
    on only a single company for security.
 3. **Good for the planet**{{< br >}}
