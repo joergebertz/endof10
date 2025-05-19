@@ -620,6 +620,25 @@
     "eventAttendanceMode": "Einfach vorbei kommen Anmeldung"
   },
   {
+    "name": "VanLUG Linux Link @ Vancouver",
+    "startDate": "2025-06-07T14:00:00-07:00",
+    "endDate": "2025-06-07T16:00:00-07:00",
+    "description": "Drop-In Session for people looking for help on Linux and Distros, with the friendliest Linux this side of Vancouver.",
+    "inLanguage": "en",
+    "url": "https://www.meetup.com/vanlug-bc/events/306178162/",
+    "streetAddress": "350 W Georgia Street",
+    "postalCode": "V6B 6B1",
+    "addressLocality": "Vancouver",
+    "addressRegion": "British Columbia",
+    "addressCountry": "CA",
+    "latitude": 49.1742351,
+    "longitude": -123.7178332,
+    "email": "contact@vanlug.ca",
+    "telephone": "(604) 331-3603",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Zen Family Dental + Linux Install Party",
     "startDate": "2025-06-07T15:00:00-04:00",
     "endDate": "2025-06-07T18:00:00-04:00",
