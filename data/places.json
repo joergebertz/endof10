@@ -708,6 +708,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "<name>space Gera, Bürgernetz Gera-Greiz e.V.",
+    "url": "https://buergernetz-gera-greiz.de/namespace",
+    "streetAddress": "An der Salzstraße 13-15",
+    "postalCode": "07551",
+    "addressLocality": "Gera",
+    "addressRegion": "Thüringen",
+    "addressCountry": "DE",
+    "latitude": 50.836973775,
+    "longitude": 12.078673840,
+    "email": "namespace@buergernetz-gera-greiz.de",
+    "telephone": "+49 (0)365 25762368 ",
+    "openingHours": "We 19:00-22:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Café Furesø",
     "url": "https://www.facebook.com/repaircafefuresoe/",
     "streetAddress": "Galaksen, Bymidten 48",
