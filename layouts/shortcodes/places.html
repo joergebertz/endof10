@@ -1,5 +1,5 @@
 {{ $filterCountry := .Get "country" }}
-<ul class="places searchable">
+<ul class="places searchable" data-placeholder="{{ i18n "search.placeholder" }}">
 {{ range $place := .Site.Data.places }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}
   <li>
     <h3>{{ with .url }}<a href="{{ . }}" target="_blank">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</h3>

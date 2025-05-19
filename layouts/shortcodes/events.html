@@ -1,5 +1,5 @@
 {{ $filterCountry := .Get "country" }}
-<ul class="events searchable">
+<ul class="events searchable" data-placeholder="{{ i18n "search.placeholder" }}">
 {{ range $place := .Site.Data.events }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}{{ if ge (time.AsTime .startDate) time.Now.UTC }}
 {{ $titleDateTimeStart := (time.Format ":time_long" .startDate) | printf "%s %s" (time.Format ":date_full" .startDate) }}
 {{ $titleDateTimeEnd := (time.Format ":time_long" .endDate) | printf "%s %s" (time.Format ":date_full" .endDate) }}

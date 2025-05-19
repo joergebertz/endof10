@@ -48,7 +48,7 @@ const addSearch = () => {
   for (const searchableList of searchableLists) {
     const searchInput = document.createElement("input");
     searchInput.type = "text";
-    searchInput.placeholder = "Search...";
+    searchInput.placeholder = searchableList.dataset.placeholder;
     searchInput.addEventListener("input", (event) => {
       const value = event.target.value.toLowerCase();
       for (let i = 0; i < searchableList.children.length; i++) {
