@@ -14,6 +14,7 @@ This campaign has been made possible by the enthusiastic contributions of the fo
 * Joseph P. De Veaugh-Geiss (KDE Eco)
 * Tobias Diekershoff (Outreach Events)
 * Nico Düsing (Web Development)
+* Matjaž Jeran (Slovenian Translation)
 * Jannick Kremer (German Translation)
 * Bettina Louis (Outreach, Events, Lifelong learning)
 * Harald Reingruber (Repair Cafe and FOSS Supporter)
