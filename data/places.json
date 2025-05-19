@@ -1167,6 +1167,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Bibliotheek Norg",
+    "url": "https://www.drenthe.nl/locaties/1600556235/voorsteweg-norg",
+    "streetAddress": "Brink 1",
+    "postalCode": "9331AA",
+    "addressLocality": "Norg",
+    "addressRegion": "Drenthe",
+    "addressCountry": "NL",
+    "latitude": 53.067831838164864,
+    "longitude": 6.4614574259029585,
+    "email": "example@example.com",
+    "telephone": "+491631737743",
+    "openingHours": "Mo 14:00-16:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Cafe Gorredijk",
     "url": "https://repaircafegorredijk.nl/",
     "streetAddress": "Schansburg 1",
