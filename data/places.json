@@ -298,6 +298,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Repair Café - Bad Endorf, Bayern",
+    "url": "https://www.repaircafe-bad-endorf.de/linux",
+    "streetAddress": "Martin-Luther-Str. 11",
+    "postalCode": "83093",
+    "addressLocality": "Bad Endorf",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 47.9086132,
+    "longitude": 12.3044223,
+    "openingHours": "Jeden 3. Samstag von 14:00 bis 17:00, sehe Website für mehr details",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repaircafe Bayreuth",
     "url": "https://transition-bayreuth.de/repaircafe/",
     "streetAddress": "Schulstr. 7",
@@ -394,6 +407,19 @@
     "telephone": "089/15 92 38 37 10",
     "openingHours": "Mo-Do.: 9-14 Uhr CET/CEST",
     "estimatedCost": "Vortrag: gebührenfrei / Linux-Installationsworkshop: 10 Euro"
+  },
+  {
+    "name": "Rosenheim Linux User Group (LUG-RO)",
+    "url": "https://lug-ro.org/",
+    "streetAddress": "Bahnhofstraße 17 (am Salinplatz)",
+    "postalCode": "83022",
+    "addressLocality": "Rosenheim",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 47.851910,
+    "longitude": 12.121959,
+    "openingHours": "Jeden 2. Mittwoch im Monat ab 19:00 Uhr",
+    "estimatedCost": "Free"
   },
   {
     "name": "berlinCreators e.V.",
