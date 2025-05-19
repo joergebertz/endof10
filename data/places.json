@@ -100,6 +100,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Sociedade Pinguim",
+    "url": "https://sociedadepinguim.com.br",
+    "streetAddress": "Em nosso grupo no Discord ou Telegram (Suporte Online)",
+    "addressLocality": "São Vicente",
+    "addressRegion": "São Paulo",
+    "addressCountry": "BR",
+    "latitude": -23.963,
+    "longitude": -46.3918,
+    "email": "sociedadepinguim@gmail.com",
+    "openingHours": "24/7",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Le Goût du Libre Inc.",
     "url": "https://legoutdulibre.com/en/services-informatiques-pme-particuliers-montreal/",
     "streetAddress": "on-site/remote support",
