@@ -1074,6 +1074,46 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Free Software Movement Karnataka (FSMK)",
+    "url": "https://fsmk.org",
+    "postalCode": "560069",
+    "addressLocality": "Bangalore",
+    "addressRegion": "Karnataka",
+    "addressCountry": "IN",
+    "latitude": 12.917907,
+    "longitude": 77.596966,
+    "email": "admin@fsmk.org",
+    "telephone": "+918892324346",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Free"
+  },
+  {
+    "name": "Cuddalore GNU/Linux Users Group",
+    "url": "https://cuddaloreglug.wordpress.com/",
+    "postalCode": "607004",
+    "addressLocality": "Cuddalore",
+    "addressRegion": "Tamilnadu",
+    "addressCountry": "IN",
+    "latitude": 11.741904,
+    "longitude": 79.758544,
+    "telephone": "+919087054184",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Free"
+  },
+  {
+    "name": "Free Software Hardware Movement Puducherry (FSHMP)",
+    "url": "https://fshm.org",
+    "postalCode": "605001",
+    "addressLocality": "Puducherry",
+    "addressRegion": "Puducherry",
+    "addressCountry": "IN",
+    "latitude": 11.935142,
+    "longitude": 79.832528,
+    "telephone": "+916369604561",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Sys IT DI Carlo Casoria",
     "url": "https://www.sysit.it",
     "streetAddress": "Via Roccarainola, 22",
