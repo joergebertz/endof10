@@ -749,6 +749,20 @@
     "estimatedCost": "Ilmainen - Suomalainen taho edistämään tietoisuutta Linux-käyttöjärjestelmistä. Suosittuja jakeluja ovat mm. Ubuntu ja Linux Mint. Jopa ilmaiskoneita (valmiiksi asennetulla Linuxilla) on lähetetty. Alkuun pääset kun lataat Telegramin ja liityt ryhmään."
   },
   {
+    "name": "Eero Volotinen",
+    "url": "https://www.linkedin.com/in/eerovolotinen/",
+    "streetAddress": "Leppävaaran Torni, Valurinkuja 2",
+    "postalCode": "02650",
+    "addressLocality": "Espoo",
+    "addressRegion": "Uusimaa",
+    "addressCountry": "FI",
+    "latitude": 60.2206276,
+    "longitude": 24.8138081,
+    "email": "eero.volotinen@iki.fi",
+    "openingHours": "Upon request / Sovittavissa",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Club Informatique Lassourie",
     "url": "http://lasourie29380.free.fr/",
     "streetAddress": "Passage Auguste Brizeux",
