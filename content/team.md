@@ -25,5 +25,6 @@ This campaign has been made possible by the enthusiastic contributions of the fo
 * Geoffrey Teale (Website)
 * Gerardo Zamudio (Outreach)
 * KDE Translation Teams
+* *and many more!*
 
 Have you contributed to the project but your name is missing from this page? Contact the End Of 10 team, include a link to confirm your contributions, and we will update it as soon as we can!
