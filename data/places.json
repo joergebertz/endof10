@@ -1387,6 +1387,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Freddie's Computer Repair And Recycling",
+    "url": "https://freddiesrnr.com/",
+    "streetAddress": "411 Linden St",
+    "postalCode": "55331",
+    "addressLocality": "Excelsior",
+    "addressRegion": "Minnesota",
+    "addressCountry": "US",
+    "latitude": 44.898206,
+    "longitude": -93.564575,
+    "email": "freddiescomputers@gmail.com",
+    "openingHours": "No specific hours. Please contact us to arrange a time.",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Wahoo Tech Support",
     "url": "https://wahootechsupport.com",
     "streetAddress": "138 East 3rd Street",
