@@ -161,9 +161,12 @@ main {
 		text-align: center;
 		max-width: 30rem;
 	}
+	h1 + time,
 	h1 + p,
 	h1 + p + p {
 		text-align: center;
 		max-width: 30rem;
+		display: block;
+		margin: 1em auto;
 	}
 }

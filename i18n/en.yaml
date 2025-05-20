@@ -28,3 +28,7 @@ footer.footnote:
   other: " Thanks to KDE for supporting the project by hosting the website and providing the infrastructure. You can contact the [KDE Webmasters](mailto:kde-www@kde.org) (public mailing list) or see the [Privacy Policy](https://kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/whatiskde/impressum/) for more information."
 search.placeholder:
   other: "Search…"
+news.read-more:
+  other: "Read more"
+news.time:
+  other: "Publication time"

@@ -1,5 +1,34 @@
+{{/*
+SPDX-FileCopyrightText: 2025 Carl Schwan <carl@carlschwan.eu>
+SPDX-License-Identifier: MIT
+*/}}
+
 {{ define "main" }}
   {{ partial "breadcrumbs.html" . }}
   <h1>{{ .Title }}</h1>
   {{ .Content }}
+  <ul class="news">
+    {{ range .Paginator.Pages }}
+      <li>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        {{ with .Date }}
+          {{ $dateMachine := . | time.Format "2006-01-02T15:04:05-07:00" }}
+          {{ $dateHuman := . | time.Format ":date_long" }}
+          <time datetime="{{ $dateMachine }}"><span class="pe_icon">📆</span> <span class="sr-only">{{ i18n "news.time" }}</span> {{ $dateHuman }}</time>
+        {{ end }}
+        <div>
+          {{ if .Description }}
+            {{ .Description }}
+          {{ else }}
+            {{ .Summary }}
+          {{ end }}
+          {{ if .Truncated }}
+            <p><a href="{{ .RelPermalink }}" class="learn-more">{{ i18n "news.read-more" }}</a></p>
+          {{ end }}
+        </div>
+      </li>
+    {{ end }}
+  </ul>
+
+  {{ template "_internal/pagination.html" . }}
 {{ end }}
