@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-17 01:59+0000\n"
+"POT-Creation-Date: 2025-05-20 02:00+0000\n"
 "PO-Revision-Date: 2025-05-17 21:31+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -572,47 +572,57 @@ msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (webbutveckling)"
 
 #: content/team.md:17
-msgid "Jannick Kremer (German Translation)"
+#, fuzzy
+#| msgid "Jannick Kremer (German Translation)"
+msgid "Matjaž Jeran (Slovenian Translation)"
 msgstr "Jannick Kremer (översättning till tyska)"
 
 #: content/team.md:18
+msgid "Jannick Kremer (German Translation)"
+msgstr "Jannick Kremer (översättning till tyska)"
+
+#: content/team.md:19
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (uppsökande evenemang, livslångt lärande)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr ""
 "Harald Reingruber (reparationscafé och stöd för fri och öppen programvara)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (uppsökande verksamhet)"
 
-#: content/team.md:21
+#: content/team.md:22
 msgid "Carl Schwan (Web Development)"
 msgstr "Carl Schwan (webbutveckling)"
 
-#: content/team.md:22
+#: content/team.md:23
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (uppsökande verksamhet i Latinamerika)"
 
-#: content/team.md:23
+#: content/team.md:24
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (KDE:s Välj grönt)"
 
-#: content/team.md:24
+#: content/team.md:25
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (webbplats)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (uppsökande verksamhet)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "KDE Translation Teams"
 msgstr "KDE:s översättningsteam"
 
 #: content/team.md:28
+msgid "*and many more!*"
+msgstr ""
+
+#: content/team.md:30
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "
@@ -688,3 +698,7 @@ msgstr ""
 "[Integritetspolicy](https://kde.org/privacypolicy/) och [Juridiska "
 "meddelanden](https://kde.org/community/whatiskde/impressum/) för mer "
 "information."
+
+#: i18n/en.yaml:0
+msgid "Search…"
+msgstr ""
