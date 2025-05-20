@@ -48,18 +48,17 @@ Sign up as repair collective
    A new laptop costs a lot of money, but several Linux operating systems 
    are available for free. Software updates are also free, forever. You can
    of course show your support with donations!
-2. **Enhanced security**{{< br >}}
+2. **Enhanced privacy**{{< br >}}
    Windows comes with lots of ads and spyware. This slows down your computer,
-   lets companies spy on you, and increases your energy bills. With Linux,
-   you will be able to protect your privacy better since you will not be dependent
-   on only a single company for security.
+   lets companies spy on you, and increases your energy bills.
 3. **Good for the planet**{{< br >}}
    Production of a computer accounts for 75+% of carbon emissions over its lifecycle.
    Keeping a functioning device longer is a hugely effective way to reduce emissions.
    With a Linux operating system you can use your device longer.
 4. **Community and professional support**{{< br >}}
-   There are local repair cafes and independent computer shops available for providing
-   you help. You can find support in online forums, too.
+   There are local repair cafes and independent, professional services, and independent
+   computer shops available for providing you help. You can find support in online
+   forums, too.
 5. **Better user control**{{< br >}}
    Linux grants you the four freedoms of software. You are free to use, study, share, and
    improve the program, for as long as you wish. You are in control of your device.
