@@ -57,7 +57,7 @@ Sign up as repair collective
    Production of a computer accounts for 75+% of carbon emissions over its lifecycle.
    Keeping a functioning device longer is a hugely effective way to reduce emissions.
    With a Linux operating system you can use your device longer.
-4. **Community or professional support**{{< br >}}
+4. **Community and professional support**{{< br >}}
    There are local repair cafes and independent computer shops available for providing
    you help. You can find support in online forums, too.
 5. **Better user control**{{< br >}}
