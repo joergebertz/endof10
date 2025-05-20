@@ -1121,6 +1121,7 @@
   {
     "name": "Free Software Movement Karnataka (FSMK)",
     "url": "https://fsmk.org",
+    "streetAddress": "Jayanagar 9th Block, East End Main Road",
     "postalCode": "560069",
     "addressLocality": "Bangalore",
     "addressRegion": "Karnataka",
@@ -1135,6 +1136,7 @@
   {
     "name": "Cuddalore GNU/Linux Users Group",
     "url": "https://cuddaloreglug.wordpress.com/",
+    "streetAddress": "near K.V.Tex, Soorappa Naiken Chavadi",
     "postalCode": "607004",
     "addressLocality": "Cuddalore",
     "addressRegion": "Tamilnadu",
@@ -1148,6 +1150,7 @@
   {
     "name": "Free Software Hardware Movement Puducherry (FSHMP)",
     "url": "https://fshm.org",
+    "streetAddress": "above Babuji Briyani Center, HM Kassim Road",
     "postalCode": "605001",
     "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
