@@ -11,13 +11,9 @@ menu:
 
 Here is a list of repair cafes, independent shops, organizations, groups, and
 collectives where you can get help with Linux on a regular basis. Please note
-that the information here is submitted by the organizations themselves and not
-evaluated by the campaign. For corrections or concerns, please
-[contact us](endof10@lists.posteo.de). Read more [here](disclaimer.md).
-
-{{< box severity="warning" >}}Responsibility for a device is with the owner.
-There is no guarantee for the quality of support you will receive.{{< /box >}}
-
+that the information here is submitted by the organizations themselves and is
+not evaluated by the campaign. Responsibility for a device is with the owner.
+For corrections or concerns, please [contact us](endof10@lists.posteo.de).
 
 {{< places >}}
 
