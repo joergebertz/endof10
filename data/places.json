@@ -793,6 +793,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Ubuntu Randers",
+    "url": "https://www.facebook.com/groups/ubunturanders",
+    "streetAddress": "Andreaskirken",
+    "postalCode": "8900",
+    "addressLocality": "Randers",
+    "addressRegion": "Randers",
+    "addressCountry": "DK",
+    "latitude": 56.4768805,
+    "longitude": 10.0402785,
+    "email": "simon.justesen@gmail.com",
+    "openingHours": "Hver torsdag i ulige uger. Se Facebookgruppen for mere info."
+  },
+  {
     "name": "Repair Café Furesø",
     "url": "https://www.facebook.com/repaircafefuresoe/",
     "streetAddress": "Galaksen, Bymidten 48",
