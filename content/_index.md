@@ -44,22 +44,22 @@ Sign up as repair collective
 
 ## **5 Reasons** to upgrade your old computer to Linux
 
-1. **No new hardware, no licensing costs**{{< br >}}
+1. **No New Hardware, No Licensing Costs**{{< br >}}
    A new laptop costs a lot of money, but several Linux operating systems 
    are available for free. Software updates are also free, forever. You can
    of course show your support with donations!
-2. **Enhanced privacy**{{< br >}}
+2. **Enhanced Privacy**{{< br >}}
    Windows comes with lots of ads and spyware. This slows down your computer,
    lets companies spy on you, and increases your energy bills.
-3. **Good for the planet**{{< br >}}
+3. **Good For The Planet**{{< br >}}
    Production of a computer accounts for 75+% of carbon emissions over its lifecycle.
    Keeping a functioning device longer is a hugely effective way to reduce emissions.
    With a Linux operating system you can use your device longer.
-4. **Community and professional support**{{< br >}}
+4. **Community & Professional Support**{{< br >}}
    There are local repair cafes and independent, professional services and
    computer shops available for providing you help. You can find support in online
    forums, too.
-5. **Better user control**{{< br >}}
+5. **Better User Control**{{< br >}}
    Linux grants you the four freedoms of software. You are free to use, study, share, and
    improve the program, for as long as you wish. You are in control of your device.
 
