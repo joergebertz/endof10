@@ -62,7 +62,7 @@ Sign up as repair collective
    you help. You can find support in online forums, too.
 5. **Better user control**{{< br >}}
    Linux grants you the four freedoms of software. You are free to use, study, share, and
-   improve the program, for as long as you wish. You are in control over your device.
+   improve the program, for as long as you wish. You are in control of your device.
 
 ## Convinced?
 
