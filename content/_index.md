@@ -56,7 +56,7 @@ Sign up as repair collective
    Keeping a functioning device longer is a hugely effective way to reduce emissions.
    With a Linux operating system you can use your device longer.
 4. **Community and professional support**{{< br >}}
-   There are local repair cafes and independent, professional services, and independent
+   There are local repair cafes and independent, professional services and
    computer shops available for providing you help. You can find support in online
    forums, too.
 5. **Better user control**{{< br >}}
