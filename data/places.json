@@ -1049,6 +1049,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "La Seconde",
+    "url": "https://la-seconde.fr/",
+    "streetAddress": "128 rue d'Esquermes",
+    "postalCode": "59000",
+    "addressLocality": "Lille",
+    "addressRegion": "Nord",
+    "addressCountry": "FR",
+    "latitude": 50.6223084,
+    "longitude": 3.0392796,
+    "email": "contact@la-seconde.fr",
+    "telephone": "+33664401726",
+    "openingHours": "Tous les jours (weekend inclus), 8h-20h",
+    "estimatedCost": "Prix Libre"
+  },
+  {
     "name": "association l'Artifaille",
     "url": "https://artifaille.fr/",
     "streetAddress": "Boulevard Aristide Briand",
