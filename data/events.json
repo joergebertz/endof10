@@ -866,6 +866,25 @@
     "estimatedCost": "59,00 €"
   },
   {
+    "name": "Linux Install @ Abingdon Library",
+    "startDate": "2025-06-28T10:00:00+01:00",
+    "endDate": "2025-06-28T15:00:00+01:00",
+    "description": "We install Linux together and help you learn to use it. Or just come and have a chat about Linux.",
+    "inLanguage": "en",
+    "url": "https://oelnbod.github.io/events/2025/05/20/Abingdon-EndOf10-Install-Event.html",
+    "streetAddress": "Abingdon Library, The Charter",
+    "postalCode": "OX14 3LY",
+    "addressLocality": "Abingdon",
+    "addressRegion": "Oxfordshire",
+    "addressCountry": "GB",
+    "latitude": 51.67165,
+    "longitude": -1.28306,
+    "email": "joel.body@proton.me",
+    "telephone": "+447398743532",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Duisburg",
     "startDate": "2025-06-28T11:00:00+02:00",
     "endDate": "2025-06-28T15:00:00+02:00",
