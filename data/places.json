@@ -86,6 +86,21 @@
     "estimatedCost": "Free"
   },
   {
+  "name": "HackLab BrickHeads Cochabamba",
+  "url": "https://hacklab.brickheads.space/",
+  "streetAddress": " 27 de Agosto Street",
+  "postalCode": "00591",
+  "addressLocality": "Cochabamba",
+  "addressRegion": "Cochabamba",
+  "addressCountry": "BO",
+  "latitude": -17.4000,
+  "longitude": -66.1657,
+  "email": "hacklab.brickheads@gmail.com",
+  "telephone": "+591 79723232",
+  "openingHours": "Sábados de 14:00 a 18:00. Para otros horarios, póngase en contacto con nosotros con antelación.",
+  "estimatedCost": "Free"
+  },
+  {
     "name": "GELOS (Grupo de Extensão em Livre & Open Source - USP)",
     "url": "https://gelos.club",
     "streetAddress": "Av. Trabalhador São Carlense, 400. ICMC, Sala 3-155 (Localizada no bloco 3)",
