@@ -1243,5 +1243,22 @@
     "email": "kaltental@linuxcafe-stuttgart.de",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Akademy-es 2025",
+    "startDate": "2025-06-21T10:00-14:00",
+    "endDate": "2025-06-21T10:00-14:00",
+    "description": "Evento anual de las asociación KDE España",
+    "inLanguage": "es",
+    "url": "https://www.kde-espana.org/akademy-es-2025",
+    "streetAddress": "La Térmica - Avenida de los Guindos, 48",
+    "postalCode": "29004",
+    "addressLocality": "Málaga",
+    "addressRegion": "Málaga",
+    "addressCountry": "ES",
+    "latitude": 36.68984688801449,
+    "longitude":  -4.445370040012991,
+    "email": "contacto@kde-espana.org",
+    "estimatedCost": "Gratuito"
   }
 ]
