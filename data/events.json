@@ -1246,8 +1246,8 @@
   },
   {
     "name": "Akademy-es 2025",
-    "startDate": "2025-06-21T10:00-14:00",
-    "endDate": "2025-06-21T10:00-14:00",
+    "startDate": "2025-06-21T08:00:00+02:00",
+    "endDate": "2025-06-21T12:00:00+02:00",
     "description": "Evento anual de las asociación KDE España",
     "inLanguage": "es",
     "url": "https://www.kde-espana.org/akademy-es-2025",
