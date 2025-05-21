@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-20 02:00+0000\n"
+"POT-Creation-Date: 2025-05-21 02:03+0000\n"
 "PO-Revision-Date: 2025-05-07 15:26+0200\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -19,27 +19,37 @@ msgstr ""
 msgid "End of 10"
 msgstr "La fine di 10"
 
-#: content/_index.md:5
+#: content/_index.md:0
 msgid ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for Windows "
-"10 ends on October 14, 2025."
+"Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
+"fast, secure, and help is available to get you started."
+msgstr ""
+
+#: content/_index.md:0
+msgid "/laptop-thumbnail.png"
+msgstr ""
+
+#: content/_index.md:8
+msgid "Use your old computer but with fresh new software."
+msgstr ""
+
+#: content/_index.md:10
+#, fuzzy
+#| msgid ""
+#| "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for "
+#| "Windows 10 ends on October 14, 2025."
+msgid "Support for Windows 10 ends on October 14, 2025."
 msgstr ""
 "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Il supporto di "
 "Windows 10 terminerà il 14 ottobre 2025."
 
-#: content/_index.md:9
+#: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
 msgstr "Microsoft vuole che tu compri un altro computer."
 
-#: content/_index.md:11
-msgid ""
-"But what if you could make your current one fast and secure again? {{< /md "
-">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
-"new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+#: content/_index.md:14
+msgid "But what if you could make your current one fast and secure again?"
 msgstr ""
-"E se invece si riuscisse a rendere di nuovo veloce e sicuro quello attuale? "
-"{{< /md >}}{{< /div >}} {{< div >}}{{< md >}} ![Usa il tuo vecchio computer, "
-"ma con un nuovo software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 
 #: content/_index.md:18
 msgid ""
@@ -60,96 +70,117 @@ msgstr ""
 "dovrai farla da solo! Con un po' di fortuna, vicino a te ci sono delle "
 "persone che sono pronte ad aiutarti!"
 
-#: content/_index.md:26
-msgid ""
-"{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
-"you&nbsp;→{{< /buttonLink >}}"
-msgstr ""
-"{{< buttonLink class=\"large\" href=\"/places\" >}}Trova qualcuno che ti "
-"aiuti&nbsp;you&nbsp;→{{< /buttonLink >}}"
-
 #: content/_index.md:28
+msgid "Find someone to help&nbsp;you"
+msgstr ""
+
+#: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
 msgstr "[Installa Linux da solo →](/install)"
 
-#: content/_index.md:30
+#: content/_index.md:36
+#, fuzzy
+#| msgid ""
+#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
+#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
-"{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
-"computer alive after Windows&nbsp;10?{{< /p >}}"
+"Would you like to help others keep their computer alive after "
+"Windows&nbsp;10?"
 msgstr ""
 "{{< div class=\"card\" >}} {{< p >}}Ti piacerebbe aiutare gli altri a tenere "
 "in vita il loro computer dopo Windows&nbsp;10?{{< /p >}}"
 
-#: content/_index.md:33
-msgid ""
-"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
-"collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#: content/_index.md:40
+msgid "Sign up as repair collective"
 msgstr ""
-"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Iscriviti come collettivo di "
-"riparazione&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
-#: content/_index.md:36
-msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
+#: content/_index.md:46
+#, fuzzy
+#| msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
+msgid "{{< div class=\"spacer\" />}}"
 msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
-#: content/_index.md:38
+#: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "**5 motivi** per aggiornare il tuo vecchio computer a Linux"
 
-#: content/_index.md:40
+#: content/_index.md:50
+#, fuzzy
+#| msgid ""
+#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
+#| "Repair cafes will often help you for free. Software updates are also "
+#| "free, forever. You can of course show your support for both with "
+#| "donations!"
 msgid ""
-"**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. Repair "
-"cafes will often help you for free. Software updates are also free, forever. "
-"You can of course show your support for both with donations!"
+"**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
+"of money, but several Linux operating systems are available for free. "
+"Software updates are also free, forever. You can of course show your support "
+"with donations!"
 msgstr ""
 "**È moooolto più economico**{{< br >}} Un nuovo computer costa un sacco di "
 "soldi. Spesso i repair cafe ti aiuteranno gratuitamente. Anche gli "
 "aggiornamenti software sono gratuiti, e per sempre. Naturalmente puoi "
 "dimostrare il tuo sostegno a entrambi con le donazioni!"
 
-#: content/_index.md:44
+#: content/_index.md:54
+#, fuzzy
+#| msgid ""
+#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
+#| "spyware nowadays, slowing down your computer and increasing your energy "
+#| "bill."
 msgid ""
-"**No ads, no spying**{{< br >}} Windows comes with lots of ads and spyware "
-"nowadays, slowing down your computer and increasing your energy bill."
+"**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
+"This slows down your computer, lets companies spy on you, and increases your "
+"energy bills."
 msgstr ""
 "**Niente pubblicità, nessuno spionaggio**{{< br >}} Al giorno d'oggi Windows "
 "ti arriva già con un sacco di pubblicità e spyware. Ciò rallenta il "
 "computer, e ti fa aumentare la bolletta energetica."
 
-#: content/_index.md:47
+#: content/_index.md:57
+#, fuzzy
+#| msgid ""
+#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
+#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
+#| "longer is a hugely effective way to reduce emissions."
 msgid ""
-"**Good for the planet**{{< br >}} Production of a computer accounts for 75+% "
+"**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
-"is a hugely effective way to reduce emissions."
+"is a hugely effective way to reduce emissions. With a Linux operating system "
+"you can use your device longer."
 msgstr ""
 "**Buono per il pianeta**{{< br >}} Durante la produzione, il computer emette "
 "più del 75% del carbonio nel suo ciclo di vita. Tenersi a lungo un "
 "dispositivo funzionante ha un grande impatto sulla riduzione delle emissioni."
 
-#: content/_index.md:51
+#: content/_index.md:61
+#, fuzzy
+#| msgid ""
+#| "**Community support**{{< br >}} If you have any issues with your "
+#| "computer, the local repair cafe and independent computer shop are there "
+#| "for you. You can find community support in online forums, too."
 msgid ""
-"**Community support**{{< br >}} If you have any issues with your computer, "
-"the local repair cafe and independent computer shop are there for you. You "
-"can find community support in online forums, too."
+"**Community & Professional Support**{{< br >}} There are local repair cafes "
+"and independent, professional services and computer shops available for "
+"providing you help. You can find support in online forums, too."
 msgstr ""
 "**Il supporto della comunità**{{< br >}} Se hai un qualsiasi problema col "
 "tuo computer, i repair cafe locale e i negozi di computer indipendenti sono "
 "a tua disposizione. Puoi trovare il supporto della comunità anche nei forum "
 "online."
 
-#: content/_index.md:55
+#: content/_index.md:65
 msgid ""
-"**User control**{{< br >}} You are in control of the software, not "
-"companies. Use your computer how you want, for as long as you want."
+"**Better User Control**{{< br >}} Linux grants you the four freedoms of "
+"software. You are free to use, study, share, and improve the program, for as "
+"long as you wish. You are in control of your device."
 msgstr ""
-"**Controllo dell'utente**{{< br >}} Tu hai il controllo del software, non le "
-"aziende. Usa il tuo computer come vuoi, e per quanto tempo vuoi."
 
-#: content/_index.md:59
+#: content/_index.md:69
 msgid "Convinced?"
 msgstr "Sei convinto?"
 
-#: content/_index.md:61
+#: content/_index.md:71
 msgid ""
 "Then find your closest repair cafe or independent computer shop and enjoy "
 "your brand-new, old computer!"
@@ -157,13 +188,9 @@ msgstr ""
 "Cerca quindi il repair cafe o il negozio di computer indipendente più vicino "
 "a te, e goditi il tuo vecchio computer nuovo di zecca!"
 
-#: content/_index.md:64
-msgid ""
-"{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
-"buttonLink >}}"
+#: content/_index.md:76
+msgid "Repair your old computer"
 msgstr ""
-"{{< buttonLink href=\"/places\" >}}Ripara il tuo vecchio computer&nbsp;→{{< /"
-"buttonLink >}}"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -426,13 +453,11 @@ msgstr ""
 "cercare dei [luoghi](/places/) dove viene fornito un aiuto in maniera più "
 "regolare."
 
-#: content/events/_index.md:17
-msgid ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-"event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
-msgstr ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Aggiungi il tuo "
-"evento&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#: content/events/_index.md:19
+#, fuzzy
+#| msgid "Add a place or event"
+msgid "Add your event"
+msgstr "Aggiungi una risorsa o un evento"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -455,21 +480,21 @@ msgid ""
 "guides you can follow."
 msgstr ""
 
-#: content/install.md:17
+#: content/install.md:19
 #, fuzzy
 #| msgid ""
 #| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
 #| "make sure to back up any important data from the computer you're about to "
 #| "reinstall!{{< /box >}}"
 msgid ""
-"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
-"important data from the computer you're about to reinstall!{{< /box >}}"
+"Before you start, make sure to back up any important data from the computer "
+"you're about to reinstall!"
 msgstr ""
 "{{< box severity=\"warning\" >}}⚠️ **Fai le copie di sicurezza!** ⚠️ Prima di "
 "iniziare, assicurati di aver creato delle copie di sicurezza di ogni dato "
 "importante presente sul computer su cui stai per reinstallare!{{< /box >}}"
 
-#: content/install.md:20
+#: content/install.md:24
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
@@ -479,13 +504,20 @@ msgstr ""
 "installare. Per avere qualche suggerimento, cerca delle distribuzioni Linux "
 "per principianti."
 
-#: content/install.md:23
+#: content/install.md:27
+#, fuzzy
+#| msgid ""
+#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
+#| "stick using a standard tool, such as Rufus. This will overwrite all data "
+#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
+#| "br >}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small "
+#| "btn_mt\" target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
-"USB stick, so make sure to back up the files you want to keep. {{< br >}} "
-"{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
-"target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
+"USB stick, so make sure to back up the files you want to keep. {{< "
+"buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target="
+"\"_blank\" >}}Get Rufus{{< /buttonLink >}}"
 msgstr ""
 "**Crea una chiavetta USB**{{< br >}} Metti il sistema operativo su una "
 "chiavetta USB usando gli strumenti standard, ad esempio Rufus. Tutti i dati "
@@ -494,7 +526,7 @@ msgstr ""
 "\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
 "Scarica Rufus →{{< /buttonLink >}}"
 
-#: content/install.md:29
+#: content/install.md:32
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -526,14 +558,9 @@ msgstr ""
 "gruppi e collettivi dai quali puoi avere un aiuto con Linux. Dai un'occhiata "
 "anche agli [eventi](/events/)."
 
-#: content/places/_index.md:18
-msgid ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
-"collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#: content/places/_index.md:20
+msgid "Add your repair collective or other place"
 msgstr ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Aggiungi il tuo "
-"collettivo di riparazione, o altri luoghi&nbsp;→{{< /buttonLink >}}{{< /p "
-">}} {{< /div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -706,6 +733,68 @@ msgstr ""
 #: i18n/en.yaml:0
 msgid "Search…"
 msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Read more"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Publication time"
+msgstr ""
+
+#~ msgid ""
+#~ "But what if you could make your current one fast and secure again? {{< /"
+#~ "md >}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with "
+#~ "fresh new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+#~ msgstr ""
+#~ "E se invece si riuscisse a rendere di nuovo veloce e sicuro quello "
+#~ "attuale? {{< /md >}}{{< /div >}} {{< div >}}{{< md >}} ![Usa il tuo "
+#~ "vecchio computer, ma con un nuovo software.](/laptop.svg) {{< /md >}}{{< /"
+#~ "div >}} {{< /div >}}"
+
+#~ msgid ""
+#~ "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
+#~ "help&nbsp;you&nbsp;→{{< /buttonLink >}}"
+#~ msgstr ""
+#~ "{{< buttonLink class=\"large\" href=\"/places\" >}}Trova qualcuno che ti "
+#~ "aiuti&nbsp;you&nbsp;→{{< /buttonLink >}}"
+
+#~ msgid ""
+#~ "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
+#~ "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#~ msgstr ""
+#~ "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Iscriviti come collettivo "
+#~ "di riparazione&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#~ msgid ""
+#~ "**User control**{{< br >}} You are in control of the software, not "
+#~ "companies. Use your computer how you want, for as long as you want."
+#~ msgstr ""
+#~ "**Controllo dell'utente**{{< br >}} Tu hai il controllo del software, non "
+#~ "le aziende. Usa il tuo computer come vuoi, e per quanto tempo vuoi."
+
+#~ msgid ""
+#~ "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
+#~ "buttonLink >}}"
+#~ msgstr ""
+#~ "{{< buttonLink href=\"/places\" >}}Ripara il tuo vecchio computer&nbsp;"
+#~ "→{{< /buttonLink >}}"
+
+#~ msgid ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
+#~ "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#~ msgstr ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Aggiungi il "
+#~ "tuo evento&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#~ msgid ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
+#~ "repair collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /"
+#~ "div >}}"
+#~ msgstr ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Aggiungi il "
+#~ "tuo collettivo di riparazione, o altri luoghi&nbsp;→{{< /buttonLink >}}"
+#~ "{{< /p >}} {{< /div >}}"
 
 #~ msgid "start"
 #~ msgstr "inizio"

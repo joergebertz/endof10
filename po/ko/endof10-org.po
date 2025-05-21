@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-20 02:00+0000\n"
+"POT-Creation-Date: 2025-05-21 02:03+0000\n"
 "PO-Revision-Date: 2025-04-22 23:17+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -19,27 +19,37 @@ msgstr ""
 msgid "End of 10"
 msgstr "End of 10: 10이 끝난 후"
 
-#: content/_index.md:5
+#: content/_index.md:0
 msgid ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for Windows "
-"10 ends on October 14, 2025."
+"Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
+"fast, secure, and help is available to get you started."
+msgstr ""
+
+#: content/_index.md:0
+msgid "/laptop-thumbnail.png"
+msgstr ""
+
+#: content/_index.md:8
+msgid "Use your old computer but with fresh new software."
+msgstr ""
+
+#: content/_index.md:10
+#, fuzzy
+#| msgid ""
+#| "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for "
+#| "Windows 10 ends on October 14, 2025."
+msgid "Support for Windows 10 ends on October 14, 2025."
 msgstr ""
 "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Windows 10 지원은 2025"
 "년 10월 14일에 끝납니다."
 
-#: content/_index.md:9
+#: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
 msgstr "마이크로소프트는 새로운 컴퓨터를 사라고 유도합니다."
 
-#: content/_index.md:11
-msgid ""
-"But what if you could make your current one fast and secure again? {{< /md "
-">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
-"new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+#: content/_index.md:14
+msgid "But what if you could make your current one fast and secure again?"
 msgstr ""
-"쓰고 있는 컴퓨터를 빠르고 안전하게 계속 사용할 수 있다면 어떨까요? {{< /md "
-">}}{{< /div >}} {{< div >}}{{< md >}} ![기존 컴퓨터에 새로운 소프트웨어를 설"
-"치해서 사용하세요.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 
 #: content/_index.md:18
 #, fuzzy
@@ -67,100 +77,116 @@ msgstr ""
 "새로운 운영 체제를 설치하는 것은 어려워 보일 수도 있지만 굳이 혼자서 할 필요"
 "는 없습니다! 주변에 있는 다른 사람들과 함께 하세요!"
 
-#: content/_index.md:26
-msgid ""
-"{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
-"you&nbsp;→{{< /buttonLink >}}"
-msgstr ""
-"{{< buttonLink class=\"large\" href=\"/places\" >}}내 주변의 사람들&nbsp;찾기"
-"&nbsp;→{{< /buttonLink >}}"
-
 #: content/_index.md:28
+msgid "Find someone to help&nbsp;you"
+msgstr ""
+
+#: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
 msgstr "[스스로 리눅스 설치하기 →](/install)"
 
-#: content/_index.md:30
+#: content/_index.md:36
+#, fuzzy
+#| msgid ""
+#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
+#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
-"{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
-"computer alive after Windows&nbsp;10?{{< /p >}}"
+"Would you like to help others keep their computer alive after "
+"Windows&nbsp;10?"
 msgstr ""
 "{{< div class=\"card\" >}} {{< p >}}Windows&nbsp;10 지원 중단 이후에도 다른 "
 "사람들이 컴퓨터를 계속 쓸 수 있도록 도와 주고 싶으신가요?{{< /p >}}"
 
-#: content/_index.md:33
-msgid ""
-"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
-"collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#: content/_index.md:40
+msgid "Sign up as repair collective"
 msgstr ""
-"{{< p >}}{{< buttonLink href=\"/contribute\" >}}수리 공방으로 등록하기&nbsp;"
-"→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
-#: content/_index.md:36
-msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
+#: content/_index.md:46
+#, fuzzy
+#| msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
+msgid "{{< div class=\"spacer\" />}}"
 msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
-#: content/_index.md:38
+#: content/_index.md:48
 #, fuzzy
 #| msgid "**5 Reasons** to upgrade your old computer to GNU/Linux"
 msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "오래된 컴퓨터를 GNU/리눅스로 업그레이드해야 할 **5가지 이유**"
 
-#: content/_index.md:40
+#: content/_index.md:50
+#, fuzzy
+#| msgid ""
+#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
+#| "Repair cafes will often help you for free. Software updates are also "
+#| "free, forever. You can of course show your support for both with "
+#| "donations!"
 msgid ""
-"**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. Repair "
-"cafes will often help you for free. Software updates are also free, forever. "
-"You can of course show your support for both with donations!"
+"**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
+"of money, but several Linux operating systems are available for free. "
+"Software updates are also free, forever. You can of course show your support "
+"with donations!"
 msgstr ""
 "**매애애애애우 경제적**{{< br >}} 새로운 컴퓨터 구입에는 돈이 들어갑니다. 수"
 "리 카페에서는 저렴하거나 무료로 도움을 얻을 수 있습니다. 소프트웨어 업데이트 "
 "역시 무료로 제공됩니다. 원하신다면 기부로 도울 수도 있습니다!"
 
-#: content/_index.md:44
+#: content/_index.md:54
+#, fuzzy
+#| msgid ""
+#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
+#| "spyware nowadays, slowing down your computer and increasing your energy "
+#| "bill."
 msgid ""
-"**No ads, no spying**{{< br >}} Windows comes with lots of ads and spyware "
-"nowadays, slowing down your computer and increasing your energy bill."
+"**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
+"This slows down your computer, lets companies spy on you, and increases your "
+"energy bills."
 msgstr ""
 "**광고 없음, 개인정보 침해 없음**{{< br >}} Windows에는 다수의 광고와 스파이"
 "웨어가 따라옵니다. 이들은 컴퓨터를 느리게 하고 전기료 인상의 원인이 됩니다."
 
-#: content/_index.md:47
+#: content/_index.md:57
+#, fuzzy
+#| msgid ""
+#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
+#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
+#| "longer is a hugely effective way to reduce emissions."
 msgid ""
-"**Good for the planet**{{< br >}} Production of a computer accounts for 75+% "
+"**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
-"is a hugely effective way to reduce emissions."
+"is a hugely effective way to reduce emissions. With a Linux operating system "
+"you can use your device longer."
 msgstr ""
 "**지구를 위한 투자**{{< br >}} 컴퓨터 한 대를 생산하는 데 필요한 탄소 배출은 "
 "전체 생명 주기 동안 탄소 배출의 75% 이상을 차지합니다. 작동하는 컴퓨터를 계"
 "속 사용한다면 탄소 배출을 크게 줄일 수 있습니다."
 
-#: content/_index.md:51
+#: content/_index.md:61
 #, fuzzy
 #| msgid ""
 #| "**Community support**{{< br >}} If you have any issues with your "
 #| "computer, the local repair cafe and independent computer shop are there "
 #| "for you. You can often find community support in online forums, too."
 msgid ""
-"**Community support**{{< br >}} If you have any issues with your computer, "
-"the local repair cafe and independent computer shop are there for you. You "
-"can find community support in online forums, too."
+"**Community & Professional Support**{{< br >}} There are local repair cafes "
+"and independent, professional services and computer shops available for "
+"providing you help. You can find support in online forums, too."
 msgstr ""
 "**커뮤니티 지원**{{< br >}} 컴퓨터에 문제가 발생했다면 근처의 수리 카페나 사"
 "용자 모임에서 도움을 얻을 수 있습니다. 온라인 포럼에서 커뮤니티 지원을 받을 "
 "수도 있습니다."
 
-#: content/_index.md:55
+#: content/_index.md:65
 msgid ""
-"**User control**{{< br >}} You are in control of the software, not "
-"companies. Use your computer how you want, for as long as you want."
+"**Better User Control**{{< br >}} Linux grants you the four freedoms of "
+"software. You are free to use, study, share, and improve the program, for as "
+"long as you wish. You are in control of your device."
 msgstr ""
-"**사용자의 통제**{{< br >}} 어떠한 회사가 아닌 컴퓨터를 사용하는 여러분이 소"
-"프트웨어를 통제합니다. 원하는 대로, 원하는 만큼 컴퓨터를 사용하세요."
 
-#: content/_index.md:59
+#: content/_index.md:69
 msgid "Convinced?"
 msgstr "관심 있으신가요?"
 
-#: content/_index.md:61
+#: content/_index.md:71
 msgid ""
 "Then find your closest repair cafe or independent computer shop and enjoy "
 "your brand-new, old computer!"
@@ -168,13 +194,9 @@ msgstr ""
 "근처의 수리 카페나 사용자 모임을 방문하여 다시 태어난 오래된 컴퓨터를 즐겨 보"
 "세요!"
 
-#: content/_index.md:64
-msgid ""
-"{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
-"buttonLink >}}"
+#: content/_index.md:76
+msgid "Repair your old computer"
 msgstr ""
-"{{< buttonLink href=\"/places\" >}}오래된 컴퓨터 수리하기&nbsp;→{{< /"
-"buttonLink >}}"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -467,13 +489,11 @@ msgstr ""
 "내 장치에 리눅스를 설치하는 과정을 도와 주는 이벤트입니다. 정기적으로 행사를 "
 "개최하는 곳의 정보는 [장소](/places/) 목록에서 확인할 수 있습니다."
 
-#: content/events/_index.md:17
-msgid ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-"event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
-msgstr ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}내 이벤트 추가하"
-"기&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#: content/events/_index.md:19
+#, fuzzy
+#| msgid "Add a place or event"
+msgid "Add your event"
+msgstr "장소나 이벤트 추가"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -496,28 +516,28 @@ msgid ""
 "guides you can follow."
 msgstr ""
 
-#: content/install.md:17
+#: content/install.md:19
 #, fuzzy
 #| msgid ""
 #| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
 #| "make sure to back up any important data from the computer you're about to "
 #| "reinstall!{{< /box >}}"
 msgid ""
-"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
-"important data from the computer you're about to reinstall!{{< /box >}}"
+"Before you start, make sure to back up any important data from the computer "
+"you're about to reinstall!"
 msgstr ""
 "{{< box severity=\"warning\" >}}⚠️ **먼저 백업하세요!** ⚠️ 시작하기 전에 운영체"
 "제를 다시 설치할 컴퓨터에 있는 모든 중요한 데이터를 백업해 두세요!{{< /box "
 ">}}"
 
-#: content/install.md:20
+#: content/install.md:24
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
 
-#: content/install.md:23
+#: content/install.md:27
 #, fuzzy
 #| msgid ""
 #| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
@@ -528,9 +548,9 @@ msgstr ""
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
-"USB stick, so make sure to back up the files you want to keep. {{< br >}} "
-"{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
-"target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
+"USB stick, so make sure to back up the files you want to keep. {{< "
+"buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target="
+"\"_blank\" >}}Get Rufus{{< /buttonLink >}}"
 msgstr ""
 "**USB 메모리에 기록**{{< br >}} Etcher와 같은 도구를 사용하여 USB 메모리에 운"
 "영체제를 기록합니다. USB 메모리에 있었던 모든 데이터를 삭제하므로, 필요한 파"
@@ -538,7 +558,7 @@ msgstr ""
 "balena.io/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Etcher 다운로드 "
 "→{{< /buttonLink >}}"
 
-#: content/install.md:29
+#: content/install.md:32
 #, fuzzy
 #| msgid ""
 #| "**Boot and install on your computer**{{< br >}} Boot your computer from "
@@ -580,13 +600,9 @@ msgstr ""
 "리점, 조직, 사용자 모임 등입니다. [이벤트](/events/) 목록에서도 리눅스 설치 "
 "방법을 도와 주는 있는 행사에 대해서 확인할 수 있습니다."
 
-#: content/places/_index.md:18
-msgid ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
-"collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#: content/places/_index.md:20
+msgid "Add your repair collective or other place"
 msgstr ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}내 수리 카페나 다"
-"른 장소 추가&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -756,6 +772,66 @@ msgstr ""
 #: i18n/en.yaml:0
 msgid "Search…"
 msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Read more"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Publication time"
+msgstr ""
+
+#~ msgid ""
+#~ "But what if you could make your current one fast and secure again? {{< /"
+#~ "md >}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with "
+#~ "fresh new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+#~ msgstr ""
+#~ "쓰고 있는 컴퓨터를 빠르고 안전하게 계속 사용할 수 있다면 어떨까요? {{< /"
+#~ "md >}}{{< /div >}} {{< div >}}{{< md >}} ![기존 컴퓨터에 새로운 소프트웨어"
+#~ "를 설치해서 사용하세요.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+
+#~ msgid ""
+#~ "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
+#~ "help&nbsp;you&nbsp;→{{< /buttonLink >}}"
+#~ msgstr ""
+#~ "{{< buttonLink class=\"large\" href=\"/places\" >}}내 주변의 사람들&nbsp;"
+#~ "찾기&nbsp;→{{< /buttonLink >}}"
+
+#~ msgid ""
+#~ "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
+#~ "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#~ msgstr ""
+#~ "{{< p >}}{{< buttonLink href=\"/contribute\" >}}수리 공방으로 등록하기"
+#~ "&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#~ msgid ""
+#~ "**User control**{{< br >}} You are in control of the software, not "
+#~ "companies. Use your computer how you want, for as long as you want."
+#~ msgstr ""
+#~ "**사용자의 통제**{{< br >}} 어떠한 회사가 아닌 컴퓨터를 사용하는 여러분이 "
+#~ "소프트웨어를 통제합니다. 원하는 대로, 원하는 만큼 컴퓨터를 사용하세요."
+
+#~ msgid ""
+#~ "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
+#~ "buttonLink >}}"
+#~ msgstr ""
+#~ "{{< buttonLink href=\"/places\" >}}오래된 컴퓨터 수리하기&nbsp;→{{< /"
+#~ "buttonLink >}}"
+
+#~ msgid ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
+#~ "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#~ msgstr ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}내 이벤트 추가"
+#~ "하기&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#~ msgid ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
+#~ "repair collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /"
+#~ "div >}}"
+#~ msgstr ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}내 수리 카페"
+#~ "나 다른 장소 추가&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #~ msgid "start"
 #~ msgstr "시작"

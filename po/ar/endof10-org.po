@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-20 02:00+0000\n"
+"POT-Creation-Date: 2025-05-21 02:03+0000\n"
 "PO-Revision-Date: 2025-05-19 18:18+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -20,27 +20,37 @@ msgstr ""
 msgid "End of 10"
 msgstr "نهاية ويندوز 10"
 
-#: content/_index.md:5
+#: content/_index.md:0
 msgid ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for Windows "
-"10 ends on October 14, 2025."
+"Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
+"fast, secure, and help is available to get you started."
+msgstr ""
+
+#: content/_index.md:0
+msgid "/laptop-thumbnail.png"
+msgstr ""
+
+#: content/_index.md:8
+msgid "Use your old computer but with fresh new software."
+msgstr ""
+
+#: content/_index.md:10
+#, fuzzy
+#| msgid ""
+#| "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for "
+#| "Windows 10 ends on October 14, 2025."
+msgid "Support for Windows 10 ends on October 14, 2025."
 msgstr ""
 "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} سينتهي دعم ويندوز 10 "
 "في الرابع عشر من أكتوبر 2025."
 
-#: content/_index.md:9
+#: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
 msgstr "ترغب مايكروسوفت في أن تشتري حاسوبًا جديدًا."
 
-#: content/_index.md:11
-msgid ""
-"But what if you could make your current one fast and secure again? {{< /md "
-">}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with fresh "
-"new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+#: content/_index.md:14
+msgid "But what if you could make your current one fast and secure again?"
 msgstr ""
-"ولكن، ماذا لو أمكنك جعل حاسوبك الحالي سريعًا وآمنًا من جديد؟ {{< /md >}}{{< /"
-"div >}} {{< div >}}{{< md >}} ![استعمل حاسوبك القديم ولكن ببرمجيات جديدة "
-"وحديثة.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
 
 #: content/_index.md:18
 msgid ""
@@ -59,93 +69,114 @@ msgstr ""
 "قد يبدو تنصيب نظام تشغيل أمرًا عسيرًا، ولكن لا يتعيّن عليك أن تقوم به وحدك. "
 "لعلّك تجدُ في محيطك من هم على أهبة الاستعداد ليساعدوك!"
 
-#: content/_index.md:26
-msgid ""
-"{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to help&nbsp;"
-"you&nbsp;→{{< /buttonLink >}}"
-msgstr ""
-"{{< buttonLink class=\"large\" href=\"/places\" >}}ابحث عمن يساعدك&nbsp;"
-"→{{< /buttonLink >}}"
-
 #: content/_index.md:28
+msgid "Find someone to help&nbsp;you"
+msgstr ""
+
+#: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
 msgstr "[نصّب لينكس بنفسك →](/install)"
 
-#: content/_index.md:30
+#: content/_index.md:36
+#, fuzzy
+#| msgid ""
+#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
+#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
-"{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep their "
-"computer alive after Windows&nbsp;10?{{< /p >}}"
+"Would you like to help others keep their computer alive after "
+"Windows&nbsp;10?"
 msgstr ""
 "{{< div class=\"card\" >}} {{< p >}}هل تود أن تساعد الآخرين ليبقوا حواسيبهم "
 "عاملة بعد توقف دعم ويندوز&nbsp;10؟{{< /p >}}"
 
-#: content/_index.md:33
-msgid ""
-"{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
-"collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#: content/_index.md:40
+msgid "Sign up as repair collective"
 msgstr ""
-"{{< p >}}{{< buttonLink href=\"/contribute\" >}}سجّل مبادرتك للإصلاح&nbsp;"
-"→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
-#: content/_index.md:36
-msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
+#: content/_index.md:46
+#, fuzzy
+#| msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
+msgid "{{< div class=\"spacer\" />}}"
 msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
 
-#: content/_index.md:38
+#: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "**خمسة أسباب** تدعوك لترقية حاسوبك القديم إلى لينكس"
 
-#: content/_index.md:40
+#: content/_index.md:50
+#, fuzzy
+#| msgid ""
+#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
+#| "Repair cafes will often help you for free. Software updates are also "
+#| "free, forever. You can of course show your support for both with "
+#| "donations!"
 msgid ""
-"**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. Repair "
-"cafes will often help you for free. Software updates are also free, forever. "
-"You can of course show your support for both with donations!"
+"**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
+"of money, but several Linux operating systems are available for free. "
+"Software updates are also free, forever. You can of course show your support "
+"with donations!"
 msgstr ""
 "**أقل كلفةً بكثير**{{< br >}} يُكلّف الحاسوب المحمول الجديد مالًا وفيرًا، وأما "
 "مقاهي الإصلاح فغالبًا ما تساعدك مجانًا. كما أن تحديثات البرامج مجانية هي "
 "الأخرى، وإلى الأبد، وبالطبع يمكنك أن تُعرب عن دعمك لكليهما بالتبرع!"
 
-#: content/_index.md:44
+#: content/_index.md:54
+#, fuzzy
+#| msgid ""
+#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
+#| "spyware nowadays, slowing down your computer and increasing your energy "
+#| "bill."
 msgid ""
-"**No ads, no spying**{{< br >}} Windows comes with lots of ads and spyware "
-"nowadays, slowing down your computer and increasing your energy bill."
+"**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
+"This slows down your computer, lets companies spy on you, and increases your "
+"energy bills."
 msgstr ""
 "**لا إعلانات ولا تجسس**{{< br >}} يأتي ويندوز في أيامنا هذه مثقلًا بالإعلانات "
 "وبرامج التجسس، مما يُبطئ حاسوبك ويرفع فاتورة استهلاكك للطاقة."
 
-#: content/_index.md:47
+#: content/_index.md:57
+#, fuzzy
+#| msgid ""
+#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
+#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
+#| "longer is a hugely effective way to reduce emissions."
 msgid ""
-"**Good for the planet**{{< br >}} Production of a computer accounts for 75+% "
+"**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
-"is a hugely effective way to reduce emissions."
+"is a hugely effective way to reduce emissions. With a Linux operating system "
+"you can use your device longer."
 msgstr ""
 "**نافعٌ لكوكبنا**{{< br >}} يستأثر إنتاج الحاسوب الواحد بأكثر من 75٪ من "
 "انبعاثات الكربون طوال دورة حياته، لذا فإن إبقاءك على جهاز صالح للعمل مدة "
 "أطول يُعدّ وسيلة فعّالة لخفض الانبعاثات."
 
-#: content/_index.md:51
+#: content/_index.md:61
+#, fuzzy
+#| msgid ""
+#| "**Community support**{{< br >}} If you have any issues with your "
+#| "computer, the local repair cafe and independent computer shop are there "
+#| "for you. You can find community support in online forums, too."
 msgid ""
-"**Community support**{{< br >}} If you have any issues with your computer, "
-"the local repair cafe and independent computer shop are there for you. You "
-"can find community support in online forums, too."
+"**Community & Professional Support**{{< br >}} There are local repair cafes "
+"and independent, professional services and computer shops available for "
+"providing you help. You can find support in online forums, too."
 msgstr ""
 "**دعمٌ مجتمعي**{{< br >}} إن واجهتك أي مشكلات في حاسوبك، تجد مقهى الإصلاح "
 "المحلي ومتجر الحواسيب المستقل في خدمتك. كما يمكنك أن تلتمس الدعم المجتمعي في "
 "المنتديات المتوفرة عبر الإنترنت."
 
-#: content/_index.md:55
+#: content/_index.md:65
 msgid ""
-"**User control**{{< br >}} You are in control of the software, not "
-"companies. Use your computer how you want, for as long as you want."
+"**Better User Control**{{< br >}} Linux grants you the four freedoms of "
+"software. You are free to use, study, share, and improve the program, for as "
+"long as you wish. You are in control of your device."
 msgstr ""
-"**التحكم للمستخدم**{{< br >}} أنت من يتحكم في البرنامج، لا الشركات. استعمل "
-"حاسوبك كيفما تشاء، وللمدة التي تشاء."
 
-#: content/_index.md:59
+#: content/_index.md:69
 msgid "Convinced?"
 msgstr "هل اقتنعت؟"
 
-#: content/_index.md:61
+#: content/_index.md:71
 msgid ""
 "Then find your closest repair cafe or independent computer shop and enjoy "
 "your brand-new, old computer!"
@@ -153,13 +184,9 @@ msgstr ""
 "إذن ابحث عن أقرب مقهى إصلاح أو متجر حواسيب مستقل إليك، واستمتع بحاسوبك "
 "القديم وقد عاد جديدًا!"
 
-#: content/_index.md:64
-msgid ""
-"{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
-"buttonLink >}}"
+#: content/_index.md:76
+msgid "Repair your old computer"
 msgstr ""
-"{{< buttonLink href=\"/places\" >}}أصلِح حاسوبك القديم&nbsp;→{{< /buttonLink "
-">}}"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -405,13 +432,11 @@ msgstr ""
 "إليك قائمة بالفعاليات التي يمكنك أن تحصل فيها على مساعدة بخصوص لينكس. كما "
 "يمكنك أن تبحث عن [أماكن](/places/) تقدم المساعدة بصورة أكثر انتظامًا."
 
-#: content/events/_index.md:17
-msgid ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-"event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
-msgstr ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}أضِف فعاليتك&nbsp;"
-"→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#: content/events/_index.md:19
+#, fuzzy
+#| msgid "Add a place or event"
+msgid "Add your event"
+msgstr "أضِف مكانًا أو فعالية"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -439,15 +464,20 @@ msgstr ""
 "بمجرد اختيارك للتوزيعة، سيحتوي موقعها الإلكتروني على أدلة أكثر تفصيلاً يمكنك "
 "اتباعها."
 
-#: content/install.md:17
+#: content/install.md:19
+#, fuzzy
+#| msgid ""
+#| "{{< box severity=\"warning\" >}}Before you start, make sure to back up "
+#| "any important data from the computer you're about to reinstall!{{< /box "
+#| ">}}"
 msgid ""
-"{{< box severity=\"warning\" >}}Before you start, make sure to back up any "
-"important data from the computer you're about to reinstall!{{< /box >}}"
+"Before you start, make sure to back up any important data from the computer "
+"you're about to reinstall!"
 msgstr ""
 "{{< box severity=\"warning\" >}} قبل أن تبدأ، احرص على أن تنشئ نسخة احتياطية "
 "لأي بيانات مهمة على الحاسوب الذي توشك أن تعيد تنصيب نظامه!{{< /box >}}"
 
-#: content/install.md:20
+#: content/install.md:24
 msgid ""
 "**Download a new OS**{{< br >}} Download the operating system you want to "
 "install. Search for Linux distributions for beginners to get some "
@@ -456,13 +486,20 @@ msgstr ""
 "**نزّل نظام تشغيل جديد**{{< br >}} نزّل نظام التشغيل الذي ترغب في تنصيبه. ابحث "
 "عن توزيعات لينكس المناسبة للمبتدئين لتحصل على بعض المقترحات."
 
-#: content/install.md:23
+#: content/install.md:27
+#, fuzzy
+#| msgid ""
+#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
+#| "stick using a standard tool, such as Rufus. This will overwrite all data "
+#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
+#| "br >}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small "
+#| "btn_mt\" target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
-"USB stick, so make sure to back up the files you want to keep. {{< br >}} "
-"{{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" "
-"target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
+"USB stick, so make sure to back up the files you want to keep. {{< "
+"buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target="
+"\"_blank\" >}}Get Rufus{{< /buttonLink >}}"
 msgstr ""
 "**انسخه إلى مفتاح الناقل التسلسي العام (USB)**{{< br >}} انسخ نظام التشغيل "
 "إلى مفتاح الناقل التسلسي العام باستخدام أداة معيارية مثل Rufus. ستُصفَّر جميع "
@@ -471,7 +508,7 @@ msgstr ""
 "href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" "
 ">}}احصل على Rufus ←{{< /buttonLink >}}"
 
-#: content/install.md:29
+#: content/install.md:32
 msgid ""
 "**Boot and install on your computer**{{< br >}} Boot your computer from your "
 "USB stick. You will need to know the correct keyboard combination "
@@ -503,13 +540,9 @@ msgstr ""
 "والمبادرات التي يمكنك أن تحصل منها على مساعدة بخصوص لينكس بصورة منتظمة. ألقِ "
 "نظرة أيضًا على [الفعاليات](/events/)."
 
-#: content/places/_index.md:18
-msgid ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your repair "
-"collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#: content/places/_index.md:20
+msgid "Add your repair collective or other place"
 msgstr ""
-"{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}أضف مبادرتك "
-"للإصلاح أو مكانًا آخر&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -677,6 +710,66 @@ msgstr ""
 #: i18n/en.yaml:0
 msgid "Search…"
 msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Read more"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Publication time"
+msgstr ""
+
+#~ msgid ""
+#~ "But what if you could make your current one fast and secure again? {{< /"
+#~ "md >}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with "
+#~ "fresh new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+#~ msgstr ""
+#~ "ولكن، ماذا لو أمكنك جعل حاسوبك الحالي سريعًا وآمنًا من جديد؟ {{< /md >}}"
+#~ "{{< /div >}} {{< div >}}{{< md >}} ![استعمل حاسوبك القديم ولكن ببرمجيات "
+#~ "جديدة وحديثة.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
+
+#~ msgid ""
+#~ "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
+#~ "help&nbsp;you&nbsp;→{{< /buttonLink >}}"
+#~ msgstr ""
+#~ "{{< buttonLink class=\"large\" href=\"/places\" >}}ابحث عمن يساعدك&nbsp;"
+#~ "→{{< /buttonLink >}}"
+
+#~ msgid ""
+#~ "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
+#~ "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#~ msgstr ""
+#~ "{{< p >}}{{< buttonLink href=\"/contribute\" >}}سجّل مبادرتك للإصلاح&nbsp;"
+#~ "→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#~ msgid ""
+#~ "**User control**{{< br >}} You are in control of the software, not "
+#~ "companies. Use your computer how you want, for as long as you want."
+#~ msgstr ""
+#~ "**التحكم للمستخدم**{{< br >}} أنت من يتحكم في البرنامج، لا الشركات. "
+#~ "استعمل حاسوبك كيفما تشاء، وللمدة التي تشاء."
+
+#~ msgid ""
+#~ "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
+#~ "buttonLink >}}"
+#~ msgstr ""
+#~ "{{< buttonLink href=\"/places\" >}}أصلِح حاسوبك القديم&nbsp;→{{< /"
+#~ "buttonLink >}}"
+
+#~ msgid ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
+#~ "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+#~ msgstr ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}أضِف "
+#~ "فعاليتك&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
+
+#~ msgid ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
+#~ "repair collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /"
+#~ "div >}}"
+#~ msgstr ""
+#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}أضف مبادرتك "
+#~ "للإصلاح أو مكانًا آخر&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
 
 #~ msgid "start"
 #~ msgstr "البداية"
