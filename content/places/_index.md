@@ -13,7 +13,7 @@ Here is a list of repair cafes, independent shops, organizations, groups, and
 collectives where you can get help with Linux on a regular basis. Please note
 that the information here is submitted by the organizations themselves and is
 not evaluated by the campaign. Responsibility for a device is with the owner.
-For corrections or concerns, please [contact us](endof10@lists.posteo.de).
+For corrections or concerns, please [contact us](https://endof10.org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-use).
 
 {{< places >}}
 
