@@ -11,6 +11,7 @@ This campaign has been made possible by the enthusiastic contributions of the fo
 * Øjvind Fritjof Arnfred (Danish Translation)
 * Albert Astals Cid (Translation)
 * Tobias Bernard (GNOME Design Team)
+* Xavier Besnard (French Translation)
 * Joseph P. De Veaugh-Geiss (KDE Eco)
 * Tobias Diekershoff (Outreach Events)
 * Nico Düsing (Web Development)
