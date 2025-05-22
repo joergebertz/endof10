@@ -2,5 +2,21 @@
   <div>
     {{ .Inner | strings.TrimSpace | .Page.RenderString }}
   </div>
-  <div><img src="{{ .Get "img" }}" alt="{{ .Get "alt" }}"></div>
+  {{ if eq .Site.Language.Lang "en" }}
+    <div>
+      <img src="{{ .Get "img" }}" alt="{{ .Get "alt" }}">
+    </div>
+  {{ else }}
+    {{ $svg := "laptop-l10n" }}
+    {{ $class := print $svg "-icon" }}
+
+    {{ $fileContent := printf "/assets/img/%s.svg" $svg | readFile}}
+    {{ $freshNewSoftware := split (i18n "home.laptop.freshnewsoftware") "<br>" }}
+    {{ $oldcomputer := split (i18n "home.laptop.oldcomputer") "<br>" }}
+    {{ $modifiedSvg := replaceRE "FRESH NEW" (index $freshNewSoftware 0) $fileContent }}
+    {{ $modifiedSvg = replaceRE "SOFTWARE" (index $freshNewSoftware 1) $modifiedSvg }}
+    {{ $modifiedSvg = replaceRE "YOUR OLD" (index $oldcomputer 0) $modifiedSvg }}
+    {{ $modifiedSvg = replaceRE "COMPUTER" (index $oldcomputer 1) $modifiedSvg }}
+    {{ $modifiedSvg | safeHTML }}
+  {{ end }}
 </div>

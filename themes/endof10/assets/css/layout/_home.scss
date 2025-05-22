@@ -53,10 +53,15 @@ main > .home {
             transform: scale(1.1);
             margin: 2rem 0 0;
         }
+        svg {
+            width: 100%;
+            max-width: 30rem;
+        }
         p {
 			margin-bottom: 1.2em;
 			max-width: 17em;
         }
+
     }
 }
 
