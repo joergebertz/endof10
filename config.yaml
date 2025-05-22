@@ -19,6 +19,8 @@ i18n:
         - content/install.md
         - content/team.md
         - content/contribute.md
+      globs:
+        - content/press/*/index.md
   genToOtherDir: true
   others:
     - title
