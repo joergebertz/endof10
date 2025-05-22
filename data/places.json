@@ -1137,16 +1137,18 @@
     "openingHours": "Mo-Su 6:30am - 7pm",
     "estimatedCost": "£10"
   },
-{
+  {
     "name": "Blue Penguin Computing",
     "url": "https://www.blue-penguin-computing.co.uk",
     "addressLocality": "Sheffield",
     "addressRegion": "South Yorkshire",
-    "addressCountry": "GB",
+    "addressCountry": "UK",
+    "latitude": 53.38331,
+    "longitude": -1.466667,
     "email": "info@blue-penguin-computing.co.uk",
     "telephone": "+447826717832",
-    "openingHours": "Su 10-5, Mo-We 19-22, Th 19-22, Fr 9-12, Sa 19-22",
-    "estimatedCost": "£20 first hour, £5 qtr hour"
+    "openingHours": "Su, 10-5, Mo-Th, 19-22, Fr 9-12, 14-17, Sa, 19-22",
+    "estimatedCost": "£20 first hour, £5 qtr hour thereafter"
   },
   {
     "name": "Codemaker Limited",
