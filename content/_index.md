@@ -43,7 +43,9 @@ Sign up as repair collective
 
 {{< /div >}}
 
-{{< div class="spacer" />}}
+{{< div class="spacer" >}}
+
+{{< /div >}}
 
 ## **5 Reasons** to upgrade your old computer to Linux
 
