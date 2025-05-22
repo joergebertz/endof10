@@ -31,7 +31,7 @@ Find someone to help&nbsp;you
 
 [Install Linux yourself →](/install)
 
-{{< div class="card" >}}
+{{< card >}}
 
 Would you like to help others keep their computer alive after Windows&nbsp;10?
 
@@ -41,11 +41,9 @@ Sign up as repair collective
 
 {{< /buttonLink >}}
 
-{{< /div >}}
+{{< /card >}}
 
-{{< div class="spacer" >}}
-
-{{< /div >}}
+{{< spacer >}}
 
 ## **5 Reasons** to upgrade your old computer to Linux
 
