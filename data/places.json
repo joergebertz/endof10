@@ -1567,6 +1567,19 @@
     "estimatedCost": "Varies based on quantity, typically Free"
   },
   {
+    "name": "BYU-Idaho Linux and Open Source Team",
+    "streetAddress": "510 South Center Street room 347",
+    "postalCode": "83460",
+    "addressLocality": "Rexburg",
+    "addressRegion": "Idaho",
+    "addressCountry": "US",
+    "latitude": 43.81472,
+    "longitude":  -111.78431,
+    "email": "bla19022@byui.edu",
+    "openingHours": "We 17:30-19:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name":"Cohoctah Computer Help",
     "url":"https://www.facebook.com/profile.php?id=61557567477223",
     "streetAddress":"4917 Bruff Road",
