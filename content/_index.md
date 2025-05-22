@@ -68,6 +68,12 @@ Sign up as repair collective
    Linux grants you the four freedoms of software. You are free to use, study, share, and
    improve the program, for as long as you wish. You are in control of your device.
 
+## Supporters
+
+These organizations have joined us in support of the compaign.
+
+{{< supporters >}}
+
 ## Convinced?
 
 Then find your closest repair cafe or independent computer shop
@@ -78,3 +84,5 @@ and enjoy your brand-new, old computer!
 Repair your old computer
 
 {{< /buttonLink >}}
+
+

@@ -1,0 +1,13 @@
+{{/*
+SPDX-FileCopyrightText: 2025 Carl Schwan <carl@carlschwan.eu>
+SPDX-License-Copyright: MIT
+*/}}
+
+{{ $svg := . }}
+{{ $class := print $svg "-icon" }}
+{{ $match := `<svg (.*?)>([\s\S]*)</svg>` }}
+
+{{ $replaceWith := printf `<svg class="%s" ${1}>${2}</svg>` $class }}
+{{ $fileContent := printf "/assets/img/%s.svg" $svg | readFile}}
+{{ $modifiedSvg := replaceRE $match $replaceWith $fileContent }}
+{{ return ($modifiedSvg | safeHTML) }}

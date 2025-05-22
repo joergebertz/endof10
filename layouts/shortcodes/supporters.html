@@ -1,0 +1,10 @@
+{{/*
+SPDX-FileCopyrightText: 2025 Carl Schwan <carl@carlschwan.eu>
+SPDX-License-Copyright: MIT
+*/}}
+
+<div class="supporters">
+{{ range .Site.Data.supporters }}
+  {{ partial "svg" .icon }}
+{{ end }}
+</div>

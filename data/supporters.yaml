@@ -1,0 +1,40 @@
+- name: anstiftung
+  icon: logos/anstiftung
+- name: Associazione LibreItalia
+  icon: logos/libreitalia
+- name: Debian
+  icon: logos/debian
+- name: /e/ foundation
+  icon: logos/efoundation
+- name: EU OS
+  icon: logos/euos
+- name: FOSS United Foundation
+  icon: logos/fossunited
+- name: GNOME
+  icon: logos/gnome
+- name: iFixit
+  icon: logos/ifixit
+- name: Italian Linux Society
+  icon: logos/italianlinuxsociety
+- name: KDE e.V.
+  icon: logos/kde
+- name: Kubunut Focus
+  icon: logos/kubuntufocus
+- name: Nextcloud
+  icon: logos/nextcloud
+- name: openSUSE
+  icon: logos/opensuse
+- name: Open Source Initiative
+  icon: logos/osi
+- name: Repair Cafe
+  icon: logos/repaircafe
+- name: Right to Repair Europe
+  icon: logos/righttorepaireurope
+- name: Runder Tisch Reparatur
+  icon: logos/rundertischreparatur
+- name: Software Freedom Conservancy
+  icon: logos/sfc
+- name: The Document Foundation
+  icon: logos/documentfoundation
+- name: Zorin OS
+  icon: logos/zorinos
