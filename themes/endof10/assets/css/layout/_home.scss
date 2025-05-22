@@ -56,12 +56,14 @@ main > .home {
         svg {
             width: 100%;
             max-width: 30rem;
+            font-weight: 800;
+            font-family: InterVariable, Helvetica, Roboto, sans-serif;
+            font-size: 2rem;
         }
         p {
-			margin-bottom: 1.2em;
-			max-width: 17em;
+            margin-bottom: 1.2em;
+            max-width: 17em;
         }
-
     }
 }
 
