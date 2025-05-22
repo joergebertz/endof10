@@ -65,7 +65,7 @@ main {
     h4,
     h5,
     h6 {
-    	max-width: 36rem;
+        max-width: 36rem;
         margin: 1.5em auto 1em;
         line-height: 1.2;
     }
@@ -115,12 +115,30 @@ ol:not(.breadcrumb-ol) {
             font-size: 1.3rem;
         }
     }
+    html[dir="rtl"] & {
+        /* For languages like arabic that write right to left */
+        padding: 0 5rem 0 0;
+        li {
+            text-align: right;
+            &:before {
+                right: -5rem;
+                left: 100%;
+            }
+        }
+    }
     @media (max-width: 30rem) {
         padding: 0 0 0 3rem;
         li:before {
             left: -3.5rem;
             width: 3rem;
             height: 3rem;
+        }
+        html[dir="rtl"] & {
+            /* For languages like arabic that write right to left */
+            padding: 0 3rem 0 0;
+            li:before {
+                right: -3.5rem;
+            }
         }
     }
 }
@@ -156,17 +174,17 @@ a:focus {
 
 // Centered layout for the top section on pages with a title/subtitle
 main {
-	h1 {
-		margin-bottom: 0.6em;
-		text-align: center;
-		max-width: 30rem;
-	}
-	h1 + time,
-	h1 + p,
-	h1 + p + p {
-		text-align: center;
-		max-width: 30rem;
-		display: block;
-		margin: 1em auto;
-	}
+    h1 {
+        margin-bottom: 0.6em;
+        text-align: center;
+        max-width: 30rem;
+    }
+    h1 + time,
+    h1 + p,
+    h1 + p + p {
+        text-align: center;
+        max-width: 30rem;
+        display: block;
+        margin: 1em auto;
+    }
 }

@@ -1,5 +1,5 @@
 <p>
   <a class="btn{{ with (.Get `class`) }} {{ . }}{{end}}" href="{{.Get `href` | relLangURL }}"{{ with (.Get `target`) }} target="{{ . }}"{{end}}>
-    {{ .Inner }}&nbsp;→
+    {{ .Inner }}&nbsp;{{ if eq site.Language.LanguageDirection `rtl` }}←{{ else }}→{{ end }}
   </a>
 </p>
