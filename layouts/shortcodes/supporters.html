@@ -4,7 +4,9 @@ SPDX-License-Copyright: MIT
 */}}
 
 <div class="supporters">
-{{ range .Site.Data.supporters }}
-  {{ partial "svg" .icon }}
-{{ end }}
+  {{ range .Site.Data.supporters }}
+    <a href="{{ .href }}">
+      {{ partial "svg" .icon }}
+    </a>
+  {{ end }}
 </div>

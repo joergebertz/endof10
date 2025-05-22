@@ -69,4 +69,7 @@ main > .home {
 	max-width: 30rem;
 	margin: 3rem auto 1rem auto;
 	justify-content: center;
+	a {
+		line-height: 0;
+	}
 }

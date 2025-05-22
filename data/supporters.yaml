@@ -1,40 +1,80 @@
 - name: anstiftung
   icon: logos/anstiftung
+  href: 'https://anstiftung.de/'
+
 - name: Associazione LibreItalia
   icon: logos/libreitalia
+  href: 'https://libreitalia.org/'
+
 - name: Debian
   icon: logos/debian
+  href: 'https://www.debian.org/'
+
 - name: /e/ foundation
   icon: logos/efoundation
+  href: 'https://e.foundation/'
+
 - name: EU OS
   icon: logos/euos
+  href: 'https://eu-os.eu/'
+
 - name: FOSS United Foundation
   icon: logos/fossunited
+  href: 'https://fossunited.org/'
+
 - name: GNOME
   icon: logos/gnome
+  href: 'https://www.gnome.org/'
+
 - name: iFixit
   icon: logos/ifixit
+  href: 'https://www.ifixit.com/'
+
 - name: Italian Linux Society
   icon: logos/italianlinuxsociety
+  href: 'https://www.ils.org/'
+
 - name: KDE e.V.
   icon: logos/kde
+  href: 'https://kde.org/'
+
 - name: Kubunut Focus
   icon: logos/kubuntufocus
+  href: 'https://kfocus.org/'
+
 - name: Nextcloud
   icon: logos/nextcloud
+  href: 'https://nextcloud.com/'
+
 - name: openSUSE
   icon: logos/opensuse
+  href: 'https://opensuse.org/'
+
 - name: Open Source Initiative
   icon: logos/osi
+  href: 'https://opensource.org/'
+
 - name: Repair Cafe
   icon: logos/repaircafe
+  href: 'https://www.repaircafe.org/'
+
 - name: Right to Repair Europe
   icon: logos/righttorepaireurope
+  href: 'https://repair.eu/'
+
 - name: Runder Tisch Reparatur
   icon: logos/rundertischreparatur
+  href: 'https://runder-tisch-reparatur.de/'
+
 - name: Software Freedom Conservancy
   icon: logos/sfc
+  href: 'https://sfconservancy.org/'
+
 - name: The Document Foundation
   icon: logos/documentfoundation
+  href: 'https://www.documentfoundation.org/'
+
 - name: Zorin OS
   icon: logos/zorinos
+  href: 'https://zorin.com/os/'
+
