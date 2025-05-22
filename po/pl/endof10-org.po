@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-21 02:03+0000\n"
+"POT-Creation-Date: 2025-05-22 02:03+0000\n"
 "PO-Revision-Date: 2025-05-17 08:10+0200\n"
 "Last-Translator: Grzegorz Szymaszek <gszymaszek@short.pl>\n"
 "Language-Team: Polish <kde-i18n-doc@kde.org>\n"
@@ -547,15 +547,16 @@ msgstr "Lokalizacje"
 
 #: content/places/_index.md:12
 msgid ""
-"Here is a list of repair cafes, independent shops, organizations, groups and "
-"collectives where you can get help with Linux on a regular basis. Also take "
-"a look at the [events](/events/)."
+"Here is a list of repair cafes, independent shops, organizations, groups, "
+"and collectives where you can get help with Linux on a regular basis. Please "
+"note that the information here is submitted by the organizations themselves "
+"and is not evaluated by the campaign. Responsibility for a device is with "
+"the owner. For corrections or concerns, please [contact us](https://endof10."
+"org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
+"use)."
 msgstr ""
-"Tutaj jest lista punktów naprawczych, niezależnych warsztatów, organizacji, "
-"grup i kolektywów, gdzie możesz uzyskać regularną pomoc z Linuksem. Zerknij "
-"również na [wydarzenia](/events/)."
 
-#: content/places/_index.md:20
+#: content/places/_index.md:22
 msgid "Add your repair collective or other place"
 msgstr ""
 
@@ -588,66 +589,70 @@ msgid "Tobias Bernard (GNOME Design Team)"
 msgstr "Tobias Bernard (Zespół projektowy GNOME)"
 
 #: content/team.md:14
+msgid "Xavier Besnard (French Translation)"
+msgstr ""
+
+#: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh‐Geiss (KDE Eco)"
 
-#: content/team.md:15
+#: content/team.md:16
 msgid "Tobias Diekershoff (Outreach Events)"
 msgstr ""
 
-#: content/team.md:16
+#: content/team.md:17
 msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (rozwój strony internetowej)"
 
-#: content/team.md:17
+#: content/team.md:18
 msgid "Matjaž Jeran (Slovenian Translation)"
 msgstr ""
 
-#: content/team.md:18
+#: content/team.md:19
 msgid "Jannick Kremer (German Translation)"
 msgstr ""
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (outreach, wydarzenia, uczenie się przez całe życie)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr ""
 
-#: content/team.md:21
+#: content/team.md:22
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (outreach)"
 
-#: content/team.md:22
+#: content/team.md:23
 msgid "Carl Schwan (Web Development)"
 msgstr ""
 
-#: content/team.md:23
+#: content/team.md:24
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (outreach w Ameryce Łacińskiej)"
 
-#: content/team.md:24
+#: content/team.md:25
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (KDE Opt Green)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (strona internetowa)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (outreach)"
 
-#: content/team.md:27
+#: content/team.md:28
 msgid "KDE Translation Teams"
 msgstr ""
 
-#: content/team.md:28
+#: content/team.md:29
 msgid "*and many more!*"
 msgstr ""
 
-#: content/team.md:30
+#: content/team.md:31
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "
@@ -732,6 +737,15 @@ msgstr ""
 #: i18n/en.yaml:0
 msgid "Publication time"
 msgstr ""
+
+#~ msgid ""
+#~ "Here is a list of repair cafes, independent shops, organizations, groups "
+#~ "and collectives where you can get help with Linux on a regular basis. "
+#~ "Also take a look at the [events](/events/)."
+#~ msgstr ""
+#~ "Tutaj jest lista punktów naprawczych, niezależnych warsztatów, "
+#~ "organizacji, grup i kolektywów, gdzie możesz uzyskać regularną pomoc "
+#~ "z Linuksem. Zerknij również na [wydarzenia](/events/)."
 
 #~ msgid ""
 #~ "But what if you could make your current one fast and secure again? {{< /"

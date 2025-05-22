@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-21 02:03+0000\n"
-"PO-Revision-Date: 2025-05-20 07:20+0200\n"
+"POT-Creation-Date: 2025-05-22 02:03+0000\n"
+"PO-Revision-Date: 2025-05-21 06:49+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -24,24 +24,20 @@ msgid ""
 "Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
 "fast, secure, and help is available to get you started."
 msgstr ""
+"Windows 10 se konča leta 2025. Ne kupujte novega računalnika – oživite "
+"svojega z Linuxom. Je hiter, varen in na voljo je pomoč za začetek."
 
 #: content/_index.md:0
 msgid "/laptop-thumbnail.png"
-msgstr ""
+msgstr "/laptop-thumbnail.png"
 
 #: content/_index.md:8
 msgid "Use your old computer but with fresh new software."
-msgstr ""
+msgstr "Uporabite svoj stari računalnik, a z novo programsko opremo."
 
 #: content/_index.md:10
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for "
-#| "Windows 10 ends on October 14, 2025."
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Podpora za Windows 10 "
-"se konča 14. oktobra 2025."
+msgstr "Podpora za Windows 10 se konča 14. oktobra 2025."
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -50,6 +46,7 @@ msgstr "Microsoft želi, da kupite nov računalnik."
 #: content/_index.md:14
 msgid "But what if you could make your current one fast and secure again?"
 msgstr ""
+"Kaj pa, če bi lahko svojega trenutnega spet naredili hitrega in varnega?"
 
 #: content/_index.md:18
 msgid ""
@@ -72,77 +69,55 @@ msgstr ""
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
-msgstr ""
+msgstr "Poiščite nekoga, ki vam bo pomagal"
 
 #: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
 msgstr "[Namestite Linux sami →](/install)"
 
 #: content/_index.md:36
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
 "Would you like to help others keep their computer alive after "
 "Windows&nbsp;10?"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}}Bi radi pomagali drugim ohraniti njihov "
-"računalnik pri življenju po sistemu Windows&nbsp;10?{{< /p >}}"
+"Bi radi pomagali drugim ohraniti njihov računalnik pri življenju po sistemu "
+"Windows&nbsp;10?"
 
 #: content/_index.md:40
 msgid "Sign up as repair collective"
-msgstr ""
+msgstr "Prijavite se kot kolektiv za popravila"
 
 #: content/_index.md:46
-#, fuzzy
-#| msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
 msgid "{{< div class=\"spacer\" />}}"
-msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
+msgstr "{{< div class=\"spacer\" />}}"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "**5 razlogov** za nadgradnjo vašega starega računalnika na Linux"
 
 #: content/_index.md:50
-#, fuzzy
-#| msgid ""
-#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
-#| "Repair cafes will often help you for free. Software updates are also "
-#| "free, forever. You can of course show your support for both with "
-#| "donations!"
 msgid ""
 "**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
 "of money, but several Linux operating systems are available for free. "
 "Software updates are also free, forever. You can of course show your support "
 "with donations!"
 msgstr ""
-"**Je bistveno cenejši**{{< br >}} Nov prenosnik stane veliko denarja. "
-"Popravljalnice vam bodo pogosto pomagale brezplačno. Posodobitve programske "
-"opreme so tudi brezplačne za vedno. Svojo podporo obema seveda lahko "
-"izrazite z donacijami!"
+"**Brez nove strojne opreme, brez stroškov licenciranja**{{< br >}} Nov "
+"prenosnik stane veliko denarja, vendar je več operacijskih sistemov Linux na "
+"voljo brezplačno. Posodobitve programske opreme so prav tako brezplačne, za "
+"vedno. Seveda lahko svojo podporo izkažete z donacijami!"
 
 #: content/_index.md:54
-#, fuzzy
-#| msgid ""
-#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
-#| "spyware nowadays, slowing down your computer and increasing your energy "
-#| "bill."
 msgid ""
 "**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
-"**Brez oglasov, brez vohunjenja**{{< br >}} Windows je dandanes opremljen z "
-"veliko oglasi in vohunsko programsko opremo, ki upočasnjuje vaš računalnik "
-"in povečuje vaš račun za energijo."
+"**Izboljšana zasebnost**{{< br >}} Sistem Windows je opremljen s številnimi "
+"oglasi in vohunsko programsko opremo. To upočasni vaš računalnik, omogoča "
+"podjetjem, da vohunijo za vami in povečuje vaše račune za energijo."
 
 #: content/_index.md:57
-#, fuzzy
-#| msgid ""
-#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
-#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
-#| "longer is a hugely effective way to reduce emissions."
 msgid ""
 "**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
@@ -151,22 +126,18 @@ msgid ""
 msgstr ""
 "**Dobro za planet**{{< br >}} Proizvodnja računalnika predstavlja 75+% "
 "emisij ogljika v njegovem življenjskem ciklu. Ohranjanje delujoče naprave "
-"dlje časa je zelo učinkovit način za zmanjšanje emisij."
+"dlje časa je zelo učinkovit način za zmanjšanje emisij. Z operacijskim "
+"sistemom Linux lahko svojo napravo uporabljate dlje."
 
 #: content/_index.md:61
-#, fuzzy
-#| msgid ""
-#| "**Community support**{{< br >}} If you have any issues with your "
-#| "computer, the local repair cafe and independent computer shop are there "
-#| "for you. You can find community support in online forums, too."
 msgid ""
 "**Community & Professional Support**{{< br >}} There are local repair cafes "
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
-"**Podpora skupnosti**{{< br >}} Če imate težave z računalnikom, sta vam na "
-"voljo lokalna popravljalnica in neodvisna računalniška trgovina. Podporo "
-"skupnosti lahko pogosto najdete tudi na spletnih forumih."
+"**Podpora skupnosti in strokovnjakov**{{< br >}} Na voljo so lokalni servisi "
+"in neodvisne profesionalne storitve ter računalniške trgovine, ki vam lahko "
+"nudijo pomoč. Podporo lahko najdete tudi na spletnih forumih."
 
 #: content/_index.md:65
 msgid ""
@@ -174,6 +145,9 @@ msgid ""
 "software. You are free to use, study, share, and improve the program, for as "
 "long as you wish. You are in control of your device."
 msgstr ""
+"**Boljši uporabniški nadzor**{{< br >}} Linux vam zagotavlja štiri "
+"svoboščine programske opreme. Program lahko uporabljate, preučujete, delite "
+"in izboljšujete, kolikor dolgo želite. Vi nadzorujete svojo napravo."
 
 #: content/_index.md:69
 msgid "Convinced?"
@@ -189,7 +163,7 @@ msgstr ""
 
 #: content/_index.md:76
 msgid "Repair your old computer"
-msgstr ""
+msgstr "Popravite svoj stari računalnik"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -451,10 +425,8 @@ msgstr ""
 "tudi [mesta](/places/), ki nudijo pomoč bolj redno."
 
 #: content/events/_index.md:19
-#, fuzzy
-#| msgid "Add a place or event"
 msgid "Add your event"
-msgstr "Dodajte mesto ali dogodek"
+msgstr "Dodajte vaš dogodek"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -483,18 +455,12 @@ msgstr ""
 "navodila, ki jim lahko sledite."
 
 #: content/install.md:19
-#, fuzzy
-#| msgid ""
-#| "{{< box severity=\"warning\" >}}Before you start, make sure to back up "
-#| "any important data from the computer you're about to reinstall!{{< /box "
-#| ">}}"
 msgid ""
 "Before you start, make sure to back up any important data from the computer "
 "you're about to reinstall!"
 msgstr ""
-"{{< box severity=\"warning\" >}}Preden začnete, poskrbite, da boste "
-"varnostno kopirali vse pomembne podatke iz računalnika, kjer boste ponovno "
-"namestili operacijski sistem!{{< /box >}}"
+"Preden začnete, poskrbite, da boste varnostno skopirali vse pomembne podatke "
+"iz računalnika, ki ga boste ponovno namestili!"
 
 #: content/install.md:24
 msgid ""
@@ -507,13 +473,6 @@ msgstr ""
 "začetnike."
 
 #: content/install.md:27
-#, fuzzy
-#| msgid ""
-#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
-#| "stick using a standard tool, such as Rufus. This will overwrite all data "
-#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
-#| "br >}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small "
-#| "btn_mt\" target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -523,10 +482,9 @@ msgid ""
 msgstr ""
 "**Priprava USB ključa**{{< br >}} Napišite operacijski sistem na USB ključ z "
 "uporabo standardnega orodja, kot je Rufus. To bo prepisalo vse podatke na "
-"USB ključek, zato poskrbite za varnostno kopijo datotek, ki jih želite "
-"obdržati. {{< br >}} {{< buttonLink href=\"https://rufus.ie/en/\" class="
-"\"btn_small btn_mt\" target=\"_blank\" >}}Pridobite Rufus →{{< /buttonLink "
-">}}"
+"USB ključek, zato zagotovite varnostno kopijo datotek, ki jih želite "
+"obdržati. {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small "
+"btn_mt\" target=\"_blank\" >}}Pridobite Rufus{{< /buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -551,17 +509,18 @@ msgstr "Mesta"
 
 #: content/places/_index.md:12
 msgid ""
-"Here is a list of repair cafes, independent shops, organizations, groups and "
-"collectives where you can get help with Linux on a regular basis. Also take "
-"a look at the [events](/events/)."
+"Here is a list of repair cafes, independent shops, organizations, groups, "
+"and collectives where you can get help with Linux on a regular basis. Please "
+"note that the information here is submitted by the organizations themselves "
+"and is not evaluated by the campaign. Responsibility for a device is with "
+"the owner. For corrections or concerns, please [contact us](https://endof10."
+"org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
+"use)."
 msgstr ""
-"Tukaj je seznam servisnih kavarn, neodvisnih delavnic, organizacij, skupin "
-"in kolektivov, kjer lahko redno dobite pomoč pri Linuxu. Oglejte si tudi "
-"[dogodke](/events/)."
 
-#: content/places/_index.md:20
+#: content/places/_index.md:22
 msgid "Add your repair collective or other place"
-msgstr ""
+msgstr "Dodajte svoj servisni kolektiv ali drug kraj"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -592,68 +551,74 @@ msgid "Tobias Bernard (GNOME Design Team)"
 msgstr "Tobias Bernard (Ekipa GNOME Design)"
 
 #: content/team.md:14
+#, fuzzy
+#| msgid "Jannick Kremer (German Translation)"
+msgid "Xavier Besnard (French Translation)"
+msgstr "Jannick Kremer (Prevod v nemščino)"
+
+#: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
-#: content/team.md:15
+#: content/team.md:16
 msgid "Tobias Diekershoff (Outreach Events)"
 msgstr "Tobias Diekershoff (Dogodki ozaveščanja)"
 
-#: content/team.md:16
+#: content/team.md:17
 msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (Spletni razvoj)"
 
-#: content/team.md:17
+#: content/team.md:18
 msgid "Matjaž Jeran (Slovenian Translation)"
 msgstr "Matjaž Jeran (Prevod v slovenščino)"
 
-#: content/team.md:18
+#: content/team.md:19
 msgid "Jannick Kremer (German Translation)"
 msgstr "Jannick Kremer (Prevod v nemščino)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (Ozaveščanje, Dogodki, Vseživljenjsko učenje)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr ""
 "Harald Reingruber (Kavarna s popravljalnico in podpornik prostega in "
 "odprtokodnega programja)"
 
-#: content/team.md:21
+#: content/team.md:22
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (Ozaveščanje)"
 
-#: content/team.md:22
+#: content/team.md:23
 msgid "Carl Schwan (Web Development)"
 msgstr "Carl Schwan (Spletni razvoj)"
 
-#: content/team.md:23
+#: content/team.md:24
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (Ozaveščanje Latinska Amerika)"
 
-#: content/team.md:24
+#: content/team.md:25
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (KDE's Opt Green)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (Spletišče)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Ozaveščanje)"
 
-#: content/team.md:27
+#: content/team.md:28
 msgid "KDE Translation Teams"
 msgstr "Ekipe prevajanja KDE"
 
-#: content/team.md:28
+#: content/team.md:29
 msgid "*and many more!*"
 msgstr "*in še mnogo več!*"
 
-#: content/team.md:30
+#: content/team.md:31
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "
@@ -735,11 +700,20 @@ msgstr "Išči…"
 
 #: i18n/en.yaml:0
 msgid "Read more"
-msgstr ""
+msgstr "Preberite več"
 
 #: i18n/en.yaml:0
 msgid "Publication time"
-msgstr ""
+msgstr "Čas objave"
+
+#~ msgid ""
+#~ "Here is a list of repair cafes, independent shops, organizations, groups "
+#~ "and collectives where you can get help with Linux on a regular basis. "
+#~ "Also take a look at the [events](/events/)."
+#~ msgstr ""
+#~ "Tukaj je seznam servisnih kavarn, neodvisnih delavnic, organizacij, "
+#~ "skupin in kolektivov, kjer lahko redno dobite pomoč pri Linuxu. Oglejte "
+#~ "si tudi [dogodke](/events/)."
 
 #~ msgid ""
 #~ "But what if you could make your current one fast and secure again? {{< /"

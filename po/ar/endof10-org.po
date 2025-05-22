@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-21 02:03+0000\n"
-"PO-Revision-Date: 2025-05-19 18:18+0400\n"
+"POT-Creation-Date: 2025-05-22 02:03+0000\n"
+"PO-Revision-Date: 2025-05-21 18:08+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -25,24 +25,20 @@ msgid ""
 "Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
 "fast, secure, and help is available to get you started."
 msgstr ""
+"ينتهي العمل بنظام ويندوز 10 في عام 2025. لا تشترِ حاسوبًا جديدًا - أعِد إحياء "
+"حاسوبك باستخدام لينكس. إنه سريع وآمن، والمساعدة متوفرة لمساعدتك على البدء."
 
 #: content/_index.md:0
 msgid "/laptop-thumbnail.png"
-msgstr ""
+msgstr "/laptop-thumbnail.png"
 
 #: content/_index.md:8
 msgid "Use your old computer but with fresh new software."
-msgstr ""
+msgstr "استعمل حاسوبك القديم ولكن ببرمجيات جديدة وحديثة"
 
 #: content/_index.md:10
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for "
-#| "Windows 10 ends on October 14, 2025."
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} سينتهي دعم ويندوز 10 "
-"في الرابع عشر من أكتوبر 2025."
+msgstr "سينتهي دعم ويندوز 10 في الرابع عشر من أكتوبر 2025."
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -50,7 +46,7 @@ msgstr "ترغب مايكروسوفت في أن تشتري حاسوبًا جدي
 
 #: content/_index.md:14
 msgid "But what if you could make your current one fast and secure again?"
-msgstr ""
+msgstr "ولكن، ماذا لو أمكنك جعل حاسوبك الحالي سريعًا وآمنًا من جديد؟"
 
 #: content/_index.md:18
 msgid ""
@@ -71,75 +67,52 @@ msgstr ""
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
-msgstr ""
+msgstr "اعثر على شخص ما لمساعدتك"
 
 #: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
 msgstr "[نصّب لينكس بنفسك →](/install)"
 
 #: content/_index.md:36
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
 "Would you like to help others keep their computer alive after "
 "Windows&nbsp;10?"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}}هل تود أن تساعد الآخرين ليبقوا حواسيبهم "
-"عاملة بعد توقف دعم ويندوز&nbsp;10؟{{< /p >}}"
+"هل تود أن تساعد الآخرين ليبقوا حواسيبهم عاملة بعد توقف دعم ويندوز&nbsp;10؟"
 
 #: content/_index.md:40
 msgid "Sign up as repair collective"
-msgstr ""
+msgstr "سجّل مبادرتك للإصلاح"
 
 #: content/_index.md:46
-#, fuzzy
-#| msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
 msgid "{{< div class=\"spacer\" />}}"
-msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
+msgstr "{{< div class=\"spacer\" />}}"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "**خمسة أسباب** تدعوك لترقية حاسوبك القديم إلى لينكس"
 
 #: content/_index.md:50
-#, fuzzy
-#| msgid ""
-#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
-#| "Repair cafes will often help you for free. Software updates are also "
-#| "free, forever. You can of course show your support for both with "
-#| "donations!"
 msgid ""
 "**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
 "of money, but several Linux operating systems are available for free. "
 "Software updates are also free, forever. You can of course show your support "
 "with donations!"
 msgstr ""
-"**أقل كلفةً بكثير**{{< br >}} يُكلّف الحاسوب المحمول الجديد مالًا وفيرًا، وأما "
-"مقاهي الإصلاح فغالبًا ما تساعدك مجانًا. كما أن تحديثات البرامج مجانية هي "
-"الأخرى، وإلى الأبد، وبالطبع يمكنك أن تُعرب عن دعمك لكليهما بالتبرع!"
+"**لا أجهزة جديدة، ولا تكاليف تراخيص**{{< br >}} يُكلّف الحاسوب المحمول الجديد "
+"مبلغًا كبيرًا، لكنّ العديد من أنظمة تشغيل لينكس متوفرة مجانًا. تحديثات البرامج "
+"مجانية أيضاً وإلى الأبد. يمكنك طبعًا إظهار دعمك بالتبرعات!"
 
 #: content/_index.md:54
-#, fuzzy
-#| msgid ""
-#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
-#| "spyware nowadays, slowing down your computer and increasing your energy "
-#| "bill."
 msgid ""
 "**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
-"**لا إعلانات ولا تجسس**{{< br >}} يأتي ويندوز في أيامنا هذه مثقلًا بالإعلانات "
-"وبرامج التجسس، مما يُبطئ حاسوبك ويرفع فاتورة استهلاكك للطاقة."
+"**خصوصية معززة**{{< br >}} يأتي ويندوز مثقلًا بالإعلانات وبرامج التجسس، مما "
+"يُبطئ حاسوبك ويجعل الشركات تتجسس عليك؛ ويرفع فاتورة استهلاكك للطاقة."
 
 #: content/_index.md:57
-#, fuzzy
-#| msgid ""
-#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
-#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
-#| "longer is a hugely effective way to reduce emissions."
 msgid ""
 "**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
@@ -148,22 +121,18 @@ msgid ""
 msgstr ""
 "**نافعٌ لكوكبنا**{{< br >}} يستأثر إنتاج الحاسوب الواحد بأكثر من 75٪ من "
 "انبعاثات الكربون طوال دورة حياته، لذا فإن إبقاءك على جهاز صالح للعمل مدة "
-"أطول يُعدّ وسيلة فعّالة لخفض الانبعاثات."
+"أطول يُعدّ وسيلة فعّالة لخفض الانبعاثات. مع نظام التشغيل لينكس يمكنك استخدام "
+"جهازك لفترة أطول."
 
 #: content/_index.md:61
-#, fuzzy
-#| msgid ""
-#| "**Community support**{{< br >}} If you have any issues with your "
-#| "computer, the local repair cafe and independent computer shop are there "
-#| "for you. You can find community support in online forums, too."
 msgid ""
 "**Community & Professional Support**{{< br >}} There are local repair cafes "
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
-"**دعمٌ مجتمعي**{{< br >}} إن واجهتك أي مشكلات في حاسوبك، تجد مقهى الإصلاح "
-"المحلي ومتجر الحواسيب المستقل في خدمتك. كما يمكنك أن تلتمس الدعم المجتمعي في "
-"المنتديات المتوفرة عبر الإنترنت."
+"**دعمٌ مجتمعي ومحترف**{{< br >}} إن واجهتك أي مشكلات في حاسوبك، ستجد محلات "
+"إصلاح محلية ومؤسسة احترافية في خدمتك. إضافة إلى الدعم في المنتديات "
+"الإلكترونية."
 
 #: content/_index.md:65
 msgid ""
@@ -171,6 +140,9 @@ msgid ""
 "software. You are free to use, study, share, and improve the program, for as "
 "long as you wish. You are in control of your device."
 msgstr ""
+"**تحكم أفضل**{{< br >}} يمنحك لينكس الحريات الأربع للبرامج. فأنت حر في "
+"استخدام البرنامج ودراسته ومشاركته وتحسينه طالما رغبت في ذلك. أنت المتحكم في "
+"جهازك."
 
 #: content/_index.md:69
 msgid "Convinced?"
@@ -186,7 +158,7 @@ msgstr ""
 
 #: content/_index.md:76
 msgid "Repair your old computer"
-msgstr ""
+msgstr "أصلح حاسوبك القديم"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -433,10 +405,8 @@ msgstr ""
 "يمكنك أن تبحث عن [أماكن](/places/) تقدم المساعدة بصورة أكثر انتظامًا."
 
 #: content/events/_index.md:19
-#, fuzzy
-#| msgid "Add a place or event"
 msgid "Add your event"
-msgstr "أضِف مكانًا أو فعالية"
+msgstr "أضِف فعاليتك"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -465,17 +435,12 @@ msgstr ""
 "اتباعها."
 
 #: content/install.md:19
-#, fuzzy
-#| msgid ""
-#| "{{< box severity=\"warning\" >}}Before you start, make sure to back up "
-#| "any important data from the computer you're about to reinstall!{{< /box "
-#| ">}}"
 msgid ""
 "Before you start, make sure to back up any important data from the computer "
 "you're about to reinstall!"
 msgstr ""
-"{{< box severity=\"warning\" >}} قبل أن تبدأ، احرص على أن تنشئ نسخة احتياطية "
-"لأي بيانات مهمة على الحاسوب الذي توشك أن تعيد تنصيب نظامه!{{< /box >}}"
+"قبل أن تبدأ، احرص على أن تنشئ نسخة احتياطية لأي بيانات مهمة على الحاسوب الذي "
+"توشك أن تعيد تنصيب نظامه!"
 
 #: content/install.md:24
 msgid ""
@@ -487,13 +452,6 @@ msgstr ""
 "عن توزيعات لينكس المناسبة للمبتدئين لتحصل على بعض المقترحات."
 
 #: content/install.md:27
-#, fuzzy
-#| msgid ""
-#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
-#| "stick using a standard tool, such as Rufus. This will overwrite all data "
-#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
-#| "br >}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small "
-#| "btn_mt\" target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -501,12 +459,11 @@ msgid ""
 "buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target="
 "\"_blank\" >}}Get Rufus{{< /buttonLink >}}"
 msgstr ""
-"**انسخه إلى مفتاح الناقل التسلسي العام (USB)**{{< br >}} انسخ نظام التشغيل "
-"إلى مفتاح الناقل التسلسي العام باستخدام أداة معيارية مثل Rufus. ستُصفَّر جميع "
-"البيانات المخزنة على مفتاح الناقل التسلسي العام جراء هذه العملية، لذا احرص "
-"على أن تنسخ أي ملفات تود الاحتفاظ بها احتياطيًا. {{< br >}} {{< buttonLink "
-"href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" "
-">}}احصل على Rufus ←{{< /buttonLink >}}"
+"**انسخه إلى فلاشة يو اس بي **{{< br >}} انسخ نظام التشغيل إلى فلاشة يو اس بي "
+"باستخدام أداة معيارية مثل Rufus. ستُصفَّر جميع البيانات المخزنة على فلاشة يو اس "
+"بي جراء هذه العملية، لذا احرص على أن تنسخ أي ملفات تود الاحتفاظ بها "
+"احتياطيًا. {{}} {{< buttonLink href=\"https://rufus.ie/en/\" class="
+"\"btn_small btn_mt\" target=\"_blank\" >}}احصل على Rufus {{< /buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -532,17 +489,18 @@ msgstr "الأماكن"
 
 #: content/places/_index.md:12
 msgid ""
-"Here is a list of repair cafes, independent shops, organizations, groups and "
-"collectives where you can get help with Linux on a regular basis. Also take "
-"a look at the [events](/events/)."
+"Here is a list of repair cafes, independent shops, organizations, groups, "
+"and collectives where you can get help with Linux on a regular basis. Please "
+"note that the information here is submitted by the organizations themselves "
+"and is not evaluated by the campaign. Responsibility for a device is with "
+"the owner. For corrections or concerns, please [contact us](https://endof10."
+"org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
+"use)."
 msgstr ""
-"إليك قائمة بمقاهي الإصلاح، والمتاجر المستقلة، والمنظمات، والمجموعات، "
-"والمبادرات التي يمكنك أن تحصل منها على مساعدة بخصوص لينكس بصورة منتظمة. ألقِ "
-"نظرة أيضًا على [الفعاليات](/events/)."
 
-#: content/places/_index.md:20
+#: content/places/_index.md:22
 msgid "Add your repair collective or other place"
-msgstr ""
+msgstr "أضف مكان الإصلاح أو أي مكان آخر"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -571,68 +529,72 @@ msgid "Tobias Bernard (GNOME Design Team)"
 msgstr "توبياس برنارد (فريق تصميم جنوم)"
 
 #: content/team.md:14
+#, fuzzy
+#| msgid "Jannick Kremer (German Translation)"
+msgid "Xavier Besnard (French Translation)"
+msgstr "يانيك كريمر (الترجمة الألمانية)"
+
+#: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "جوزيف پ. دي فو-جايس (مبادرة كِيدِي البيئية KDE Eco)"
 
-#: content/team.md:15
+#: content/team.md:16
 msgid "Tobias Diekershoff (Outreach Events)"
 msgstr "توبياس ديكرشوف (فعاليات التواصل)"
 
-#: content/team.md:16
+#: content/team.md:17
 msgid "Nico Düsing (Web Development)"
 msgstr "نيكو دوزينغ (تطوير الوِب)"
 
-#: content/team.md:17
-#, fuzzy
-#| msgid "Jannick Kremer (German Translation)"
-msgid "Matjaž Jeran (Slovenian Translation)"
-msgstr "يانيك كريمر (الترجمة الألمانية)"
-
 #: content/team.md:18
+msgid "Matjaž Jeran (Slovenian Translation)"
+msgstr "ماتياز ييران (ترجمة سلوفينية)"
+
+#: content/team.md:19
 msgid "Jannick Kremer (German Translation)"
 msgstr "يانيك كريمر (الترجمة الألمانية)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "بيتينا لويس (التوعية، والفعاليات، والتعلم المستمر)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr "هارالد رينجروبر (مقهى الإصلاح وداعم البرمجيات الحرة والمفتوحة المصدر)"
 
-#: content/team.md:21
+#: content/team.md:22
 msgid "Bernard Sadaka (Outreach)"
 msgstr "برنار صدقه (التواصل)"
 
-#: content/team.md:22
+#: content/team.md:23
 msgid "Carl Schwan (Web Development)"
 msgstr "كارل شوان (تطوير الوِب)"
 
-#: content/team.md:23
+#: content/team.md:24
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "كارولينا سيلفا رودي (التواصل في أمريكا اللاتينية)"
 
-#: content/team.md:24
+#: content/team.md:25
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "نيكول تيل (مبادرة Opt Green من كِيدِي)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Geoffrey Teale (Website)"
 msgstr "جيفري تيل (موقع الوِب)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "جيراردو زاموديو (التواصل)"
 
-#: content/team.md:27
+#: content/team.md:28
 msgid "KDE Translation Teams"
 msgstr "فرق ترجمة كِيدِي"
 
-#: content/team.md:28
+#: content/team.md:29
 msgid "*and many more!*"
-msgstr ""
+msgstr "*وغيرها الكثير!*"
 
-#: content/team.md:30
+#: content/team.md:31
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "
@@ -709,15 +671,24 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "Search…"
-msgstr ""
+msgstr "ابحث…"
 
 #: i18n/en.yaml:0
 msgid "Read more"
-msgstr ""
+msgstr "اقرأ المزيد"
 
 #: i18n/en.yaml:0
 msgid "Publication time"
-msgstr ""
+msgstr "وقت النشر"
+
+#~ msgid ""
+#~ "Here is a list of repair cafes, independent shops, organizations, groups "
+#~ "and collectives where you can get help with Linux on a regular basis. "
+#~ "Also take a look at the [events](/events/)."
+#~ msgstr ""
+#~ "إليك قائمة بمقاهي الإصلاح، والمتاجر المستقلة، والمنظمات، والمجموعات، "
+#~ "والمبادرات التي يمكنك أن تحصل منها على مساعدة بخصوص لينكس بصورة منتظمة. "
+#~ "ألقِ نظرة أيضًا على [الفعاليات](/events/)."
 
 #~ msgid ""
 #~ "But what if you could make your current one fast and secure again? {{< /"

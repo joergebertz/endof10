@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-21 02:03+0000\n"
-"PO-Revision-Date: 2025-05-20 14:26+0300\n"
+"POT-Creation-Date: 2025-05-22 02:03+0000\n"
+"PO-Revision-Date: 2025-05-21 08:13+0300\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -25,24 +25,21 @@ msgid ""
 "Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
 "fast, secure, and help is available to get you started."
 msgstr ""
+"Поддержка Windows 10 прекращается в 2025 году. Дайте вторую жизнь своему "
+"компьютеру, используя Linux, а не покупайте новый. Это быстро, безопасно, и "
+"всегда можно получить помощь, чтобы начать."
 
 #: content/_index.md:0
 msgid "/laptop-thumbnail.png"
-msgstr ""
+msgstr "/laptop-thumbnail.png"
 
 #: content/_index.md:8
 msgid "Use your old computer but with fresh new software."
-msgstr ""
+msgstr "Используйте свой старый компьютер, но с новой системой."
 
 #: content/_index.md:10
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for "
-#| "Windows 10 ends on October 14, 2025."
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Поддержка Windows 10 "
-"прекращается начиная с 14 октября 2025 года."
+msgstr "Поддержка Windows 10 прекращается начиная с 14 октября 2025 года."
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -50,7 +47,7 @@ msgstr "Корпорация Microsoft хочет, чтобы вы купили 
 
 #: content/_index.md:14
 msgid "But what if you could make your current one fast and secure again?"
-msgstr ""
+msgstr "А что, если есть возможность сделать его снова безопасным и быстрым?"
 
 #: content/_index.md:18
 msgid ""
@@ -73,103 +70,77 @@ msgstr ""
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
-msgstr ""
+msgstr "Найти того, кто поможет"
 
 #: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
 msgstr "[Установить Linux самостоятельно&nbsp;→](/install)"
 
 #: content/_index.md:36
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
 "Would you like to help others keep their computer alive after "
 "Windows&nbsp;10?"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}}Хотите помочь другим сохранить "
-"работоспособность их компьютеров после окончания поддержки Windows&nbsp;10?"
-"{{< /p >}}"
+"Хотите помочь другим сохранить работоспособность их компьютеров после "
+"окончания поддержки Windows&nbsp;10?"
 
 #: content/_index.md:40
 msgid "Sign up as repair collective"
-msgstr ""
+msgstr "Зарегистрироваться в качестве сервиса по ремонту"
 
 #: content/_index.md:46
-#, fuzzy
-#| msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
 msgid "{{< div class=\"spacer\" />}}"
-msgstr "{{< div class=\"spacer\" >}} {{< /div >}}"
+msgstr "{{< div class=\"spacer\" >}}"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "**5 причин** обновить свой старый компьютер использованием Linux"
 
 #: content/_index.md:50
-#, fuzzy
-#| msgid ""
-#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
-#| "Repair cafes will often help you for free. Software updates are also "
-#| "free, forever. You can of course show your support for both with "
-#| "donations!"
 msgid ""
 "**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
 "of money, but several Linux operating systems are available for free. "
 "Software updates are also free, forever. You can of course show your support "
 "with donations!"
 msgstr ""
-"**Экономия**{{< br >}} Новый компьютер дорого, а в ремонтных кафе часто "
-"помогают бесплатно. Обновления программного обеспечения тоже всегда "
-"бесплатны, но, конечно же, вы всегда можете поддержать сообщество своими "
-"пожертвованиями."
+"**Не нужно покупать новое оборудование и ПО**{{< br >}} Новый компьютер "
+"дорого, а многие версии Linux распространяются бесплатно. Обновления "
+"программного обеспечения также бесплатны — навсегда. Но, конечно же, вы "
+"всегда можете поддержать сообщество своими пожертвованиями."
 
 #: content/_index.md:54
-#, fuzzy
-#| msgid ""
-#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
-#| "spyware nowadays, slowing down your computer and increasing your energy "
-#| "bill."
 msgid ""
 "**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
-"**Без рекламы и передачи телеметрии**{{< br >}} В современных версиях "
-"Windows полно рекламы и встроенных программ для передачи различных данных об "
-"использовании компьютера, что замедляет его работу компьютера и увеличивает "
-"расходы на электроэнергию."
+"**Повышенная конфиденциальность**{{< br >}} Windows содержит рекламу и "
+"встроенные программы для передачи различных данных об использовании "
+"компьютера. Это замедляет работу компьютера, позволяет компаниям собирать "
+"данные о пользователе и увеличивает потребление электроэнергии."
 
 #: content/_index.md:57
-#, fuzzy
-#| msgid ""
-#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
-#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
-#| "longer is a hugely effective way to reduce emissions."
 msgid ""
 "**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
 "is a hugely effective way to reduce emissions. With a Linux operating system "
 "you can use your device longer."
 msgstr ""
-"**Экологично для планеты**{{< br >}} На производство компьютеров приходит "
-"более 75% выбросов углекислого газа. Продление службы уже собранного "
-"компьютера — самый эффективнейший способ уменьшить эти выбросы."
+"**Экологично для планеты**{{< br >}} Производство компьютера отвечает за "
+"более чем 75 % выбросов углерода за весь срок службы устройства. Продление "
+"срока использования исправной техники — один из самых эффективных способов "
+"сократить выбросы. Операционная система Linux позволяет использовать "
+"устройство дольше."
 
 #: content/_index.md:61
-#, fuzzy
-#| msgid ""
-#| "**Community support**{{< br >}} If you have any issues with your "
-#| "computer, the local repair cafe and independent computer shop are there "
-#| "for you. You can find community support in online forums, too."
 msgid ""
 "**Community & Professional Support**{{< br >}} There are local repair cafes "
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
-"**Поддержка сообщества**{{< br >}} Если у вас возникнут проблемы с "
-"компьютером, местные ремонтные кафе и независимые компьютерные сервисы "
-"готовы помочь. Также поддержку можно найти на онлайн-форумах сообщества."
+"**Поддержка сообщества и специалистов**{{< br >}} Помощь можно получить в  "
+"ремонтных кафе, у независимых специалистов и в компьютерных мастерских. "
+"Поддержка также доступна на онлайн-форумах."
 
 #: content/_index.md:65
 msgid ""
@@ -177,6 +148,10 @@ msgid ""
 "software. You are free to use, study, share, and improve the program, for as "
 "long as you wish. You are in control of your device."
 msgstr ""
+"**Больше свободы у пользователя**{{< br >}} Linux предлагает следующие "
+"преимущества свободного ПО: право использовать, изучать, распространять и "
+"улучшать программы без ограничений по времени. Управление устройством "
+"остаётся в ваших руках."
 
 #: content/_index.md:69
 msgid "Convinced?"
@@ -192,7 +167,7 @@ msgstr ""
 
 #: content/_index.md:76
 msgid "Repair your old computer"
-msgstr ""
+msgstr "Обновить компьютер"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -453,10 +428,8 @@ msgstr ""
 "можете найти [места](/places/), где помощь оказывается на регулярной основе."
 
 #: content/events/_index.md:19
-#, fuzzy
-#| msgid "Add a place or event"
 msgid "Add your event"
-msgstr "Добавить событие или место"
+msgstr "Добавить своё событие"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -485,18 +458,12 @@ msgstr ""
 "руководства для установки."
 
 #: content/install.md:19
-#, fuzzy
-#| msgid ""
-#| "{{< box severity=\"warning\" >}}Before you start, make sure to back up "
-#| "any important data from the computer you're about to reinstall!{{< /box "
-#| ">}}"
 msgid ""
 "Before you start, make sure to back up any important data from the computer "
 "you're about to reinstall!"
 msgstr ""
-"{{< box severity=\"warning\" >}}Прежде чем начать, обязательно сделайте "
-"резервную копию всех важных данных с компьютера, систему на котором  "
-"собираетесь переустанавливать!{{< /box >}}"
+"Прежде чем начать, обязательно сделайте резервную копию всех важных данных с "
+"компьютера, систему на котором  собираетесь переустанавливать!"
 
 #: content/install.md:24
 msgid ""
@@ -509,13 +476,6 @@ msgstr ""
 "поможет найти подходящие варианты."
 
 #: content/install.md:27
-#, fuzzy
-#| msgid ""
-#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
-#| "stick using a standard tool, such as Rufus. This will overwrite all data "
-#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
-#| "br >}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small "
-#| "btn_mt\" target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -526,9 +486,9 @@ msgstr ""
 "**Запишите образ на флешку**{{< br >}} Чтобы записать образ  операционной "
 "системы на флешку вы можете использовать привычную программу, например "
 "Rufus. При этом все файлы на USB-накопителе будут перезаписаны, так что "
-"проверьте, что вы их скопировали на другой носитель информации. {{< br >}} "
-"{{< buttonLink href=\"http://rufus.ie/ru/\" class=\"btn_small btn_mt\" "
-"target=\"_blank\" >}}Скачать Rufus →{{< /buttonLink >}}"
+"проверьте, что вы их скопировали на другой носитель информации. {{< "
+"buttonLink href=\"http://rufus.ie/ru/\" class=\"btn_small btn_mt\" target="
+"\"_blank\" >}}Скачать Rufus{{< /buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -555,15 +515,16 @@ msgstr "Места"
 
 #: content/places/_index.md:12
 msgid ""
-"Here is a list of repair cafes, independent shops, organizations, groups and "
-"collectives where you can get help with Linux on a regular basis. Also take "
-"a look at the [events](/events/)."
+"Here is a list of repair cafes, independent shops, organizations, groups, "
+"and collectives where you can get help with Linux on a regular basis. Please "
+"note that the information here is submitted by the organizations themselves "
+"and is not evaluated by the campaign. Responsibility for a device is with "
+"the owner. For corrections or concerns, please [contact us](https://endof10."
+"org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
+"use)."
 msgstr ""
-"Вот список ремонтных кафе, независимых мастерских, организаций, групп и "
-"сообществ, где вы можете регулярно получать помощь с Linux. Также загляните "
-"на страницу с [мероприятиями](/events/)."
 
-#: content/places/_index.md:20
+#: content/places/_index.md:22
 msgid "Add your repair collective or other place"
 msgstr ""
 
@@ -596,67 +557,73 @@ msgid "Tobias Bernard (GNOME Design Team)"
 msgstr "Tobias Bernard (команда дизайнеров GNOME)"
 
 #: content/team.md:14
+#, fuzzy
+#| msgid "Jannick Kremer (German Translation)"
+msgid "Xavier Besnard (French Translation)"
+msgstr "Jannick Kremer (перевод на немецкий язык)"
+
+#: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (инициатива KDE Eco)"
 
-#: content/team.md:15
+#: content/team.md:16
 msgid "Tobias Diekershoff (Outreach Events)"
 msgstr "Tobias Diekershoff (мероприятия по продвижению)"
 
-#: content/team.md:16
+#: content/team.md:17
 msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (веб-разработка)"
 
-#: content/team.md:17
+#: content/team.md:18
 msgid "Matjaž Jeran (Slovenian Translation)"
 msgstr "Matjaž Jeran (перевод на словенский)"
 
-#: content/team.md:18
+#: content/team.md:19
 msgid "Jannick Kremer (German Translation)"
 msgstr "Jannick Kremer (перевод на немецкий язык)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr ""
 "Bettina Louis (продвижение, мероприятия, обучение на протяжении всей жизни)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr "Harald Reingruber (участник ремонтного кафе и сторонник свободного ПО)"
 
-#: content/team.md:21
+#: content/team.md:22
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (продвижение)"
 
-#: content/team.md:22
+#: content/team.md:23
 msgid "Carl Schwan (Web Development)"
 msgstr "Carl Schwan (веб-разработка)"
 
-#: content/team.md:23
+#: content/team.md:24
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (продвижение в странах Латинской Америки)"
 
-#: content/team.md:24
+#: content/team.md:25
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (инициатива KDE Opt Green)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (веб-сайт)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (продвижение)"
 
-#: content/team.md:27
+#: content/team.md:28
 msgid "KDE Translation Teams"
 msgstr "Команда переводчиков KDE"
 
-#: content/team.md:28
+#: content/team.md:29
 msgid "*and many more!*"
 msgstr "*и многие другие!*"
 
-#: content/team.md:30
+#: content/team.md:31
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "
@@ -739,11 +706,20 @@ msgstr "Поиск…"
 
 #: i18n/en.yaml:0
 msgid "Read more"
-msgstr ""
+msgstr "Дополнительно"
 
 #: i18n/en.yaml:0
 msgid "Publication time"
-msgstr ""
+msgstr "Время публикации"
+
+#~ msgid ""
+#~ "Here is a list of repair cafes, independent shops, organizations, groups "
+#~ "and collectives where you can get help with Linux on a regular basis. "
+#~ "Also take a look at the [events](/events/)."
+#~ msgstr ""
+#~ "Вот список ремонтных кафе, независимых мастерских, организаций, групп и "
+#~ "сообществ, где вы можете регулярно получать помощь с Linux. Также "
+#~ "загляните на страницу с [мероприятиями](/events/)."
 
 #~ msgid ""
 #~ "But what if you could make your current one fast and secure again? {{< /"
