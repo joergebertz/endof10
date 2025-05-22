@@ -35,15 +35,24 @@ On the other hand, when you choose Linux, you get everything you could ever want
 
 The End Of 10 campaign has identified 5 reasons to upgrade to Linux:
 
-1. No new hardware, no licensing costs. A new laptop costs a lot of money, but several Linux operating systems are available for free. Software updates are also free, forever. You can of course show your support with donations!
-
-2. You get enhanced privacy. Windows comes with lots of ads and spyware. This slows down your computer, lets companies spy on you, and increases your energy bills.
-
-3. It's good for the planet. Production of a computer accounts for 75+% of carbon emissions over its lifecycle, and yet we unnecessarily throw away working devices because they don't support certain software upgrades.
-
-4. You get community and professional support. If you have any issues with your computer, repair cafes and independent, professional services and computer shops are there for you. You can find comprehensive and enthusiastic community support online, too.
-
-5. You have better control as a user. Linux grants you the four freedoms of software: you are free to use, study, share, and improve the program, for as long as you wish.
+1. **No New Hardware, No Licensing Costs**{{< br >}}
+   A new laptop costs a lot of money, but several Linux operating systems 
+   are available for free. Software updates are also free, forever. You can
+   of course show your support with donations!
+2. **Enhanced Privacy**{{< br >}}
+   Windows comes with lots of ads and spyware. This slows down your computer,
+   lets companies spy on you, and increases your energy bills.
+3. **Good For The Planet**{{< br >}}
+   Production of a computer accounts for 75+% of carbon emissions over its lifecycle.
+   Keeping a functioning device longer is a hugely effective way to reduce emissions.
+   With a Linux operating system you can use your device longer.
+4. **Community & Professional Support**{{< br >}}
+   There are local repair cafes and independent, professional services and
+   computer shops available for providing you help. You can find support in online
+   forums, too.
+5. **Better User Control**{{< br >}}
+   Linux grants you the four freedoms of software. You are free to use, study, share, and
+   improve the program, for as long as you wish. You are in control of your device.
 
 If you're a gamer, you might be wondering: Can I still play my games on Linux? Yes, you can, and it has never been easier! Thousands of popular AAA games now run seamlessly on Linux and, in many cases, performance is equal to or even better than on Windows, especially on older hardware.
 
