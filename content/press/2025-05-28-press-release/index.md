@@ -31,7 +31,7 @@ Ironically, it just so happens that 14 October is also "[International E-Waste D
 
 But Microsoft really wants Windows 10 users to buy new hardware. In fact, the company has [pushed full-screen notifications](https://arstechnica.com/gadgets/2024/11/microsoft-pushes-full-screen-ads-for-copilot-pcs-on-windows-10-users/) onto users' screens encouraging them to do just that — even for computers that are able to upgrade to Windows 11. This means manufacturing and transporting hundreds of millions of new devices, and this is perhaps the biggest waste of all. Hardware production alone consumes copious amounts of energy and has a disproportionate carbon footprint, all of which is for absolutely nothing when a working device lands in the bin.
 
-On the other hand, when you choose Linux, you get everything you could ever want for daily use, and the same machine can be working for decades. Whether you need to work, run a company, stay connected, or relax, the software shipped with Linux is often beautiful, blazing fast, easy to use, and always under your control. Most concerns about Linux are now outdated or unfounded and your system will remain secure well beyond the end of W10 date at no cost.
+On the other hand, when you choose Linux, you get everything you could ever want for daily use, and the same machine can be working for decades. Whether you need to work, run a company, stay connected, or relax, the software shipped with Linux is often beautiful, blazing fast, easy to use, and always under your control. Most concerns about Linux are now outdated or unfounded and your system will remain secure well beyond the end of Windows 10 date at no cost.
 
 The End Of 10 campaign has identified 5 reasons to upgrade to Linux:
 
