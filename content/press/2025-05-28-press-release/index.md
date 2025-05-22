@@ -59,6 +59,7 @@ If you're a gamer, you might be wondering: Can I still play my games on Linux? Y
 There is a growing list of Free & Open Source Software and repair organizations supporting the campaign, including:
 
 * anstiftung
+* Associazione LibreItalia
 * Debian
 * /e/ Foundation
 * EU OS
@@ -67,6 +68,7 @@ There is a growing list of Free & Open Source Software and repair organizations 
 * iFixit
 * Italian Linux Society
 * KDE e.V.
+* KDE España
 * Kubuntu Focus
 * Nextcloud
 * openSUSE
