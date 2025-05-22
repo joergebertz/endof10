@@ -178,6 +178,14 @@ main {
         margin-bottom: 0.6em;
         text-align: center;
         max-width: 30rem;
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        align-items: center;
+
+        a.rss {
+            line-height: 0;
+        }
     }
     h1 + time,
     h1 + p,
