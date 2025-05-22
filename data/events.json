@@ -563,6 +563,23 @@
     "estimatedCost": "Gratuito"
   },
   {
+    "name": "Repair-Café von DIE LINKE Heidelberg",
+    "startDate": "2025-05-31T13:00:00+02:00",
+    "endDate": "2025-05-31T18:00:00+02:00",
+    "description": "Wir installieren gemeinsam Linux und lernen, wie man sich zurechtfindet. Erfahrene Linux-Nutzer*innen stehen dabei zur Seite. Immer am letzten Samstag im Monat; eintrudeln könnt ihr zwischen 13 und 17 Uhr. Das Repair-Café ist offen für Alle; es ist keine Mitgliedschaft nötig. We speak English, too.",
+    "inLanguage": "de",
+    "url": "https://dielinke-hd.de/",
+    "streetAddress": "Theodor-Körner-Str. 7",
+    "postalCode": "69115",
+    "addressLocality": "Heidelberg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 49.407741,
+    "longitude": 8.670941,
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Siebengebirge",
     "startDate": "2025-06-01T15:00:00+02:00",
     "endDate": "2025-06-01T18:00:00+02:00",
