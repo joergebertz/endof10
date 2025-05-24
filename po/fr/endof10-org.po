@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-23 02:02+0000\n"
-"PO-Revision-Date: 2025-05-21 08:41+0200\n"
+"PO-Revision-Date: 2025-05-23 08:16+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
 "Language: fr\n"
@@ -23,24 +23,21 @@ msgid ""
 "Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
 "fast, secure, and help is available to get you started."
 msgstr ""
+"La fin de vie de Windows 10 est annoncée en 2025. N'achetez pas un nouvel "
+"ordinateur — Donnez lui une seconde vie avec avec Linux. Linux est rapide, "
+"sécurisé et de l'aide est disponible pour vous aider à démarrer."
 
 #: content/_index.md:0
 msgid "/laptop-thumbnail.png"
-msgstr ""
+msgstr "/laptop-thumbnail.png"
 
 #: content/_index.md:8
 msgid "Use your old computer but with fresh new software."
-msgstr ""
+msgstr "Utilisez votre ancien ordinateur mais avec de tout nouveaux logiciels."
 
 #: content/_index.md:10
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for "
-#| "Windows 10 ends on October 14, 2025."
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} La prise en charge de "
-"Windows 10 se termine le 14 octobre 2025."
+msgstr "La prise en charge de Windows 10 se termine le 14 octobre 2025."
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -49,6 +46,8 @@ msgstr "Microsoft veut que vous achetiez un nouvel ordinateur."
 #: content/_index.md:14
 msgid "But what if you could make your current one fast and secure again?"
 msgstr ""
+"Mais que se passerait-il si vous pouviez rendre votre ordinateur actuel "
+"rapide et sécurisé à nouveau ?"
 
 #: content/_index.md:18
 msgid ""
@@ -72,71 +71,53 @@ msgstr ""
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
-msgstr ""
+msgstr "Trouvez quelqu'un pour vous aider"
 
 #: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
 msgstr "[Installez Linux par vous-même→](/install)"
 
 #: content/_index.md:36
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
 "Would you like to help others keep their computer alive after "
 "Windows&nbsp;10?"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}}Voulez-vous aider d'autres personnes à "
-"maintenir leur ordinateur en vie après Windows 10 ? {{< /p >}}"
+"Voulez-vous aider d'autres personnes à maintenir leur ordinateur en vie "
+"après la fin de Windows 10 ?"
 
 #: content/_index.md:40
 msgid "Sign up as repair collective"
-msgstr ""
+msgstr "Inscrivez-vous en tant que collectif de réparation"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "**5 raisons** de mettre à niveau votre ancien ordinateur vers Linux"
 
 #: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
-#, fuzzy
-#| msgid ""
-#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
-#| "Repair cafes will often help you for free. Software updates are also "
-#| "free, forever. You can of course show your support for both with "
-#| "donations!"
 msgid ""
 "**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
 "of money, but several Linux operating systems are available for free. "
 "Software updates are also free, forever. You can of course show your support "
 "with donations!"
 msgstr ""
-"**C'est vraiment bien moins cher**{{< br >}} Un nouvel ordinateur portable "
-"coûte beaucoup d'argent. Les cafés d'entraide vous aideront souvent "
-"gratuitement. Les mises à jour logicielles sont également gratuites, pour "
-"toujours. Vous pouvez bien sûr affirmer votre soutien aux deux par des dons !"
+"**Aucun nouveau matériel, aucun coût pour des licences**{{< br >}} Un nouvel "
+"ordinateur portable coûte beaucoup d'argent. Mais, de nombreux systèmes "
+"d'exploitation Linux sont disponibles gratuitement. Les mises à jour des "
+"logiciels le sont également et pour toujours. Vous pouvez bien sûr affirmer "
+"votre soutien par des dons !"
 
 #: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
-#, fuzzy
-#| msgid ""
-#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
-#| "spyware nowadays, slowing down your computer and increasing your energy "
-#| "bill."
 msgid ""
 "**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
-"**Aucune publicité, aucun espionnage**{{< br >}} Le système d'exploitation "
-"Windows est livré de nos jours, avec beaucoup de publicités et de logiciels "
-"espions, ralentissant votre ordinateur et augmentant votre facture d'énergie."
+"**Amélioration du respect de la vie privée**{{< br >}} Le système "
+"d'exploitation Windows est livré avec beaucoup de publicités et de logiciels "
+"espions. Ces derniers ralentissent votre ordinateur et augmentent votre "
+"facture d'énergie."
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
-#, fuzzy
-#| msgid ""
-#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
-#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
-#| "longer is a hugely effective way to reduce emissions."
 msgid ""
 "**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
@@ -146,23 +127,19 @@ msgstr ""
 "**Bon pour la planète**{{< br >}} La production d'un ordinateur représente "
 "plus de 75 % des émissions de carbone tout au long de son cycle de vie. Le "
 "maintien en fonction d'un ordinateur plus longtemps est un moyen extrêmement "
-"efficace de réduire les émissions."
+"efficace de réduire les émissions. A l'aide d'un système d'exploitation "
+"Linux, vous pourrez utiliser votre périphérique plus longtemps."
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
-#, fuzzy
-#| msgid ""
-#| "**Community support**{{< br >}} If you have any issues with your "
-#| "computer, the local repair cafe and independent computer shop are there "
-#| "for you. You can find community support in online forums, too."
 msgid ""
 "**Community & Professional Support**{{< br >}} There are local repair cafes "
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
-"**Assistance à la communauté**{{< br >}} Si vous rencontrez des problèmes "
-"avec votre ordinateur, le centre d'entraide local et la boutique "
-"indépendante d'ordinateurs sont là pour vous. Vous pouvez également souvent "
-"trouver de l'aide auprès de la communauté grâce aux forums en ligne."
+"**Aide par la communauté et par des professionnels**{{< br >} Des cafés "
+"locaux d'entraide, des services indépendants et professionnels, ainsi que "
+"des boutiques d'ordinateurs sont là pour vous fournir de l'aide. Vous pouvez "
+"également trouver de l'aide auprès des forums en ligne."
 
 #: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
 msgid ""
@@ -170,6 +147,10 @@ msgid ""
 "software. You are free to use, study, share, and improve the program, for as "
 "long as you wish. You are in control of your device."
 msgstr ""
+"**Meilleur contrôle des utilisateurs **{{< br >}} Linux vous accorde les "
+"quatre libertés des logiciels libres. Vous êtes libre d'utiliser, d'étudier, "
+"de partager et d'améliorer les programmes, aussi longtemps que vous le "
+"souhaitez. Vous avec un contrôle total sur votre périphérique."
 
 #: content/_index.md:69
 msgid "Supporters"
@@ -193,7 +174,7 @@ msgstr ""
 
 #: content/_index.md:82
 msgid "Repair your old computer"
-msgstr ""
+msgstr "Réparer votre vieil ordinateur"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -228,9 +209,9 @@ msgstr ""
 "Une description des informations dont nous avons besoin [pour les "
 "emplacements](https://invent.kde.org/websites/endof10-org#places) et [pour "
 "les évènements](https://invent.kde.org/websites/endof10-org#events) peut "
-"être trouvée dans le fichier « README » du référentiel Git. Veuillez envoyer "
-"les informations par courriel à l'adresse « endof10 [at] lists.posteo.de ». "
-"Si vous le pouvez, aidez-nous en fournissant ces informations au format "
+"être trouvée dans le fichier « README » du dépôt Git. Veuillez envoyer les "
+"informations par courriel à l'adresse « endof10 [at] lists.posteo.de ». Si "
+"vous le pouvez, aidez-nous en fournissant ces informations au format "
 "« JSON »."
 
 #: content/contribute.md:20
@@ -308,7 +289,7 @@ msgstr "\\<Vos idées\\>"
 #: content/contribute.md:38
 msgid "Which communication platforms does the End Of 10 campaign use?"
 msgstr ""
-"Quelles sont les plateformes de communication utilisées par la campagne "
+"Quelles sont les plate-formes de communication utilisées par la campagne "
 "« Fin de Windows 10 » ?"
 
 #: content/contribute.md:40
@@ -389,7 +370,7 @@ msgstr ""
 #: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
 msgstr ""
-"Pourquoi les distributions  \\<Kubuntu ou Neon\\> ne sont pas recommandées "
+"Pourquoi les distributions \\<Kubuntu ou Neon\\> ne sont pas recommandées "
 "sur le site Internet ?"
 
 #: content/contribute.md:71
@@ -408,7 +389,7 @@ msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
 "Est ce que être neutre vis-à-vis des distributions signifie-t-il que les "
-"communautés FOSS ne peuvent pas  faire la promotion de leur propre travail ?"
+"communautés FOSS ne peuvent pas faire la promotion de leur propre travail ?"
 
 #: content/contribute.md:75
 msgid ""
@@ -451,7 +432,7 @@ msgstr ""
 "Une communauté peut communiquer sur les réseaux sociaux sur « 10 raisons de "
 "passer aux distributions \\<Kubuntu ou Neon\\> » tout en incluant le hashtag "
 "« #EndOf10 ». Dans la liste de raisons, vous faites aussi la promotion de "
-"votre propre travail.  Cependant, il serait inacceptable d'être critique "
+"votre propre travail. Cependant, il serait inacceptable d'être critique "
 "envers toute autre distribution ou communauté « FOSS »."
 
 #: content/events/_index.md:0
@@ -473,10 +454,8 @@ msgid ""
 msgstr ""
 
 #: content/events/_index.md:24
-#, fuzzy
-#| msgid "Add a place or event"
 msgid "Add your event"
-msgstr "Ajouter un lieu ou un évènement"
+msgstr "Ajouter votre évènement"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -506,18 +485,13 @@ msgstr ""
 "vous fournira des guides plus détaillés que vous pourrez suivre."
 
 #: content/install.md:19
-#, fuzzy
-#| msgid ""
-#| "{{< box severity=\"warning\" >}}Before you start, make sure to back up "
-#| "any important data from the computer you're about to reinstall!{{< /box "
-#| ">}}"
 msgid ""
 "Before you start, make sure to back up any important data from the computer "
 "you're about to reinstall!"
 msgstr ""
-"{{< box severity=\"warning\" >}} Avant de commencer, veuillez vous assurez "
-"d'avoir sauvegarder toutes les données importantes de l'ordinateur que vous "
-"êtes sur le point de réinstaller ! {{< /box >}}"
+"Avant de commencer, veuillez vous assurez d'avoir enregistrer toutes les "
+"données importantes de l'ordinateur que vous êtes sur le point de "
+"réinstaller !"
 
 #: content/install.md:24
 msgid ""
@@ -531,13 +505,6 @@ msgstr ""
 "suggestions."
 
 #: content/install.md:27
-#, fuzzy
-#| msgid ""
-#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
-#| "stick using a standard tool, such as Rufus. This will overwrite all data "
-#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
-#| "br >}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small "
-#| "btn_mt\" target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -547,10 +514,10 @@ msgid ""
 msgstr ""
 "**Écrire sur une clé USB**{{< br >}} Écrivez votre système d'exploitation "
 "sur une clé USB à l'aide d'un outil standard, tel que Rufus. Cela écrasera "
-"toutes les données de la clé USB, alors veuillez vous assurer d'enregistrer "
-"tous les fichiers que vous souhaitez conserver. {{< br >}} {{< buttonLink "
-"href=\"https://rufus.ie/fr/\" class=\"btn_small btn_mt\" target=\"_blank\" "
-">}}Télécharger Rufus →{{< /buttonLink >}}"
+"toutes les données de la clé USB. Alors, veuillez vous assurer d'enregistrer "
+"tous les fichiers que vous souhaitez conserver. {{< buttonLink href="
+"\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
+"Obtenir Rufus{{< /buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -562,11 +529,11 @@ msgid ""
 msgstr ""
 "**Démarrez et installez sur votre ordinateur**{{< br >}} Démarrez votre "
 "ordinateur à partir d'une clé USB. Vous devrez connaître la bonne "
-"combinaison de touches de clavier au préalable. A partir de là, vous  "
-"écraserez tous les données de votre ordinateur. Aussi, veuillez vous  "
-"assurer d'avoir fait une archive des fichiers que vous souhaitez conserver. "
-"Veuillez suivre ensuite les instructions, et c'est parti ! Bienvenue sur "
-"votre nouvel et ancien ordinateur !"
+"combinaison de touches de clavier au préalable. A partir de là, vous "
+"écraserez tous les données de votre ordinateur. Aussi, veuillez vous assurer "
+"d'avoir fait une archive des fichiers que vous souhaitez conserver. Veuillez "
+"suivre ensuite les instructions, et c'est parti ! Bienvenue sur votre nouvel "
+"et ancien ordinateur !"
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
@@ -586,10 +553,18 @@ msgid ""
 "org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
 "use)."
 msgstr ""
+"Voici une liste de cafés d'entre-aide, de magasins indépendants, "
+"d'organisations, de groupes et de collectifs où vous pouvez obtenir de "
+"l'aide avec Linux sur une base régulière. Veuillez noter que les "
+"informations présentées ici sont fournies par les organisations elles-mêmes "
+"et ne sont pas vérifiées par la campagne. La responsabilité d'un "
+"périphérique incombe au propriétaire. Pour toute correction ou soucis, "
+"veuillez [nous contacter](https://endof10.org/contribute/#which-"
+"communication-platforms-does-the-end-of-10-campaign-use)."
 
 #: content/places/_index.md:22
 msgid "Add your repair collective or other place"
-msgstr ""
+msgstr "Ajouter votre collectif de réparation ou un autre endroit"
 
 #: content/press/2025-05-28-press-release/index.md:0
 msgid "The end (of Windows 10) is nigh!"
@@ -863,7 +838,7 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
-msgstr "Øjvind Fritjof Arnfred  (Traduction en Danois)"
+msgstr "Øjvind Fritjof Arnfred (Traduction en Danois)"
 
 #: content/team.md:12
 msgid "Albert Astals Cid (Translation)"
@@ -874,10 +849,8 @@ msgid "Tobias Bernard (GNOME Design Team)"
 msgstr "Tobias Bernard (Équipe de conception de GNOME)"
 
 #: content/team.md:14
-#, fuzzy
-#| msgid "Jannick Kremer (German Translation)"
 msgid "Xavier Besnard (French Translation)"
-msgstr "Jannick Kremer (Traduction en Allemand)"
+msgstr "Xavier Besnard (Translation en Français)"
 
 #: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
@@ -985,7 +958,7 @@ msgstr "En ligne ou hors ligne"
 
 #: i18n/en.yaml:0
 msgid "opening hours: "
-msgstr "Horaires d’ouverture :"
+msgstr "Horaires d'ouverture :"
 
 #: i18n/en.yaml:0
 msgid "The event starts at {{ . }}."
@@ -1024,11 +997,11 @@ msgstr "Rechercher..."
 
 #: i18n/en.yaml:0
 msgid "Read more"
-msgstr ""
+msgstr "En savoir plus"
 
 #: i18n/en.yaml:0
 msgid "Publication time"
-msgstr ""
+msgstr "Heure de publication"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"

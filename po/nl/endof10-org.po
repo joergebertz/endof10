@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-23 02:02+0000\n"
-"PO-Revision-Date: 2025-05-22 10:36+0200\n"
+"PO-Revision-Date: 2025-05-23 13:52+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -150,11 +150,12 @@ msgstr ""
 
 #: content/_index.md:69
 msgid "Supporters"
-msgstr ""
+msgstr "Supporters"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the compaign."
 msgstr ""
+"Deze organisaties doen met ons mee in de ondersteuning van de campagne."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -422,15 +423,6 @@ msgid "Events"
 msgstr "Evenementen"
 
 #: content/events/_index.md:12
-#, fuzzy
-#| msgid ""
-#| "Here is a list of repair cafes, independent shops, organizations, groups, "
-#| "and collectives where you can get help with Linux on a regular basis. "
-#| "Please note that the information here is submitted by the organizations "
-#| "themselves and is not evaluated by the campaign. Responsibility for a "
-#| "device is with the owner. For corrections or concerns, please [contact us]"
-#| "(https://endof10.org/contribute/#which-communication-platforms-does-the-"
-#| "end-of-10-campaign-use)."
 msgid ""
 "Here is a list of events where you can get help with Linux. You can also "
 "look for [places](/places/) that provide help more regularly. Please note "
@@ -439,13 +431,13 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
-"Hier is een lijst met reparatiecafés, onafhankelijke winkels, organisaties, "
-"groepen en collectieven waar u hulp kunt krijgen voor Linux op een reguliere "
-"basis. Merk op dat de informatie hier is opgegeven door de organisaties zelf "
-"en is niet geëvalueerd door de campagne. Verantwoordelijkheid voor een "
-"apparaat ligt bij de eigenaar. Voor correcties of bedenkingen, [neem contact "
-"met ons op](https://endof10.org/contribute/#which-communication-platforms-"
-"does-the-end-of-10-campaign-use)."
+"Hier is een lijst met bijeenkomsten waar u hulp kunt krijgen voor Linux. U "
+"kunt ook zoeken naar [plaatsen](/places/) die hulp leveren op een meer "
+"reguliere basis. Merk op dat de hier gegeven informatie door de "
+"organisatoren zelf is opgegeven en niet is geëvalueerd door de campagne. "
+"Verantwoordelijkheid voor een apparaat ligt bij de eigenaar. Voor correcties "
+"of bedenkingen, [neem contact met ons op](https://endof10.org/contribute/"
+"#which-communication-platforms-does-the-end-of-10-campaign-use)."
 
 #: content/events/_index.md:24
 msgid "Add your event"
@@ -558,13 +550,15 @@ msgstr "Voeg uw reparatiecollectief toe of een andere plaats"
 
 #: content/press/2025-05-28-press-release/index.md:0
 msgid "The end (of Windows 10) is nigh!"
-msgstr ""
+msgstr "Het einde (van Windows 10) is nabij!"
 
 #: content/press/2025-05-28-press-release/index.md:6
 msgid ""
 "*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
 "and bringing Linux to Windows 10 users!*"
 msgstr ""
+"*Vandaag lanceren we \"Einde 10\" ([endof10.org](https://endof10.org/)) en "
+"brengen Linux naar Windows 10 gebruikers!*"
 
 #: content/press/2025-05-28-press-release/index.md:8
 msgid ""
@@ -573,14 +567,18 @@ msgid ""
 "estimated 200 to 400 million laptops and computers worldwide into security "
 "risks and heavily polluting e-waste."
 msgstr ""
+"Op 14 oktober 2025 zal Microsoft ondersteuning voor Windows 10 beëindigen. "
+"Microsoft zal niet langer updates leveren voor het systeem en dit brengt, "
+"geschat 200 tot 400 miljoen laptops en computers wereldwijd, in risico's met "
+"beveiliging en zwaar vervuilende e-afval."
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
-msgstr ""
+msgstr "U zou een van hen kunnen zijn."
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
-msgstr ""
+msgstr "<!--more-->\n"
 
 #: content/press/2025-05-28-press-release/index.md:14
 msgid ""
@@ -590,6 +588,11 @@ msgid ""
 "smartphones and routers, to supercomputers that predict the weather and "
 "robots on Mars."
 msgstr ""
+"Maar wat als u uw huidige computer snel en opnieuw veilig kunt maken zodat u "
+"door kan gaan met het te gebruiken? Er is een alternatief voor Windows, een "
+"die vrij is, regelmatig wordt bijgewerkt en werkt op bijna alle apparaten, "
+"vanaf de meeste smartphones en routers, tot supercomputers die het weer "
+"voorspellen en robots op Mars."
 
 #: content/press/2025-05-28-press-release/index.md:16
 msgid ""
@@ -597,12 +600,16 @@ msgid ""
 "for you too. Linux can run smoothly on your latest laptop and on a machine "
 "from 10-20 years ago."
 msgstr ""
+"Ja, dat is Linux. Linux is extreem flexibel en aanpasbaar, en het kan ook "
+"voor u werken. Linux kan gladjes werken op uw laatste laptop en op een "
+"machine van 10-20 jaar geleden."
 
 #: content/press/2025-05-28-press-release/index.md:18
 msgid ""
 "The cheapest and most environmentally-friendly computer is the one you "
 "already own."
 msgstr ""
+"De goedkoopste en meest milieu-vriendelijke computer is die u al bezit."
 
 #: content/press/2025-05-28-press-release/index.md:20
 msgid ""
@@ -611,18 +618,24 @@ msgid ""
 "globe, there are people and places ready to lend you a hand or even install "
 "Linux for you. Many more helper groups get added every day."
 msgstr ""
+"Installeren van een nieuw besturingssysteem kan moeilijk klinken, maar de "
+"gemeenschap achter \"Einde 10\" is hier om te helpen! In plaatsen en steden "
+"over de wereld zijn er mensen en plaatsen klaar om u een handje te helpen of "
+"zelfs Linux voor u te installeren. Steeds meer hulpgroepen worden elke dag "
+"toegevoegd."
 
 #: content/press/2025-05-28-press-release/index.md:22
 msgid "Find help near you at our website:"
-msgstr ""
+msgstr "Vind hulp dichtbij in onze website:"
 
 #: content/press/2025-05-28-press-release/index.md:24
 msgid "https://endof10.org/"
-msgstr ""
+msgstr "https://endof10.org/"
 
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
 msgstr ""
+"Waarom kan ik niet gewoon mijn huidige machine naar Windows 11 migreren?"
 
 #: content/press/2025-05-28-press-release/index.md:28
 msgid ""
@@ -631,6 +644,11 @@ msgid ""
 "questionable is that many devices are being rejected despite having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
+"Omdat er een goede kans is dat aan de systeemvereisten voor Windows 11 niet "
+"wordt voldaan. Er zijn daar verschillende redenen voor, maar een van de "
+"meest twijfelachtige is dat veel apparaten afgewezen worden ondanks dat ze "
+"een moderne beveiligingsmodule hebben. Vanuit een technisch standpunt, is "
+"dat moeilijk te rechtvaardigen."
 
 #: content/press/2025-05-28-press-release/index.md:30
 msgid ""
@@ -639,6 +657,10 @@ msgid ""
 "\"[International Repair Day](https://openrepair.org/international-repair-"
 "day/)\" on 18 October. You can't make these things up!"
 msgstr ""
+"Ironisch genoeg is het zo dat 14 oktober ook \"[Internationale e-afvaldag]"
+"(https://weee-forum.org/iewd-about/)\" is. Kort erna volgt \"[Internationale "
+"Reparatiedag](https://openrepair.org/international-repair-day/)\" op 18 "
+"oktober. Dit soort dingen verzin je toch niet?"
 
 #: content/press/2025-05-28-press-release/index.md:32
 msgid ""
@@ -652,6 +674,16 @@ msgid ""
 "copious amounts of energy and has a disproportionate carbon footprint, all "
 "of which is for absolutely nothing when a working device lands in the bin."
 msgstr ""
+"Maar Microsoft wil echt dat Windows 10 gebruikers nieuwe hardware kopen. In "
+"feite heeft het bedrijf [push-meldingen op volledig scherm](https://"
+"arstechnica.com/gadgets/2024/11/microsoft-pushes-full-screen-ads-for-copilot-"
+"pcs-on-windows-10-users/) op de schermen van gebruikers gezet ter "
+"aanmoediging om precies dat te doen — zelfs voor computers die in staat zijn "
+"naar Windows 11 te gaan. Dit betekent productie en transport van honderden "
+"miljoenen nieuwe apparaten en dat is waarschijnlijk de grootste verspilling "
+"van alles. Hardware productie alleen consumeert enorme hoeveelheden energie "
+"en heeft een disproportionele koolstofvoetafdruk, en dat alles voor absoluut "
+"niets wanneer een werkend apparaat in de prullenbak beland."
 
 #: content/press/2025-05-28-press-release/index.md:34
 msgid ""
@@ -663,10 +695,20 @@ msgid ""
 "and your system will remain secure well beyond the end of Windows 10 date at "
 "no cost."
 msgstr ""
+"Aan de andere kant, wanneer u Linux kiest dat krijgt u alles wat u dagelijks "
+"zou willen gebruiken, en dezelfde machine kan nog tientallen jaren blijven "
+"werken. Of u het nodig hebt voor werk, een bedrijf runt, in verbinding "
+"blijft of zich ontspant, de software verscheept met Linux is vaak prachtig, "
+"enorm snel, gemakkelijk te gebruiken en altijd onder uw controle. De meeste "
+"bedenkingen over Linux zijn nu verouderd of ongefundeerd en uw systeem zal "
+"veilig blijven veel verder dan het einde van de datum van Windows 10 date "
+"zonder kosten."
 
 #: content/press/2025-05-28-press-release/index.md:36
 msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
 msgstr ""
+"De campagne Eind 10 heeft 5 redenen geïdentificeerd om naar Linux op te "
+"waarderen:"
 
 #: content/press/2025-05-28-press-release/index.md:57
 msgid ""
@@ -675,96 +717,103 @@ msgid ""
 "games now run seamlessly on Linux and, in many cases, performance is equal "
 "to or even better than on Windows, especially on older hardware."
 msgstr ""
+"Als u een gamer bent, dan zou u zich kunnen afvragen: kan ik nog steeds mijn "
+"games op Linux afspelen? Ja, u kunt dat, en het is nooit gemakkelijker "
+"geweest! Duizenden populaire AAA games draaien nu naadloos op Linux en, in "
+"vele gevallen, zijn prestaties gelijk of zelfs beter dan op Windows, "
+"speciaal op oudere hardware."
 
 #: content/press/2025-05-28-press-release/index.md:59
 msgid ""
 "There is a growing list of Free & Open Source Software and repair "
 "organizations supporting the campaign, including:"
 msgstr ""
+"Er is een groeiende lijst van Vrije & Open-source software en reparatie "
+"organisaties die de campagne ondersteunen, inclusief:"
 
 #: content/press/2025-05-28-press-release/index.md:61
 msgid "anstiftung"
-msgstr ""
+msgstr "anstiftung"
 
 #: content/press/2025-05-28-press-release/index.md:62
 msgid "Associazione LibreItalia"
-msgstr ""
+msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Debian"
-msgstr ""
+msgstr "Debian"
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "/e/ Foundation"
-msgstr ""
+msgstr "/e/ Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:65
 msgid "EU OS"
-msgstr ""
+msgstr "EU OS"
 
 #: content/press/2025-05-28-press-release/index.md:66
 msgid "FOSS United Foundation"
-msgstr ""
+msgstr "FOSS United Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:67
 msgid "GNOME Foundation"
-msgstr ""
+msgstr "GNOME Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "iFixit"
-msgstr ""
+msgstr "iFixit"
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "Italian Linux Society"
-msgstr ""
+msgstr "Italian Linux Society"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "KDE e.V."
-msgstr ""
+msgstr "KDE e.V."
 
 #: content/press/2025-05-28-press-release/index.md:71
 msgid "KDE España"
-msgstr ""
+msgstr "KDE España"
 
 #: content/press/2025-05-28-press-release/index.md:72
 msgid "Kubuntu Focus"
-msgstr ""
+msgstr "Kubuntu Focus"
 
 #: content/press/2025-05-28-press-release/index.md:73
 msgid "Nextcloud"
-msgstr ""
+msgstr "Nextcloud"
 
 #: content/press/2025-05-28-press-release/index.md:74
 msgid "openSUSE"
-msgstr ""
+msgstr "openSUSE"
 
 #: content/press/2025-05-28-press-release/index.md:75
 msgid "Open Source Initiative"
-msgstr ""
+msgstr "Open Source Initiative"
 
 #: content/press/2025-05-28-press-release/index.md:76
 msgid "Repair Cafe International"
-msgstr ""
+msgstr "Repair Cafe International"
 
 #: content/press/2025-05-28-press-release/index.md:77
 msgid "Right To Repair Europe"
-msgstr ""
+msgstr "Right To Repair Europe"
 
 #: content/press/2025-05-28-press-release/index.md:78
 msgid "Runder Tisch Reparatur"
-msgstr ""
+msgstr "Runder Tisch Reparatur"
 
 #: content/press/2025-05-28-press-release/index.md:79
 msgid "Software Freedom Conservancy"
-msgstr ""
+msgstr "Software Freedom Conservancy"
 
 #: content/press/2025-05-28-press-release/index.md:80
 msgid "The Document Foundation"
-msgstr ""
+msgstr "The Document Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:81
 msgid "Zorin OS"
-msgstr ""
+msgstr "Zorin OS"
 
 #: content/press/2025-05-28-press-release/index.md:83
 msgid ""
@@ -773,10 +822,14 @@ msgid ""
 "This campaign is made possible by the enthusiastic contributions of a "
 "dedicated team. Learn more about the team at:"
 msgstr ""
+"De campagne Einde 10 begon in november 2024 op de Zuif-Tyrol vrije software "
+"conferentie en heeft sindsdien vele nieuw bijdragers aangetrokken. Deze "
+"campagne is mogelijk gemaakt door de enthousiaste bijdragen van een "
+"toegewijd team. Kom meer te weten over het team op:"
 
 #: content/press/2025-05-28-press-release/index.md:85
 msgid "https://endof10.org/team/"
-msgstr ""
+msgstr "https://endof10.org/team/"
 
 #: content/press/2025-05-28-press-release/index.md:87
 msgid ""
@@ -791,10 +844,22 @@ msgid ""
 "initiative focuses first on the Italian market, but will be extended to "
 "other locations in the near future. Learn more here:"
 msgstr ""
+"En wat als u al een nieuwe computer met voor-geïnstalleerd Windows hebt "
+"gekocht maar er in plaats Linux op wilt installeren? Als u aan Linux of een "
+"ander OS de voorkeur geeft, betaalt u nog steeds voor Windows, zelfs als u "
+"het niet gebruikt. Dat is niet eerlijk en vaak niet transparant. "
+"Refund4Freedom is een initiatief van de Free Software Foundation Europe die "
+"consumentenrechten verdedigt om hun besturingssysteem te kiezen en "
+"restitutie voor ongebruikte voor-geïnstalleerde software — speciaal "
+"Microsoft Windows — op nieuwe computers. De campagne Refund4Freedom wordt "
+"gelanceerd op 29 mei om gebruikers te helpen restitutie voor software te "
+"krijgen die ze niet willen. Het initiatief focust eerst op de Italiaanse "
+"markt, maar zal uitgebreid worden naar andere locaties in de nabije "
+"toekomst. Kom hier meer te weten:"
 
 #: content/press/2025-05-28-press-release/index.md:89
 msgid "https://refund4freedom.org/"
-msgstr ""
+msgstr "https://refund4freedom.org/"
 
 #: content/press/2025-05-28-press-release/index.md:91
 msgid ""
@@ -804,10 +869,16 @@ msgid ""
 "gatekeepers to have a non-discriminatory use of software, including Free & "
 "Open Source Software, on their devices. Learn more here:"
 msgstr ""
+"Wilt u toekomstige hardware om u toe te staan elke software die u wilt te "
+"installeren? Het tenslotte is uw hardware! Apparaat neutraliteit, een "
+"initiatief ook van de Free Software Foundation Europe, richt zich op het "
+"eindgebruikers in staat te stellen poortwachters te passeren om een niet "
+"discriminerend gebruik van software te hebben, inclusief Vrije & Open-source "
+"software, op hun apparaten. Kom hier meer te weten:"
 
 #: content/press/2025-05-28-press-release/index.md:93
 msgid "https://fsfe.org/activities/deviceneutrality/index"
-msgstr ""
+msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -992,11 +1063,11 @@ msgstr "Publicatietijdstip"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr ""
+msgstr "FRISSE NIEUWE<br>SOFTWARE"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
-msgstr ""
+msgstr "UW OUDE<br>COMPUTER"
 
 #~ msgid "{{< div class=\"spacer\" />}}"
 #~ msgstr "{{< div class=\"spacer\" />}}"

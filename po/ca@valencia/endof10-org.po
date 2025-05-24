@@ -10,15 +10,15 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-23 02:02+0000\n"
-"PO-Revision-Date: 2025-05-22 09:22+0200\n"
-"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
+"PO-Revision-Date: 2025-05-23 13:18+0200\n"
+"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 22.12.3\n"
+"X-Generator: Lokalize 24.12.3\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -155,11 +155,13 @@ msgstr ""
 
 #: content/_index.md:69
 msgid "Supporters"
-msgstr ""
+msgstr "Col·laboradors"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the compaign."
 msgstr ""
+"Estes organitzacions s'han unit a nosaltres per a col·laborar amb la "
+"campanya."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -207,8 +209,8 @@ msgid ""
 msgstr ""
 "Trobaràs una descripció de la informació que cal [dels llocs](https://invent."
 "kde.org/websites/endof10-org#places) i [dels esdeveniments](https://invent."
-"kde.org/websites/endof10-org#events) al README del repositori Git. Envia la "
-"informació per correu a endof10 [at] lists.posteo.de. Si pots, ajuda'ns "
+"kde.org/websites/endof10-org#events) en el README del repositori Git. Envia "
+"la informació per correu a endof10 [at] lists.posteo.de. Si pots, ajuda'ns "
 "proporcionant esta informació en el format JSON."
 
 # skip-rule: t-com_obe_tan
@@ -432,15 +434,6 @@ msgid "Events"
 msgstr "Esdeveniments"
 
 #: content/events/_index.md:12
-#, fuzzy
-#| msgid ""
-#| "Here is a list of repair cafes, independent shops, organizations, groups, "
-#| "and collectives where you can get help with Linux on a regular basis. "
-#| "Please note that the information here is submitted by the organizations "
-#| "themselves and is not evaluated by the campaign. Responsibility for a "
-#| "device is with the owner. For corrections or concerns, please [contact us]"
-#| "(https://endof10.org/contribute/#which-communication-platforms-does-the-"
-#| "end-of-10-campaign-use)."
 msgid ""
 "Here is a list of events where you can get help with Linux. You can also "
 "look for [places](/places/) that provide help more regularly. Please note "
@@ -449,13 +442,13 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
-"Ací hi ha una llista de tallers de reparació, botigues independents, "
-"organitzacions, grups i col·lectius on pots obtindre ajuda amb Linux de "
-"manera habitual. Cal tindre en compte que la informació d'ací l'envien les "
+"Ací hi ha una llista d'esdeveniments a on podràs obtindre ajuda de Linux. "
+"També podràs buscar [llocs](/places) que proporcionen ajuda de manera més "
+"habitual. Cal tindre en compte que la informació d'ací l'envien les "
 "organitzacions mateixes i la campanya no l'avalua. La responsabilitat d'un "
 "dispositiu és del propietari. Per a correccions o inquietuds, [contacteu amb "
-"nosaltres](https://endof10.org/contribute/#which-communication-platforms-"
-"does-the-end-of-10-campaign-use)."
+"nosaltres](https://endof10.org/ca-va/contribute/#which-communication-"
+"platforms-does-the-end-of-10-campaign-use)."
 
 #: content/events/_index.md:24
 msgid "Add your event"
@@ -559,8 +552,8 @@ msgstr ""
 "manera habitual. Cal tindre en compte que la informació d'ací l'envien les "
 "organitzacions mateixes i la campanya no l'avalua. La responsabilitat d'un "
 "dispositiu és del propietari. Per a correccions o inquietuds, [contacteu amb "
-"nosaltres](https://endof10.org/contribute/#which-communication-platforms-"
-"does-the-end-of-10-campaign-use)."
+"nosaltres](https://endof10.org/ca-va/contribute/#which-communication-"
+"platforms-does-the-end-of-10-campaign-use)."
 
 #: content/places/_index.md:22
 msgid "Add your repair collective or other place"
@@ -568,13 +561,15 @@ msgstr "Afig el teu col·lectiu de reparació o un altre lloc"
 
 #: content/press/2025-05-28-press-release/index.md:0
 msgid "The end (of Windows 10) is nigh!"
-msgstr ""
+msgstr "El final (de Windows 10) és proper!"
 
 #: content/press/2025-05-28-press-release/index.md:6
 msgid ""
 "*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
 "and bringing Linux to Windows 10 users!*"
 msgstr ""
+"*Hui llancem el «Final de la 10» ([endof10.org](https://endof10.org/ca-va)) "
+"i portem Linux als usuaris de Windows 10!*"
 
 #: content/press/2025-05-28-press-release/index.md:8
 msgid ""
@@ -583,14 +578,18 @@ msgid ""
 "estimated 200 to 400 million laptops and computers worldwide into security "
 "risks and heavily polluting e-waste."
 msgstr ""
+"El 14 d'octubre de 2025, Microsoft acabarà amb el suport de Windows 10. "
+"Microsoft ja no proporcionarà actualitzacions per al sistema i açò "
+"convertirà entre 200 i 400 milions de portàtils i ordinadors a tot el món en "
+"riscos de seguretat i residus electrònics molt contaminants."
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
-msgstr ""
+msgstr "El teu podria ser-ne un."
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
-msgstr ""
+msgstr "<!--més-->\n"
 
 #: content/press/2025-05-28-press-release/index.md:14
 msgid ""
@@ -600,6 +599,11 @@ msgid ""
 "smartphones and routers, to supercomputers that predict the weather and "
 "robots on Mars."
 msgstr ""
+"Però, i si pogueres fer que el teu ordinador actual siga ràpid i segur de "
+"nou perquè pugues continuar utilitzant-lo? Hi ha una alternativa a Windows, "
+"que és lliure, rep actualitzacions habituals i funciona en quasi tots els "
+"dispositius, des de la majoria dels telèfons intel·ligents i encaminadors, "
+"fins a superordinadors que prediuen el temps i els robots en Mart."
 
 #: content/press/2025-05-28-press-release/index.md:16
 msgid ""
@@ -607,12 +611,16 @@ msgid ""
 "for you too. Linux can run smoothly on your latest laptop and on a machine "
 "from 10-20 years ago."
 msgstr ""
+"Sí, és Linux. Linux és extremadament flexible i adaptable, i també pot "
+"adequat per a tu. Linux pot funcionar sense problemes en el teu últim "
+"ordinador portàtil i en una màquina de fa 10-20 anys."
 
 #: content/press/2025-05-28-press-release/index.md:18
 msgid ""
 "The cheapest and most environmentally-friendly computer is the one you "
 "already own."
 msgstr ""
+"L'ordinador més barat i respectuós amb el medi ambient és el que ja tens."
 
 #: content/press/2025-05-28-press-release/index.md:20
 msgid ""
@@ -621,18 +629,23 @@ msgid ""
 "globe, there are people and places ready to lend you a hand or even install "
 "Linux for you. Many more helper groups get added every day."
 msgstr ""
+"La instal·lació d'un sistema operatiu nou pot paréixer difícil, però la "
+"comunitat darrere del «Final de la 10» està ací per ajudar! A pobles i "
+"ciutats de tot el món, hi ha persones i llocs preparats per donar-te un colp "
+"de mà o fins i tot instal·lar Linux per a tu. Cada dia s'afigen molts més "
+"grups d'ajuda."
 
 #: content/press/2025-05-28-press-release/index.md:22
 msgid "Find help near you at our website:"
-msgstr ""
+msgstr "Troba ajuda a prop teu al nostre lloc web:"
 
 #: content/press/2025-05-28-press-release/index.md:24
 msgid "https://endof10.org/"
-msgstr ""
+msgstr "https://endof10.org/ca-va"
 
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
-msgstr ""
+msgstr "Per què no puc migrar la meua màquina actual a Windows 11?"
 
 #: content/press/2025-05-28-press-release/index.md:28
 msgid ""
@@ -641,6 +654,11 @@ msgid ""
 "questionable is that many devices are being rejected despite having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
+"Perquè hi ha una probabilitat gran que no complirà els requisits del sistema "
+"per a Windows 11. Hi ha diverses raons per a açò, però una de les més "
+"qüestionables és que molts dispositius es rebutgen malgrat tindre un mòdul "
+"de seguretat modern. Des d'un punt de vista tècnic, açò és difícil de "
+"justificar."
 
 #: content/press/2025-05-28-press-release/index.md:30
 msgid ""
@@ -649,6 +667,10 @@ msgid ""
 "\"[International Repair Day](https://openrepair.org/international-repair-"
 "day/)\" on 18 October. You can't make these things up!"
 msgstr ""
+"Irònicament, només passa que el 14 d'octubre també és el «[Dia internacional "
+"dels residus electrònics](https://weee-forum.org/iewd-about/)». Poc després "
+"seguix el «[Dia internacional de la reparació](https://openrepair.org/"
+"international-repair-day/)» el 18 d'octubre. Açò no potser!"
 
 #: content/press/2025-05-28-press-release/index.md:32
 msgid ""
@@ -662,6 +684,16 @@ msgid ""
 "copious amounts of energy and has a disproportionate carbon footprint, all "
 "of which is for absolutely nothing when a working device lands in the bin."
 msgstr ""
+"Però Microsoft realment vol que els usuaris de Windows 10 compren maquinari "
+"nou. De fet, l'empresa ha [publicat notificacions a pantalla completa]"
+"(https://arstechnica.com/gadgets/2024/11/microsoft-pushes-full-screen-ads-"
+"for-copilot-pcs-on-windows-10-users/) a les pantalles dels usuaris animant-"
+"los a fer-ho, fins i tot per als ordinadors que són capaços d'actualitzar a "
+"Windows 11. Açò significa la fabricació i el transport de centenars de "
+"milions de dispositius nous, i este és potser el malbaratament més gros de "
+"tots. La producció de maquinari per si sola consumix quantitats abundants "
+"d'energia i té una petjada de carboni desproporcionada, tot açò per a res en "
+"absolut quan un dispositiu que funciona va a la brossa."
 
 #: content/press/2025-05-28-press-release/index.md:34
 msgid ""
@@ -673,10 +705,20 @@ msgid ""
 "and your system will remain secure well beyond the end of Windows 10 date at "
 "no cost."
 msgstr ""
+"D'altra banda, quan tries Linux, obtens tot el que podries desitjar per a "
+"l'ús diari, i la mateixa màquina pot estar funcionant durant dècades. Ja "
+"siga que necessites treballar, dirigir una empresa, mantindre't connectat o "
+"relaxar-te, el programari distribuït amb Linux sovint és bonic, ràpid i "
+"fàcil d'utilitzar, i sempre davall el teu control. La majoria de les "
+"preocupacions sobre Linux ara estan desfasades o infundades i el teu sistema "
+"romandrà segur molt més enllà del final de la data de Windows 10 sense cap "
+"cost."
 
 #: content/press/2025-05-28-press-release/index.md:36
 msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
 msgstr ""
+"La campanya «Final de la 10» ha identificat 5 motius per a actualitzar a "
+"Linux:"
 
 #: content/press/2025-05-28-press-release/index.md:57
 msgid ""
@@ -685,96 +727,102 @@ msgid ""
 "games now run seamlessly on Linux and, in many cases, performance is equal "
 "to or even better than on Windows, especially on older hardware."
 msgstr ""
+"Si eres un jugador, potser t'estàs preguntant: puc jugar els meus jocs en "
+"Linux? Sí, pots, i mai ha sigut més fàcil! Milers de jocs populars d'AAA ara "
+"s'executen sense problemes en Linux i, en molts casos, el rendiment és igual "
+"o fins i tot millor que en Windows, especialment en maquinari antic."
 
 #: content/press/2025-05-28-press-release/index.md:59
 msgid ""
 "There is a growing list of Free & Open Source Software and repair "
 "organizations supporting the campaign, including:"
 msgstr ""
+"Hi ha una llista creixent de programari lliure i obert i d'organitzacions de "
+"reparació que col·laboren amb la campanya, incloent:"
 
 #: content/press/2025-05-28-press-release/index.md:61
 msgid "anstiftung"
-msgstr ""
+msgstr "anstiftung"
 
 #: content/press/2025-05-28-press-release/index.md:62
 msgid "Associazione LibreItalia"
-msgstr ""
+msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Debian"
-msgstr ""
+msgstr "Debian"
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "/e/ Foundation"
-msgstr ""
+msgstr "/e/ Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:65
 msgid "EU OS"
-msgstr ""
+msgstr "EU OS"
 
 #: content/press/2025-05-28-press-release/index.md:66
 msgid "FOSS United Foundation"
-msgstr ""
+msgstr "FOSS United Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:67
 msgid "GNOME Foundation"
-msgstr ""
+msgstr "GNOME Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "iFixit"
-msgstr ""
+msgstr "iFixit"
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "Italian Linux Society"
-msgstr ""
+msgstr "Italian Linux Society"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "KDE e.V."
-msgstr ""
+msgstr "KDE e.V."
 
 #: content/press/2025-05-28-press-release/index.md:71
 msgid "KDE España"
-msgstr ""
+msgstr "KDE España"
 
 #: content/press/2025-05-28-press-release/index.md:72
 msgid "Kubuntu Focus"
-msgstr ""
+msgstr "Kubuntu Focus"
 
 #: content/press/2025-05-28-press-release/index.md:73
 msgid "Nextcloud"
-msgstr ""
+msgstr "Nextcloud"
 
 #: content/press/2025-05-28-press-release/index.md:74
 msgid "openSUSE"
-msgstr ""
+msgstr "openSUSE"
 
 #: content/press/2025-05-28-press-release/index.md:75
 msgid "Open Source Initiative"
-msgstr ""
+msgstr "Open Source Initiative"
 
 #: content/press/2025-05-28-press-release/index.md:76
 msgid "Repair Cafe International"
-msgstr ""
+msgstr "Repair Cafe International"
 
 #: content/press/2025-05-28-press-release/index.md:77
 msgid "Right To Repair Europe"
-msgstr ""
+msgstr "Right To Repair Europe"
 
 #: content/press/2025-05-28-press-release/index.md:78
 msgid "Runder Tisch Reparatur"
-msgstr ""
+msgstr "Runder Tisch Reparatur"
 
 #: content/press/2025-05-28-press-release/index.md:79
 msgid "Software Freedom Conservancy"
-msgstr ""
+msgstr "Software Freedom Conservancy"
 
 #: content/press/2025-05-28-press-release/index.md:80
 msgid "The Document Foundation"
-msgstr ""
+msgstr "The Document Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:81
 msgid "Zorin OS"
-msgstr ""
+msgstr "Zorin OS"
 
 #: content/press/2025-05-28-press-release/index.md:83
 msgid ""
@@ -783,10 +831,14 @@ msgid ""
 "This campaign is made possible by the enthusiastic contributions of a "
 "dedicated team. Learn more about the team at:"
 msgstr ""
+"La campanya «Final de la 10» va començar el novembre de 2024 a la South "
+"Tyrol Free Software Conference i ha atret molts col·laboradors nous des de "
+"llavors. Esta campanya és possible gràcies a les aportacions entusiastes "
+"d'un equip dedicat. Més informació sobre l'equip a:"
 
 #: content/press/2025-05-28-press-release/index.md:85
 msgid "https://endof10.org/team/"
-msgstr ""
+msgstr "https://endof10.org/ca-va/team/"
 
 #: content/press/2025-05-28-press-release/index.md:87
 msgid ""
@@ -801,10 +853,21 @@ msgid ""
 "initiative focuses first on the Italian market, but will be extended to "
 "other locations in the near future. Learn more here:"
 msgstr ""
+"I si ja has comprat un ordinador nou amb Windows preinstal·lat, però vols "
+"instal·lar-hi Linux? Si preferixes utilitzar Linux o un altre sistema "
+"operatiu, si encara pagues per Windows, tot i que no l'utilitzes. Açò és "
+"injust i sovint no és transparent. Refund4Freedom és una iniciativa de la "
+"Free Software Foundation Europe que defensa el dret dels consumidors a triar "
+"el seu sistema operatiu i obtindre reembossaments per al programari "
+"preinstal·lat no utilitzat (especialment Microsoft Windows) en ordinadors "
+"nous. La campanya Refund4Freedom s'inicia el 29 de maig per a ajudar els "
+"usuaris a obtindre reemborsaments pel programari que no volen. La iniciativa "
+"se centra en primer lloc en el mercat italià, però s'ampliarà a altres llocs "
+"en un futur pròxim. Més informació ací:"
 
 #: content/press/2025-05-28-press-release/index.md:89
 msgid "https://refund4freedom.org/"
-msgstr ""
+msgstr "https://refund4freedom.org/"
 
 #: content/press/2025-05-28-press-release/index.md:91
 msgid ""
@@ -814,10 +877,16 @@ msgid ""
 "gatekeepers to have a non-discriminatory use of software, including Free & "
 "Open Source Software, on their devices. Learn more here:"
 msgstr ""
+"Vols que el maquinari futur et permeta instal·lar qualsevol programari que "
+"vullgues? És el teu maquinari, després de tot! Device Neutrality, una "
+"iniciativa també de la Free Software Foundation Europe, té com a objectiu "
+"permetre que els usuaris finals superen les barreres i que hi haja un ús no "
+"discriminatori del programari, inclòs el programari lliure de codi obert, en "
+"els seus dispositius. Més informació ací:"
 
 #: content/press/2025-05-28-press-release/index.md:93
 msgid "https://fsfe.org/activities/deviceneutrality/index"
-msgstr ""
+msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -877,7 +946,7 @@ msgstr "Bettina Louis (divulgació, esdeveniments, formació contínua)"
 
 #: content/team.md:21
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
-msgstr "Harald Reingruber (taller de reparació i seguidor FOSS)"
+msgstr "Harald Reingruber (taller de reparació i col·laborador FOSS)"
 
 #: content/team.md:22
 msgid "Bernard Sadaka (Outreach)"
@@ -918,8 +987,8 @@ msgid ""
 "and we will update it as soon as we can!"
 msgstr ""
 "Has contribuït al projecte però trobes a faltar el nom en esta pàgina? "
-"Contacta amb l'equip d'«End Of 10», inclou un enllaç per a confirmar les "
-"teues aportacions i l'actualitzarem tan prompte com puguem!"
+"Contacta amb l'equip de «Final de la 10», inclou un enllaç per a confirmar "
+"les teues aportacions i l'actualitzarem tan prompte com puguem!"
 
 #: i18n/en.yaml:0
 msgid "Languages"
@@ -1004,19 +1073,8 @@ msgstr "Data de publicació"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr ""
+msgstr "NOU PROGRAMARI<br>ACTUALITZAT"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
-msgstr ""
-
-#~ msgid "{{< div class=\"spacer\" />}}"
-#~ msgstr "{{< div class=\"spacer\" />}}"
-
-#~ msgid ""
-#~ "Here is a list of events where you can get help with Linux. You can also "
-#~ "look for [places](/places/) that provide help more regularly."
-#~ msgstr ""
-#~ "Ací hi ha una llista d'esdeveniments a on et poden ajudar amb Linux. "
-#~ "També pots buscar [llocs](/places/) que proporcionen ajuda de manera més "
-#~ "habitual."
+msgstr "EL TEU ORDINADOR<br>ANTIC"
