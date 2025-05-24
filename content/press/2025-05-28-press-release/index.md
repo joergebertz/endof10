@@ -25,7 +25,7 @@ Find help near you at our website:
 
 ## Why can't I just migrate my current machine to Windows 11?
 
-Because there is a good chance it won't meet the system requirements for Windows 11. There are several reasons for this, but one of the most questionable is that many devices are being rejected despite having a modern security module. From a technical standpoint, that’s hard to justify.
+Because there is a good chance it won't meet the system requirements for Windows 11. There are several reasons for this, but one of the most questionable is that many devices are being rejected for not having a modern security module. From a technical standpoint, that’s hard to justify.
 
 Ironically, it just so happens that 14 October is also "[International E-Waste Day](https://weee-forum.org/iewd-about/)". Shortly after follows "[International Repair Day](https://openrepair.org/international-repair-day/)" on 18 October. You can't make these things up!
 
