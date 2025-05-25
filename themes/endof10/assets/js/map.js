@@ -70,7 +70,7 @@ export function addMap(places, containerId, linkId, type) {
         return;
     }
 
-    import('https://unpkg.com/maplibre-gl@5.5.0/dist/maplibre-gl.js').then(() => {
+    import('/maplibre-gl.js').then(() => {
         mapLoaded = true;
 
         const map = new maplibregl.Map({

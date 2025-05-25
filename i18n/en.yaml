@@ -20,6 +20,10 @@ event.start:
   other: "The event starts at {{ . }}."
 event.end:
   other: "The event ends at {{ . }}."
+contact.loadMap:
+  other: "Load Map"
+contact.hideMap:
+  other: "Hide Map"
 footer.license.reference:
   other: "End of 10 website content"
 footer.license.connect:

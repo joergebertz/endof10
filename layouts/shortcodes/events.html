@@ -1,8 +1,8 @@
-<link rel='stylesheet' href='https://unpkg.com/maplibre-gl@5.5.0/dist/maplibre-gl.css' />
+<link rel='stylesheet' href='/maplibre-gl.css' />
 {{ $filterCountry := .Get "country" }}
 <div id="map"></div>
 <div class="center">
-  <a href="#" id="loadMap">Show map</a>
+  <button id="loadMap">{{ i18n "contact.loadMap" }}</button>
 </div>
 <ul class="events searchable" data-placeholder="{{ i18n "search.placeholder" }}">
 {{ range $place := .Site.Data.events }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}{{ if ge (time.AsTime .startDate) time.Now.UTC }}
