@@ -1570,6 +1570,20 @@
     "estimatedCost": "Free"
   },
   {
+   "name": "The Bearded Tek",
+   "url": "https://beardedtek.com/",
+   "postalCode": "99645",
+   "addressLocality": "Palmer",
+   "addressRegion": "Alaska",
+   "addressCountry": "USA",
+   "latitude": 61.5994,
+   "longitude": -149.1146,
+   "email": "support@beardedtek.com",
+   "telephone": "+19075198577",
+   "openingHours": "Mo-Fr 10:00-3:00",
+   "estimatedCost": "$50 USD"
+  },
+  {
     "name": "Sacramento Valley IT",
     "url": "https://sacvalit.com/",
     "streetAddress": "3594 Scotland Dr #IT",
