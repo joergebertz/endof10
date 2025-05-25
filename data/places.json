@@ -1540,6 +1540,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Datorhjälp i Stockholm AB",
+    "url": "https://datorhjalp.se",
+    "streetAddress": "Orrspelsvägen 13",
+    "postalCode": "16766",
+    "addressLocality": "Bromma",
+    "addressRegion": "Stockholm",
+    "addressCountry": "SE",
+    "latitude": 59.3259,
+    "longitude": 17.9514,
+    "email": "info@datorhjalp.se",
+    "telephone": "+468372100",
+    "openingHours": "Mo-Fr 12:00-19:00",
+    "estimatedCost": "free"
+  },
+  {
     "name": "Thai Linux User Community",
     "url": "https://thailinux.techtransthai.org",
     "streetAddress": "Jojo Café, 1359 Rama 4 Rd.",
