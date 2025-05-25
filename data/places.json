@@ -1597,6 +1597,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Restore Computer Repair",
+    "url": "https://www.restorecomputerrepair.com",
+    "streetAddress": "8701 Harford Rd",
+    "postalCode": "21234",
+    "addressLocality": "Parkville",
+    "addressRegion": "Maryland",
+    "addressCountry": "US",
+    "latitude": 39.3730,
+    "longitude": -76.5419,
+    "email": "restorenow@gmail.com",
+    "telephone": "+1-443-725-5050",
+    "openingHours": "Mo,Tu,We,Th,Fr 10:00-17:30; Sa 10:00-17:00",
+    "estimatedCost": "Varies by service; Linux installs and support available"
+  },
+  {
     "name":"Cohoctah Computer Help",
     "url":"https://www.facebook.com/profile.php?id=61557567477223",
     "streetAddress":"4917 Bruff Road",
