@@ -1124,6 +1124,21 @@
     "estimatedCost": "Basic Info & Chat: Free. Basic Installation £30."
   },
   {
+    "name": "Micro Hub",
+    "url": "https://microhub.me/endof10/",
+    "streetAddress": "Westercraigs",
+    "postalCode": "IV3",
+    "addressLocality": "Inverness",
+    "addressRegion": "Highlands",
+    "addressCountry": "UK",
+    "latitude": 57.476944,
+    "longitude": -4.227789,
+    "email": "endof10@microhub.me",
+    "telephone": "Email contact preferred",
+    "openingHours": "Booking only",
+    "estimatedCost": "£10 and other options available"
+  },
+  {
     "name": "L.K. Computers",
     "url": "https://lkcomputers.com/",
     "streetAddress": "32 Tottenham St",
