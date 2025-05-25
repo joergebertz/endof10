@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-23 02:02+0000\n"
-"PO-Revision-Date: 2025-05-23 06:54+0200\n"
+"POT-Creation-Date: 2025-05-25 02:26+0000\n"
+"PO-Revision-Date: 2025-05-24 07:05+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Lokalize 25.04.1\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -110,7 +110,7 @@ msgid ""
 "energy bills."
 msgstr ""
 "**Izboljšana zasebnost**{{< br >}} Sistem Windows je opremljen s številnimi "
-"oglasi in vohunsko programsko opremo. To upočasni vaš računalnik, omogoča "
+"oglasi in vohunsko programsko opremo. To upočasnjuje vaš računalnik, omogoča "
 "podjetjem, da vohunijo za vami in povečuje vaše račune za energijo."
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
@@ -631,10 +631,17 @@ msgstr ""
 "11?"
 
 #: content/press/2025-05-28-press-release/index.md:28
+#, fuzzy
+#| msgid ""
+#| "Because there is a good chance it won't meet the system requirements for "
+#| "Windows 11. There are several reasons for this, but one of the most "
+#| "questionable is that many devices are being rejected despite having a "
+#| "modern security module. From a technical standpoint, that’s hard to "
+#| "justify."
 msgid ""
 "Because there is a good chance it won't meet the system requirements for "
 "Windows 11. There are several reasons for this, but one of the most "
-"questionable is that many devices are being rejected despite having a modern "
+"questionable is that many devices are being rejected for not having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
 "Ker obstaja velika verjetnost, da ne bo izpolnjeval sistemskih zahtev za "
@@ -916,56 +923,60 @@ msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (Spletni razvoj)"
 
 #: content/team.md:18
+msgid "Finnjan Hofmann (Places/Events)"
+msgstr ""
+
+#: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
 msgstr "Matjaž Jeran (Prevod v slovenščino)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Jannick Kremer (German Translation)"
 msgstr "Jannick Kremer (Prevod v nemščino)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (Ozaveščanje, Dogodki, Vseživljenjsko učenje)"
 
-#: content/team.md:21
+#: content/team.md:22
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr ""
 "Harald Reingruber (Kavarna s popravljalnico in podpornik prostega in "
 "odprtokodnega programja)"
 
-#: content/team.md:22
+#: content/team.md:23
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (Ozaveščanje)"
 
-#: content/team.md:23
+#: content/team.md:24
 msgid "Carl Schwan (Web Development)"
 msgstr "Carl Schwan (Spletni razvoj)"
 
-#: content/team.md:24
+#: content/team.md:25
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (Ozaveščanje Latinska Amerika)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (KDE's Opt Green)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (Spletišče)"
 
-#: content/team.md:27
+#: content/team.md:28
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Ozaveščanje)"
 
-#: content/team.md:28
+#: content/team.md:29
 msgid "KDE Translation Teams"
 msgstr "Ekipe prevajanja KDE"
 
-#: content/team.md:29
+#: content/team.md:30
 msgid "*and many more!*"
 msgstr "*in še mnogo več!*"
 
-#: content/team.md:31
+#: content/team.md:32
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "

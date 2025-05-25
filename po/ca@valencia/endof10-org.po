@@ -9,16 +9,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-23 02:02+0000\n"
-"PO-Revision-Date: 2025-05-23 13:18+0200\n"
-"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
+"POT-Creation-Date: 2025-05-25 02:26+0000\n"
+"PO-Revision-Date: 2025-05-24 10:51+0200\n"
+"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.12.3\n"
+"X-Generator: Lokalize 22.12.3\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -61,7 +61,7 @@ msgid ""
 "can keep using it for years to come."
 msgstr ""
 "Si vas comprar l'ordinador després del 2010, és molt probable que no hi haja "
-"cap raó per a llançar-lo. Si instal·les un sistema operatiu Linux actual, "
+"cap raó per a llençar-lo. Si instal·les un sistema operatiu Linux actual, "
 "podràs continuar utilitzant-lo durant anys."
 
 #: content/_index.md:22
@@ -312,7 +312,7 @@ msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
-"Estem a Fedivers! Seguiu el nostre compte de Mastodon i impulseu les nostres "
+"Estem a Fedivers! Seguix el nostre compte de Mastodon i impulsa les nostres "
 "publicacions: https://floss.social/@endof10"
 
 #: content/contribute.md:50
@@ -442,11 +442,11 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
-"Ací hi ha una llista d'esdeveniments a on podràs obtindre ajuda de Linux. "
+"Ací hi ha una llista d'esdeveniments a on podràs obtindre ajuda amb Linux. "
 "També podràs buscar [llocs](/places) que proporcionen ajuda de manera més "
-"habitual. Cal tindre en compte que la informació d'ací l'envien les "
+"habitual. Cal tindre en compte que esta informació l'envien les "
 "organitzacions mateixes i la campanya no l'avalua. La responsabilitat d'un "
-"dispositiu és del propietari. Per a correccions o inquietuds, [contacteu amb "
+"dispositiu és del propietari. Per a correccions o inquietuds, [contacta amb "
 "nosaltres](https://endof10.org/ca-va/contribute/#which-communication-"
 "platforms-does-the-end-of-10-campaign-use)."
 
@@ -551,7 +551,7 @@ msgstr ""
 "organitzacions, grups i col·lectius on pots obtindre ajuda amb Linux de "
 "manera habitual. Cal tindre en compte que la informació d'ací l'envien les "
 "organitzacions mateixes i la campanya no l'avalua. La responsabilitat d'un "
-"dispositiu és del propietari. Per a correccions o inquietuds, [contacteu amb "
+"dispositiu és del propietari. Per a correccions o inquietuds, [contacta amb "
 "nosaltres](https://endof10.org/ca-va/contribute/#which-communication-"
 "platforms-does-the-end-of-10-campaign-use)."
 
@@ -648,10 +648,17 @@ msgid "Why can't I just migrate my current machine to Windows 11?"
 msgstr "Per què no puc migrar la meua màquina actual a Windows 11?"
 
 #: content/press/2025-05-28-press-release/index.md:28
+#, fuzzy
+#| msgid ""
+#| "Because there is a good chance it won't meet the system requirements for "
+#| "Windows 11. There are several reasons for this, but one of the most "
+#| "questionable is that many devices are being rejected despite having a "
+#| "modern security module. From a technical standpoint, that’s hard to "
+#| "justify."
 msgid ""
 "Because there is a good chance it won't meet the system requirements for "
 "Windows 11. There are several reasons for this, but one of the most "
-"questionable is that many devices are being rejected despite having a modern "
+"questionable is that many devices are being rejected for not having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
 "Perquè hi ha una probabilitat gran que no complirà els requisits del sistema "
@@ -933,54 +940,58 @@ msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (desenvolupament web)"
 
 #: content/team.md:18
+msgid "Finnjan Hofmann (Places/Events)"
+msgstr ""
+
+#: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
 msgstr "Matjaž Jeran (traducció a l'eslové)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Jannick Kremer (German Translation)"
 msgstr "Jannick Kremer (traducció a l'alemany)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (divulgació, esdeveniments, formació contínua)"
 
-#: content/team.md:21
+#: content/team.md:22
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr "Harald Reingruber (taller de reparació i col·laborador FOSS)"
 
-#: content/team.md:22
+#: content/team.md:23
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (divulgació)"
 
-#: content/team.md:23
+#: content/team.md:24
 msgid "Carl Schwan (Web Development)"
 msgstr "Carl Schwan (desenvolupament web)"
 
-#: content/team.md:24
+#: content/team.md:25
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (divulgació en Amèrica Llatina)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (opció verda de KDE)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (lloc web)"
 
-#: content/team.md:27
+#: content/team.md:28
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (divulgació)"
 
-#: content/team.md:28
+#: content/team.md:29
 msgid "KDE Translation Teams"
 msgstr "Equips de traducció de KDE"
 
-#: content/team.md:29
+#: content/team.md:30
 msgid "*and many more!*"
 msgstr "*I moltes més!*"
 
-#: content/team.md:31
+#: content/team.md:32
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "
@@ -1053,11 +1064,10 @@ msgid ""
 "whatiskde/impressum/) for more information."
 msgstr ""
 " Gràcies a KDE per donar suport al projecte allotjant el lloc web i "
-"proporcionant la infraestructura. Per a més informació, podeu contactar amb "
-"els [administradors de la web de KDE](mailto:kde-www@kde.org) (llista de "
-"correu pública) o vegeu la [Política de privadesa](https://kde.org/"
-"privacypolicy/) i els [Avisos legals](https://kde.org/community/whatiskde/"
-"impressum/)."
+"proporcionant la infraestructura. Pots contactar amb els [administradors de "
+"la web de KDE](mailto:kde-www@kde.org) (llista de correu pública) o veure la "
+"[Política de privadesa](https://kde.org/privacypolicy/) i els [Avisos legals]"
+"(https://kde.org/community/whatiskde/impressum/)."
 
 #: i18n/en.yaml:0
 msgid "Search…"

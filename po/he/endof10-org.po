@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-23 02:02+0000\n"
+"POT-Creation-Date: 2025-05-25 02:26+0000\n"
 "PO-Revision-Date: 2025-05-21 07:57+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -574,7 +574,7 @@ msgstr ""
 msgid ""
 "Because there is a good chance it won't meet the system requirements for "
 "Windows 11. There are several reasons for this, but one of the most "
-"questionable is that many devices are being rejected despite having a modern "
+"questionable is that many devices are being rejected for not having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
 
@@ -802,54 +802,58 @@ msgid "Nico Düsing (Web Development)"
 msgstr "ניקו דיזינג (פיתוח אתרים)"
 
 #: content/team.md:18
+msgid "Finnjan Hofmann (Places/Events)"
+msgstr ""
+
+#: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
 msgstr "מטיאס יראן (תרגום לסלובנית)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Jannick Kremer (German Translation)"
 msgstr "יאניק קרמר (תרגום לגרמנית)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "בטינה לואי (יח״צ, אירועים, למידה מתמשכת)"
 
-#: content/team.md:21
+#: content/team.md:22
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr "הראלד ריינגרובר (מעבדה שכונתית ותומך קוד פתוח וחופשי)"
 
-#: content/team.md:22
+#: content/team.md:23
 msgid "Bernard Sadaka (Outreach)"
 msgstr "ברנרד סדאקה (יח״צ)"
 
-#: content/team.md:23
+#: content/team.md:24
 msgid "Carl Schwan (Web Development)"
 msgstr "קארל שוואן (פיתוח האתר)"
 
-#: content/team.md:24
+#: content/team.md:25
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "קרולינה סילבה רוד (יח״צ אמריקה הדרומית)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "ניקול טיל (מצוות Opt Green של KDE)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "Geoffrey Teale (Website)"
 msgstr "ג׳ופרי טיל (אתר)"
 
-#: content/team.md:27
+#: content/team.md:28
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "ג׳ררדו צמודיו (יח״צ)"
 
-#: content/team.md:28
+#: content/team.md:29
 msgid "KDE Translation Teams"
 msgstr "צוותי התרגום של KDE"
 
-#: content/team.md:29
+#: content/team.md:30
 msgid "*and many more!*"
 msgstr "*והרשימה לא נגמרת כאן!*"
 
-#: content/team.md:31
+#: content/team.md:32
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "

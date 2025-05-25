@@ -4,16 +4,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-23 02:02+0000\n"
-"PO-Revision-Date: 2025-05-22 16:05+0300\n"
-"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
+"POT-Creation-Date: 2025-05-25 02:26+0000\n"
+"PO-Revision-Date: 2025-05-24 21:18+0300\n"
+"Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.07.70\n"
+"X-Generator: Lokalize 25.04.1\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -153,11 +153,11 @@ msgstr ""
 
 #: content/_index.md:69
 msgid "Supporters"
-msgstr ""
+msgstr "Destekçiler"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the compaign."
-msgstr ""
+msgstr "Bu organizasyonlar, kampanyamızda bize destek veriyorlar."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -181,7 +181,7 @@ msgstr "Katkıda bulun"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr "Bir yer veya etkinlik ekleyin"
+msgstr "Yer veya etkinlik ekle"
 
 #: content/contribute.md:9
 msgid ""
@@ -418,22 +418,13 @@ msgstr ""
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
-msgstr "Gelecek etkinlikler"
+msgstr "Sıradaki etkinlikler"
 
 #: content/events/_index.md:0
 msgid "Events"
 msgstr "Etkinlikler"
 
 #: content/events/_index.md:12
-#, fuzzy
-#| msgid ""
-#| "Here is a list of repair cafes, independent shops, organizations, groups, "
-#| "and collectives where you can get help with Linux on a regular basis. "
-#| "Please note that the information here is submitted by the organizations "
-#| "themselves and is not evaluated by the campaign. Responsibility for a "
-#| "device is with the owner. For corrections or concerns, please [contact us]"
-#| "(https://endof10.org/contribute/#which-communication-platforms-does-the-"
-#| "end-of-10-campaign-use)."
 msgid ""
 "Here is a list of events where you can get help with Linux. You can also "
 "look for [places](/places/) that provide help more regularly. Please note "
@@ -442,10 +433,10 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
-"İşte Linux konusunda düzenli olarak yardım alabileceğiniz onarım dükkânları, "
-"bağımsız dükkanlar, kuruluşlar, gruplar ve kolektiflerin bir listesi. Lütfen "
-"buradaki bilgilerin kuruluşlar tarafından gönderildiğini ve kampanya "
-"tarafından değerlendirilmediğini unutmayın. Aygıtların sorumluluğu "
+"İşte Linux konusunda yardım alabileceğiniz etkinliklerin bir listesi. "
+"Ayrıca, daha düzenli olarak yardım sağlayan [yerlere](/places/) de bir "
+"bakın. Lütfen buradaki bilgilerin kuruluşlar tarafından gönderildiğini ve "
+"kampanya tarafından değerlendirilmediğini unutmayın. Aygıtların sorumluluğu "
 "sahiplerine aittir. Düzeltmeler veya endişeleriniz için lütfen [bizimle "
 "iletişime geçin](https://endof10.org/tr/contribute/#which-communication-"
 "platforms-does-the-end-of-10-campaign-use)."
@@ -530,7 +521,7 @@ msgstr ""
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
-msgstr "Linux kurmama kim yardımcı olabilir?"
+msgstr "Linux kurmama yardımcı olacak kimler var?"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -560,13 +551,15 @@ msgstr "Onarım topluluğunuzu veya başka bir yeri ekleyin"
 
 #: content/press/2025-05-28-press-release/index.md:0
 msgid "The end (of Windows 10) is nigh!"
-msgstr ""
+msgstr "(Windows 10’un) sonu geldi!"
 
 #: content/press/2025-05-28-press-release/index.md:6
 msgid ""
 "*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
 "and bringing Linux to Windows 10 users!*"
 msgstr ""
+"*Bugün, “10’un Sonu” ([endof10.org](https://endof10.org/)) kampanyasını "
+"başlatıyor ve Linux’u Windows 10 kullanıcılarına getiriyoruz!*"
 
 #: content/press/2025-05-28-press-release/index.md:8
 msgid ""
@@ -575,14 +568,19 @@ msgid ""
 "estimated 200 to 400 million laptops and computers worldwide into security "
 "risks and heavily polluting e-waste."
 msgstr ""
+"Microsoft, 14 Ekim 2025’te Windows 10 için olan yazılım ve güncelleme "
+"desteğini sonlandıracak. Microsoft artık bu sistem için güncelleme "
+"sağlamayacak ve bu durum dünya çapında tahmini 200 ila 400 milyon dizüstü "
+"bilgisayar ve bilgisayarı güvenlik risklerine ve yoğun kirletici e-atıklara "
+"dönüştürecek."
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
-msgstr ""
+msgstr "Sizinki bunlardan biri olabilir."
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
-msgstr ""
+msgstr "<!--daha fazla-->\n"
 
 #: content/press/2025-05-28-press-release/index.md:14
 msgid ""
@@ -592,6 +590,11 @@ msgid ""
 "smartphones and routers, to supercomputers that predict the weather and "
 "robots on Mars."
 msgstr ""
+"Peki ya şu anki bilgisayarınızı yeniden hızlı ve güvenli hale getirip "
+"kullanmayı sürdürebilseydiniz? Windows’a bir alternatif var, ücretsiz, "
+"düzenli güncellemeler alıyor ve çoğu akıllı telefon ve yönlendiriciden hava "
+"durumunu tahmin eden süper bilgisayarlara ve Mars’taki robotlara kadar hemen "
+"hemen tüm aygıtlarda çalışıyor."
 
 #: content/press/2025-05-28-press-release/index.md:16
 msgid ""
@@ -599,12 +602,17 @@ msgid ""
 "for you too. Linux can run smoothly on your latest laptop and on a machine "
 "from 10-20 years ago."
 msgstr ""
+"Evet, bu, Linux. Linux son derece esnek ve uyarlanabilirdir ve sizin için de "
+"çalışabilir. Linux, en son dizüstü bilgisayarınızda ve 10–20 yıl önceki bir "
+"makinede sorunsuz bir şekilde çalışabilir."
 
 #: content/press/2025-05-28-press-release/index.md:18
 msgid ""
 "The cheapest and most environmentally-friendly computer is the one you "
 "already own."
 msgstr ""
+"En ucuz ve en çevre dostu bilgisayar, halihazırda sahip olduğunuz "
+"bilgisayardır."
 
 #: content/press/2025-05-28-press-release/index.md:20
 msgid ""
@@ -613,26 +621,41 @@ msgid ""
 "globe, there are people and places ready to lend you a hand or even install "
 "Linux for you. Many more helper groups get added every day."
 msgstr ""
+"Yeni bir işletim sistemi kurmak zor gelebilir; ancak “10’un Sonu” ardındaki "
+"topluluk size yardımcı olmak için burada! Dünya çapındaki kasaba ve "
+"şehirlerde size yardım etmeye veya hatta sizin için Linux kurmaya hazır "
+"insanlar ve yerler var. Her gün çok daha fazla yardımcı grup ekleniyor."
 
 #: content/press/2025-05-28-press-release/index.md:22
 msgid "Find help near you at our website:"
-msgstr ""
+msgstr "Web sitemizde size yakın yerlerde yardım alabileceğiniz yerler bulun:"
 
 #: content/press/2025-05-28-press-release/index.md:24
 msgid "https://endof10.org/"
-msgstr ""
+msgstr "https://endof10.org/"
 
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
-msgstr ""
+msgstr "Peki neden bendeki makineyi Windows 11’e yükseltemiyorum?"
 
 #: content/press/2025-05-28-press-release/index.md:28
+#, fuzzy
+#| msgid ""
+#| "Because there is a good chance it won't meet the system requirements for "
+#| "Windows 11. There are several reasons for this, but one of the most "
+#| "questionable is that many devices are being rejected despite having a "
+#| "modern security module. From a technical standpoint, that’s hard to "
+#| "justify."
 msgid ""
 "Because there is a good chance it won't meet the system requirements for "
 "Windows 11. There are several reasons for this, but one of the most "
-"questionable is that many devices are being rejected despite having a modern "
+"questionable is that many devices are being rejected for not having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
+"Çünkü Windows 11 için sistem gereksinimlerini karşılamama olasılığı yüksek. "
+"Bunun birkaç nedeni var; ancak en sorgulanabilir olanlardan biri, birçok "
+"aygıtın çağdaş bir güvenlik modülüne sahip olmasına rağmen reddedilmesi. "
+"Teknik açıdan bakıldığında, bunu haklı çıkarmak zor."
 
 #: content/press/2025-05-28-press-release/index.md:30
 msgid ""
@@ -641,6 +664,10 @@ msgid ""
 "\"[International Repair Day](https://openrepair.org/international-repair-"
 "day/)\" on 18 October. You can't make these things up!"
 msgstr ""
+"İroni odur ki 14 Ekim de aynı zamanda “[Uluslararası E-Atık Günü](https://"
+"weee-forum.org/iewd-about/)”. Hemen sonrasında 18 Ekim tarihinde ise "
+"“[Uluslararası Onarım Günü](https://openrepair.org/international-repair-"
+"day/)” geliyor. Kimin aklına gelirdi ki?"
 
 #: content/press/2025-05-28-press-release/index.md:32
 msgid ""
@@ -654,6 +681,16 @@ msgid ""
 "copious amounts of energy and has a disproportionate carbon footprint, all "
 "of which is for absolutely nothing when a working device lands in the bin."
 msgstr ""
+"Ancak Microsoft gerçekten Windows 10 kullanıcılarının yeni donanım satın "
+"almasını istiyor. Aslında şirket, kullanıcıların ekranlarına [tam ekran "
+"bildirimler göndererek](https://arstechnica.com/gadgets/2024/11/microsoft-"
+"pushes-full-screen-ads-for-copilot-pcs-on-windows-10-users/) onları tam da "
+"bunu yapmaya teşvik etti — Windows 11’e yükseltilebilen bilgisayarlar için "
+"bile. Bu, yüz milyonlarca yeni aygıtın üretilmesi ve taşınması anlamına "
+"geliyor ve bu belki de en büyük israf. Donanım üretimi tek başına bol "
+"miktarda enerji tüketiyor ve orantısız bir karbon ayak izine sahip, bunların "
+"hepsi çalışan bir aygıt çöp kutusuna atıldığında kesinlikle hiçbir şey için "
+"değil."
 
 #: content/press/2025-05-28-press-release/index.md:34
 msgid ""
@@ -665,10 +702,18 @@ msgid ""
 "and your system will remain secure well beyond the end of Windows 10 date at "
 "no cost."
 msgstr ""
+"Öte yandan, Linux’u seçtiğinizde günlük kullanım için isteyebileceğiniz her "
+"şeye sahip olursunuz ve aynı makine onlarca yıl çalışabilir. Çalışmanız, bir "
+"şirketi yönetmeniz, bağlantıda kalmanız veya rahatlamanız gerekip "
+"gerekmediğine bakılmaksızın, Linux ile birlikte gelen yazılımlar genellikle "
+"güzel, inanılmaz hızlı, kullanımı kolay ve her zaman denetiminiz altındadır. "
+"Linux ile ilgili endişelerin çoğu artık güncelliğini yitirmiş veya "
+"asılsızdır ve sisteminiz Windows 10’un son tarihinden çok daha uzun süre "
+"güvenli kalacaktır ve hiçbir maliyeti olmayacaktır."
 
 #: content/press/2025-05-28-press-release/index.md:36
 msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
-msgstr ""
+msgstr "10’un Sonu kampanyası, Linux’a yükseltmek için 5 neden belirledi:"
 
 #: content/press/2025-05-28-press-release/index.md:57
 msgid ""
@@ -677,96 +722,103 @@ msgid ""
 "games now run seamlessly on Linux and, in many cases, performance is equal "
 "to or even better than on Windows, especially on older hardware."
 msgstr ""
+"Eğer bir oyuncuysanız şunu merak ediyor olabilirsiniz: Oyunlarımı Linux’ta "
+"oynamayı sürdürebilir miyim? Evet, oynayabilirsiniz ve hiç bu kadar kolay "
+"olmamıştı! Binlerce popüler AAA oyun artık Linux’ta sorunsuz bir şekilde "
+"çalışıyor ve birçok durumda, özellikle eski donanımlarda, başarım Windows’a "
+"eşit veya hatta daha iyi."
 
 #: content/press/2025-05-28-press-release/index.md:59
 msgid ""
 "There is a growing list of Free & Open Source Software and repair "
 "organizations supporting the campaign, including:"
 msgstr ""
+"Kampanyayı destekleyen Özgür ve Açık Kaynaklı Yazılım ve onarım "
+"kuruluşlarının sayısı artıyor. Bunlar arasında şunlar yer alıyor:"
 
 #: content/press/2025-05-28-press-release/index.md:61
 msgid "anstiftung"
-msgstr ""
+msgstr "anstiftung"
 
 #: content/press/2025-05-28-press-release/index.md:62
 msgid "Associazione LibreItalia"
-msgstr ""
+msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Debian"
-msgstr ""
+msgstr "Debian"
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "/e/ Foundation"
-msgstr ""
+msgstr "/e/ Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:65
 msgid "EU OS"
-msgstr ""
+msgstr "EU OS"
 
 #: content/press/2025-05-28-press-release/index.md:66
 msgid "FOSS United Foundation"
-msgstr ""
+msgstr "FOSS United Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:67
 msgid "GNOME Foundation"
-msgstr ""
+msgstr "GNOME Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "iFixit"
-msgstr ""
+msgstr "iFixit"
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "Italian Linux Society"
-msgstr ""
+msgstr "Italian Linux Society"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "KDE e.V."
-msgstr ""
+msgstr "KDE e.V."
 
 #: content/press/2025-05-28-press-release/index.md:71
 msgid "KDE España"
-msgstr ""
+msgstr "KDE España"
 
 #: content/press/2025-05-28-press-release/index.md:72
 msgid "Kubuntu Focus"
-msgstr ""
+msgstr "Kubuntu Focus"
 
 #: content/press/2025-05-28-press-release/index.md:73
 msgid "Nextcloud"
-msgstr ""
+msgstr "Nextcloud"
 
 #: content/press/2025-05-28-press-release/index.md:74
 msgid "openSUSE"
-msgstr ""
+msgstr "openSUSE"
 
 #: content/press/2025-05-28-press-release/index.md:75
 msgid "Open Source Initiative"
-msgstr ""
+msgstr "Open Source Initiative"
 
 #: content/press/2025-05-28-press-release/index.md:76
 msgid "Repair Cafe International"
-msgstr ""
+msgstr "Repair Cafe International"
 
 #: content/press/2025-05-28-press-release/index.md:77
 msgid "Right To Repair Europe"
-msgstr ""
+msgstr "Right To Repair Europe"
 
 #: content/press/2025-05-28-press-release/index.md:78
 msgid "Runder Tisch Reparatur"
-msgstr ""
+msgstr "Runder Tisch Reparatur"
 
 #: content/press/2025-05-28-press-release/index.md:79
 msgid "Software Freedom Conservancy"
-msgstr ""
+msgstr "Software Freedom Conservancy"
 
 #: content/press/2025-05-28-press-release/index.md:80
 msgid "The Document Foundation"
-msgstr ""
+msgstr "The Document Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:81
 msgid "Zorin OS"
-msgstr ""
+msgstr "Zorin OS"
 
 #: content/press/2025-05-28-press-release/index.md:83
 msgid ""
@@ -775,10 +827,14 @@ msgid ""
 "This campaign is made possible by the enthusiastic contributions of a "
 "dedicated team. Learn more about the team at:"
 msgstr ""
+"10’un Sonu kampanyası Kasım 2024’te Güney Tirol Özgür Yazılım Konferansı’nda "
+"başladı ve o zamandan beri birçok yeni katılımcıyı kendine çekiyor. Bu "
+"kampanya, kendini adamış bir ekibin coşkulu katkılarıyla olanaklı kılınıyor. "
+"Takım hakkında daha fazla bilgi edinmek için:"
 
 #: content/press/2025-05-28-press-release/index.md:85
 msgid "https://endof10.org/team/"
-msgstr ""
+msgstr "https://endof10.org/team/"
 
 #: content/press/2025-05-28-press-release/index.md:87
 msgid ""
@@ -793,10 +849,21 @@ msgid ""
 "initiative focuses first on the Italian market, but will be extended to "
 "other locations in the near future. Learn more here:"
 msgstr ""
+"Peki ya Windows önceden kurulmuş yeni bir bilgisayar satın aldıysanız; ancak "
+"bunun yerine Linux kurmak istiyorsanız? Linux veya başka bir işletim sistemi "
+"kullanmayı tercih ediyorsanız kullanmasanız bile Windows için ödeme "
+"yaparsınız. Bu adil değildir ve genellikle saydam değildir. Refund4Freedom, "
+"tüketicilerin işletim sistemlerini seçme ve yeni bilgisayarlarda "
+"kullanılmayan önceden kurulmuş yazılımlar (özellikle Microsoft Windows) için "
+"geri ödeme alma haklarını savunan Free Software Foundation Europe’un bir "
+"girişimidir. Refund4Freedom kampanyası, kullanıcıların istemedikleri "
+"yazılımlar için geri ödeme almalarına yardımcı olmak amacıyla 29 Mayıs’ta "
+"başlatılıyor. Girişim ilk olarak İtalya pazarına odaklanıyor ancak yakın "
+"gelecekte diğer konumlara da genişletilecek. Buradan daha fazla bilgi edinin:"
 
 #: content/press/2025-05-28-press-release/index.md:89
 msgid "https://refund4freedom.org/"
-msgstr ""
+msgstr "https://refund4freedom.org/"
 
 #: content/press/2025-05-28-press-release/index.md:91
 msgid ""
@@ -806,10 +873,16 @@ msgid ""
 "gatekeepers to have a non-discriminatory use of software, including Free & "
 "Open Source Software, on their devices. Learn more here:"
 msgstr ""
+"Gelecekteki donanımların istediğiniz yazılımı kurmanıza izin vermesini mi "
+"istiyorsunuz? Sonuçta bu sizin donanımınız! Yine Free Software Foundation "
+"Europe’un bir girişimi olan Device Neutrality, son kullanıcıların "
+"cihazlarında Özgür ve Açık Kaynaklı Yazılımlar da içerilmek üzere "
+"yazılımları ayrımcılık yapmadan kullanabilmeleri için kapı tutucularını "
+"aşmalarını sağlamayı amaçlıyor. Daha fazla bilgi için buraya tıklayın:"
 
 #: content/press/2025-05-28-press-release/index.md:93
 msgid "https://fsfe.org/activities/deviceneutrality/index"
-msgstr ""
+msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -856,54 +929,58 @@ msgid "Nico Düsing (Web Development)"
 msgstr "Nico Düsing (Web geliştirme)"
 
 #: content/team.md:18
+msgid "Finnjan Hofmann (Places/Events)"
+msgstr ""
+
+#: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
 msgstr "Matjaž Jeran (Slovence çeviri)"
 
-#: content/team.md:19
+#: content/team.md:20
 msgid "Jannick Kremer (German Translation)"
 msgstr "Jannick Kremer (Almanca çeviri)"
 
-#: content/team.md:20
+#: content/team.md:21
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
 msgstr "Bettina Louis (Sosyal yardım, etkinlikler, yaşam boyu öğrenme)"
 
-#: content/team.md:21
+#: content/team.md:22
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 msgstr "Harald Reingruber (Onarım dükkânı ve FOSS destekçisi)"
 
-#: content/team.md:22
+#: content/team.md:23
 msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (Sosyal yardım)"
 
-#: content/team.md:23
+#: content/team.md:24
 msgid "Carl Schwan (Web Development)"
 msgstr "Carl Schwan (Web geliştirme)"
 
-#: content/team.md:24
+#: content/team.md:25
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (Latin Amerika sosyal yardım)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (KDE’nin Yeşili Seç kampanyası)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (Web sitesi)"
 
-#: content/team.md:27
+#: content/team.md:28
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Sosyal yardım)"
 
-#: content/team.md:28
+#: content/team.md:29
 msgid "KDE Translation Teams"
 msgstr "KDE çeviri takımları"
 
-#: content/team.md:29
+#: content/team.md:30
 msgid "*and many more!*"
 msgstr "*ve birçok kişi daha!*"
 
-#: content/team.md:31
+#: content/team.md:32
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "
@@ -993,172 +1070,8 @@ msgstr "Yayım tarihi"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr ""
+msgstr "YENİ<br>YAZILIMLAR"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
-msgstr ""
-
-#~ msgid "{{< div class=\"spacer\" />}}"
-#~ msgstr "{{< div class=\"spacer\" />}}"
-
-#~ msgid ""
-#~ "Here is a list of events where you can get help with Linux. You can also "
-#~ "look for [places](/places/) that provide help more regularly."
-#~ msgstr ""
-#~ "Burada Linux üzerine size yardım edebilecek etkinliklerin bir listesini "
-#~ "bulabilirsiniz. Daha sık olarak yardım sağlayan [yerleri](/places/) de "
-#~ "arayabilirsiniz."
-
-#~ msgid ""
-#~ "Here is a list of repair cafes, independent shops, organizations, groups "
-#~ "and collectives where you can get help with Linux on a regular basis. "
-#~ "Also take a look at the [events](/events/)."
-#~ msgstr ""
-#~ "İşte aygıtınıza Linux kurmanıza yardımcı olabilecek onarım dükkânlarının, "
-#~ "bağımsız mağazaların, organizasyonların, grupların ve toplulukların bir "
-#~ "listesi. Ayrıca, [etkinliklerin](/events/) listesine de bakın."
-
-#~ msgid ""
-#~ "But what if you could make your current one fast and secure again? {{< /"
-#~ "md >}}{{< /div >}} {{< div >}}{{< md >}} ![Use your old computer but with "
-#~ "fresh new software.](/laptop.svg) {{< /md >}}{{< /div >}} {{< /div >}}"
-#~ msgstr ""
-#~ "Peki ya şu anda sahip olduğunuz bilgisayarı hızlı ve güvenli yapabilecek "
-#~ "olsaydınız? {{< /md >}}{{< /div >}} {{< div >}}{{< md >}} ![Eski "
-#~ "bilgisayarınızı, yeni ve taze yazılımlarla kullanmayı sürdürün.](/laptop."
-#~ "svg) {{< /md >}}{{< /div >}} {{< /div >}}"
-
-#~ msgid ""
-#~ "{{< buttonLink class=\"large\" href=\"/places\" >}}Find someone to "
-#~ "help&nbsp;you&nbsp;→{{< /buttonLink >}}"
-#~ msgstr ""
-#~ "{{< buttonLink class=\"large\" href=\"/places\" >}}Size yardımcı olacak "
-#~ "birilerini bulun&nbsp;→{{< /buttonLink >}}"
-
-#~ msgid ""
-#~ "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Sign up as repair "
-#~ "collective&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
-#~ msgstr ""
-#~ "{{< p >}}{{< buttonLink href=\"/contribute\" >}}Bir onarım topluluğu "
-#~ "olarak kaydolun&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
-
-#~ msgid ""
-#~ "**User control**{{< br >}} You are in control of the software, not "
-#~ "companies. Use your computer how you want, for as long as you want."
-#~ msgstr ""
-#~ "**Kullanıcı denetimi**{{< br >}} Yazılımın denetimi sizdedir, şirketlerde "
-#~ "değil. Bilgisayarınızı istediğiniz gibi, istediğiniz kadar uzun süre "
-#~ "kullanın."
-
-#~ msgid ""
-#~ "{{< buttonLink href=\"/places\" >}}Repair your old computer&nbsp;→{{< /"
-#~ "buttonLink >}}"
-#~ msgstr ""
-#~ "{{< buttonLink href=\"/places\" >}}Eski bilgisayarınızı onarın&nbsp;→{{< /"
-#~ "buttonLink >}}"
-
-#~ msgid ""
-#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-#~ "event&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
-#~ msgstr ""
-#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Etkinliğinizi "
-#~ "ekleyin&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /div >}}"
-
-#~ msgid ""
-#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Add your "
-#~ "repair collective or other place&nbsp;→{{< /buttonLink >}}{{< /p >}} {{< /"
-#~ "div >}}"
-#~ msgstr ""
-#~ "{{< div >}} {{< p >}}{{< buttonLink href=\"/contribute\" >}}Onarım "
-#~ "topluluğunuzu veya başka bir yeri ekleyin&nbsp;→{{< /buttonLink >}}{{< /p "
-#~ ">}} {{< /div >}}"
-
-#~ msgid "start"
-#~ msgstr "başlangıç"
-
-#~ msgid "end"
-#~ msgstr "bitiş"
-
-#~ msgid "We recommend getting in-person support for the best experience."
-#~ msgstr "En iyi deneyim için yüz yüze destek almanızı öneririz."
-
-#~ msgid ""
-#~ "If you feel you're technically versed enough to do it yourself, here's a "
-#~ "general guide with the three steps needed for installing Linux. Once you "
-#~ "have picked a distribution, their website will have more detailed guides "
-#~ "you can follow."
-#~ msgstr ""
-#~ "Teknik olarak bunu kendi başınıza yapacak kadar bilgili olduğunuzu "
-#~ "düşünüyorsanız Linux kurmak için gerekli olabilecek üç adımı içeren bir "
-#~ "kılavuz burada. Bir dağıtım seçtikten sonra, dağıtımın web sitesinde daha "
-#~ "ayrıntılı kılavuzlar bulabilirsiniz."
-
-#~ msgid ""
-#~ "**Download a new OS**{{< br >}} Download the operating system you want to "
-#~ "install. If you don't know which one you want yet, this website may help: "
-#~ "{{< br >}} {{< buttonLink href=\"https://distrochooser.de/\" class="
-#~ "\"btn_small btn_mt\" target=\"_blank\" >}}distrochooser.de →{{< /"
-#~ "buttonLink >}}"
-#~ msgstr ""
-#~ "**Yeni bir işletim sistemi indirin**{{< br >}} Kurmak istediğiniz işletim "
-#~ "sistemini indirin. Henüz hangisini istediğinizi bilmiyorsanız bu web "
-#~ "sitesi size yardımcı olabilir: {{< br >}} {{< buttonLink href=\"https://"
-#~ "distrochooser.de/tr\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
-#~ "distrochooser →{{< /buttonLink >}}"
-
-#~ msgid ""
-#~ "You can add your location right now if you offer GNU/Linux installation! "
-#~ "The easiest way is to send as much of the following information as "
-#~ "possible by email to endof10 [at] lists.posteo.de. You can find a "
-#~ "description of the information we need [for places](https://invent.kde."
-#~ "org/websites/endof10-org#places) and [for events](https://invent.kde.org/"
-#~ "websites/endof10-org#events) at the Git repo's readme."
-#~ msgstr ""
-#~ "GNU/Linux kurulumu olanağı sunuyorsanız konumunuzu hemen "
-#~ "ekleyebilirsiniz! En kolay yol, aşağıdaki bilgilerin olabildiğince çoğunu "
-#~ "e-posta ile endof10 [at] lists.posteo.de adresine göndermektir. [Yerler]"
-#~ "(https://invent.kde.org/websites/endof10-org#places) ve [etkinlikler]"
-#~ "(https://invent.kde.org/websites/endof10-org#events) için gerekli olan "
-#~ "bilgilerin açıklamasını Git deposunun README dosyasında bulabilirsiniz."
-
-#~ msgid "There are many ways to get involved:"
-#~ msgstr "Katılmanın birçok yolu vardır:"
-
-#~ msgid "Train volunteers at repair cafes in your area"
-#~ msgstr "Yörenizdeki onarım dükkanlarında gönüllülere eğitim verin"
-
-#~ msgid ""
-#~ "Help with our online presence (social media promotion, website, etc.)"
-#~ msgstr ""
-#~ "Çevrimiçi varlığımıza katkıda bulunun (sosyal medya, web sitesi tanıtımı "
-#~ "vb.)"
-
-#~ msgid "Translate materials like the website, infoflyers, etc. (more below)"
-#~ msgstr "Web sitesi, broşür gibi materyalleri kendi dilinize çevirin"
-
-#~ msgid ""
-#~ "Please see the individual teams for language-specific information (e.g., "
-#~ "here for German: https://community.kde.org/KDE_Localization/de)"
-#~ msgstr "Dile özel bilgi için lütfen bireysel takımlarla iletişime geçin."
-
-#~ msgid ""
-#~ "The End Of 10 website as well as campaign press releases, campaign info-"
-#~ "flyers, etc. are purposefully distro-agnostic. We want it to be possible "
-#~ "for campaign materials and activities to be adopted and referred to by "
-#~ "all FOSS communities."
-#~ msgstr ""
-#~ "10’un Sonu web sitesi, basın bildirileri, kampanya broşürleri ve benzeri "
-#~ "belgeler özellikle herhangi bir dağıtımı belirtmemektedir. Biz, tüm "
-#~ "kampanya malzemelerinin ve etkinliklerinin bütün özgür yazılım "
-#~ "topluluklarına referans olması gerektiğini düşünüyoruz."
-
-#~ msgid ""
-#~ "By contrast, activity from the official End of 10 social media account "
-#~ "will *not* promote any specific distro, and instead remain distro-neutral "
-#~ "(e.g., \"10 reasons to switch to GNU/Linux\")."
-#~ msgstr ""
-#~ "Resmî 10’un Sonu sosyal medya hesaplarından herhangi bir topluluğa veya "
-#~ "dağtımını tanıtmaya yönelik bir çalışma yapılmayacaktır ve kesinlikle "
-#~ "dağıtımlardan bağımsız duruş korunacaktır (örneğin, “GNU/Linux’a geçmek "
-#~ "için 10 neden” gibi)."
+msgstr "ESKİ<br>BİLGİSAYARINIZ"
