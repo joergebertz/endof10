@@ -2,7 +2,23 @@
     margin: 1rem auto;
     height: 20rem;
     max-width: 36rem;
-    display: none;
+    display: block;
+    background-image: url("/map.png");
+    text-align: center;
+}
+
+#map-overlay {
+    margin: 4rem auto 6rem;
+    padding: 1rem 2rem;
+    border-radius: 1.5rem;
+    max-width: 20rem;
+    background: #21497a;
+    background: linear-gradient(0deg, #21497a 0%, #0e315c 75%);
+    display: inline-block;
+}
+
+#map-overlay > p {
+    font-size: 0.7rem;
 }
 
 .maplibregl-popup {
@@ -12,6 +28,7 @@
     font-weight: normal;
     color: black;
     overflow: scroll;
+    text-align: initial;
 }
 
 .maplibregl-popup h2 {
