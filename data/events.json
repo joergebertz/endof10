@@ -972,6 +972,24 @@
     "estimatedCost": "Gratis"
   },
   {
+    "name": "Tossconf2025, India",
+    "startDate": "2025-07-18T12:00:00+05:30",
+    "endDate": "2025-07-18T18:00:00+05:30",
+    "description": "Conference with Installation Party",
+    "inLanguage": "ta",
+    "url": "https://tossconf25.kaniyam.com/",
+    "streetAddress": "St.Joseph's Institute of Technology, Old Mahabalipuram Rd, Kamaraj Nagar, Semmancheri",
+    "postalCode": "600119",
+    "addressLocality": "Chennai",
+    "addressRegion": "Tamilnadu",
+    "addressCountry": "IN",
+    "latitude": 12.869868,
+    "longitude": 80.218638,
+    "email": "contact.syedjafer@gmail.com",
+    "estimatedCost": "Tickets for conference Tossconf2025 is needed. See website!",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "FediCamp in Gedelitz, Germany",
     "startDate": "2025-07-18T12:00:00+02:00",
     "endDate": "2025-07-18T15:00:00+02:00",
