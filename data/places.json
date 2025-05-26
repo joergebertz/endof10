@@ -919,6 +919,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "association Linux Informatique Sélestat",
+    "url": "https://www.lis67.eu",
+    "streetAddress": "3 rue de la Filature",
+    "postalCode": "67600",
+    "addressLocality": "Sélestat",
+    "addressRegion": "Alsace",
+    "addressCountry": "FR",
+    "latitude": 48.27104,
+    "longitude": 7.45731,
+    "email": "contact@lis67.eu",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Club Informatique Lassourie",
     "url": "http://lasourie29380.free.fr/",
     "streetAddress": "Passage Auguste Brizeux",
@@ -961,19 +974,6 @@
     "email": "libreaquimperle@free.fr",
     "telephone": "+33298988660",
     "openingHours": "Fr,Sa 13:30-17:30",
-    "estimatedCost": "Free"
-  },
-  {
-    "name": "association Linux Informatique Sélestat",
-    "url": "https://www.lis67.eu",
-    "streetAddress": "3 rue de la Filature",
-    "postalCode": "67600",
-    "addressLocality": "Sélestat",
-    "addressRegion": "Alsace",
-    "addressCountry": "FR",
-    "latitude": 48.27104,
-    "longitude": 7.45731,
-    "email": "contact@lis67.eu",
     "estimatedCost": "Free"
   },
   {
