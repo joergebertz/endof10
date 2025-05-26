@@ -60,6 +60,7 @@ There is a growing list of Free & Open Source Software and repair organizations 
 
 * anstiftung
 * Associazione LibreItalia
+* Computertruhe e.V.
 * Debian
 * /e/ Foundation
 * EU OS

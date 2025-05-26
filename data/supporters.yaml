@@ -6,6 +6,10 @@
   icon: logos/libreitalia
   href: 'https://libreitalia.org/'
 
+- name: Computertruhe e. V.
+  icon: logos/computertruhe
+  href: 'https://computertruhe.de'
+
 - name: Debian
   icon: logos/debian
   href: 'https://www.debian.org/'
