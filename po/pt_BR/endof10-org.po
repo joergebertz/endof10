@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-25 02:26+0000\n"
-"PO-Revision-Date: 2025-05-23 22:50-0300\n"
+"PO-Revision-Date: 2025-05-25 20:41-0300\n"
 "Last-Translator: Geraldo Simiao <geraldosimiao@fedoraproject.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -26,14 +26,17 @@ msgid ""
 "Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
 "fast, secure, and help is available to get you started."
 msgstr ""
+"O suporte para o Windows 10 termina em 2025. Não compre um PC novo — "
+"revitalize o seu com Linux. É rápido, seguro e há ajuda disponível para você "
+"começar."
 
 #: content/_index.md:0
 msgid "/laptop-thumbnail.png"
-msgstr ""
+msgstr "/laptop-thumbnail.png"
 
 #: content/_index.md:8
 msgid "Use your old computer but with fresh new software."
-msgstr ""
+msgstr "Use seu computador antigo, mas com um software novo."
 
 #: content/_index.md:10
 msgid "Support for Windows 10 ends on October 14, 2025."
@@ -45,7 +48,7 @@ msgstr "A Microsoft quer que você compre um novo computador."
 
 #: content/_index.md:14
 msgid "But what if you could make your current one fast and secure again?"
-msgstr ""
+msgstr "Mas e se você pudesse tornar o seu atual rápido e seguro novamente?"
 
 #: content/_index.md:18
 msgid ""
@@ -74,16 +77,12 @@ msgid "[Install Linux yourself →](/install)"
 msgstr "[Instale Linux por conta própria →](/install)"
 
 #: content/_index.md:36
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
 "Would you like to help others keep their computer alive after "
 "Windows&nbsp;10?"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}}Você gostaria de ajudar outras pessoas a "
-"manter seus computadores funcionando após o Windows&nbsp;10?{{< /p >}}"
+"Você gostaria de ajudar outras pessoas a manter seus computadores "
+"funcionando após o Windows&nbsp;10?"
 
 #: content/_index.md:40
 msgid "Sign up as repair collective"
@@ -94,44 +93,28 @@ msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "**5 motivos** para atualizar seu computador antigo para Linux"
 
 #: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
-#, fuzzy
-#| msgid ""
-#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
-#| "Repair cafes will often help you for free. Software updates are also "
-#| "free, forever. You can of course show your support for both with "
-#| "donations!"
 msgid ""
 "**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
 "of money, but several Linux operating systems are available for free. "
 "Software updates are also free, forever. You can of course show your support "
 "with donations!"
 msgstr ""
-"**É muuuuuito mais barato**{{< br >}} Um laptop novo custa muito dinheiro. "
-"Lojas de conserto costumam ajudar de graça. Atualizações de software também "
-"são gratuitas, para sempre. Você pode, é claro, demonstrar seu apoio a ambos "
-"com doações!"
+"**Sem hardware novo, sem custos de licenciamento**{{< br >}} Um laptop novo "
+"custa muito caro, mas vários sistemas operacionais Linux estão disponíveis "
+"gratuitamente.As atualizações de software também são gratuitas, para sempre. "
+"Você pode, é claro, demonstrar seu apoio com doações!"
 
 #: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
-#, fuzzy
-#| msgid ""
-#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
-#| "spyware nowadays, slowing down your computer and increasing your energy "
-#| "bill."
 msgid ""
 "**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
-"**Sem anúncios, sem espionagem**{{< br >}} Hoje em dia, o Windows vem com "
-"muitos anúncios e spywares, deixando seu computador lento e aumentando sua "
-"conta de energia."
+"**Privacidade Aprimorada**{{< br >}} O Windows vem com muitos anúncios e "
+"spywares.Isso deixa seu computador lento, permite que empresas espionem você "
+"e aumenta sua conta de energia."
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
-#, fuzzy
-#| msgid ""
-#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
-#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
-#| "longer is a hugely effective way to reduce emissions."
 msgid ""
 "**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
@@ -141,23 +124,19 @@ msgstr ""
 "**Bom para o planeta**{{< br >}} A produção de um computador é responsável "
 "por mais de 75% das emissões de carbono ao longo de seu ciclo de vida. "
 "Manter um dispositivo funcionando por mais tempo é uma maneira extremamente "
-"eficaz de reduzir as emissões."
+"eficaz de reduzir as emissões. Com um sistema operacional Linux você pode "
+"usar seu dispositivo por mais tempo."
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
-#, fuzzy
-#| msgid ""
-#| "**Community support**{{< br >}} If you have any issues with your "
-#| "computer, the local repair cafe and independent computer shop are there "
-#| "for you. You can find community support in online forums, too."
 msgid ""
 "**Community & Professional Support**{{< br >}} There are local repair cafes "
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
-"**Suporte da comunidade**{{< br >}} Se você tiver algum problema com seu "
-"computador, uma assistência técnica local e uma loja de informática "
-"independente estão à sua disposição. Você também pode encontrar suporte da "
-"comunidade em fóruns online."
+"**Comunidade e Suporte Profissional**{{< br >}} Há assistências técnicas "
+"locais, serviços profissionais independentes e lojas de informática "
+"disponíveis para ajudar. Você também pode encontrar suporte em fóruns e "
+"comunidades online."
 
 #: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
 msgid ""
@@ -188,7 +167,7 @@ msgstr ""
 
 #: content/_index.md:82
 msgid "Repair your old computer"
-msgstr ""
+msgstr "Conserte seu computador antigo"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -581,7 +560,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
-msgstr ""
+msgstr "<!--mais-->\n"
 
 #: content/press/2025-05-28-press-release/index.md:14
 msgid ""
@@ -619,7 +598,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:24
 msgid "https://endof10.org/"
-msgstr ""
+msgstr "https://endof10.org/"
 
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
@@ -693,7 +672,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Debian"
-msgstr ""
+msgstr "Debian"
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "/e/ Foundation"
@@ -737,11 +716,11 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:74
 msgid "openSUSE"
-msgstr ""
+msgstr "openSUSE"
 
 #: content/press/2025-05-28-press-release/index.md:75
 msgid "Open Source Initiative"
-msgstr ""
+msgstr "Iniciativa Open Source"
 
 #: content/press/2025-05-28-press-release/index.md:76
 msgid "Repair Cafe International"
@@ -904,11 +883,11 @@ msgstr "Gerardo Zamudio (Outreach)"
 
 #: content/team.md:29
 msgid "KDE Translation Teams"
-msgstr ""
+msgstr "Equipes de tradução do KDE"
 
 #: content/team.md:30
 msgid "*and many more!*"
-msgstr ""
+msgstr "*e muitos mais!*"
 
 #: content/team.md:32
 msgid ""
@@ -916,6 +895,9 @@ msgid ""
 "Contact the End Of 10 team, include a link to confirm your contributions, "
 "and we will update it as soon as we can!"
 msgstr ""
+"Você contribuiu para o projeto, mas seu nome não consta nesta página?Entre "
+"em contato com a equipe do End Of 10, inclua um link para confirmar suas "
+"contribuições e nós o atualizaremos assim que possível!"
 
 #: i18n/en.yaml:0
 msgid "Languages"
@@ -951,15 +933,15 @@ msgstr "online ou offline"
 
 #: i18n/en.yaml:0
 msgid "opening hours: "
-msgstr ""
+msgstr "Horário de abertura: "
 
 #: i18n/en.yaml:0
 msgid "The event starts at {{ . }}."
-msgstr ""
+msgstr "O evento começa às {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "The event ends at {{ . }}."
-msgstr ""
+msgstr "O evento termina às {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -986,15 +968,15 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "Search…"
-msgstr ""
+msgstr "Pesquisar..."
 
 #: i18n/en.yaml:0
 msgid "Read more"
-msgstr ""
+msgstr "Saiba mais"
 
 #: i18n/en.yaml:0
 msgid "Publication time"
-msgstr ""
+msgstr "Publicado em"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"

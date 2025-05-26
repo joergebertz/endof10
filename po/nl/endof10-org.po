@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-25 02:26+0000\n"
-"PO-Revision-Date: 2025-05-23 13:52+0200\n"
+"PO-Revision-Date: 2025-05-25 14:31+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -638,13 +638,6 @@ msgstr ""
 "Waarom kan ik niet gewoon mijn huidige machine naar Windows 11 migreren?"
 
 #: content/press/2025-05-28-press-release/index.md:28
-#, fuzzy
-#| msgid ""
-#| "Because there is a good chance it won't meet the system requirements for "
-#| "Windows 11. There are several reasons for this, but one of the most "
-#| "questionable is that many devices are being rejected despite having a "
-#| "modern security module. From a technical standpoint, that’s hard to "
-#| "justify."
 msgid ""
 "Because there is a good chance it won't meet the system requirements for "
 "Windows 11. There are several reasons for this, but one of the most "
@@ -653,9 +646,9 @@ msgid ""
 msgstr ""
 "Omdat er een goede kans is dat aan de systeemvereisten voor Windows 11 niet "
 "wordt voldaan. Er zijn daar verschillende redenen voor, maar een van de "
-"meest twijfelachtige is dat veel apparaten afgewezen worden ondanks dat ze "
-"een moderne beveiligingsmodule hebben. Vanuit een technisch standpunt, is "
-"dat moeilijk te rechtvaardigen."
+"meest twijfelachtige is dat veel apparaten afgewezen worden omdat ze geen "
+"moderne beveiligingsmodule hebben. Vanuit een technisch standpunt, is dat "
+"moeilijk te rechtvaardigen."
 
 #: content/press/2025-05-28-press-release/index.md:30
 msgid ""
@@ -933,7 +926,7 @@ msgstr "Nico Düsing (Webontwikkeling)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "Finnjan Hofmann (Plaatsen/Evenementen)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"

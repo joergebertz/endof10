@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-25 02:26+0000\n"
-"PO-Revision-Date: 2025-05-23 15:05+0300\n"
+"PO-Revision-Date: 2025-05-25 12:31+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -639,13 +639,6 @@ msgstr ""
 "Чому не можна просто перейти на вашому поточному комп'ютері на Windows 11?"
 
 #: content/press/2025-05-28-press-release/index.md:28
-#, fuzzy
-#| msgid ""
-#| "Because there is a good chance it won't meet the system requirements for "
-#| "Windows 11. There are several reasons for this, but one of the most "
-#| "questionable is that many devices are being rejected despite having a "
-#| "modern security module. From a technical standpoint, that’s hard to "
-#| "justify."
 msgid ""
 "Because there is a good chance it won't meet the system requirements for "
 "Windows 11. There are several reasons for this, but one of the most "
@@ -654,9 +647,8 @@ msgid ""
 msgstr ""
 "Оскільки існує велика ймовірність того, що він не відповідатиме системним "
 "вимогам Windows 11. Для цього є кілька причин, але одна з найбільш сумнівних "
-"полягає в тому, що на багато пристрої її не можна встановити, незважаючи на "
-"наявність сучасного модуля безпеки. З технічної точки зору це важко "
-"виправдати."
+"полягає в тому, що на багато пристрої її не можна встановити, зважаючи на "
+"нестачу сучасного модуля безпеки. З технічної точки зору це важко виправдати."
 
 #: content/press/2025-05-28-press-release/index.md:30
 msgid ""
@@ -934,7 +926,7 @@ msgstr "Nico Düsing (веброзробка)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "Finnjan Hofmann (місця/події)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"

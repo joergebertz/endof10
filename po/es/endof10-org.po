@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-25 02:26+0000\n"
-"PO-Revision-Date: 2025-05-24 18:22+0200\n"
+"PO-Revision-Date: 2025-05-25 11:28+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -643,13 +643,6 @@ msgid "Why can't I just migrate my current machine to Windows 11?"
 msgstr "¿Por qué no puedo simplemente migrar mi máquina actual a Windows 11?"
 
 #: content/press/2025-05-28-press-release/index.md:28
-#, fuzzy
-#| msgid ""
-#| "Because there is a good chance it won't meet the system requirements for "
-#| "Windows 11. There are several reasons for this, but one of the most "
-#| "questionable is that many devices are being rejected despite having a "
-#| "modern security module. From a technical standpoint, that’s hard to "
-#| "justify."
 msgid ""
 "Because there is a good chance it won't meet the system requirements for "
 "Windows 11. There are several reasons for this, but one of the most "
@@ -658,8 +651,8 @@ msgid ""
 msgstr ""
 "Porque existe una alta probabilidad de que no cumpla los requisitos del "
 "sistema para Windows 11. Hay varios motivos para ello, pero uno de los más "
-"cuestionables es que muchos dispositivos son rechazados a pesar de contar "
-"con un módulo de seguridad moderno. Desde un punto de vista técnico, esto es "
+"cuestionables es que muchos dispositivos son rechazados por no tener un "
+"módulo de seguridad moderno. Desde un punto de vista técnico, esto es "
 "difícil de justificar."
 
 #: content/press/2025-05-28-press-release/index.md:30
@@ -936,7 +929,7 @@ msgstr "Nico Düsing (desarrollo web)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "Finnjan Hofmann (lugares/eventos)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"

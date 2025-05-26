@@ -93,7 +93,7 @@ msgstr "Registrieren Sie sich als Reparaturgemeinschaft"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
-msgstr "**5 Gründe**, Ihren alten Computer auf Linux umzustellen"
+msgstr "**5 Gründe,** Ihren alten Computer auf Linux umzustellen"
 
 #: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
 msgid ""

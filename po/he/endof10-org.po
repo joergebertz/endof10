@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-25 02:26+0000\n"
-"PO-Revision-Date: 2025-05-21 07:57+0300\n"
+"PO-Revision-Date: 2025-05-25 21:24+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
 "Language: he\n"
@@ -142,11 +142,11 @@ msgstr ""
 
 #: content/_index.md:69
 msgid "Supporters"
-msgstr ""
+msgstr "תומכים"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the compaign."
-msgstr ""
+msgstr "הארגונים האלו הצטרפו אלינו כדי לתמוך במסע הפרסום."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -405,6 +405,11 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
+"הנה רשימה של אירועים שבהם אפשר לקבל עזרה עם לינוקס. אפשר גם לחפש [מקומות](/"
+"places/) שמספקים עזרה באופן שוטף. נא לשים לב שהמידע כאן הוגש על ידי הארגונים "
+"עצמם ולא נבדק מעבר לכך. האחריות על המכשיר היא של הבעלים. לתיקונים או חששות, "
+"נא [ליצור איתנו קשר](https://endof10.org/contribute/#which-communication-"
+"platforms-does-the-end-of-10-campaign-use)."
 
 #: content/events/_index.md:24
 msgid "Add your event"
@@ -497,6 +502,11 @@ msgid ""
 "org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
 "use)."
 msgstr ""
+"הנה רשימה של מעבדות שכונתיות, חנויות עצמאיות, ארגונים, קבוצות והתאגדויות "
+"שאפשר לקבל מהם תמיכה באופן שוטף. נא לשים לב שהמידע כאן הוגש על ידי הארגונים "
+"עצמם ולא נבדק מעבר לכך. האחריות על המכשיר היא של הבעלים. לתיקונים או חששות, "
+"נא [ליצור איתנו קשר](https://endof10.org/contribute/#which-communication-"
+"platforms-does-the-end-of-10-campaign-use)."
 
 #: content/places/_index.md:22
 msgid "Add your repair collective or other place"
@@ -504,13 +514,15 @@ msgstr "הוספת ארגון התיקונים שלך או כל מקום אחר"
 
 #: content/press/2025-05-28-press-release/index.md:0
 msgid "The end (of Windows 10) is nigh!"
-msgstr ""
+msgstr "הסוף (של Windows 10) נמצא כבר ממש מעבר לפינה!"
 
 #: content/press/2025-05-28-press-release/index.md:6
 msgid ""
 "*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
 "and bringing Linux to Windows 10 users!*"
 msgstr ""
+"*היום אנו משיקים את „תום עידן ה־10” ([endof10.org](https://endof10.org/)) "
+"ומביאים את בשורת הלינוקס למשתמשי Windows 10!*"
 
 #: content/press/2025-05-28-press-release/index.md:8
 msgid ""
@@ -519,14 +531,17 @@ msgid ""
 "estimated 200 to 400 million laptops and computers worldwide into security "
 "risks and heavily polluting e-waste."
 msgstr ""
+"ב־14 באוקטובר 2025, תפסיק מיקרוסופט את התמיכה ב־Windows 10. מיקרוסופו לא "
+"תספק עוד עדכונים למערכת וכתוצאה מכך בין 200 ל־400 מיליון מחשבים ניידים "
+"ושולחניים ברחבי העולם יהפכו לסכנות אבטחה ופסולת אלקטרונית מזהמת במיוחד."
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
-msgstr ""
+msgstr "המחשב שלך עלול להיות אחד מהם."
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
-msgstr ""
+msgstr "<!--עוד-->\n"
 
 #: content/press/2025-05-28-press-release/index.md:14
 msgid ""
@@ -536,6 +551,10 @@ msgid ""
 "smartphones and routers, to supercomputers that predict the weather and "
 "robots on Mars."
 msgstr ""
+"אבל מה אם הייתה אפשרות להפוך את המחשב הנוכחי שלך למהיר ומאובטח כבימי קדם כך "
+"שניתן יהיה להמשיך להשתמש בו? יש חלופה ל־Windows, חלופה חינמית, שמתעדכנת "
+"באופן תדיר ועובדת כמעט בכל המכשירים, מרוב המכשירים הניידים והנתבים ועד מחשבי "
+"על שחוזים את מזג האוויר ורובוטים במאדים."
 
 #: content/press/2025-05-28-press-release/index.md:16
 msgid ""
@@ -543,12 +562,15 @@ msgid ""
 "for you too. Linux can run smoothly on your latest laptop and on a machine "
 "from 10-20 years ago."
 msgstr ""
+"כן, זה לינוקס. לינוקס היא מערכת מאוד גמישה ומסתגלת והיא יכולה לעבוד גם "
+"בשבילך. אפשר להריץ את לינוקס בצורה חלקה על המחשב הנייד העדכני שלך וגם על "
+"מכונה מלפני 10‏-20 שנה."
 
 #: content/press/2025-05-28-press-release/index.md:18
 msgid ""
 "The cheapest and most environmentally-friendly computer is the one you "
 "already own."
-msgstr ""
+msgstr "המחשב הזול והידידותי ביותר לסביבה שיש הוא המחשב שכבר יש לך."
 
 #: content/press/2025-05-28-press-release/index.md:20
 msgid ""
@@ -557,18 +579,22 @@ msgid ""
 "globe, there are people and places ready to lend you a hand or even install "
 "Linux for you. Many more helper groups get added every day."
 msgstr ""
+"התקנת מערכת הפעלה חדשה עלולה להישמע כמו משימה מורכבת, אבל הקהילה שמאחורי "
+"„תום עידן ה־10” כאן לעזרתך! בעיירות ובערים מסביב לעולם, יש אנשים ומקומות "
+"שמוכנים לתת לך יד או אפילו להתקין לינוקס עבורך. המון קבוצות סיוע נוספות מדי "
+"יום."
 
 #: content/press/2025-05-28-press-release/index.md:22
 msgid "Find help near you at our website:"
-msgstr ""
+msgstr "אפשר למצוא עזרה בסביבה שלך דרך האתר שלנו:"
 
 #: content/press/2025-05-28-press-release/index.md:24
 msgid "https://endof10.org/"
-msgstr ""
+msgstr "https://endof10.org/he"
 
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
-msgstr ""
+msgstr "למה אי אפשר פשוט לשדרג את המחשב הקיים שלי ל־Windows 11?"
 
 #: content/press/2025-05-28-press-release/index.md:28
 msgid ""
@@ -585,6 +611,10 @@ msgid ""
 "\"[International Repair Day](https://openrepair.org/international-repair-"
 "day/)\" on 18 October. You can't make these things up!"
 msgstr ""
+"מה שמשעשע פה הוא שממש במקרה 14 באוקטובר הוא גם „[יום הפסולת האלקטרונית "
+"הבינלאומי](https://weee-forum.org/iewd-about/)”. שמיד לאחריו יש גם את \"[יום "
+"התיקונים הבינלאומי](https://openrepair.org/international-repair-day/)” ב־18 "
+"באוקטובר. אין לתאר!"
 
 #: content/press/2025-05-28-press-release/index.md:32
 msgid ""
@@ -621,84 +651,90 @@ msgid ""
 "games now run seamlessly on Linux and, in many cases, performance is equal "
 "to or even better than on Windows, especially on older hardware."
 msgstr ""
+"גיימרים עשויים לתהות: האם עדיין אפשר לשחק משחקים בלינוקס? כן, אפשר וזה מעולם "
+"לא היה קל יותר! אלפי משחקים נפוצים מהשורה הראשונה פועלים באופן חלק על לינוקס "
+"ובמקרים רבים הביצועים זהים או אפילו טובים יותר מאשר על Windows, במיוחד "
+"כשמדובר בחומרה ישנה."
 
 #: content/press/2025-05-28-press-release/index.md:59
 msgid ""
 "There is a growing list of Free & Open Source Software and repair "
 "organizations supporting the campaign, including:"
 msgstr ""
+"יש רשימה הולכת וצומחת של ארגוני קוד פתוח וחופשי ותמיכה שתומכים במסע הפרסום, "
+"לרבות:"
 
 #: content/press/2025-05-28-press-release/index.md:61
 msgid "anstiftung"
-msgstr ""
+msgstr "anstiftung"
 
 #: content/press/2025-05-28-press-release/index.md:62
 msgid "Associazione LibreItalia"
-msgstr ""
+msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Debian"
-msgstr ""
+msgstr "דביאן"
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "/e/ Foundation"
-msgstr ""
+msgstr "קרן /e/"
 
 #: content/press/2025-05-28-press-release/index.md:65
 msgid "EU OS"
-msgstr ""
+msgstr "EU OS"
 
 #: content/press/2025-05-28-press-release/index.md:66
 msgid "FOSS United Foundation"
-msgstr ""
+msgstr "FOSS United Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:67
 msgid "GNOME Foundation"
-msgstr ""
+msgstr "קרן GNOME"
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "iFixit"
-msgstr ""
+msgstr "iFixit"
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "Italian Linux Society"
-msgstr ""
+msgstr "עמותת הלינוקס האיטלקית"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "KDE e.V."
-msgstr ""
+msgstr "KDE e.V."
 
 #: content/press/2025-05-28-press-release/index.md:71
 msgid "KDE España"
-msgstr ""
+msgstr "KDE ספרד"
 
 #: content/press/2025-05-28-press-release/index.md:72
 msgid "Kubuntu Focus"
-msgstr ""
+msgstr "Kubuntu Focus"
 
 #: content/press/2025-05-28-press-release/index.md:73
 msgid "Nextcloud"
-msgstr ""
+msgstr "Nextcloud"
 
 #: content/press/2025-05-28-press-release/index.md:74
 msgid "openSUSE"
-msgstr ""
+msgstr "openSUSE"
 
 #: content/press/2025-05-28-press-release/index.md:75
 msgid "Open Source Initiative"
-msgstr ""
+msgstr "יוזמות קוד פתוח"
 
 #: content/press/2025-05-28-press-release/index.md:76
 msgid "Repair Cafe International"
-msgstr ""
+msgstr "Repair Cafe International"
 
 #: content/press/2025-05-28-press-release/index.md:77
 msgid "Right To Repair Europe"
-msgstr ""
+msgstr "Right To Repair Europe"
 
 #: content/press/2025-05-28-press-release/index.md:78
 msgid "Runder Tisch Reparatur"
-msgstr ""
+msgstr "Runder Tisch Reparatur"
 
 #: content/press/2025-05-28-press-release/index.md:79
 msgid "Software Freedom Conservancy"
@@ -706,11 +742,11 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:80
 msgid "The Document Foundation"
-msgstr ""
+msgstr "קרן המסמכים (TDF)"
 
 #: content/press/2025-05-28-press-release/index.md:81
 msgid "Zorin OS"
-msgstr ""
+msgstr "Zorin OS"
 
 #: content/press/2025-05-28-press-release/index.md:83
 msgid ""
@@ -719,6 +755,9 @@ msgid ""
 "This campaign is made possible by the enthusiastic contributions of a "
 "dedicated team. Learn more about the team at:"
 msgstr ""
+"מסע הפרסום תום עידן ה־10 נוסד בנובמבר 202 בכנס התוכנה החופשית של דרום טירול "
+"ומשך אליו המון תורמים חדשים מאז. מסד הפרסום הזה מתקיים בזכות צוות ייעודי של "
+"מתנדבים נמרצים. אפשר ללמוד עליהם עוד דרך:"
 
 #: content/press/2025-05-28-press-release/index.md:85
 msgid "https://endof10.org/team/"
@@ -784,10 +823,8 @@ msgid "Tobias Bernard (GNOME Design Team)"
 msgstr "טוביאס ברנרד (צוות העיצוב של GNOME)"
 
 #: content/team.md:14
-#, fuzzy
-#| msgid "Jannick Kremer (German Translation)"
 msgid "Xavier Besnard (French Translation)"
-msgstr "יאניק קרמר (תרגום לגרמנית)"
+msgstr "חאווייר בסנארד (תרגום לצרפתית)"
 
 #: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
@@ -941,11 +978,11 @@ msgstr "מועד הפרסום"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr ""
+msgstr "תוכנה חדשה<br>לגמרי"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
-msgstr ""
+msgstr "המחשב הישן<br>שלך"
 
 #~ msgid "{{< div class=\"spacer\" />}}"
 #~ msgstr "{{< div class=\"spacer\" />}}"

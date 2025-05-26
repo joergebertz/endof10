@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-25 02:26+0000\n"
-"PO-Revision-Date: 2025-05-24 21:18+0300\n"
+"PO-Revision-Date: 2025-05-25 19:29+0300\n"
 "Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -639,13 +639,6 @@ msgid "Why can't I just migrate my current machine to Windows 11?"
 msgstr "Peki neden bendeki makineyi Windows 11’e yükseltemiyorum?"
 
 #: content/press/2025-05-28-press-release/index.md:28
-#, fuzzy
-#| msgid ""
-#| "Because there is a good chance it won't meet the system requirements for "
-#| "Windows 11. There are several reasons for this, but one of the most "
-#| "questionable is that many devices are being rejected despite having a "
-#| "modern security module. From a technical standpoint, that’s hard to "
-#| "justify."
 msgid ""
 "Because there is a good chance it won't meet the system requirements for "
 "Windows 11. There are several reasons for this, but one of the most "
@@ -930,7 +923,7 @@ msgstr "Nico Düsing (Web geliştirme)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "Finnjan Hofmann (Yerler/etkinlikler)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"

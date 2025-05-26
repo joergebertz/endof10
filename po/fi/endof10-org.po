@@ -1,22 +1,24 @@
 #
 # SPDX-FileCopyrightText: 2025 Timo Jyrinki <timo.jyrinki@gmail.com>
+# SPDX-FileCopyrightText: 2025 Midrielen <jimitoivo.jaakkola@outlook.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-25 02:26+0000\n"
-"PO-Revision-Date: 2025-05-14 15:04+0300\n"
-"Last-Translator: Timo Jyrinki <timo.jyrinki@gmail.com>\n"
+"PO-Revision-Date: 2025-05-23 19:55+0300\n"
+"Last-Translator: Kimmo Kujansuu <mrkujansuu@gmail.com>\n"
 "Language-Team: Finnish <kde-l10n-fi@kde.org>\n"
 "Language: fi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4.2\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
-msgstr "10:n loppu"
+msgstr "End of 10"
 
 #: content/_index.md:0
 msgid ""
@@ -210,7 +212,7 @@ msgstr ""
 
 #: content/contribute.md:11
 msgid "If you offer Linux help, you can add your location right now!"
-msgstr "Jos tarjoat Linux-apua, voit lisätä sijaintisi heti."
+msgstr "Jos tarjoat Linux-apua, voit lisätä sijaintisi heti!"
 
 #: content/contribute.md:13
 msgid ""
@@ -220,6 +222,11 @@ msgid ""
 "Send the information by email to endof10 [at] lists.posteo.de. If you can, "
 "help us out by providing that information in JSON format."
 msgstr ""
+"Kuvaus tiedoista jotka tarvitsemme [tahoille](https://invent.kde.org/"
+"websites/endof10-org#places) ja [tapahtumille](https://invent.kde.org/"
+"websites/endof10-org#events) löytyy Git-varaston README -osiosta. Lähetä "
+"tiedot sähköpostina endof10 [at] lists.posteo.de. Jos osaat voit toimittaa "
+"tiedoston suoraan JSON formaatissa."
 
 #: content/contribute.md:20
 msgid ""
@@ -227,22 +234,27 @@ msgid ""
 "(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
 "the End Of 10 website's repository."
 msgstr ""
+"Jos sinulla on tekninen tietämys, voit myös tehdä yhdistämispyynnön [Merge "
+"Request](https://invent.kde.org/websites/endof10-org/-/tree/master/data) End "
+"Of 10 sivuston arkistoon."
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
-msgstr ""
+msgstr "MIten voin osallistua kampanjaan?"
 
 #: content/contribute.md:26
 msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
 msgstr ""
+"On monia tapoja osallistua! Ota yhteyttä, jotta voimme koordinoida "
+"ponnistelujasi kanssamme."
 
 #: content/contribute.md:28
 msgid ""
 "Put repair cafes and independent computer shops offering Linux support in "
 "touch with us"
-msgstr ""
+msgstr "Lisää tapahtumia ja tietokoneliikkeitä, jotka tarjoavat Linux-tukea"
 
 #: content/contribute.md:29
 msgid "Organize an installation event and let us know about it"
@@ -251,25 +263,30 @@ msgstr "Järjestä asennustapahtuma ja kerro siitä meille"
 #: content/contribute.md:30
 msgid "Design materials for new users such as guides, promotional flyers, etc."
 msgstr ""
+"Suunnittelumateriaalit uusille käyttäjille, kuten oppaat, mainokset, jne."
 
 #: content/contribute.md:31
 msgid ""
 "Distribute materials in cafes, shops, universities, schools in your area"
 msgstr ""
+"Jaa aineistoja alueesi kahviloissa, kaupoissa, yliopistoissa, kouluissa"
 
 #: content/contribute.md:32
 msgid "Boost the campaign's online presence by sharing our social media posts"
 msgstr ""
+"Tehosta kampanjan verkkonäkyvyyttä jakamalla sosiaalisen median julkaisujamme"
 
 #: content/contribute.md:33
 msgid "Translate the website (more below), campaign materials, etc."
-msgstr ""
+msgstr "Käännä verkkosivusto (lisää alla), kampanjamateriaaleja, jne."
 
 #: content/contribute.md:34
 msgid ""
 "Volunteer with FOSS communities participating in the campaign (improving "
 "documentation, software debugging, design)"
 msgstr ""
+"Vapaaehtoisena kampanjaan osallistuvien FOSS (VALO) -yhteisöjen kanssa "
+"(dokumentaation parannus, ohjelmistojen virheenkorjaus, suunnittelu)"
 
 #: content/contribute.md:36
 msgid "\\<your ideas\\>"
@@ -277,71 +294,78 @@ msgstr "\\<sinun ideasi\\>"
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End Of 10 campaign use?"
-msgstr ""
+msgstr "Mitä alustoja End Of 10 -kampanja käyttää?"
 
 #: content/contribute.md:40
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
 msgstr ""
+"Kirjoita meille jollakin näistä julkisista kanavista, esittele itsesi ja "
+"anna meidän tietää, miten haluaisit osallistua:"
 
 #: content/contribute.md:43
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
-msgstr ""
+msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
 
 #: content/contribute.md:44
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
-msgstr ""
+msgstr "Sähköpostilista: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "Onko kampanja aktiivinen sosiaalisessa mediassa?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"Olemme Fediversessa! Seuraa Mastodon-tiliämme ja tehosta viestejämme: "
+"https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
-msgstr ""
+msgstr "Miten voin auttaa endof10.org-sivujen kääntämisessä?"
 
 #: content/contribute.md:52
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
 msgstr ""
+"Sivustoa isännöi KDE, ja se seuraa käännöstyönkulkua, jota käytetään "
+"kaikkissa KDE: n verkkosivustoissa."
 
 #: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
-msgstr ""
+msgstr "Löydä käännösryhmäsi: https://l10n.kde.org/."
 
 #: content/contribute.md:58
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
-msgstr ""
+msgstr "Lue prosessista: https://community.kde.org/Get_Involved/translation"
 
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr ""
+msgstr "Onko sinulla jo mainos/juliste, joka mainostaa End Of 10 -kampanjaa?"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
-msgstr ""
+msgstr "Löydät esitteen useilla kielillä täältä:"
 
 #: content/contribute.md:65
 msgid ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 msgstr ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 
 #: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
-msgstr ""
+msgstr "Työskentelemme julisteiden parissa. Tarkista pian uudelleen."
 
 #: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
-msgstr ""
+msgstr "Miksi \\<VALITSE SUOSIKKIDISTRO\\> ei ole esillä verkkosivulla?"
 
 #: content/contribute.md:71
 msgid ""
@@ -349,11 +373,16 @@ msgid ""
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
+"End Of 10 sivusto ja sen ulosanti on tarkoituksella eri Linux-jakeluita "
+"korostamaton. Puhumme valtavan FOSS-perheen ominaisuudessa. Haluamme tämän "
+"kampanjan edustavan kaikkia yhteisöjämme."
 
 #: content/contribute.md:73
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"Tarkoittaako jakeluagnostikko, että FOSS-yhteisöt eivät voi edistää omaa "
+"työtään?"
 
 #: content/contribute.md:75
 msgid ""
@@ -362,12 +391,19 @@ msgid ""
 "speaking for your community and not the campaign, and (ii) you must not "
 "speak negatively about the work of other communities."
 msgstr ""
+"Yksittäiset FOSS-yhteisöt ovat tervetulleita suosittelemaan omaa työtään "
+"kampanjan yhteydessä kahdella varauksella: (i) täytyy olla selvää, että "
+"puhut oman yhteisösi puolesta, etkä kampanjan, ja (ii) puheesi ei saa "
+"sisältää negatiivisesti varautunutta puhetta muita yhteisöjä kohtaan."
 
 #: content/contribute.md:77
 msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
+"Esimerkiksi, yksi suunnitelluista aktiviteeteista on \"Lists of 10\" "
+"kampanja sosiaalisessa mediassa tunnisteella  \"#EndOf10\". Tässä "
+"kontekstissa:"
 
 #: content/contribute.md:79
 msgid ""
@@ -375,6 +411,9 @@ msgid ""
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
 "distro."
 msgstr ""
+"End Of 10 -kampanjan virallinen sosiaalisen median tili pysyy mahdollisimman "
+"neutraalina (esim. \"10 syytä vaihtaa Linuxiin\"), eikä se suosittele "
+"yksittäisiä jakeluja."
 
 #: content/contribute.md:80
 msgid ""
@@ -383,6 +422,10 @@ msgid ""
 "you promote your own work. However, it would be unacceptable to speak "
 "negatively about any other FOSS community's work."
 msgstr ""
+"Kun yhteisösi tekee tiedotusta sosiaalisessa mediassa \"10 syytä vaihtaa "
+"<SINUN PROJEKTI\\>\" hastagilla\"#EndOf10\". Kun mainostat omaa työtäsi "
+"luettele edut mitä tarjoat. Emme hyväksy, että minkään muun FOSS-yhteisön "
+"työstä puhutaan negatiivisesti."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -410,11 +453,11 @@ msgstr "Lisää paikka tai tapahtuma"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
-msgstr "Tee-se-itse - asennusopas"
+msgstr "Tee-se-itse -asennusopas"
 
 #: content/install.md:0
 msgid "DIY Install"
-msgstr "Tee-se-itse-asennus"
+msgstr "Tee-se-itse -asennus"
 
 #: content/install.md:9
 msgid ""
@@ -422,12 +465,18 @@ msgid ""
 "you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three main steps needed to install Linux."
 msgstr ""
+"Suosittelemme henkilökohtaista tukea parhaan kokemuksen vuoksi. Jos "
+"kuitenkin tunnet olevasi teknisesti riittävän perehtynyt tekemään sen itse, "
+"tässä on yleinen opas, jossa on Linuxin asentamiseen vaadittavat kolme "
+"päävaihetta."
 
 #: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
 msgstr ""
+"Kun olet valinnut jakelun, projektin verkkosivuilla on tarkempia oppaita "
+"seurattavaksi."
 
 #: content/install.md:19
 msgid ""
@@ -441,6 +490,9 @@ msgid ""
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**Lataa uusi käyttöjärjestelmä**{{< br >}} Lataa käyttöjärjestelmä, jonka "
+"haluat asentaa. Etsi \"Linux-jakeluja aloittelijoille\" saadaksesi joitain "
+"ehdotuksia."
 
 #: content/install.md:27
 msgid ""
@@ -459,6 +511,11 @@ msgid ""
 "have a back up of the files you want to keep. Follow the instructions, and "
 "voilà! Welcome to your new, old computer!"
 msgstr ""
+"**Käynnistä ja asenna tietokoneelle**{{< br >}} Käynnistä tietokoneesi USB-"
+"tikulta. Sinun on tiedettävä oikea näppäimistöyhdistelmä etukäteen. Tässä "
+"vaiheessa ylikirjoitat kaikki tietokoneen tiedot, joten varmuuskopioi "
+"tiedostot, jotka haluat säilyttää. Noudata ohjeita, ja voilà! Tervetuloa "
+"uuteen, vanhaan tietokoneeseesi!"
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
@@ -738,17 +795,19 @@ msgstr ""
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr ""
+msgstr "End of 10 tiimi"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Tiimi"
 
 #: content/team.md:9
 msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
 msgstr ""
+"Kampanja on ollut mahdollista seuraavien ihmisten ansiosta "
+"(aakkosjärjestyksessä sukunimen mukaan) ja lahjoitusten ansiosta:"
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
@@ -824,7 +883,7 @@ msgstr ""
 
 #: content/team.md:29
 msgid "KDE Translation Teams"
-msgstr ""
+msgstr "KDE-käännöstiimit"
 
 #: content/team.md:30
 msgid "*and many more!*"
@@ -836,58 +895,61 @@ msgid ""
 "Contact the End Of 10 team, include a link to confirm your contributions, "
 "and we will update it as soon as we can!"
 msgstr ""
+"Oletko osallistunut projektiin, mutta nimesi puuttuu tältä sivulta? Ota "
+"yhteyttä End Of 10 tiimiin. Lisää linkki vahvistaaksesi sinun "
+"osallistumisesi niin päivitämme sen mahdollisimman pian!"
 
 #: i18n/en.yaml:0
 msgid "Languages"
-msgstr ""
+msgstr "Kielet"
 
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr ""
+msgstr "Verkkosivu"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "Puhelin"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "Sähköposti"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr ""
+msgstr "hinta"
 
 #: i18n/en.yaml:0
 msgid "offline"
-msgstr ""
+msgstr "odottava"
 
 #: i18n/en.yaml:0
 msgid "online"
-msgstr ""
+msgstr "käynnissä"
 
 #: i18n/en.yaml:0
 msgid "online or offline"
-msgstr ""
+msgstr "käynnissä tai odottava"
 
 #: i18n/en.yaml:0
 msgid "opening hours: "
-msgstr ""
+msgstr "aukioloajat: "
 
 #: i18n/en.yaml:0
 msgid "The event starts at {{ . }}."
-msgstr ""
+msgstr "Tilaisuus alkaa {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "The event ends at {{ . }}."
-msgstr ""
+msgstr "Tilaisuus päättyy {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "End of 10 sivuston sisältö"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "on lisensoitu"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -897,6 +959,12 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+" Kiitos KDE:lle projektin tukemisesta, verkkosivuston isännöinnistä ja "
+"infrastruktuurin tarjoamisesta. Voit ottaa yhteyttä [KDE Verkkokehittäjät] "
+"(mailto:kde-www@kde.org) (public mailing list) tai katso "
+"[Tietosuojakäytäntö] (https://kde.org/privacypolicy/) ja [Oikeudelliset "
+"huomautukset](https://kde.org/community/whatiskde/impressum/) saadaksesi "
+"lisätietoja."
 
 #: i18n/en.yaml:0
 msgid "Search…"
