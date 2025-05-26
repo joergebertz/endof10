@@ -65,6 +65,7 @@ There is a growing list of Free & Open Source Software and repair organizations 
 * /e/ Foundation
 * EU OS
 * FOSS United Foundation
+* Free Software Foundation Europe
 * GNOME Foundation
 * iFixit
 * Italian Linux Society
