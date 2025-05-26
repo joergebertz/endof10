@@ -26,6 +26,10 @@
   icon: logos/fossunited
   href: 'https://fossunited.org/'
 
+- name: Free Software Foundation Europe
+  icon: logos/fsfe
+  href: 'https://fsfe.org/'
+
 - name: GNOME
   icon: logos/gnome
   href: 'https://www.gnome.org/'
