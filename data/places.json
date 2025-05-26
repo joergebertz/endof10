@@ -1247,6 +1247,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Repair Café Brixen",
+    "url": "https://oew.org/partnerprojekte-in-suedtirol/repair-cafe/",
+    "streetAddress": "Kolping-Mensa, Fallmerayerstraße 4B",
+    "postalCode": "39042",
+    "addressLocality": "Brixen/Bressanone",
+    "addressRegion": "Alto Adige/Südtirol",
+    "addressCountry": "IT",
+    "latitude": 46.7139303,
+    "longitude": 11.6546352,
+    "email": "linux-treff-bx@mailbox.org",
+    "openingHours": "siehe website oder Terminabsprache über email",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Sys IT DI Carlo Casoria",
     "url": "https://www.sysit.it",
     "streetAddress": "Via Roccarainola, 22",
@@ -1376,20 +1390,6 @@
     "longitude": 11.3338885,
     "email": "info@lugbz.org",
     "openingHours": "Montag/Lunedì 17:00-19:30",
-    "estimatedCost": "Free"
-  },
-  {
-    "name": "Repair Café Brixen",
-    "url": "https://oew.org/partnerprojekte-in-suedtirol/repair-cafe/",
-    "streetAddress": "Kolping-Mensa, Fallmerayerstraße 4B",
-    "postalCode": "39042",
-    "addressLocality": "Brixen/Bressanone",
-    "addressRegion": "Trentino-Alto Adige/Trentino-Südtirol",
-    "addressCountry": "IT",
-    "latitude": 46.7139303,
-    "longitude": 11.6546352,
-    "email": "linux-treff-bx@mailbox.org",
-    "openingHours": "siehe website oder Terminabsprache über email",
     "estimatedCost": "Free"
   },
   {
