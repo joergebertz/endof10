@@ -68,7 +68,7 @@ Sign up as repair collective
 
 ## Supporters
 
-These organizations have joined us in support of the compaign.
+These organizations have joined us in support of the campaign.
 
 {{< supporters >}}
 
