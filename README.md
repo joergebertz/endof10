@@ -14,6 +14,16 @@ See [hugoi18n](https://invent.kde.org/websites/hugo-i18n)
 
 ## Data
 
+Note:
+
+* Generally, individuals offering Linux support are *not* listed on the website.
+* One-person registered businesses are included; however, support should not be provided out of a person's home.
+
+For individuals that want to be listed on the website, we recommend:
+
+* Join an organization and have the organization listed (Repair Cafe, Linux User Group, etc.).
+* Organize an install event with an established organization (library, community center, etc.) and have the event listed.
+
 ### Places
 
 The places are stored in `data/places.json` and an entry in that array looks like the following:
