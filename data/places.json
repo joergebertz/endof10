@@ -1205,6 +1205,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Tamil Linux Community",
+    "url": "https://forums.tamillinuxcommunity.org",
+    "streetAddress": "Kaniyam Foundation, G4, Subiksha Apartments, 42, Viyasar Street, East Tambaram",
+    "postalCode": "600059",
+    "addressLocality": "Chennai",
+    "addressRegion": "Tamilnadu",
+    "addressCountry": "IN",
+    "latitude": 12.9245730,
+    "longitude": 80.1273572,
+    "email": "tshrinivasan@gmail.com",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Cuddalore GNU/Linux Users Group",
     "url": "https://cuddaloreglug.wordpress.com/",
     "streetAddress": "near K.V.Tex, Soorappa Naiken Chavadi",
