@@ -24,6 +24,8 @@ contact.loadMap:
   other: "Load Map"
 contact.hideMap:
   other: "Hide Map"
+contact.privacy:
+  other: "The map is loaded from OpenStreetMap. The privacy policy for their servers can be found here: [OpenStreetMap Foundation Privacy Policy](https://osmfoundation.org/wiki/Privacy_Policy)."
 footer.license.reference:
   other: "End of 10 website content"
 footer.license.connect:
