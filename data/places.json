@@ -1166,6 +1166,21 @@
     "estimatedCost": "£20 first hour, £5 qtr hour thereafter"
   },
   {
+    "name": "Tenebra Studios",
+    "url": "https://tenebrastudios.com/",
+    "streetAddress": "50 Themistokleous Street",
+    "postalCode": "17343",
+    "addressLocality": "Agios Dimitrios",
+    "addressRegion": "Athens",
+    "addressCountry": "GR",
+    "latitude": 37.94239379249634,
+    "longitude": 23.736118383492165,
+    "email": "info@tenebrastudios.com",
+    "telephone": "+302109768549",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Varies by service; Linux installs, hardware upgrading, consultation and support available."
+  },
+  {
     "name": "Codemaker Limited",
     "url": "https://www.codemaker.ie",
     "postalCode": "A94WE28",
