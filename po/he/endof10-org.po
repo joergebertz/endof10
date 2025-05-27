@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-25 02:26+0000\n"
-"PO-Revision-Date: 2025-05-25 21:24+0300\n"
+"POT-Creation-Date: 2025-05-27 01:58+0000\n"
+"PO-Revision-Date: 2025-05-26 14:54+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
 "Language: he\n"
@@ -145,7 +145,9 @@ msgid "Supporters"
 msgstr "תומכים"
 
 #: content/_index.md:71
-msgid "These organizations have joined us in support of the compaign."
+#, fuzzy
+#| msgid "These organizations have joined us in support of the compaign."
+msgid "These organizations have joined us in support of the campaign."
 msgstr "הארגונים האלו הצטרפו אלינו כדי לתמוך במסע הפרסום."
 
 #: content/_index.md:75
@@ -603,6 +605,9 @@ msgid ""
 "questionable is that many devices are being rejected for not having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
+"כיוון שיש סיכוי טוב שהיא לא תעמוד בדרישות המערכת להפעלת Windows 11. יש מגוון "
+"סיבות לכך, אך המפוקפקת שביניהן היא שמגוון רחב של מכשירים נדחה על כך שחסר בו "
+"מודול אבטחה עדכני. מנקודת מבט טכנית, זה לא מצדיק בצורה מספקת."
 
 #: content/press/2025-05-28-press-release/index.md:30
 msgid ""
@@ -628,6 +633,14 @@ msgid ""
 "copious amounts of energy and has a disproportionate carbon footprint, all "
 "of which is for absolutely nothing when a working device lands in the bin."
 msgstr ""
+"אבל מיקרוסופט באמת רוצה שמשתמשי Windows 10 ירכשו חומרה חדשה. למעשה, החברה "
+"[דחפה הודעות שמכסות את המסך](https://arstechnica.com/gadgets/2024/11/"
+"microsoft-pushes-full-screen-ads-for-copilot-pcs-on-windows-10-users/) "
+"למשתמשים כדי לעודד אותם לעשות את המעבר הזה - אפילו במחשבים שיכולים להשתדרג ל־"
+"Windows 11. משמעות הדבר היא ייצור ושינוע של מאות מיליוני מכשירים חדשים, מה "
+"שמוביל כמובן לבזבוז חולני של משאבים וזיהום. ייצור חומרה כשלעצמו צורך כמויות "
+"עצומות של חשמל ופולט פחמן למכביר, כל זאת ללא שום צורך אמיתי בזמן שמכשיר תקין "
+"מושלך לאשפה."
 
 #: content/press/2025-05-28-press-release/index.md:34
 msgid ""
@@ -639,10 +652,16 @@ msgid ""
 "and your system will remain secure well beyond the end of Windows 10 date at "
 "no cost."
 msgstr ""
+"מצד שני, כשבוחרים בלינוקס, מקבלים כל מה שצריך לשימוש יומיומי ואותה מכונה "
+"יכולה לעבוד במשך עשרות שנים. בין אם לצורכי עבודה, לנהל חברה, לשמור על קשר או "
+"פשוט להירגע, התוכנה שמסופקת עם לינוקס היא בדרך כלל יפהפיה, מהירה בטירוף, קלה "
+"לשימוש ותמיד כפופה לשליטתך. רוב החששות בנוגע ללינוקס הם מיושנים ומשוללי יסוד "
+"והמערכת שלך תישאר מאובטחת למשך זמן רב עוד אחרי תאריך סיום התמיכה ב־Windows "
+"10 ללא עלות."
 
 #: content/press/2025-05-28-press-release/index.md:36
 msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
-msgstr ""
+msgstr "מסע הפרסום תום עידן ה־10 זיהה 5 סיבות לשדרג ללינוקס:"
 
 #: content/press/2025-05-28-press-release/index.md:57
 msgid ""
@@ -673,82 +692,90 @@ msgid "Associazione LibreItalia"
 msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
+msgid "Computertruhe e.V."
+msgstr ""
+
+#: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
 msgstr "דביאן"
 
-#: content/press/2025-05-28-press-release/index.md:64
+#: content/press/2025-05-28-press-release/index.md:65
 msgid "/e/ Foundation"
 msgstr "קרן /e/"
 
-#: content/press/2025-05-28-press-release/index.md:65
+#: content/press/2025-05-28-press-release/index.md:66
 msgid "EU OS"
 msgstr "EU OS"
 
-#: content/press/2025-05-28-press-release/index.md:66
+#: content/press/2025-05-28-press-release/index.md:67
 msgid "FOSS United Foundation"
 msgstr "FOSS United Foundation"
 
-#: content/press/2025-05-28-press-release/index.md:67
+#: content/press/2025-05-28-press-release/index.md:68
+msgid "Free Software Foundation Europe"
+msgstr ""
+
+#: content/press/2025-05-28-press-release/index.md:69
 msgid "GNOME Foundation"
 msgstr "קרן GNOME"
 
-#: content/press/2025-05-28-press-release/index.md:68
+#: content/press/2025-05-28-press-release/index.md:70
 msgid "iFixit"
 msgstr "iFixit"
 
-#: content/press/2025-05-28-press-release/index.md:69
+#: content/press/2025-05-28-press-release/index.md:71
 msgid "Italian Linux Society"
 msgstr "עמותת הלינוקס האיטלקית"
 
-#: content/press/2025-05-28-press-release/index.md:70
+#: content/press/2025-05-28-press-release/index.md:72
 msgid "KDE e.V."
 msgstr "KDE e.V."
 
-#: content/press/2025-05-28-press-release/index.md:71
+#: content/press/2025-05-28-press-release/index.md:73
 msgid "KDE España"
 msgstr "KDE ספרד"
 
-#: content/press/2025-05-28-press-release/index.md:72
+#: content/press/2025-05-28-press-release/index.md:74
 msgid "Kubuntu Focus"
 msgstr "Kubuntu Focus"
 
-#: content/press/2025-05-28-press-release/index.md:73
+#: content/press/2025-05-28-press-release/index.md:75
 msgid "Nextcloud"
 msgstr "Nextcloud"
 
-#: content/press/2025-05-28-press-release/index.md:74
+#: content/press/2025-05-28-press-release/index.md:76
 msgid "openSUSE"
 msgstr "openSUSE"
 
-#: content/press/2025-05-28-press-release/index.md:75
+#: content/press/2025-05-28-press-release/index.md:77
 msgid "Open Source Initiative"
 msgstr "יוזמות קוד פתוח"
 
-#: content/press/2025-05-28-press-release/index.md:76
+#: content/press/2025-05-28-press-release/index.md:78
 msgid "Repair Cafe International"
 msgstr "Repair Cafe International"
 
-#: content/press/2025-05-28-press-release/index.md:77
+#: content/press/2025-05-28-press-release/index.md:79
 msgid "Right To Repair Europe"
 msgstr "Right To Repair Europe"
 
-#: content/press/2025-05-28-press-release/index.md:78
+#: content/press/2025-05-28-press-release/index.md:80
 msgid "Runder Tisch Reparatur"
 msgstr "Runder Tisch Reparatur"
 
-#: content/press/2025-05-28-press-release/index.md:79
+#: content/press/2025-05-28-press-release/index.md:81
 msgid "Software Freedom Conservancy"
-msgstr ""
+msgstr "Software Freedom Conservancy - קרן שמירת חופש התוכנה"
 
-#: content/press/2025-05-28-press-release/index.md:80
+#: content/press/2025-05-28-press-release/index.md:82
 msgid "The Document Foundation"
 msgstr "קרן המסמכים (TDF)"
 
-#: content/press/2025-05-28-press-release/index.md:81
+#: content/press/2025-05-28-press-release/index.md:83
 msgid "Zorin OS"
 msgstr "Zorin OS"
 
-#: content/press/2025-05-28-press-release/index.md:83
+#: content/press/2025-05-28-press-release/index.md:85
 msgid ""
 "The End Of 10 campaign started in November 2024 at the South Tyrol Free "
 "Software Conference and has been attracting many new contributors since. "
@@ -759,11 +786,11 @@ msgstr ""
 "ומשך אליו המון תורמים חדשים מאז. מסד הפרסום הזה מתקיים בזכות צוות ייעודי של "
 "מתנדבים נמרצים. אפשר ללמוד עליהם עוד דרך:"
 
-#: content/press/2025-05-28-press-release/index.md:85
-msgid "https://endof10.org/team/"
-msgstr ""
-
 #: content/press/2025-05-28-press-release/index.md:87
+msgid "https://endof10.org/team/"
+msgstr "https://endof10.org/he/team/"
+
+#: content/press/2025-05-28-press-release/index.md:89
 msgid ""
 "And what if you already purchased a new computer with Windows pre-installed "
 "but want to install Linux on it instead? If you prefer using Linux or "
@@ -776,12 +803,21 @@ msgid ""
 "initiative focuses first on the Italian market, but will be extended to "
 "other locations in the near future. Learn more here:"
 msgstr ""
-
-#: content/press/2025-05-28-press-release/index.md:89
-msgid "https://refund4freedom.org/"
-msgstr ""
+"ומה אם רכשת מחשב חדש שכבר מותקן עליו Windows מראש אבל מתחשק לך להתקין עליו "
+"לינוקס במקום? אם עדיף לך להשתמש בלינוקס או במערכת הפעלה אחרת, עדיין נגבה ממך "
+"תשלום על Windows, ללא תלות בשימוש בפועל. זה לא הוגן ובדרך כלל גם לא נתון "
+"לבחירה. Refund4Freedom היא יוזמה מבית קרן התוכנה החופשית אירופה שמגנה על "
+"הזכות של לקוחות לבחור את מערכת ההפעלה שלהם ולקבל זיכויים על תוכנות לא "
+"מנוצלות שהותקנו מראש - במיוחד Windows של מיקרוסופט - במחשבים חדשים. מסע "
+"הפרסום Refund4Freedom הושק ב־29 במאי כדי לסייע למשתמשים לקבל זיכויים על "
+"תוכנות שהם לא חפצים בהן. היוזמה מתמקדת בראש ובראשונה בשוק האיטלקי, אך תורחב "
+"למוקדים נוספים בעתיד הקרוב. כאן יש פרטים נוספים:"
 
 #: content/press/2025-05-28-press-release/index.md:91
+msgid "https://refund4freedom.org/"
+msgstr "https://refund4freedom.org/"
+
+#: content/press/2025-05-28-press-release/index.md:93
 msgid ""
 "Want future hardware to allow you to install any software you want? It's "
 "your hardware, after all! Device Neutrality, an initiative also from the "
@@ -789,10 +825,15 @@ msgid ""
 "gatekeepers to have a non-discriminatory use of software, including Free & "
 "Open Source Software, on their devices. Learn more here:"
 msgstr ""
+"חשוב לך שהחומרה העתידית תאפשר לך להתקין איזו תוכנה שבה לך? בסיכומו של דבר, "
+"זאת החומרה שלך! נייטרליות מכשירים (Device Neutrality), יוזמה מיסודה של קרן "
+"התוכנה החופשית אירופה, פועלת כדי לאפשר למשתמשי קצה לעקוף את שומרי הסף כדי "
+"לאפשר להשתמש בתוכנה ללא אפליה, לרבות תוכנה חופשית ובקוד פתוח, על המכשירים "
+"שלהם. כאן יש מידע נוסף:"
 
-#: content/press/2025-05-28-press-release/index.md:93
+#: content/press/2025-05-28-press-release/index.md:95
 msgid "https://fsfe.org/activities/deviceneutrality/index"
-msgstr ""
+msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -840,7 +881,7 @@ msgstr "ניקו דיזינג (פיתוח אתרים)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "פינג׳ן הופמן (מקומות/אירועים)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"

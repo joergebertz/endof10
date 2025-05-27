@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-25 02:26+0000\n"
+"POT-Creation-Date: 2025-05-27 01:58+0000\n"
 "PO-Revision-Date: 2025-05-25 11:28+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -157,7 +157,9 @@ msgid "Supporters"
 msgstr "Miembros de apoyo"
 
 #: content/_index.md:71
-msgid "These organizations have joined us in support of the compaign."
+#, fuzzy
+#| msgid "These organizations have joined us in support of the compaign."
+msgid "These organizations have joined us in support of the campaign."
 msgstr "Estas organizaciones se han unido a nosotros para apoyar la campaña."
 
 #: content/_index.md:75
@@ -744,82 +746,90 @@ msgid "Associazione LibreItalia"
 msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
+msgid "Computertruhe e.V."
+msgstr ""
+
+#: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
 msgstr "Debian"
 
-#: content/press/2025-05-28-press-release/index.md:64
+#: content/press/2025-05-28-press-release/index.md:65
 msgid "/e/ Foundation"
 msgstr "/e/ Foundation"
 
-#: content/press/2025-05-28-press-release/index.md:65
+#: content/press/2025-05-28-press-release/index.md:66
 msgid "EU OS"
 msgstr "EU OS"
 
-#: content/press/2025-05-28-press-release/index.md:66
+#: content/press/2025-05-28-press-release/index.md:67
 msgid "FOSS United Foundation"
 msgstr "FOSS United Foundation"
 
-#: content/press/2025-05-28-press-release/index.md:67
+#: content/press/2025-05-28-press-release/index.md:68
+msgid "Free Software Foundation Europe"
+msgstr ""
+
+#: content/press/2025-05-28-press-release/index.md:69
 msgid "GNOME Foundation"
 msgstr "GNOME Foundation"
 
-#: content/press/2025-05-28-press-release/index.md:68
+#: content/press/2025-05-28-press-release/index.md:70
 msgid "iFixit"
 msgstr "iFixit"
 
-#: content/press/2025-05-28-press-release/index.md:69
+#: content/press/2025-05-28-press-release/index.md:71
 msgid "Italian Linux Society"
 msgstr "Italian Linux Society"
 
-#: content/press/2025-05-28-press-release/index.md:70
+#: content/press/2025-05-28-press-release/index.md:72
 msgid "KDE e.V."
 msgstr "KDE e.V."
 
-#: content/press/2025-05-28-press-release/index.md:71
+#: content/press/2025-05-28-press-release/index.md:73
 msgid "KDE España"
 msgstr "KDE España"
 
-#: content/press/2025-05-28-press-release/index.md:72
+#: content/press/2025-05-28-press-release/index.md:74
 msgid "Kubuntu Focus"
 msgstr "Kubuntu Focus"
 
-#: content/press/2025-05-28-press-release/index.md:73
+#: content/press/2025-05-28-press-release/index.md:75
 msgid "Nextcloud"
 msgstr "Nextcloud"
 
-#: content/press/2025-05-28-press-release/index.md:74
+#: content/press/2025-05-28-press-release/index.md:76
 msgid "openSUSE"
 msgstr "openSUSE"
 
-#: content/press/2025-05-28-press-release/index.md:75
+#: content/press/2025-05-28-press-release/index.md:77
 msgid "Open Source Initiative"
 msgstr "Open Source Initiative"
 
-#: content/press/2025-05-28-press-release/index.md:76
+#: content/press/2025-05-28-press-release/index.md:78
 msgid "Repair Cafe International"
 msgstr "Repair Cafe International"
 
-#: content/press/2025-05-28-press-release/index.md:77
+#: content/press/2025-05-28-press-release/index.md:79
 msgid "Right To Repair Europe"
 msgstr "Right To Repair Europe"
 
-#: content/press/2025-05-28-press-release/index.md:78
+#: content/press/2025-05-28-press-release/index.md:80
 msgid "Runder Tisch Reparatur"
 msgstr "Runder Tisch Reparatur"
 
-#: content/press/2025-05-28-press-release/index.md:79
+#: content/press/2025-05-28-press-release/index.md:81
 msgid "Software Freedom Conservancy"
 msgstr "Software Freedom Conservancy"
 
-#: content/press/2025-05-28-press-release/index.md:80
+#: content/press/2025-05-28-press-release/index.md:82
 msgid "The Document Foundation"
 msgstr "The Document Foundation"
 
-#: content/press/2025-05-28-press-release/index.md:81
+#: content/press/2025-05-28-press-release/index.md:83
 msgid "Zorin OS"
 msgstr "Zorin OS"
 
-#: content/press/2025-05-28-press-release/index.md:83
+#: content/press/2025-05-28-press-release/index.md:85
 msgid ""
 "The End Of 10 campaign started in November 2024 at the South Tyrol Free "
 "Software Conference and has been attracting many new contributors since. "
@@ -831,11 +841,11 @@ msgstr ""
 "desde entonces. Esta campaña es posible gracias a las entusiastas "
 "contribuciones de un equipo dedicado. Más información sobre el equipo en:"
 
-#: content/press/2025-05-28-press-release/index.md:85
+#: content/press/2025-05-28-press-release/index.md:87
 msgid "https://endof10.org/team/"
 msgstr "https://endof10.org/team/"
 
-#: content/press/2025-05-28-press-release/index.md:87
+#: content/press/2025-05-28-press-release/index.md:89
 msgid ""
 "And what if you already purchased a new computer with Windows pre-installed "
 "but want to install Linux on it instead? If you prefer using Linux or "
@@ -860,11 +870,11 @@ msgstr ""
 "en el mercado italiano, aunque próximamente se extenderá a otros países. Más "
 "información en:"
 
-#: content/press/2025-05-28-press-release/index.md:89
+#: content/press/2025-05-28-press-release/index.md:91
 msgid "https://refund4freedom.org/"
 msgstr "https://refund4freedom.org/"
 
-#: content/press/2025-05-28-press-release/index.md:91
+#: content/press/2025-05-28-press-release/index.md:93
 msgid ""
 "Want future hardware to allow you to install any software you want? It's "
 "your hardware, after all! Device Neutrality, an initiative also from the "
@@ -879,7 +889,7 @@ msgstr ""
 "software libre y de código abierto, de forma no discriminatoria en sus "
 "dispositivos. Más información en:"
 
-#: content/press/2025-05-28-press-release/index.md:93
+#: content/press/2025-05-28-press-release/index.md:95
 msgid "https://fsfe.org/activities/deviceneutrality/index"
 msgstr "https://fsfe.org/activities/deviceneutrality/index"
 

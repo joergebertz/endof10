@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-25 02:26+0000\n"
+"POT-Creation-Date: 2025-05-27 01:58+0000\n"
 "PO-Revision-Date: 2025-05-25 20:41-0300\n"
 "Last-Translator: Geraldo Simiao <geraldosimiao@fedoraproject.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -150,7 +150,7 @@ msgid "Supporters"
 msgstr "Apoiadores"
 
 #: content/_index.md:71
-msgid "These organizations have joined us in support of the compaign."
+msgid "These organizations have joined us in support of the campaign."
 msgstr ""
 
 #: content/_index.md:75
@@ -671,82 +671,90 @@ msgid "Associazione LibreItalia"
 msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:63
+msgid "Computertruhe e.V."
+msgstr ""
+
+#: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
 msgstr "Debian"
 
-#: content/press/2025-05-28-press-release/index.md:64
+#: content/press/2025-05-28-press-release/index.md:65
 msgid "/e/ Foundation"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:65
+#: content/press/2025-05-28-press-release/index.md:66
 msgid "EU OS"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:66
+#: content/press/2025-05-28-press-release/index.md:67
 msgid "FOSS United Foundation"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:67
-msgid "GNOME Foundation"
-msgstr ""
-
 #: content/press/2025-05-28-press-release/index.md:68
-msgid "iFixit"
+msgid "Free Software Foundation Europe"
 msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:69
-msgid "Italian Linux Society"
+msgid "GNOME Foundation"
 msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:70
-msgid "KDE e.V."
+msgid "iFixit"
 msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:71
-msgid "KDE España"
+msgid "Italian Linux Society"
 msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:72
-msgid "Kubuntu Focus"
+msgid "KDE e.V."
 msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:73
-msgid "Nextcloud"
+msgid "KDE España"
 msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:74
+msgid "Kubuntu Focus"
+msgstr ""
+
+#: content/press/2025-05-28-press-release/index.md:75
+msgid "Nextcloud"
+msgstr ""
+
+#: content/press/2025-05-28-press-release/index.md:76
 msgid "openSUSE"
 msgstr "openSUSE"
 
-#: content/press/2025-05-28-press-release/index.md:75
+#: content/press/2025-05-28-press-release/index.md:77
 msgid "Open Source Initiative"
 msgstr "Iniciativa Open Source"
 
-#: content/press/2025-05-28-press-release/index.md:76
+#: content/press/2025-05-28-press-release/index.md:78
 msgid "Repair Cafe International"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:77
+#: content/press/2025-05-28-press-release/index.md:79
 msgid "Right To Repair Europe"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:78
+#: content/press/2025-05-28-press-release/index.md:80
 msgid "Runder Tisch Reparatur"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:79
+#: content/press/2025-05-28-press-release/index.md:81
 msgid "Software Freedom Conservancy"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:80
+#: content/press/2025-05-28-press-release/index.md:82
 msgid "The Document Foundation"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:81
+#: content/press/2025-05-28-press-release/index.md:83
 msgid "Zorin OS"
 msgstr "Zorin OS"
 
-#: content/press/2025-05-28-press-release/index.md:83
+#: content/press/2025-05-28-press-release/index.md:85
 msgid ""
 "The End Of 10 campaign started in November 2024 at the South Tyrol Free "
 "Software Conference and has been attracting many new contributors since. "
@@ -754,11 +762,11 @@ msgid ""
 "dedicated team. Learn more about the team at:"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:85
+#: content/press/2025-05-28-press-release/index.md:87
 msgid "https://endof10.org/team/"
 msgstr "https://endof10.org/team/"
 
-#: content/press/2025-05-28-press-release/index.md:87
+#: content/press/2025-05-28-press-release/index.md:89
 msgid ""
 "And what if you already purchased a new computer with Windows pre-installed "
 "but want to install Linux on it instead? If you prefer using Linux or "
@@ -772,11 +780,11 @@ msgid ""
 "other locations in the near future. Learn more here:"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:89
+#: content/press/2025-05-28-press-release/index.md:91
 msgid "https://refund4freedom.org/"
 msgstr "https://refund4freedom.org/"
 
-#: content/press/2025-05-28-press-release/index.md:91
+#: content/press/2025-05-28-press-release/index.md:93
 msgid ""
 "Want future hardware to allow you to install any software you want? It's "
 "your hardware, after all! Device Neutrality, an initiative also from the "
@@ -785,7 +793,7 @@ msgid ""
 "Open Source Software, on their devices. Learn more here:"
 msgstr ""
 
-#: content/press/2025-05-28-press-release/index.md:93
+#: content/press/2025-05-28-press-release/index.md:95
 msgid "https://fsfe.org/activities/deviceneutrality/index"
 msgstr ""
 
