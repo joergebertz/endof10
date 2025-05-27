@@ -863,6 +863,21 @@
     "openingHours": "Ca. en gang per måned. Se vores facebook for tidspunkter."
   },
   {
+    "name": "Dyonix OÜ",
+    "url": "https://www.dyonix.com/ [1]",
+    "streetAddress": "Sepapaja tn 6",
+    "postalCode": "15551",
+    "addressLocality": "Tallinn",
+    "addressRegion": "Harjumaa",
+    "addressCountry": "EE",
+    "latitude": 59.421965,
+    "longitude": 24.809130,
+    "email": "hello@dyonix.com",
+    "telephone": "+372 602 8589",
+    "openingHours": "See Website for further details, local UK, US and German contact details",
+    "estimatedCost": "First consultation free. We also offer services for business customers moving to Linux"
+  },
+  {
     "name": "OSLUZ - Oficina de Software Libre de la Universidad de Zaragoza",
     "url": "https://osluz.unizar.es",
     "streetAddress": "Pedro Cerbuna, 12 - Edificio Servicios Centrales",
