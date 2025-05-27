@@ -20,6 +20,15 @@ main > .home {
                 border-radius: 50%;
             }
         }
+
+        &.inverted-5-reasons {
+            @media (min-width: 60rem) {
+                margin-top: 0rem;
+                &:before {
+                    margin: -3.5rem 12.5rem;
+                }
+            }
+        }
     }
 
     p {
