@@ -765,6 +765,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Repair Cafe Dalborn",
+    "url": "https://repaircafe.lebendiges-miteinander.de/",
+    "streetAddress": "Hauptstrasse 22",
+    "postalCode": "32825",
+    "addressLocality": "Blomberg",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.97867730258903,
+    "longitude": 8.982723275657149,
+    "email": "repaircafe@lebendiges-miteinander.de",
+    "telephone": "+491751960516",
+    "openingHours": "zweite Freitag im Monat 18:30-20:30",
+    "estimatedCost": "Spende (Donation)"
+  },
+  {
     "name": "datenkollektiv.net GmbH & Co. KG",
     "url": "https://www.datenkollektiv.net/angebote/administration/linux_desktop",
     "streetAddress": "Böhmische Str. 14",
