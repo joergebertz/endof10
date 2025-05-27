@@ -1493,6 +1493,21 @@
     "estimatedCost": "Donation"
   },
   {
+    "name": "ComputerOK Reparaties en Hulp",
+    "url": "https://www.computerok.nl/",
+    "streetAddress": "Kievit",
+    "postalCode": "7423DA",
+    "addressLocality": "Deventer",
+    "addressRegion": "Overijssel",
+    "addressCountry": "NL",
+    "latitude": 52.248876039218516,
+    "longitude": 6.223786811608701,
+    "email": "egbert@computerok.nl",
+    "telephone": "+31645650917",
+    "openingHours": "Mo-Th 09:00-12:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Stichting IAPC",
     "url": "https://www.iapc.nl/",
     "streetAddress": "Hallenweg 19, Zilverling building, room E105",
