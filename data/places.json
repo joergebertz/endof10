@@ -1349,6 +1349,21 @@
     "estimatedCost": "Offerta libera"
   },
   {
+    "name": "CAF Cia Aci Sant'Antonio",
+    "url": "https://digitaleinsieme.it/facilitazione-digitale/",
+    "streetAddress": "Via Vittorio Emanuele, 2",
+    "postalCode": "95025",
+    "addressLocality": "Aci Sant'Antonio",
+    "addressRegion": "Catania",
+    "addressCountry": "IT",
+    "latitude": 37.6061139,
+    "longitude": 15.126429,
+    "email": "stefano.caruso2004@gmail.com",
+    "telephone": "+393441290551",
+    "openingHours": "Tu,Th 17:00-20:00",
+    "estimatedCost": "Offerta libera"
+  },
+  {
     "name": "De.Mi. Consulting Srls",
     "url": "https://demicons.it/",
     "streetAddress": "Via della Grazia 18",
