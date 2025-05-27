@@ -343,6 +343,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux User Group Augsburg",
+    "url": "https://www.luga.de/",
+    "streetAddress": "Alter Postweg 101",
+    "postalCode": "86159",
+    "addressLocality": "Augsburg",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.33807,
+    "longitude": 10.90057,
+    "email": "info@luga.de",
+    "openingHours": "1. Mittwoch im Monat, 18:00 Uhr",
+    "estimatedCost": "Frei"
+  },
+  {
     "name": "Repair Café - Bad Endorf, Bayern",
     "url": "https://www.repaircafe-bad-endorf.de/linux",
     "streetAddress": "Martin-Luther-Str. 11",
