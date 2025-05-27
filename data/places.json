@@ -1701,6 +1701,21 @@
    "estimatedCost": "$50 USD"
   },
   {
+    "name": "Faulkner County Amateur Radio Club Tech Night",
+    "description": "Meet at Vincent's BBQ. Look for the radio club!",
+    "url": "http://w5auu.org/",
+    "postalCode": "72034",
+    "streetAddress": "2850 Prince St #99",
+    "addressLocality": "Conway, AR",
+    "addressRegion": "Arkansas",
+    "addressCountry": "US",
+    "latitude": 35.09260687530285, 
+    "longitude": -92.46910407602388,
+    "email": "contact@mcmackins.org",
+    "openingHours": "Wednesdays 5pm - 8pm",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Sacramento Valley IT",
     "url": "https://sacvalit.com/",
     "streetAddress": "3594 Scotland Dr #IT",
