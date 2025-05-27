@@ -1019,6 +1019,20 @@
     "estimatedCost": "Adhésion à prix libre, 1€ minimum"
   },
   {
+    "name": "Graoulug",
+    "url": "https://graoulug.org",
+    "streetAddress": "60 rue des Allemands",
+    "postalCode": "57000",
+    "addressLocality": "Metz",
+    "addressRegion": "Grand Est",
+    "addressCountry": "FR",
+    "latitude": 49.117789187007,
+    "longitude": 6.1818560957909,
+    "email": "direction@graoulug.org",
+    "openingHours": "Voir site web.",
+    "estimatedCost": "Gratuit"
+  },
+  {
     "name": "Atelier Linux Mulhouse",
     "url": "https://linux-mulhouse.fr",
     "streetAddress": "1 Avenue des Rives de l’Ill",
