@@ -909,6 +909,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Banco de Reciclaxe Electrónica con Software Libre de Vigo",
+    "description": "Trae o teu PC e axudámosche a alongar a súa vida útil empregando software libre.",
+    "url": "https://galicia.isf.es",
+    "streetAddress": "Escola de Enxeñaría de Telecomunicación",
+    "postalCode": "36310",
+    "addressLocality": "Vigo",
+    "addressRegion": "Galiza",
+    "addressCountry": "ES",
+    "latitude": 42.1699404,
+    "longitude": -8.6880083,
+    "email": "bancoreciclaxevigo@galicia.isf.es",
+    "openingHours": "Contactar por correo",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "sl1200",
     "url": "https://dystopic.world",
     "streetAddress": "carrer Rita Boldú 2",
