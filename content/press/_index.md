@@ -1,5 +1,6 @@
 ---
 title: Press
+description: Press releases about the End of 10 campaign
 menu:
   main:
     name: Press

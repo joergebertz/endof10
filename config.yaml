@@ -35,6 +35,10 @@ languages:
     languageCode: en
     languageName: English
     title: End of 10
+    params:
+      description: Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's fast, secure, and help is available to get you started.
+      images:
+        - icon-opengraph.png
     weight: 1
     menu:
       footer:
