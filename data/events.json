@@ -563,6 +563,24 @@
     "estimatedCost": "Gratuito"
   },
   {
+    "name": "Ballarat Repair Cafe",
+    "startDate": "2025-05-31T13:00:00+10:00",
+    "endDate": "2025-05-31T16:00:00+10:00",
+    "description": "Ballarat Repair Café takes place 1-4pm on the last Saturday of each month except December, at Barkly Square in Ballarat. Look for us in the Tool Library space.",
+    "inLanguage": "en",
+    "url": "https://www.facebook.com/ballaratrepaircafe/",
+    "streetAddress": "25-39 Barkly Street",
+    "postalCode": "3350",
+    "addressLocality": "Ballarat East",
+    "addressRegion": "Victoria",
+    "addressCountry": "AU",
+    "latitude": -37.564327,
+    "longitude": 143.869507,
+    "email": "endof10@bkaj.org",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Café von DIE LINKE Heidelberg",
     "startDate": "2025-05-31T13:00:00+02:00",
     "endDate": "2025-05-31T18:00:00+02:00",
