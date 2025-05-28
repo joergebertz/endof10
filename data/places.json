@@ -1066,6 +1066,22 @@
     "estimatedCost": "Prix libre"
   },
   {
+    "name": "La Labomedia",
+    "description": "accompagnement à l'installation de Linux les mercredi et jeudi après-midi, café réparation numérique le dernier samedi du mois",
+    "url": "https://labomedia.org/",
+    "streetAddress": "108 rue de bourgogne",
+    "postalCode": "45000",
+    "addressLocality": "Orléans",
+    "addressRegion": "Centre",
+    "addressCountry": "FR",
+    "latitude": 47.900583,
+    "longitude": 1.913686,
+    "email": "la@labomedia.org",
+    "telephone": "+33238624831",
+    "openingHours": "We,Th 15:00-19:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Désobsolescence",
     "url": "https://desobs.fr/",
     "streetAddress": "Maison des associations -- 2, rue des corroyeurs",
