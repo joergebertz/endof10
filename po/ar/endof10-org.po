@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-27 01:58+0000\n"
+"POT-Creation-Date: 2025-05-28 02:02+0000\n"
 "PO-Revision-Date: 2025-05-21 18:08+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -838,34 +838,38 @@ msgid "Bernard Sadaka (Outreach)"
 msgstr "برنار صدقه (التواصل)"
 
 #: content/team.md:24
+msgid "Gernot Schiller (Campaign Support)"
+msgstr ""
+
+#: content/team.md:25
 msgid "Carl Schwan (Web Development)"
 msgstr "كارل شوان (تطوير الوِب)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "كارولينا سيلفا رودي (التواصل في أمريكا اللاتينية)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "نيكول تيل (مبادرة Opt Green من كِيدِي)"
 
-#: content/team.md:27
+#: content/team.md:28
 msgid "Geoffrey Teale (Website)"
 msgstr "جيفري تيل (موقع الوِب)"
 
-#: content/team.md:28
+#: content/team.md:29
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "جيراردو زاموديو (التواصل)"
 
-#: content/team.md:29
+#: content/team.md:30
 msgid "KDE Translation Teams"
 msgstr "فرق ترجمة كِيدِي"
 
-#: content/team.md:30
+#: content/team.md:31
 msgid "*and many more!*"
 msgstr "*وغيرها الكثير!*"
 
-#: content/team.md:32
+#: content/team.md:33
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "

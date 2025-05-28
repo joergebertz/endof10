@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-27 01:58+0000\n"
-"PO-Revision-Date: 2025-05-24 13:37+0200\n"
+"POT-Creation-Date: 2025-05-28 02:02+0000\n"
+"PO-Revision-Date: 2025-05-26 07:42+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
 "Language: fr\n"
@@ -157,8 +157,6 @@ msgid "Supporters"
 msgstr "Sympathisants"
 
 #: content/_index.md:71
-#, fuzzy
-#| msgid "These organizations have joined us in support of the compaign."
 msgid "These organizations have joined us in support of the campaign."
 msgstr "Ces organisations se sont jointes à nous pour soutenir la campagne."
 
@@ -678,6 +676,11 @@ msgid ""
 "questionable is that many devices are being rejected for not having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
+"Parce qu'il y a de fortes chances qu'il ne réponde pas à la configuration "
+"système requise pour Windows 11. Il y a plusieurs raisons à cela, mais l'une "
+"des plus discutables est que de nombreux ordinateurs sont jugés non "
+"compatibles bien que possédant un module de sécurité moderne. D'un point de "
+"vue technique, c'est difficile à justifier."
 
 #: content/press/2025-05-28-press-release/index.md:30
 msgid ""
@@ -969,7 +972,7 @@ msgstr "Nico Düsing (Développement Internet)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "Finnjan Hofmann (Emplacements / Évènements)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
@@ -994,34 +997,38 @@ msgid "Bernard Sadaka (Outreach)"
 msgstr "Bernard Sadaka (Communication)"
 
 #: content/team.md:24
+msgid "Gernot Schiller (Campaign Support)"
+msgstr ""
+
+#: content/team.md:25
 msgid "Carl Schwan (Web Development)"
 msgstr "Carl Schwan (Développement Internet)"
 
-#: content/team.md:25
+#: content/team.md:26
 msgid "Carolina Silva Rode (Outreach Latin America)"
 msgstr "Carolina Silva Rode (Communication pour Amérique latine)"
 
-#: content/team.md:26
+#: content/team.md:27
 msgid "Nicole Teale (KDE's Opt Green)"
 msgstr "Nicole Teale (Opt Green de KDE)"
 
-#: content/team.md:27
+#: content/team.md:28
 msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (Site Internet)"
 
-#: content/team.md:28
+#: content/team.md:29
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Outreach)"
 
-#: content/team.md:29
+#: content/team.md:30
 msgid "KDE Translation Teams"
 msgstr "Les équipes de traduction de KDE"
 
-#: content/team.md:30
+#: content/team.md:31
 msgid "*and many more!*"
 msgstr "*et de nombreuses autres personnes !*"
 
-#: content/team.md:32
+#: content/team.md:33
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "

@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-27 01:58+0000\n"
-"PO-Revision-Date: 2025-05-23 19:55+0300\n"
+"POT-Creation-Date: 2025-05-28 02:02+0000\n"
+"PO-Revision-Date: 2025-05-27 21:39+0300\n"
 "Last-Translator: Kimmo Kujansuu <mrkujansuu@gmail.com>\n"
 "Language-Team: Finnish <kde-l10n-fi@kde.org>\n"
 "Language: fi\n"
@@ -25,24 +25,20 @@ msgid ""
 "Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
 "fast, secure, and help is available to get you started."
 msgstr ""
+"Windows 10 päättyy 2025. Sinun ei tarvitse ostaa uutta tietokonetta – vaan "
+"asenna Linux. Se on nopea, turvallinen ja saat apua."
 
 #: content/_index.md:0
 msgid "/laptop-thumbnail.png"
-msgstr ""
+msgstr "/laptop-thumbnail.png"
 
 #: content/_index.md:8
 msgid "Use your old computer but with fresh new software."
-msgstr ""
+msgstr "Käytä sinun tietokonetta tuoreella uudella ohjelmistolla."
 
 #: content/_index.md:10
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for "
-#| "Windows 10 ends on October 14, 2025."
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Tuki Windows 10:lle "
-"loppuu 14. päivänä lokakuuta 2025."
+msgstr "Windows 10 tuki päättyy 14.10 2025."
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -50,7 +46,7 @@ msgstr "Microsoft haluaa sinun ostavan uuden tietokoneen."
 
 #: content/_index.md:14
 msgid "But what if you could make your current one fast and secure again?"
-msgstr ""
+msgstr "Mutta voisit vaihtaa nopeaan ja turvalliseen ohjelmistoon?"
 
 #: content/_index.md:18
 msgid ""
@@ -58,110 +54,83 @@ msgid ""
 "throw it out. By just installing an up-to-date Linux operating system you "
 "can keep using it for years to come."
 msgstr ""
-"Jos tietokoneesi on ostettu vuoden 2010 jälkeen, ei luultavasti ole mitään "
-"tarvetta heittää sitä pois. Voit käyttää sitä vielä vuosia asentamalla "
-"siihen ajan tasalla olevan Linux-käyttöjärjestelmän."
+"Jos tietokoneesi on ostettu vuoden 2010 jälkeen, ei ole mitään syytä heittää "
+"sitä pois. Voit käyttää vielä vuosia turvallisesti asentamalla siihen Linux-"
+"käyttöjärjestelmän."
 
 #: content/_index.md:22
 msgid ""
 "Installing an operating system may sound difficult, but you don't have to do "
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
-"Käyttöjärjestelmän asentaminen saattaa kuulostaa vaikealta, mutta sinun ei "
-"tarvitse tehdä sitä yksin. Alueellasi saattaa olla ihmisiä jotka ovat "
-"valmiita auttamaan!"
+"Käyttöjärjestelmän asentaminen kuulostaa vaikealta, mutta se on helppoa ja "
+"saat tarvittaessa apua. Seudullasi saattaa olla ihmisiä jotka voivat auttaa!"
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
-msgstr ""
+msgstr "Etsi joku auttamaan&nbsp;sinua"
 
 #: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
 msgstr "[Asenna Linux itse →](/install)"
 
 #: content/_index.md:36
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
 "Would you like to help others keep their computer alive after "
 "Windows&nbsp;10?"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}}Haluatko auttaa muita pitämään heidän "
-"tietokoneensa  käytössä Windows&nbsp;10:n jälkeen?{{< /p >}}"
+"Haluatko auttaa muita pitämään tietokoneensa toiminnassa Windows&nbsp;10:n "
+"jälkeen?"
 
 #: content/_index.md:40
 msgid "Sign up as repair collective"
-msgstr ""
+msgstr "Ilmoittaudu avustajaksi"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
-msgstr "**5 syytä** päivittää vanha tietokoneesi Linuxiin"
+msgstr "**5 syytä** päivittää tietokone Linux:lle"
 
 #: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
-#, fuzzy
-#| msgid ""
-#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
-#| "Repair cafes will often help you for free. Software updates are also "
-#| "free, forever. You can of course show your support for both with "
-#| "donations!"
 msgid ""
 "**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
 "of money, but several Linux operating systems are available for free. "
 "Software updates are also free, forever. You can of course show your support "
 "with donations!"
 msgstr ""
-"**Se on paljon halvempaa**{{< br >}} Uusi kannettava tietokone maksaa "
-"paljon. Korjauskahvilat tarjoavat usein palvelua ilmaiseksi. Myös "
-"ohjelmistopäivitykset ovat ilmaisia, ikuisesti. Voit toki kiittää molemmista "
-"lahjoituksilla!"
+"Ei uutta laitteistoa, ei lisenssikuluja**{{< br >}} Uusi tietokone voi "
+"maksaa paljon, mutta Linux:n päivittäminen on ilmaista. Ohjelmiston ylläpito "
+"on myös ilmaista. Voit osoittaa ohjelmistolle tukea lahjoituksilla!"
 
 #: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
-#, fuzzy
-#| msgid ""
-#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
-#| "spyware nowadays, slowing down your computer and increasing your energy "
-#| "bill."
 msgid ""
 "**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
-"**Ei mainoksia, ei vakoilua**{{< br >}} Windowsin mukana tulee paljon "
-"mainoksia ja haittaohjelmia, jotka hidastavat tietokonetta ja lisäävät "
-"sähkön kulutusta."
+"**Parannettu tietosuoja**{{< br >}} Meillä ei ole mainoksia, ei seurantaa. "
+"Windowsin mukana tulee paljon sellaista mitä et halua, jotka vain hidastaa "
+"ja lisää sähkönkulutusta."
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
-#, fuzzy
-#| msgid ""
-#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
-#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
-#| "longer is a hugely effective way to reduce emissions."
 msgid ""
 "**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
 "is a hugely effective way to reduce emissions. With a Linux operating system "
 "you can use your device longer."
 msgstr ""
-"**Hyväksi planeetalle**{{< br >}} Tietokoneiden valmistaminen vastaa 75+%:"
-"sta niiden elinkaaren hiilidioksidipäästöistä. Pitämällä toimiva laite "
-"pidempään käytössä on hyvin tehokas tapa vähentää päästöjä."
+"**Hyväksi planeetalle**{{< br >}} Tietokoneen valmistaminen vastaa 75+% sen "
+"elinkaaren hiilidioksidipäästöistä. Pitämällä laitetta pidempään käytössä on "
+"tehokas tapa vähentää päästöjä."
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
-#, fuzzy
-#| msgid ""
-#| "**Community support**{{< br >}} If you have any issues with your "
-#| "computer, the local repair cafe and independent computer shop are there "
-#| "for you. You can find community support in online forums, too."
 msgid ""
 "**Community & Professional Support**{{< br >}} There are local repair cafes "
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
-"**Yhteisön tuki**{{< br >}} Jos tietokoneen kanssa tulee ongelmia, "
-"paikallinen korjauskahvila ja riippumattomat tietokonekaupat voivat auttaa. "
-"Löydät apua myös verkosta keskustelualueilta."
+"**Yhteisön tuki**{{< br >}} Jos tietokoneen kanssa tulee ongelma, "
+"paikalliset avustajat ja tietokonekaupat voivat auttaa sinua. Apua nopeasti "
+"myös verkosta keskustelualueilta."
 
 #: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
 msgid ""
@@ -169,14 +138,17 @@ msgid ""
 "software. You are free to use, study, share, and improve the program, for as "
 "long as you wish. You are in control of your device."
 msgstr ""
+"**Parempi käyttäjähallinta**{{< br >}} Linux tarjoaa ohjelmistolle neljä "
+"vapautta. Saat vapaasti käyttää, tutkia, jakaa ja parantaa niin kauan kuin "
+"haluat. Sinä hallitset laitteesi."
 
 #: content/_index.md:69
 msgid "Supporters"
-msgstr ""
+msgstr "Apua ja tukea"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the campaign."
-msgstr ""
+msgstr "Seuraavat järjestöt ovat liittyneet tukemaan tätä kampanjaa."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -187,12 +159,12 @@ msgid ""
 "Then find your closest repair cafe or independent computer shop and enjoy "
 "your brand-new, old computer!"
 msgstr ""
-"Löydä siis lähin korjauskahvila tai riippumaton tietokonekauppa ja nauti "
-"täysin uudesta vanhasta tietokoneestasi!"
+"Löydä lähin avustaja tai tietokonekauppa ja nauti uusista kokemuksista "
+"nykyisellä tietokoneellasi!"
 
 #: content/_index.md:82
 msgid "Repair your old computer"
-msgstr ""
+msgstr "Korjaa vanha tietokone"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -207,12 +179,12 @@ msgid ""
 "When can I publish our repair café or independent computer shop at endof10."
 "org?"
 msgstr ""
-"Milloin voin julkistaa korjauskahvilamme tai riippumattoman tietokonekaupan "
-"endof10.org-sivustolla?"
+"Miten voin ilmoittaa meidän tapahtuman tai tietokoneliikkeen endof10.org "
+"sivustolle?"
 
 #: content/contribute.md:11
 msgid "If you offer Linux help, you can add your location right now!"
-msgstr "Jos tarjoat Linux-apua, voit lisätä sijaintisi heti!"
+msgstr "Jos tarjoat apua Linux:lle, voit lisätä osoitteesi heti!"
 
 #: content/contribute.md:13
 msgid ""
@@ -224,7 +196,7 @@ msgid ""
 msgstr ""
 "Kuvaus tiedoista jotka tarvitsemme [tahoille](https://invent.kde.org/"
 "websites/endof10-org#places) ja [tapahtumille](https://invent.kde.org/"
-"websites/endof10-org#events) löytyy Git-varaston README -osiosta. Lähetä "
+"websites/endof10-org#events) llöytyy Git-sivulta README -tiedostosta. Lähetä "
 "tiedot sähköpostina endof10 [at] lists.posteo.de. Jos osaat voit toimittaa "
 "tiedoston suoraan JSON formaatissa."
 
@@ -234,13 +206,13 @@ msgid ""
 "(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
 "the End Of 10 website's repository."
 msgstr ""
-"Jos sinulla on tekninen tietämys, voit myös tehdä yhdistämispyynnön [Merge "
+"Jos sinulla on teknistä osaamista, voit myös tehdä yhdistämispyynnön [Merge "
 "Request](https://invent.kde.org/websites/endof10-org/-/tree/master/data) End "
 "Of 10 sivuston arkistoon."
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
-msgstr "MIten voin osallistua kampanjaan?"
+msgstr "Miten voin osallistua kampanjaan?"
 
 #: content/contribute.md:26
 msgid ""
@@ -262,19 +234,19 @@ msgstr "Järjestä asennustapahtuma ja kerro siitä meille"
 
 #: content/contribute.md:30
 msgid "Design materials for new users such as guides, promotional flyers, etc."
-msgstr ""
-"Suunnittelumateriaalit uusille käyttäjille, kuten oppaat, mainokset, jne."
+msgstr "Materiaalit uusille käyttäjille, kuten oppaat, mainokset, jne."
 
 #: content/contribute.md:31
 msgid ""
 "Distribute materials in cafes, shops, universities, schools in your area"
 msgstr ""
-"Jaa aineistoja alueesi kahviloissa, kaupoissa, yliopistoissa, kouluissa"
+"Jaa aineistoja alueesi kahviloissa, kaupoissa, yliopistoissa ja kouluissa"
 
 #: content/contribute.md:32
 msgid "Boost the campaign's online presence by sharing our social media posts"
 msgstr ""
-"Tehosta kampanjan verkkonäkyvyyttä jakamalla sosiaalisen median julkaisujamme"
+"Tehosta kampanjan verkkonäkyvyyttä jakamalla meidän julkaisuja sosiaalisessa "
+"mediassa"
 
 #: content/contribute.md:33
 msgid "Translate the website (more below), campaign materials, etc."
@@ -286,7 +258,7 @@ msgid ""
 "documentation, software debugging, design)"
 msgstr ""
 "Vapaaehtoisena kampanjaan osallistuvien FOSS (VALO) -yhteisöjen kanssa "
-"(dokumentaation parannus, ohjelmistojen virheenkorjaus, suunnittelu)"
+"(parantaa ohjeita, ohjelmien virheenkorjaus ja ulkoasu)"
 
 #: content/contribute.md:36
 msgid "\\<your ideas\\>"
@@ -326,19 +298,19 @@ msgstr ""
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
-msgstr "Miten voin auttaa endof10.org-sivujen kääntämisessä?"
+msgstr "Miten voin auttaa endof10.org sivujen kääntämisessä?"
 
 #: content/contribute.md:52
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
 msgstr ""
-"Sivustoa isännöi KDE, ja se seuraa käännöstyönkulkua, jota käytetään "
-"kaikkissa KDE: n verkkosivustoissa."
+"KDE isännöi sivustoa, sekä noudattaa KDE:n käyttämää työnkulkua ja "
+"käännösohjelmia."
 
 #: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
-msgstr "Löydä käännösryhmäsi: https://l10n.kde.org/."
+msgstr "Löydä käännösryhmä: https://l10n.kde.org/."
 
 #: content/contribute.md:58
 msgid ""
@@ -347,7 +319,7 @@ msgstr "Lue prosessista: https://community.kde.org/Get_Involved/translation"
 
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr "Onko sinulla jo mainos/juliste, joka mainostaa End Of 10 -kampanjaa?"
+msgstr "Onko sinulla jo mainos/juliste, joka mainostaa End Of 10 kampanjaa?"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
@@ -373,9 +345,9 @@ msgid ""
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
-"End Of 10 sivusto ja sen ulosanti on tarkoituksella eri Linux-jakeluita "
-"korostamaton. Puhumme valtavan FOSS-perheen ominaisuudessa. Haluamme tämän "
-"kampanjan edustavan kaikkia yhteisöjämme."
+"End Of 10 ja sen ulosanti ei suosi tarkoituksella tiettyjä Linux-jakeluita. "
+"Puhumme valtavan FOSS-perheen ominaisuudessa. Haluamme kampanjan edustavan "
+"kaikkia yhteisöjä."
 
 #: content/contribute.md:73
 msgid ""
@@ -411,9 +383,8 @@ msgid ""
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
 "distro."
 msgstr ""
-"End Of 10 -kampanjan virallinen sosiaalisen median tili pysyy mahdollisimman "
-"neutraalina (esim. \"10 syytä vaihtaa Linuxiin\"), eikä se suosittele "
-"yksittäisiä jakeluja."
+"End Of 10 sosiaalisen median tili pysyy mahdollisimman neutraalina (esim. "
+"\"10 syytä vaihtaa Linux:lle\"), eikä se suosittele tiettyä linux-jakelua."
 
 #: content/contribute.md:80
 msgid ""
@@ -423,9 +394,9 @@ msgid ""
 "negatively about any other FOSS community's work."
 msgstr ""
 "Kun yhteisösi tekee tiedotusta sosiaalisessa mediassa \"10 syytä vaihtaa "
-"<SINUN PROJEKTI\\>\" hastagilla\"#EndOf10\". Kun mainostat omaa työtäsi "
-"luettele edut mitä tarjoat. Emme hyväksy, että minkään muun FOSS-yhteisön "
-"työstä puhutaan negatiivisesti."
+"\\<PROJEKTISI\\>\" hastagilla\"#EndOf10\". Kun mainostat omaa työtäsi "
+"luettele edut mitä tarjoat. Emme hyväksy, että minkään FOSS-yhteisön työstä "
+"puhutaan negatiivisesti."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -444,20 +415,24 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
+"Tässä on luettelo tapahtumista, joista saat apua Linuxin kanssa. Voit myös "
+"etsiä [paikkoja](/places/), jotka tarjoavat apua säännöllisemmin. Huomaa, "
+"että järjestäjät itse toimittavat tässä olevat tiedot, eikä kampanja arvioi "
+"niitä. Laitteen omistaja on vastuussa korjausten tai huolenaiheiden osalta "
+"[ota meihin yhteyttä](https://endof10.org/contribute/#which-communication-"
+"platforms-does-the-end-of-10-campaign-use)."
 
 #: content/events/_index.md:24
-#, fuzzy
-#| msgid "Add a place or event"
 msgid "Add your event"
-msgstr "Lisää paikka tai tapahtuma"
+msgstr "Lisää tapahtuma"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
-msgstr "Tee-se-itse -asennusopas"
+msgstr "Tee-se-itse asennusopas"
 
 #: content/install.md:0
 msgid "DIY Install"
-msgstr "Tee-se-itse -asennus"
+msgstr "Tee-se-itse asennus"
 
 #: content/install.md:9
 msgid ""
@@ -465,24 +440,23 @@ msgid ""
 "you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three main steps needed to install Linux."
 msgstr ""
-"Suosittelemme henkilökohtaista tukea parhaan kokemuksen vuoksi. Jos "
-"kuitenkin tunnet olevasi teknisesti riittävän perehtynyt tekemään sen itse, "
-"tässä on yleinen opas, jossa on Linuxin asentamiseen vaadittavat kolme "
-"päävaihetta."
+"Suosittelemme henkilökohtaista tukea parhaan kokemuksen vuoksi. Jos tunnet "
+"olevasi teknisesti riittävän perehtynyt tekemään asennuksen itse. Linux "
+"asentamisessa on kolme päävaihetta."
 
 #: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
-msgstr ""
-"Kun olet valinnut jakelun, projektin verkkosivuilla on tarkempia oppaita "
-"seurattavaksi."
+msgstr "Kun olet valinnut jakelun, saat heidän sivustolta tarkempia ohjeita."
 
 #: content/install.md:19
 msgid ""
 "Before you start, make sure to back up any important data from the computer "
 "you're about to reinstall!"
 msgstr ""
+"Kopioi ensin kaikki tärkeät tiedot tietokoneelta ennen kuin aloitat. Huomaa "
+"olet asentamassa uuden käyttöjärjestelmän!"
 
 #: content/install.md:24
 msgid ""
@@ -490,9 +464,8 @@ msgid ""
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
-"**Lataa uusi käyttöjärjestelmä**{{< br >}} Lataa käyttöjärjestelmä, jonka "
-"haluat asentaa. Etsi \"Linux-jakeluja aloittelijoille\" saadaksesi joitain "
-"ehdotuksia."
+"**Lataa uusi käyttöjärjestelmä**{{< br >}} Lataa järjestelmä, jonka haluat "
+"asentaa. Etsi aloittelijalle sopivia jakelu."
 
 #: content/install.md:27
 msgid ""
@@ -502,6 +475,10 @@ msgid ""
 "buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target="
 "\"_blank\" >}}Get Rufus{{< /buttonLink >}}"
 msgstr ""
+"**Kirjoita USB-tikku**{{< br >}} Käytä kirjottamiseen esim. Rufus:ta. Se "
+"korvaa kaikki USB-tikulla olevat tiedot. {{< buttonLink href=\"https://rufus."
+"ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Get Rufus{{< /"
+"buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -511,19 +488,19 @@ msgid ""
 "have a back up of the files you want to keep. Follow the instructions, and "
 "voilà! Welcome to your new, old computer!"
 msgstr ""
-"**Käynnistä ja asenna tietokoneelle**{{< br >}} Käynnistä tietokoneesi USB-"
-"tikulta. Sinun on tiedettävä oikea näppäimistöyhdistelmä etukäteen. Tässä "
-"vaiheessa ylikirjoitat kaikki tietokoneen tiedot, joten varmuuskopioi "
-"tiedostot, jotka haluat säilyttää. Noudata ohjeita, ja voilà! Tervetuloa "
-"uuteen, vanhaan tietokoneeseesi!"
+"**Käynnistä ja asenna tietokoneelle**{{< br >}} Käynnistä USB-tikulta. Sinun "
+"on etukäteen tiedettävä oikea näppäin, jolla saat valittua käynnistyksen usb-"
+"tikulta. Asennuksessa ylikirjoitat kaikki Windows tietokoneen tiedot, joten "
+"muistithan varmistuksen ennen asennusta. Noudata asennus-ohjeita, ja voilà! "
+"Tervetuloa uuteen maailmaan!"
 
 #: content/places/_index.md:0
 msgid "Where can I find Linux support?"
-msgstr "Mistä voin löytää Linux-tukea?"
+msgstr "Mistä löydän Linux-tukea?"
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr "Sijainnit"
+msgstr "Paikkakunnat"
 
 #: content/places/_index.md:12
 msgid ""
@@ -535,20 +512,27 @@ msgid ""
 "org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
 "use)."
 msgstr ""
+"Luettelo avustajista, liikkeistä, organisaatioista, ryhmistä, joista saat "
+"tukea Linux tietokoneille. Huomaa, että tiedot ovat heidän itsensä "
+"lähettämiä emmekä me vastaa heidän toiminnasta. Jos sinulla on huonoja "
+"kokemuksia [ota meihin yhteyttä](https://endof10.org/contribute/#which-"
+"communication-platforms-does-the-end-of-10-campaign-use)."
 
 #: content/places/_index.md:22
 msgid "Add your repair collective or other place"
-msgstr ""
+msgstr "Lisää sinun tiimi tai muu paikka"
 
 #: content/press/2025-05-28-press-release/index.md:0
 msgid "The end (of Windows 10) is nigh!"
-msgstr ""
+msgstr "Loppu (Windows 10) on lähellä!"
 
 #: content/press/2025-05-28-press-release/index.md:6
 msgid ""
 "*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
 "and bringing Linux to Windows 10 users!*"
 msgstr ""
+"*Julkaisemme \"End Of 10\" ([endof10.org](https://endof10.org/)) ja tuomme "
+"Linuxin Windows 10 tilalle!*"
 
 #: content/press/2025-05-28-press-release/index.md:8
 msgid ""
@@ -557,14 +541,17 @@ msgid ""
 "estimated 200 to 400 million laptops and computers worldwide into security "
 "risks and heavily polluting e-waste."
 msgstr ""
+"Microsoft lopettaa Windows 10 tuen 14.10 2025. Microsoft ei tarjoa "
+"päivityksiä sen jälkeen. Arviolta maailmanlaajuisesti 200-400 miljoonaa "
+"tietokonetta jää elektroniikkaromuksi."
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
-msgstr ""
+msgstr "Sinun kone voi olla yksi niistä. Tarkista Windows 11 kuntotestillä."
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
-msgstr ""
+msgstr "<!--lisää-->\n"
 
 #: content/press/2025-05-28-press-release/index.md:14
 msgid ""
@@ -574,6 +561,9 @@ msgid ""
 "smartphones and routers, to supercomputers that predict the weather and "
 "robots on Mars."
 msgstr ""
+"Voit jatkaa tietokoneen käyttöä? Windows:lle on olemassa vaihtoehto, joka on "
+"ilmainen, säännölliset päivitykset ja toimii kaikilla laitteilla, "
+"reitittimistä supertietokoneisiin."
 
 #: content/press/2025-05-28-press-release/index.md:16
 msgid ""
@@ -581,12 +571,14 @@ msgid ""
 "for you too. Linux can run smoothly on your latest laptop and on a machine "
 "from 10-20 years ago."
 msgstr ""
+"Linux toimii uusissa koneissa, mutta myös vanhemmissa jotka ovat 10-20 "
+"vuotta sitten valmistettuja."
 
 #: content/press/2025-05-28-press-release/index.md:18
 msgid ""
 "The cheapest and most environmentally-friendly computer is the one you "
 "already own."
-msgstr ""
+msgstr "Halvin ja ympäristöystävällisin tietokone on sinun nykyinen kone."
 
 #: content/press/2025-05-28-press-release/index.md:20
 msgid ""
@@ -595,18 +587,21 @@ msgid ""
 "globe, there are people and places ready to lend you a hand or even install "
 "Linux for you. Many more helper groups get added every day."
 msgstr ""
+"Käyttöjärjestelmän asentaminen kuulostaa vaikealta, mutta \"End Of 10\" "
+"haluaa auttaa! Kaupungeissa ympäri maapallolla on ihmisiä ja tahoja valmiina "
+"auttamaan sinua. Uusia apuryhmiä lisätään joka päivä."
 
 #: content/press/2025-05-28-press-release/index.md:22
 msgid "Find help near you at our website:"
-msgstr ""
+msgstr "Hae apua lähistöltäsi:"
 
 #: content/press/2025-05-28-press-release/index.md:24
 msgid "https://endof10.org/"
-msgstr ""
+msgstr "https://endof10.org/"
 
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
-msgstr ""
+msgstr "Miksi en voi päivittää nykyistä konettani Windows 11:sta?"
 
 #: content/press/2025-05-28-press-release/index.md:28
 msgid ""
@@ -615,6 +610,9 @@ msgid ""
 "questionable is that many devices are being rejected for not having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
+"Koska vanhempi kone kuin 2020 ei täytä vaatimuksia Windows 11:sta. Syitä on "
+"useita, mutta yksi syy on koska niissä ei ole MS standartoimaa "
+"turvamoduulia. Teknisestä näkökulmasta sitä on vaikea perustella."
 
 #: content/press/2025-05-28-press-release/index.md:30
 msgid ""
@@ -623,6 +621,10 @@ msgid ""
 "\"[International Repair Day](https://openrepair.org/international-repair-"
 "day/)\" on 18 October. You can't make these things up!"
 msgstr ""
+"Ironista, että sama 14.10 on myös \"[kansainvälinen E-jätepäivä](https://"
+"weee-forum.org/iewd-about/)\". Pian sen jälkeen 18.10 on \"[kansainvälinen "
+"korjaa päivä](https://openrepair.org/international-repair-day/)\". Erikoista "
+"eikö vain!"
 
 #: content/press/2025-05-28-press-release/index.md:32
 msgid ""
@@ -636,6 +638,14 @@ msgid ""
 "copious amounts of energy and has a disproportionate carbon footprint, all "
 "of which is for absolutely nothing when a working device lands in the bin."
 msgstr ""
+"Microsoft haluaa Windows 10 omistajien ostavan uusia laitteita. Yritys on "
+"[puskenut koko näytön ilmoituksia](https://arstechnica.com/gadgets/2024/11/"
+"microsoft-pushes-full-screen-ads-for-copilot-pcs-on-windows-10-users/) "
+"kannustaen heitä tekemään juuri niin. Myös tietokoneille, jotka voi "
+"päivittää Windows 11:sta. Tarkoituksena on valmistaa, kuljettaa ja myydä "
+"satoja miljoonia uusia koneita. Tuotanto pelkästään kuluttaa runsaasti "
+"energiaa ja tuottaa valtavan hiilijalanjäljen. Toimivat laitteet laitetaan "
+"roskakoriin."
 
 #: content/press/2025-05-28-press-release/index.md:34
 msgid ""
@@ -647,10 +657,12 @@ msgid ""
 "and your system will remain secure well beyond the end of Windows 10 date at "
 "no cost."
 msgstr ""
+"Kun valitset Linuxin, saat kaiken päivittäiseen käyttöön ja sama kone toimii "
+"jopa vuosikymmeniä. Soveltuu kaikille."
 
 #: content/press/2025-05-28-press-release/index.md:36
 msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
-msgstr ""
+msgstr "End Of 10 kampanja. Viisi syytä päivittää Linux:"
 
 #: content/press/2025-05-28-press-release/index.md:57
 msgid ""
@@ -659,104 +671,110 @@ msgid ""
 "games now run seamlessly on Linux and, in many cases, performance is equal "
 "to or even better than on Windows, especially on older hardware."
 msgstr ""
+"Pelaaja: Voinko silti pelata pelejäni? Linux: Kyllä voit ja se on kokoajan "
+"helpompaa! Tuhansia AAA-tason peliä toimii nyt saumattomasti Linux:lla ja "
+"suorituskyky on vastaava kuin Windows:lla, jopa parempi mm. vanhemmissa "
+"laitteissa."
 
 #: content/press/2025-05-28-press-release/index.md:59
 msgid ""
 "There is a growing list of Free & Open Source Software and repair "
 "organizations supporting the campaign, including:"
 msgstr ""
+"Kampanjaa tukee kasvava joukko vapaan ja avoimen lähdekoodin ohjelmia ja "
+"organisaatioita, mukaan lukien:"
 
 #: content/press/2025-05-28-press-release/index.md:61
 msgid "anstiftung"
-msgstr ""
+msgstr "anstiftung"
 
 #: content/press/2025-05-28-press-release/index.md:62
 msgid "Associazione LibreItalia"
-msgstr ""
+msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Computertruhe e.V."
-msgstr ""
+msgstr "Computertruhe e.V."
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
-msgstr ""
+msgstr "Debian"
 
 #: content/press/2025-05-28-press-release/index.md:65
 msgid "/e/ Foundation"
-msgstr ""
+msgstr "/e/ Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:66
 msgid "EU OS"
-msgstr ""
+msgstr "EU OS"
 
 #: content/press/2025-05-28-press-release/index.md:67
 msgid "FOSS United Foundation"
-msgstr ""
+msgstr "FOSS United Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "Free Software Foundation Europe"
-msgstr ""
+msgstr "Free Software Foundation Europe"
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "GNOME Foundation"
-msgstr ""
+msgstr "GNOME Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "iFixit"
-msgstr ""
+msgstr "iFixit"
 
 #: content/press/2025-05-28-press-release/index.md:71
 msgid "Italian Linux Society"
-msgstr ""
+msgstr "Italian Linux Society"
 
 #: content/press/2025-05-28-press-release/index.md:72
 msgid "KDE e.V."
-msgstr ""
+msgstr "KDE e.V."
 
 #: content/press/2025-05-28-press-release/index.md:73
 msgid "KDE España"
-msgstr ""
+msgstr "KDE España"
 
 #: content/press/2025-05-28-press-release/index.md:74
 msgid "Kubuntu Focus"
-msgstr ""
+msgstr "Kubuntu Focus"
 
 #: content/press/2025-05-28-press-release/index.md:75
 msgid "Nextcloud"
-msgstr ""
+msgstr "Nextcloud"
 
 #: content/press/2025-05-28-press-release/index.md:76
 msgid "openSUSE"
-msgstr ""
+msgstr "openSUSE"
 
 #: content/press/2025-05-28-press-release/index.md:77
 msgid "Open Source Initiative"
-msgstr ""
+msgstr "Open Source Initiative"
 
 #: content/press/2025-05-28-press-release/index.md:78
 msgid "Repair Cafe International"
-msgstr ""
+msgstr "Repair Cafe International"
 
 #: content/press/2025-05-28-press-release/index.md:79
 msgid "Right To Repair Europe"
-msgstr ""
+msgstr "Right To Repair Europe"
 
 #: content/press/2025-05-28-press-release/index.md:80
 msgid "Runder Tisch Reparatur"
-msgstr ""
+msgstr "Runder Tisch Reparatur"
 
 #: content/press/2025-05-28-press-release/index.md:81
 msgid "Software Freedom Conservancy"
-msgstr ""
+msgstr "Software Freedom Conservancy"
 
 #: content/press/2025-05-28-press-release/index.md:82
 msgid "The Document Foundation"
-msgstr ""
+msgstr "The Document Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:83
 msgid "Zorin OS"
-msgstr ""
+msgstr "Zorin OS"
 
 #: content/press/2025-05-28-press-release/index.md:85
 msgid ""
@@ -765,10 +783,14 @@ msgid ""
 "This campaign is made possible by the enthusiastic contributions of a "
 "dedicated team. Learn more about the team at:"
 msgstr ""
+"End of 10 - Kympin loppu kampanja alkoi marraskuussa 2024 Etelä-Tirolin "
+"vapaiden ohjelmistojen konferenssissa. Se on siitä lähtien houkutellut monia "
+"uusia osallistujia. Tämän kampanjan mahdollistavat omistautuneen tiimin työ. "
+"Lue lisää osoitteessa:"
 
 #: content/press/2025-05-28-press-release/index.md:87
 msgid "https://endof10.org/team/"
-msgstr ""
+msgstr "https://endof10.org/team/"
 
 #: content/press/2025-05-28-press-release/index.md:89
 msgid ""
@@ -783,10 +805,21 @@ msgid ""
 "initiative focuses first on the Italian market, but will be extended to "
 "other locations in the near future. Learn more here:"
 msgstr ""
+"Entä jos olet jo ostanut uuden tietokoneen, jossa on esiasennettuna Windows, "
+"mutta haluatkin asentaa siihen Linuxin? Jos käytät mieluummin Linuxia tai "
+"muuta käyttöjärjestelmää, maksat silti Windowsista, vaikka et käyttäisikään "
+"sitä. Käytäntö on epäreilua ja ei näy usein ulospäin. Refund4Freedom on Free "
+"Software Foundation Europen aloite, joka puolustaa kuluttajien oikeutta "
+"valita käyttöjärjestelmänsä ja saada hyvityksiä käyttämättömistä "
+"esiasennetuista ohjelmistoista-erityisesti kun kyseessä on Microsoftin "
+"Windows — uusissa tietokoneissa. Refund 4 Freedom -kampanja käynnistyy 29.5. "
+"ja auttaa käyttäjiä saamaan hyvityksiä ohjelmistoista, joita he eivät halua. "
+"Aloitteessa keskitytään ensin Italian markkinoihin, mutta sitä laajennetaan "
+"lähitulevaisuudessa myös muille alueille. Lue lisää täältä:"
 
 #: content/press/2025-05-28-press-release/index.md:91
 msgid "https://refund4freedom.org/"
-msgstr ""
+msgstr "https://refund4freedom.org/"
 
 #: content/press/2025-05-28-press-release/index.md:93
 msgid ""
@@ -796,14 +829,20 @@ msgid ""
 "gatekeepers to have a non-discriminatory use of software, including Free & "
 "Open Source Software, on their devices. Learn more here:"
 msgstr ""
+"Haluatko tulevaisuudessa laitteiston, jolle voit asentaa itse haluamasi "
+"ohjelmiston? Sehän on loppujen lopuksi todellakin sinun laitteistosi! Device "
+"Neutrality, joka on myös Free Software Foundation Euroopan aloite, pyrkii "
+"saavuttamaan loppukäyttäjille mahdollisuuden ohittaa portinvartijat, jotta "
+"heidän laitteissaan voidaan käyttää syrjimättömästi ohjelmistoja, mukaan "
+"lukien vapaan ja avoimen lähdekoodin ohjelmistot. Lue lisää täältä:"
 
 #: content/press/2025-05-28-press-release/index.md:95
 msgid "https://fsfe.org/activities/deviceneutrality/index"
-msgstr ""
+msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr "End of 10 tiimi"
+msgstr "End of 10 työporukka"
 
 #: content/team.md:0
 msgid "Team"
@@ -819,85 +858,89 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
-msgstr ""
+msgstr "Øjvind Fritjof Arnfred (Danish Translation)"
 
 #: content/team.md:12
 msgid "Albert Astals Cid (Translation)"
-msgstr ""
+msgstr "Albert Astals Cid (Translation)"
 
 #: content/team.md:13
 msgid "Tobias Bernard (GNOME Design Team)"
-msgstr ""
+msgstr "Tobias Bernard (GNOME Design Team)"
 
 #: content/team.md:14
 msgid "Xavier Besnard (French Translation)"
-msgstr ""
+msgstr "Xavier Besnard (French Translation)"
 
 #: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:16
 msgid "Tobias Diekershoff (Outreach Events)"
-msgstr ""
+msgstr "Tobias Diekershoff (Outreach Events)"
 
 #: content/team.md:17
 msgid "Nico Düsing (Web Development)"
-msgstr ""
+msgstr "Nico Düsing (Web Development)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "Finnjan Hofmann (Places/Events)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
-msgstr ""
+msgstr "Matjaž Jeran (Slovenian Translation)"
 
 #: content/team.md:20
 msgid "Jannick Kremer (German Translation)"
-msgstr ""
+msgstr "Jannick Kremer (German Translation)"
 
 #: content/team.md:21
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
-msgstr ""
+msgstr "Bettina Louis (Outreach, Events, Lifelong learning)"
 
 #: content/team.md:22
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
-msgstr ""
+msgstr "Harald Reingruber (Repair Cafe and FOSS Supporter)"
 
 #: content/team.md:23
 msgid "Bernard Sadaka (Outreach)"
-msgstr ""
+msgstr "Bernard Sadaka (Outreach)"
 
 #: content/team.md:24
-msgid "Carl Schwan (Web Development)"
+msgid "Gernot Schiller (Campaign Support)"
 msgstr ""
 
 #: content/team.md:25
-msgid "Carolina Silva Rode (Outreach Latin America)"
-msgstr ""
+msgid "Carl Schwan (Web Development)"
+msgstr "Carl Schwan (Web Development)"
 
 #: content/team.md:26
-msgid "Nicole Teale (KDE's Opt Green)"
-msgstr ""
+msgid "Carolina Silva Rode (Outreach Latin America)"
+msgstr "Carolina Silva Rode (Outreach Latin America)"
 
 #: content/team.md:27
-msgid "Geoffrey Teale (Website)"
-msgstr ""
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr "Nicole Teale (KDE's Opt Green)"
 
 #: content/team.md:28
-msgid "Gerardo Zamudio (Outreach)"
-msgstr ""
+msgid "Geoffrey Teale (Website)"
+msgstr "Geoffrey Teale (Website)"
 
 #: content/team.md:29
+msgid "Gerardo Zamudio (Outreach)"
+msgstr "Gerardo Zamudio (Outreach)"
+
+#: content/team.md:30
 msgid "KDE Translation Teams"
 msgstr "KDE-käännöstiimit"
 
-#: content/team.md:30
+#: content/team.md:31
 msgid "*and many more!*"
-msgstr ""
+msgstr "*ja monia muita mainitsemattomia!*"
 
-#: content/team.md:32
+#: content/team.md:33
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "
@@ -925,7 +968,7 @@ msgstr "Sähköposti"
 
 #: i18n/en.yaml:0
 msgid "costs"
-msgstr "hinta"
+msgstr "kulut"
 
 #: i18n/en.yaml:0
 msgid "offline"
@@ -968,31 +1011,30 @@ msgid ""
 "whatiskde/impressum/) for more information."
 msgstr ""
 " Kiitos KDE:lle projektin tukemisesta, verkkosivuston isännöinnistä ja "
-"infrastruktuurin tarjoamisesta. Voit ottaa yhteyttä [KDE Verkkokehittäjät] "
-"(mailto:kde-www@kde.org) (public mailing list) tai katso "
-"[Tietosuojakäytäntö] (https://kde.org/privacypolicy/) ja [Oikeudelliset "
-"huomautukset](https://kde.org/community/whatiskde/impressum/) saadaksesi "
-"lisätietoja."
+"infrastruktuurin tarjoamisesta. Voit ottaa yhteyttä [KDE Webmasters](mailto:"
+"kde-www@kde.org) (julkinen sähköpostilista) tai katso [tietosuojakäytäntö]"
+"(https://kde.org/privacypolicy/) ja [oikeudelliset huomautukset](https://kde."
+"org/community/whatiskde/impressum/) saadaksesi lisätietoja."
 
 #: i18n/en.yaml:0
 msgid "Search…"
-msgstr ""
+msgstr "Hae…"
 
 #: i18n/en.yaml:0
 msgid "Read more"
-msgstr ""
+msgstr "Lue lisää"
 
 #: i18n/en.yaml:0
 msgid "Publication time"
-msgstr ""
+msgstr "Julkaisun ajankohta"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr ""
+msgstr "TUOREET UUDET<br>OHJELMISTOT"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
-msgstr ""
+msgstr "SINUN<br>TIETOKONEESI"
 
 #~ msgid ""
 #~ "Here is a list of events where you can get help with Linux. You can also "
