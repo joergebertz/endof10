@@ -73,10 +73,23 @@ const translateCountries = (locale) => {
   const countries = document.getElementsByClassName("country");
   if (countries.length > 0) {
     const regions = new Intl.DisplayNames(locale, { type: "region" });
+    const regionsEN = new Intl.DisplayNames("en", { type: "region" });
     for (const country of countries) {
-      const countryName = regions.of(country.innerText);
-      if (countryName) {
-        country.innerText = countryName;
+      const countryCode = country.innerText;
+      try {
+        const countryName = regions.of(countryCode);
+        if (countryName) {
+          country.innerText = countryName;
+        }
+        const countryNameEN = regionsEN.of(countryCode);
+        if (countryNameEN && countryNameEN !== countryName) {
+          const div = document.createElement("span");
+          div.append(`${countryCode} ${countryNameEN}`);
+          div.classList.add("searchonly");
+          country.append(div);
+        }
+      } catch (e) {
+        console.error(`Failed to load country name for ${countryCode}:`, e);
       }
     }
   }
