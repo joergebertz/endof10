@@ -214,6 +214,21 @@
     "estimatedCost": "Zdarma"
   },
   {
+    "name": "TAKT Hackerspace Prague",
+    "description": "small hackerspace in Prague"
+    "url": "https://taktpraha.cz/",
+    "streetAddress": "Jeseniova 355/212",
+    "postalCode": "13000",
+    "addressLocality": "Praha-3 Žižkov",
+    "addressRegion": "Praha",
+    "addressCountry": "CZ",
+    "latitude": 50.0919883,
+    "longitude": 14.4830506,
+    "email": "info@taktpraha.cz",
+    "openingHours": "Dle dohody / Call us first",
+    "estimatedCost": "Zdarma/Free"
+  },
+  {
     "name": "Makerspace im Jugendzentrum Crailsheim",
     "description": "Offene Werkstatt im ersten Stock",
     "url": "https://juze-cr.de/makerspace/",
