@@ -1872,5 +1872,21 @@
     "email": "endof10@lavojo.org",
     "openingHours": "Mo-Fr 09:00-18:00",
     "estimatedCost": "ROI-return-based. Free with donations to Free Software providers."
+  },
+  {
+    "name": "Makerspace im Jugendzentrum Crailsheim",
+    "description": "Offene Werkstatt im ersten Stock",
+    "url": "https://juze-cr.de/makerspace/",
+    "streetAddress": "Schönebürgstraße 33",
+    "postalCode": "74564",
+    "addressLocality": "Crailsheim",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 49.13939,
+    "longitude": 10.07822,
+    "email": "makerspace@juze-cr.de",
+    "telephone": "+49 7951 41400",
+    "openingHours": "Donnerstags 15:00-24:00 Uhr",
+    "estimatedCost": "kostenlos, freiwillige Spende"
   }
 ]
