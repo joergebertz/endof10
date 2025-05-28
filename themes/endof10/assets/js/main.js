@@ -30,7 +30,7 @@ const autoredirectOnLanguageMismatch = () => {
     const parts = locale.split("-");
     for (let i = parts.length; i > 0; i--) {
       const lang = parts.slice(0, i).join("-");
-      if (websiteLang.startsWith(searchString)) {
+      if (websiteLang.startsWith(lang)) {
         // already there
         return;
       }
