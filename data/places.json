@@ -654,6 +654,20 @@
     "estimatedCost": "Donation"
   },
   {
+    "name": "Solidarburg - Materialzentrum",
+    "url": "https://solidarburg.de/events/event/win10goeslinux/",
+    "streetAddress": "Biegenstraße 17",
+    "postalCode": "35037",
+    "addressLocality": "Marburg",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE",
+    "latitude": 50.81143,
+    "longitude": 8.77509,
+    "email": "kontakt@solidarburg.de",
+    "openingHours": "An Sonntagen ab 16 Uhr (Veranstaltungskalender prüfen!)",
+    "estimatedCost": "Frei"
+  },
+  {
     "name": "Linux User Group Frankfurt",
     "url": "https://www.lugfrankfurt.de/en/Home",
     "streetAddress": "Landgrafenring 14b",
