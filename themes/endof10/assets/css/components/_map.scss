@@ -104,3 +104,22 @@
         margin-bottom: 0;
     }
 }
+
+.maplibregl-control-container {
+    .maplibregl-ctrl-top-left {
+        left: 0.5rem;
+        top: 0.5rem;
+    }
+    .maplibregl-ctrl-top-right {
+        right: 0.5rem;
+        top: 0.5rem;
+    }
+    .maplibregl-ctrl-bottom-left {
+        left: 0.5rem;
+        bottom: 0.5rem;
+    }
+    .maplibregl-ctrl-bottom-right {
+        right: 0.5rem;
+        bottom: 0.5rem;
+    }
+}
