@@ -60,7 +60,7 @@ function addMap(containerId) {
           ],
         },
         center: [0, 30],
-        zoom: 1.0,
+        zoom: 1.5,
       });
 
       const features = toGeoJSONFeatures();
