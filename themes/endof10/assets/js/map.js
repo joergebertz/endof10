@@ -2,11 +2,12 @@ let mapLoaded = false;
 
 function toGeoJSONFeatures() {
   const searchableLists = document.querySelectorAll(".searchable > li");
-  const regex =
-    /:\/\/www\.openstreetmap\.org\/\?mlat=(.+)&(?:amp;)?mlon=(.+)#map/g;
   return [...searchableLists]
     .map((place) => {
-      const match = regex.exec(place.innerHTML);
+      const match =
+        /:\/\/www\.openstreetmap\.org\/\?mlat=(.+)&(?:amp;)?mlon=(.+)#map/g.exec(
+          place.innerHTML,
+        );
       if (!match) {
         return null;
       }
@@ -106,19 +107,6 @@ function addMap(containerId) {
 
         map.on("mouseleave", "places", () => {
           map.getCanvas().style.cursor = "";
-        });
-
-        geolocate.on("trackuserlocationend", (e) => {
-          console.log("A trackuserlocationend event has occurred.", e);
-        });
-        geolocate.on("geolocate", (e) => {
-          console.log(
-            "Position is ${e.coords.latitude}x${e.coords.longitude} (${e.coords.accuracy})",
-            e,
-          );
-        });
-        geolocate.on("error", (e) => {
-          console.log("An error event has occurred.", e);
         });
 
         const search = document.querySelector(".search > input");

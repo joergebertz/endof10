@@ -52,14 +52,14 @@ const addSearch = () => {
     searchInput.addEventListener("input", (event) => {
       const value = event.target.value.toLowerCase();
       for (let i = 0; i < searchableList.children.length; i++) {
-          const item = searchableList.children[i];
-	  // innerText behaves differently if an element is displayed,
-	  // omitting hidden data that we want to include in the
-	  // search. Thus, set everything to "none" before assesing it.
-	  item.style.display = "none";
-          if (item.innerText.toLowerCase().includes(value)) {
-              item.style.display = "block";
-          }
+        const item = searchableList.children[i];
+        // innerText behaves differently if an element is displayed,
+        // omitting hidden data that we want to include in the
+        // search. Thus, set everything to "none" before assesing it.
+        item.style.display = "none";
+        if (item.innerText.toLowerCase().includes(value)) {
+          item.style.display = "block";
+        }
       }
     });
     const searchDiv = document.createElement("div");
