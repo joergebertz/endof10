@@ -82,8 +82,10 @@
             padding: 0;
         }
     }
-    p,
-    .pe_icblock {
+    p {
         margin-left: 0.5rem;
+    }
+    p.pe_icblock:last-of-type {
+        margin-bottom: 0;
     }
 }
