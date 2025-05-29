@@ -2,10 +2,10 @@
 {{ $filterCountry := .Get "country" }}
 <div id="map">
   <div id="map-overlay" class="card">
-    <a class="btn" href="#" id="loadMap">{{ i18n "contact.loadMap" }}</a>
     <p>
       {{ i18n "contact.privacy" | markdownify }}
     </p>
+    <a class="btn" href="#" id="loadMap">{{ i18n "contact.loadMap" }}</a>
   </div>
 </div>
 <ul class="places searchable" data-placeholder="{{ i18n "search.placeholder" }}">
