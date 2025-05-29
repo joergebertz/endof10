@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-28 02:02+0000\n"
-"PO-Revision-Date: 2025-05-25 20:41-0300\n"
+"PO-Revision-Date: 2025-05-28 19:18-0300\n"
 "Last-Translator: Geraldo Simiao <geraldosimiao@fedoraproject.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -70,7 +70,7 @@ msgstr ""
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
-msgstr ""
+msgstr "Encontre alguém para&nbsp;ajudá-lo"
 
 #: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
@@ -86,7 +86,7 @@ msgstr ""
 
 #: content/_index.md:40
 msgid "Sign up as repair collective"
-msgstr ""
+msgstr "Inscreva-se como coletivo de consertos"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
@@ -144,6 +144,10 @@ msgid ""
 "software. You are free to use, study, share, and improve the program, for as "
 "long as you wish. You are in control of your device."
 msgstr ""
+"**Melhor Controle do Usuário**{{< br >}} Linux lhe concede as quatro "
+"liberdades do software. Você é livre para usar, estudar, compartilhar e "
+"aprimorar o programa pelo tempo que desejar. Você está no controle do seu "
+"dispositivo."
 
 #: content/_index.md:69
 msgid "Supporters"
@@ -151,7 +155,7 @@ msgstr "Apoiadores"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the campaign."
-msgstr ""
+msgstr "Essas organizações se juntaram a nós em apoio à campanha."
 
 #: content/_index.md:75
 msgid "Convinced?"

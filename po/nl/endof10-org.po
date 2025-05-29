@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-28 02:02+0000\n"
-"PO-Revision-Date: 2025-05-27 18:19+0200\n"
+"PO-Revision-Date: 2025-05-28 11:56+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -958,7 +958,7 @@ msgstr "Bernard Sadaka (Outreach)"
 
 #: content/team.md:24
 msgid "Gernot Schiller (Campaign Support)"
-msgstr ""
+msgstr "Gernot Schiller (ondersteuning van campagne)"
 
 #: content/team.md:25
 msgid "Carl Schwan (Web Development)"

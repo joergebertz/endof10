@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-28 02:02+0000\n"
-"PO-Revision-Date: 2025-05-27 13:43+0300\n"
+"PO-Revision-Date: 2025-05-28 13:17+0300\n"
 "Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -67,8 +67,8 @@ msgid ""
 "Installing an operating system may sound difficult, but you don't have to do "
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
-"Bir işletim sistemi kurmak kulağa zor gelebilir; ancak bunu siz yapmak "
-"zorunda değilsiniz! Biraz da şanslıysanız yakın çevrenizde bu konuda "
+"Bir işletim sistemi kurmak kulağa zor gelebilir; ancak bunu ille de siz "
+"yapmak zorunda değilsiniz! Biraz da şanslıysanız yakın çevrenizde bu konuda "
 "yardımcı olacak kişiler bulabilirsiniz."
 
 #: content/_index.md:28
@@ -94,8 +94,8 @@ msgstr "Onarım topluluğunuzu kaydedin"
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr ""
-"Eski bilgisayarınızı Linux’a yükseltmek için <strong class=\"inverted-5-"
-"reasons\">5 neden</strong>"
+"Eski bilgisayarınızı Linux’a yükseltmek için {{< inverted-5-reasons >}}5 "
+"neden{{< /inverted-5-reasons >}}"
 
 #: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
 msgid ""
@@ -957,7 +957,7 @@ msgstr "Bernard Sadaka (Sosyal yardım)"
 
 #: content/team.md:24
 msgid "Gernot Schiller (Campaign Support)"
-msgstr ""
+msgstr "Gernot Schiller (Kampanya desteği)"
 
 #: content/team.md:25
 msgid "Carl Schwan (Web Development)"
