@@ -1,5 +1,4 @@
 let mapLoaded = false;
-let mapVisible = false;
 
 function toGeoJSONFeatures() {
   const searchableLists = document.querySelectorAll(".searchable > li");
@@ -30,6 +29,8 @@ function addMap(containerId) {
     return;
   }
   mapLoaded = true;
+
+  document.getElementById(containerId).classList.add("loaded");
 
   import("/maplibre-gl.js")
     .then(() => {
@@ -80,8 +81,8 @@ function addMap(containerId) {
           paint: {
             "circle-radius": 5,
             "circle-stroke-width": 2,
-            "circle-stroke-color": "#007cbf",
-            "circle-color": "#229edf",
+            "circle-stroke-color": "#21497a",
+            "circle-color": "#3476c7",
           },
         });
 
