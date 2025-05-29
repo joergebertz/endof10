@@ -34,17 +34,3 @@
   </li>
 {{ end }}{{ end }}{{ end }}
 </ul>
-<script type="module">
-{{- with resources.Get "js/map.js" }}
-import { addMap } from "{{ .RelPermalink }}";
-{{- end }}
-
-let events = {{ .Site.Data.events }};
-const now = new Date().toISOString();
-events = events.filter((e)=>e.startDate.localeCompare(now) >= 0);
-
-document.querySelector("#loadMap").addEventListener("click", (event) => {
-    addMap(events, "map", "event")
-    event.preventDefault();
-});
-</script>

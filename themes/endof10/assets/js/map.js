@@ -1,66 +1,31 @@
-let locale;
-let regionNames;
-
 let mapLoaded = false;
 let mapVisible = false;
 
-function localizeCountry(country) {
-  if (!locale) {
-    locale =
-      document.querySelector("html")?.getAttribute("lang") ??
-      navigator.language ??
-      "en";
-    regionNames = new Intl.DisplayNames(locale, { type: "region" });
-  }
-
-  try {
-    return regionNames?.of(country) || country;
-  } catch (error) {
-    return country;
-  }
+function toGeoJSONFeatures() {
+  const searchableLists = document.querySelectorAll(".searchable > li");
+  const regex =
+    /http:\/\/www\.openstreetmap\.org\/\?mlat=(.+)&amp;mlon=(.+)#map/g;
+  return [...searchableLists]
+    .map((place) => {
+      const match = regex.exec(place.innerHTML);
+      if (!match) {
+        return null;
+      }
+      return {
+        type: "Feature",
+        properties: {
+          description: place.innerHTML,
+        },
+        geometry: {
+          type: "Point",
+          coordinates: [match[2], match[1]],
+        },
+      };
+    })
+    .filter((e) => !!e);
 }
 
-function popupContentPlace(place) {
-  return `
-    <h2>${place.name ?? "-"}</h2>
-    <p>${place.streetAddress}, ${place.postalCode} ${place.addressLocality}, ${localizeCountry(place.addressCountry)}</p>
-    <p><strong>Open</strong>: ${place.openingHours}</p>
-    <p><strong>Link</strong>: <a href="${place.url}">${place.url}</a></p>
-    <p><strong>Email</strong>: <a href="mailto:${place.email ?? "-"}">${place.email ?? "-"}</a></p>
-    `;
-}
-
-function popupContentEvent(place) {
-  return `
-    <h2>${place.name ?? "-"}</h2>
-    <p>${place.description}</p>
-    <p>${place.streetAddress}, ${place.postalCode} ${place.addressLocality}, ${localizeCountry(place.addressCountry)}</p>
-    <p><strong>Start</strong>: ${place.startDate}</p>
-    <p><strong>End</strong>: ${place.endDate}</p>
-    <p><strong>Link</strong>: <a href="${place.url}">${place.url}</a></p>
-    <p><strong>Email</strong>: <a href="mailto:${place.email ?? "-"}">${place.email ?? "-"}</a></p>
-    `;
-}
-
-function toGeoJSONFeatures(places, type) {
-  return places.map((place) => {
-    return {
-      type: "Feature",
-      properties: {
-        description:
-          type === "place"
-            ? popupContentPlace(place)
-            : popupContentEvent(place),
-      },
-      geometry: {
-        type: "Point",
-        coordinates: [place.longitude, place.latitude],
-      },
-    };
-  });
-}
-
-export function addMap(places, containerId, type) {
+function addMap(containerId) {
   if (mapLoaded) {
     return;
   }
@@ -97,7 +62,7 @@ export function addMap(places, containerId, type) {
         zoom: 1.0,
       });
 
-      const features = toGeoJSONFeatures(places, type);
+      const features = toGeoJSONFeatures();
 
       map.on("load", () => {
         map.addSource("places", {
@@ -160,4 +125,17 @@ export function addMap(places, containerId, type) {
     .catch((error) => {
       console.log(error);
     });
+}
+
+const init = () => {
+  document.querySelector("#loadMap").addEventListener("click", (event) => {
+    addMap("map");
+    event.preventDefault();
+  });
+};
+
+if (document.readyState !== "loading") {
+  init();
+} else {
+  document.addEventListener("DOMContentLoaded", init);
 }

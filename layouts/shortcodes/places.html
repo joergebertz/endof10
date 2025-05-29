@@ -23,15 +23,3 @@
   </li>
 {{ end }}{{ end }}
 </ul>
-<script type="module">
-{{- with resources.Get "js/map.js" }}
-import { addMap } from "{{ .RelPermalink }}";
-{{- end }}
-
-const places = {{ .Site.Data.places }};
-
-document.querySelector("#loadMap").addEventListener("click", (event) => {
-    addMap(places, "map", "place")
-    event.preventDefault();
-});
-</script>

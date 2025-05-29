@@ -1,12 +1,10 @@
-<link rel='stylesheet' href='/maplibre-gl.css' />
+<link rel="stylesheet" href="/maplibre-gl.css" />
 <div id="map">
-  <div id="map-overlay" class="card">
-    <p>
-      {{ i18n "contact.privacy" | markdownify }}
-    </p>
-    <a class="btn" href="#" id="loadMap">{{ i18n "contact.loadMap" }}</a>
-  </div>
+    <div id="map-overlay" class="card">
+        <p>{{ i18n "contact.privacy" | markdownify }}</p>
+        <a class="btn" href="#" id="loadMap">{{ i18n "contact.loadMap" }}</a>
+    </div>
 </div>
 {{- with resources.Get "js/map.js" }}
-  <script type="module" src="{{ .RelPermalink }}"></script>
+<script src="{{ .RelPermalink }}"></script>
 {{- end }}
