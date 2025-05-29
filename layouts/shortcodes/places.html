@@ -1,13 +1,5 @@
-<link rel='stylesheet' href='/maplibre-gl.css' />
 {{ $filterCountry := .Get "country" }}
-<div id="map">
-  <div id="map-overlay" class="card">
-    <p>
-      {{ i18n "contact.privacy" | markdownify }}
-    </p>
-    <a class="btn" href="#" id="loadMap">{{ i18n "contact.loadMap" }}</a>
-  </div>
-</div>
+{{ partial "map" }}
 <ul class="places searchable" data-placeholder="{{ i18n "search.placeholder" }}">
 {{ range $place := .Site.Data.places }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}
   <li>
@@ -31,9 +23,6 @@
   </li>
 {{ end }}{{ end }}
 </ul>
-{{- with resources.Get "js/map.js" }}
-  <script type="module" src="{{ .RelPermalink }}"></script>
-{{- end }}
 <script type="module">
 {{- with resources.Get "js/map.js" }}
 import { addMap } from "{{ .RelPermalink }}";
@@ -42,7 +31,7 @@ import { addMap } from "{{ .RelPermalink }}";
 const places = {{ .Site.Data.places }};
 
 document.querySelector("#loadMap").addEventListener("click", (event) => {
-    addMap(places, "map", "loadMap", "place")
+    addMap(places, "map", "place")
     event.preventDefault();
 });
 </script>

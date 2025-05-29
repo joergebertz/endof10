@@ -1,13 +1,5 @@
-<link rel='stylesheet' href='/maplibre-gl.css' />
 {{ $filterCountry := .Get "country" }}
-<div id="map">
-  <div id="map-overlay" class="card">
-    <p>
-      {{ i18n "contact.privacy" | markdownify }}
-    </p>
-    <a class="btn" href="#" id="loadMap">{{ i18n "contact.loadMap" }}</a>
-  </div>
-</div>
+{{ partial "map" }}
 <ul class="events searchable" data-placeholder="{{ i18n "search.placeholder" }}">
 {{ range $place := .Site.Data.events }}{{ if or (not $filterCountry) (eq $filterCountry .addressCountry) }}{{ if ge (time.AsTime .startDate) time.Now.UTC }}
 {{ $titleDateTimeStart := (time.Format ":time_long" .startDate) | printf "%s %s" (time.Format ":date_full" .startDate) }}
@@ -42,18 +34,17 @@
   </li>
 {{ end }}{{ end }}{{ end }}
 </ul>
-{{- with resources.Get "js/map.js" }}
-  <script type="module" src="{{ .RelPermalink }}"></script>
-{{- end }}
 <script type="module">
 {{- with resources.Get "js/map.js" }}
 import { addMap } from "{{ .RelPermalink }}";
 {{- end }}
 
-const events = {{ .Site.Data.events }};
+let events = {{ .Site.Data.events }};
+const now = new Date().toISOString();
+events = events.filter((e)=>e.startDate.localeCompare(now) >= 0);
 
 document.querySelector("#loadMap").addEventListener("click", (event) => {
-    addMap(events, "map", "loadMap", "event")
+    addMap(events, "map", "event")
     event.preventDefault();
 });
 </script>

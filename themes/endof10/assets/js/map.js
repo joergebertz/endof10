@@ -54,21 +54,12 @@ function toGeoJSONFeatures(places, type) {
     ));
 }
 
-function toggleVisibility(containerId, linkId) {
-    mapVisible = !mapVisible;
-    const container = document.querySelector(`#${containerId}`);
-    container.style.setProperty("display", mapVisible ? "block" : "none");
-
-    const link = document.querySelector(`#${linkId}`);
-    link.innerText = mapVisible ? "Hide map" : "Show map";
-}
-
-export function addMap(places, containerId, linkId, type) {
-    toggleVisibility(containerId, linkId);
+export function addMap(places, containerId, type) {
 
     if (mapLoaded) {
         return;
     }
+    mapLoaded = true;
 
     import('/maplibre-gl.js').then(() => {
         mapLoaded = true;
@@ -160,6 +151,5 @@ export function addMap(places, containerId, linkId, type) {
         });
     }).catch((error) => {
         console.log(error);
-        toggleVisibility(containerId, linkId);
     });
 }
