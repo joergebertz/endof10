@@ -1198,6 +1198,24 @@
     "estimatedCost": "kostenlos"
   },
   {
+      "name": "Install Party Linux : Adieu Windows 10 !",
+      "startDate": "2025-09-27T10:30:00+01:00",
+      "endDate": "2025-09-27T13:00:00+01:00",
+      "description": "En partenariat avec L’Association Lyonnaise pour le Développement de l’Informatique Libre (ALDIL). Racheter un nouvel ordi ? Non merci ! Rajeunissez votre matériel en changeant de système d’exploitation. Microsoft cesse de maintenir Windows 10 en octobre 2025, mais une autre voie que le rachat est possible ! Avec les bénévoles de l’ALDIL, installez la version de Linux de votre choix, adaptée aux performances de votre machine. Bureautique, web, vous retrouverez la plupart de vos logiciels favoris ou des équivalents, sans avoir à trop changer vos habitudes. Il paraît même que beaucoup préfèrent ! L’inscription est obligatoire et il faut anticiper la réinstallation en sauvegardant avant tous vos fichiers. N’hésitez pas à demander de l’aide à notre médiatrice numérique. Amenez votre portable ou votre disque dur après avoir sauvegardé toutes vos données sur un support externe !",
+      "inLanguage": "fr",
+      "url": "https://aldil.org/",
+      "streetAddress": "23 rue Valentin Haüy",
+      "postalCode": "69100",
+      "addressLocality": "Villeurbanne",
+      "addressRegion": "Auvergne Rhône Alpes",
+      "addressCountry": "FR",
+      "latitude": 45.759479,
+      "longitude": 4.884206,
+      "telephone": "+33437571717",
+      "estimatedCost": "Free",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Köln",
     "startDate": "2025-10-06T09:00:00+02:00",
     "endDate": "2025-10-08T16:30:00+02:00",
