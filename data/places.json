@@ -1996,6 +1996,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Fallsnet",
+    "description": "Locally owned and operated. We are Veteran owned and located in the downtown Historical District of Little Falls",
+    "url": "https://fallsnet.com/",
+    "streetAddress": "58 E Broadway",
+    "postalCode": "56345",
+    "addressLocality": "Little Falls",
+    "addressRegion": "Minnesota",
+    "addressCountry": "US",
+    "latitude": 45.97632570756361,
+    "longitude": -94.36395636868791,
+    "email": "techsupport@fallsnet",
+    "telephone": "+1(320)616-2166",
+    "openingHours": "Mo-Th 9:00-5:00, Fri 9:00-3:00",
+    "estimatedCost": "$80 standerd install, additional fees with file transfers"
+  },
+  {
     "name": "Wahoo Tech Support",
     "url": "https://wahootechsupport.com",
     "streetAddress": "138 East 3rd Street",
