@@ -29,6 +29,21 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Bacco Software Systems OG",
+    "url": "https://www.bacco.co.at/",
+    "streetAddress": "Gstättengasse 16",
+    "postalCode": "A-5020",
+    "addressLocality": "Salzburg",
+    "addressRegion": "Salzburg",
+    "addressCountry": "AT",
+    "latitude": 47.801961,
+    "longitude": 13.038602,
+    "email": "reparatur@bacco.co.at",
+    "telephone": "+43 677 63 44 15 46",
+    "openingHours": "Mo-Th 10:00-19:00",
+    "estimatedCost": "50 €"
+  },
+  {
     "name": "Invented Waldviertel",
     "url": "http://invented.at/",
     "streetAddress": "Rafings 2",
