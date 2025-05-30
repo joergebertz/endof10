@@ -2053,5 +2053,18 @@
     "email": "endof10@lavojo.org",
     "openingHours": "Mo-Fr 09:00-18:00",
     "estimatedCost": "ROI-return-based. Free with donations to Free Software providers."
+  },
+  {
+    "name": "Resistencia Programada",
+    "url": "<https://resistenciaprogramada.org/>",
+    "streetAddress": "Itinerante",
+    "addressLocality": "Montevideo",
+    "addressRegion": "Montevideo",
+    "addressCountry": "UY",
+    "latitude": -34.899520,
+    "longitude": -56.169633,
+    "email": "hola@resistenciaprogramada.org",
+    "openingHours": "a coordinar",
+    "estimatedCost": "Free"
   }
 ]
