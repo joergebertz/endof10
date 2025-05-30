@@ -1270,6 +1270,22 @@
     "estimatedCost": "cotisation annuelle 20€"
   },
   {
+    "name": "PaperMotion et la Fin de Windows 10",
+    "description": "La prise en charge de Windows 10 se termine le 14 octobre 2025. Microsoft veut que vous achetiez un nouvel ordinateur. Mais que se passerait-il si vous pouviez rendre votre ordinateur actuel rapide et sécurisé à nouveau ? PaperMotion vous propose son assistance à domicile pour cela",
+    "url": "https://www.papermotion.fr/",
+    "streetAddress": "836 rue des canadiens",
+    "postalCode": "76230",
+    "addressLocality": "Bois-Guillaume",
+    "addressRegion": "Normandie",
+    "addressCountry": "FR",
+    "latitude": 49.4688772,
+    "longitude": 1.1021300,
+    "email": "contact@papermotion.fr",
+    "telephone": "+33695746927",
+    "openingHours": "Du lundi au samedi de 09:00-19:00; prise de rendez-vous sur https://www.papermotion.fr/contact#%E2%80%8BPrise-de-rendez-vous-en-ligne",
+    "estimatedCost": "Payez comme vous pouvez"
+  },
+  {
     "name": "Médiathèque Léopold Sédar Senghor",
     "url": "https://mediatheques.saint-medard-en-jalles.fr/iguana/www.main.cls?surl=accueil",
     "streetAddress": "Place de la République",
