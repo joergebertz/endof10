@@ -883,6 +883,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Cryptohagen",
+    "url": " https://cryptohagen.dk",
+    "streetAddress": "Cafe Mellemrummet, Ravnsborggade 11",
+    "postalCode": "2200",
+    "addressLocality": "Nørrebro",
+    "addressRegion": "København",
+    "addressCountry": "DK",
+    "latitude": "55.688623",
+    "longtitude": "12.561847",
+    "openingHours": "Sidste søndag i måneden 13-17 på nær december. Se hjemmesiden for eventuelle afvigelser.",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Ubuntu Randers",
     "url": "https://www.facebook.com/groups/ubunturanders",
     "streetAddress": "Andreaskirken",
@@ -894,6 +907,34 @@
     "longitude": 10.0402785,
     "email": "simon.justesen@gmail.com",
     "openingHours": "Hver torsdag i ulige uger. Se Facebookgruppen for mere info."
+  },
+  {
+    "name": "Repair Café Ågerup",
+    "url": "https://repaircafedanmark.dk/cafes/aagerup/",
+    "streetAddress": "Gundsølillevej 2",
+    "postalCode": "4000",
+    "addressLocality": "Ågerup Bibliotek",
+    "addressRegion": "Sjælland",
+    "addressCountry": "DK",
+    "latitude": "55.692973",
+    "longtitude": "12.160900",
+    "email": "marup.brysch@mail.dk",
+    "openingHours": "Typisk sidste mandag i måneden kl. 15-18. Se hjemmesiden foreventuelle afvigelser.",
+    "estimatedCost": "Free"
+  },
+  {
+    "name": "Linux Roskilde",
+    "url": "https://linuxroskilde.dk",
+    "streetAddress": "Bygning 27.1 (Lokale I)",
+    "postalCode": "4000",
+    "addressLocality": "Roskilde",
+    "addressRegion": "Sjælland",
+    "addressCountry": "DK",
+    "latitude": "55.651648",
+    "longtitude": "12.138240",
+    "email": "kontakt@linuxroskilde.dk",
+    "openingHours": "hver mandag kl. 17-21. Se hjemmesiden for eventuelle afvigelser",
+    "estimatedCost": "Free"
   },
   {
     "name": "Repair Café Furesø",
