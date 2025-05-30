@@ -721,6 +721,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux Install Workshop FSFE ZH",
+    "startDate": "2025-06-08T15:00:00+02:00",
+    "endDate": "2025-06-08T18:00:00+02:00",
+    "description": "Die Lokalgruppe Zürich der Free Software Foundation Europe hilft Dir dabei, ein Linux Betriebssystem auf deinem Computer zu installieren. The local group Zurich of the Free Software Foundation Europe assists you in installing a Linux operating system on your device.",
+    "url": "https://gath.io/Qrb7hlJ7l9W5zSDeDj0Zm",
+    "streetAddress": "Neue Hard 12",
+    "postalCode": "8005",
+    "addressLocality": "Zürich",
+    "addressRegion": "Zürich",
+    "addressCountry": "CH",
+    "latitude": 47.3870318,
+    "longitude": 8.5204769,
+    "estimatedCost": "Gratis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VanLUG Linux Link @ Richmond",
     "startDate": "2025-06-11T17:30:00-07:00",
     "endDate": "2025-06-11T19:30:00-07:00",
