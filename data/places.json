@@ -1244,6 +1244,37 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "K'rément Libre",
+    "description": "Association pour la promotion et la défense des logiciels libres et des cultures alternatives sur le territoire vendéen.",
+    "url": "https://www.krementlibre.org/",
+    "streetAddress": "Loco Numérique, 123 boulevard Louis Blanc",
+    "postalCode": "85000",
+    "addressLocality": "La Roche sur Yon",
+    "addressRegion": "Vendée",
+    "addressCountry": "FR",
+    "latitude": 46.674585, 
+    "longitude": -1.435684,
+    "email": "contact@krementlibre.org",
+    "openingHours": "Sur RDV",
+    "estimatedCost": "Prix libre"
+  },
+  {
+    "name": "Circuit Libre",
+    "description": "Réparer, Libérer, Connecter - L'informatique libre et responsable en Vendée",
+    "url": "https://circuitlibre.fr",
+    "streetAddress": "La Jaulonnière",
+    "postalCode": "85190",
+    "addressLocality": "Venansault",
+    "addressRegion": "Vendée",
+    "addressCountry": "FR",
+    "latitude": 46.723381, 
+    "longitude": -1.538972,
+    "email": "contact@circuitlibre.fr",
+    "telephone": "+33680945986",
+    "openingHours": "Lundi au Samedi - 9h/18h",
+    "estimatedCost": "À la carte"
+  },
+  {
     "name": "Wilde IT",
     "url": "https://wilde-it.co.uk",
     "streetAddress": "Staplake Road",
