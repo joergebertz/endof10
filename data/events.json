@@ -1214,6 +1214,38 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Linux Install Workshop FSFE ZH",
+    "startDate": "2025-09-22T17:00:00+02:00",
+    "endDate": "2025-09-22T20:00:00+02:00",
+    "description": "Die Lokalgruppe Zürich der Free Software Foundation Europe hilft Dir dabei, ein Linux Betriebssystem auf deinem Computer zu installieren. The local group Zurich of the Free Software Foundation Europe assists you in installing a Linux operating system on your device.",
+    "url": "https://gath.io/kmZfh28L4bcm7HbfX8aHp",
+    "streetAddress": "Döltschiweg 130",
+    "postalCode": "8055",
+    "addressLocality": "Zürich",
+    "addressRegion": "Zürich",
+    "addressCountry": "CH",
+    "latitude": 47.367321,
+    "longitude": 8.503743,
+    "estimatedCost": "Gratis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Linux Install Workshop FSFE ZH",
+    "startDate": "2025-09-24T17:00:00+02:00",
+    "endDate": "2025-09-24T20:00:00+02:00",
+    "description": "Die Lokalgruppe Zürich der Free Software Foundation Europe hilft Dir dabei, ein Linux Betriebssystem auf deinem Computer zu installieren. The local group Zurich of the Free Software Foundation Europe assists you in installing a Linux operating system on your device.",
+    "url": "https://gath.io/TQxI0SXsVkVcLlC2dw7J8",
+    "streetAddress": "Döltschiweg 130",
+    "postalCode": "8055",
+    "addressLocality": "Zürich",
+    "addressRegion": "Zürich",
+    "addressCountry": "CH",
+    "latitude": 47.367321,
+    "longitude": 8.503743,
+    "estimatedCost": "Gratis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
       "name": "Install Party Linux : Adieu Windows 10 !",
       "startDate": "2025-09-27T10:30:00+01:00",
       "endDate": "2025-09-27T13:00:00+01:00",
