@@ -303,6 +303,22 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "hacKNology e.V.",
+    "description": "Hackerspace and Makerspace in Konstanz",
+    "url": "https://www.hacknology.de/",
+    "streetAddress": "Schulthaißstraße 19",
+    "postalCode": "78462",
+    "addressLocality": "Konstanz",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 47.65942,
+    "longitude": 9.16594,
+    "email": "info@hacknology.de",
+    "telephone": "+49221596194256",
+    "openingHours": "Tu 19:00-23:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Ingenieurbüro Dr. Ostlender",
     "url": "http://www.ostlender-consulting.de",
     "streetAddress": "Kaltenbrunnenstrasse 9",
