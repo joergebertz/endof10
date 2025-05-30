@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-28 02:02+0000\n"
-"PO-Revision-Date: 2025-05-26 11:58+0200\n"
-"Last-Translator: fritjof <fritjof@tuta.com>\n"
+"POT-Creation-Date: 2025-05-30 02:03+0000\n"
+"PO-Revision-Date: 2025-05-29 15:14+0200\n"
+"Last-Translator: rasmus rosendahl-kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Gtranslator 42.0\n"
+"X-Generator: Lokalize 25.04.1\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -49,8 +49,7 @@ msgstr "Microsoft vil have dig til at købe en ny computer."
 
 #: content/_index.md:14
 msgid "But what if you could make your current one fast and secure again?"
-msgstr ""
-"Men hvad hvis det kunne gøre din nuværende maskine hurtig og sikker igen?"
+msgstr "Hvad hvis du kunne gøre din nuværende maskine hurtig og sikker igen?"
 
 #: content/_index.md:18
 msgid ""
@@ -1036,6 +1035,20 @@ msgstr "Begivenheden starter kl {{ . }}."
 #: i18n/en.yaml:0
 msgid "The event ends at {{ . }}."
 msgstr "Begivenheden slutter kl {{ . }}."
+
+#: i18n/en.yaml:0
+msgid "Load Map"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Hide Map"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid ""
+"This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
+"osmfoundation.org/wiki/Privacy_Policy) of their server."
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

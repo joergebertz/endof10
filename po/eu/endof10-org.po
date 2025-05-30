@@ -9,15 +9,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-28 02:02+0000\n"
-"PO-Revision-Date: 2025-05-29 01:15+0200\n"
+"POT-Creation-Date: 2025-05-30 02:03+0000\n"
+"PO-Revision-Date: 2025-05-30 00:10+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 25.04.1\n"
 
 #: config.yaml:0 content/_index.md:0
@@ -105,6 +105,10 @@ msgid ""
 "Software updates are also free, forever. You can of course show your support "
 "with donations!"
 msgstr ""
+"**Hardware berririk ez, Lizentziarik konturik ez**{{< br >}} Magaleko berri "
+"batek diru asko balio du, baina Linux sistema eragile batzuk dohain erabil "
+"daitezke. Software eguneratzeak ere dohain dira, betirako. Jakina, "
+"Dohaintzen bidez zure babesa erakuts dezakezu!"
 
 #: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
 msgid ""
@@ -112,6 +116,9 @@ msgid ""
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
+"**Pribatutasun hobetua**{{< br >}} Windows-ek iragarki eta spyware askorekin "
+"dator. Horrek zure ordenagailua moteltzen du, konpainiei zu espiatzeko "
+"aukera ematen die, eta zure energia-faktura handitzen du."
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
 msgid ""
@@ -120,6 +127,10 @@ msgid ""
 "is a hugely effective way to reduce emissions. With a Linux operating system "
 "you can use your device longer."
 msgstr ""
+"**Ona planetarentzat**{{< br >}} Ordenagailu baten ekoizpenak bere bizitza-"
+"zikloko karbono isurpenen %75+ sortzen ditu. Dabilen gailu bat denbora "
+"gehiagoan mantentzea isuriak murrizteko oso modu ona da. Linux sistema "
+"eragile batekin, zure gailua denbora gehiagoan erabil dezakezu."
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
 msgid ""
@@ -127,6 +138,9 @@ msgid ""
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
+"**Komunitatearen laguntza eta laguntza profesionala**{{< br >}} Laguntza "
+"emateko, tokiko konponketa kafeak eta zerbitzu profesional independenteak, "
+"eta ordenagailu-dendak daude. Lerroko foroetan ere laguntza aurki dezakezu."
 
 #: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
 msgid ""
@@ -134,6 +148,9 @@ msgid ""
 "software. You are free to use, study, share, and improve the program, for as "
 "long as you wish. You are in control of your device."
 msgstr ""
+"**Erabiltzailearen kontrol hobea**{{< br >}} Linux-ek softwarearen lau "
+"askatasunak bermatzen dizkizu. Programa erabili, aztertu, partekatu, eta "
+"hobetzeko aske zara, nahi beste denboran. Zure gailuaren kontrola duzu."
 
 #: content/_index.md:69
 msgid "Supporters"
@@ -152,6 +169,8 @@ msgid ""
 "Then find your closest repair cafe or independent computer shop and enjoy "
 "your brand-new, old computer!"
 msgstr ""
+"Orduan aurkitu zugandik gertuen dagoen konponketa-kafea edo ordenagailu-"
+"denda independentea eta gozatu zure ordenagailu zahar berrituarekin!"
 
 #: content/_index.md:82
 msgid "Repair your old computer"
@@ -170,6 +189,8 @@ msgid ""
 "When can I publish our repair café or independent computer shop at endof10."
 "org?"
 msgstr ""
+"Noiz argitara dezaket gure konponketa kafe edo ordenagailu-denda "
+"independentea endof10.org webgunean?"
 
 #: content/contribute.md:11
 msgid "If you offer Linux help, you can add your location right now!"
@@ -865,6 +886,20 @@ msgstr "Ekitaldia {{ . }}(e)an hasten da."
 #: i18n/en.yaml:0
 msgid "The event ends at {{ . }}."
 msgstr "Ekitaldia {{ . }}(e)an bukatzen da."
+
+#: i18n/en.yaml:0
+msgid "Load Map"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Hide Map"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid ""
+"This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
+"osmfoundation.org/wiki/Privacy_Policy) of their server."
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

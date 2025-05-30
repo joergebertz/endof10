@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-28 02:02+0000\n"
+"POT-Creation-Date: 2025-05-30 02:03+0000\n"
 "PO-Revision-Date: 2025-05-28 11:15+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -1048,6 +1048,20 @@ msgstr "L'esdeveniment comença a les {{ . }}."
 #: i18n/en.yaml:0
 msgid "The event ends at {{ . }}."
 msgstr "L'esdeveniment acaba a les {{ . }}."
+
+#: i18n/en.yaml:0
+msgid "Load Map"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Hide Map"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid ""
+"This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
+"osmfoundation.org/wiki/Privacy_Policy) of their server."
+msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
