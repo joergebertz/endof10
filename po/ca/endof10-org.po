@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-30 02:03+0000\n"
-"PO-Revision-Date: 2025-05-28 11:15+0200\n"
+"PO-Revision-Date: 2025-05-30 08:39+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: Lokalize 22.12.3\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -1051,17 +1051,19 @@ msgstr "L'esdeveniment acaba a les {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Carrega el mapa"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Oculta el mapa"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Aquest mapa l'ha subministrat OpenStreetMap, vegeu la [Política de privadesa]"
+"(https://osmfoundation.org/wiki/Privacy_Policy) del seu servidor."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

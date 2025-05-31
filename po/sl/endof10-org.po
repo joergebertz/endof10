@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-30 02:03+0000\n"
-"PO-Revision-Date: 2025-05-28 06:56+0200\n"
+"PO-Revision-Date: 2025-05-30 06:29+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -1037,17 +1037,19 @@ msgstr "Dogodek se konča ob {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Naloži zemljevid"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Skrij zemljevid"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Ta zemljevid zagotavlja OpenStreetMap, glejte [Pravilnik o zasebnosti]"
+"(https://osmfoundation.org/wiki/Privacy_Policy) njihovega strežnika."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

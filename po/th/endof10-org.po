@@ -1,0 +1,1032 @@
+#
+# SPDX-FileCopyrightText: 2025 Pongsakorn S. <kde@xerusion.me>
+msgid ""
+msgstr ""
+"Project-Id-Version: websites-endof10-org 1.0\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-05-30 02:03+0000\n"
+"PO-Revision-Date: 2025-05-30 19:06+0700\n"
+"Last-Translator: Pongsakorn S. <kde@xerusion.me>\n"
+"Language-Team: Thai\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.1\n"
+
+#: config.yaml:0 content/_index.md:0
+msgid "End of 10"
+msgstr "End of 10"
+
+#: content/_index.md:0
+msgid ""
+"Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
+"fast, secure, and help is available to get you started."
+msgstr ""
+"Windows 10 จะสิ้นสุดในปี 2025 อย่าซื้อคอมเครื่องใหม่ แต่ให้ฟื้นคืนชีพด้วย Linux แทนมันเร็ว "
+"ปลอดภัย และมีความช่วยเหลือเพื่อช่วยคุณเริ่มต้นใช้งาน"
+
+#: content/_index.md:0
+msgid "/laptop-thumbnail.png"
+msgstr "/laptop-thumbnail.png"
+
+#: content/_index.md:8
+msgid "Use your old computer but with fresh new software."
+msgstr "ใช้คอมพิวเตอร์เครื่องเก่าของคุณแต่มีซอฟต์แวร์ใหม่ล่าสุด"
+
+#: content/_index.md:10
+msgid "Support for Windows 10 ends on October 14, 2025."
+msgstr "การสนับสนุนสำหรับ Windows 10 จะสิ้นสุดในวันที่ 14 ตุลาคม 2025"
+
+#: content/_index.md:12
+msgid "Microsoft wants you to buy a new computer."
+msgstr "Microsoft อยากให้คุณซื้อคอมพิวเตอร์เครื่องใหม่"
+
+#: content/_index.md:14
+msgid "But what if you could make your current one fast and secure again?"
+msgstr "แต่ถ้าหากคุณสามารถทำให้เครื่องปัจจุบันของคุณรวดเร็วและปลอดภัยอีกครั้ง?"
+
+#: content/_index.md:18
+msgid ""
+"If you bought your computer after 2010, there's most likely no reason to "
+"throw it out. By just installing an up-to-date Linux operating system you "
+"can keep using it for years to come."
+msgstr ""
+"หากคุณซื้อคอมพิวเตอร์หลังปี 2010 ก็ไม่น่าจะมีเหตุผลใดที่จะทิ้งเครื่องไป เพียงติดตั้งระบบปฏิบัติการ "
+"Linux รุ่นล่าสุด คุณก็สามารถใช้งานเครื่องได้เป็นเวลาอีกหลายปี"
+
+#: content/_index.md:22
+msgid ""
+"Installing an operating system may sound difficult, but you don't have to do "
+"it alone. With any luck, there are people in your area ready to help!"
+msgstr ""
+"การติดตั้งระบบปฏิบัติการอาจฟังดูยาก แต่คุณไม่จำเป็นต้องทำเพียงลำพัง หากโชคดี "
+"อาจมีคนในพื้นที่ของคุณพร้อมช่วยเหลือ!"
+
+#: content/_index.md:28
+msgid "Find someone to help&nbsp;you"
+msgstr "ค้นหาใครที่จะ&nbsp;ช่วยคุณ"
+
+#: content/_index.md:32
+msgid "[Install Linux yourself →](/install)"
+msgstr "[ติดตั้ง Linux ด้วยตัวเอง →](/install)"
+
+#: content/_index.md:36
+msgid ""
+"Would you like to help others keep their computer alive after "
+"Windows&nbsp;10?"
+msgstr "คุณอยากช่วยให้ผู้อื่นรักษาคอมพิวเตอร์ให้ใช้งานได้หลังจากใช้ Windows&nbsp;10 ไหม"
+
+#: content/_index.md:40
+msgid "Sign up as repair collective"
+msgstr "สมัครเป็นสมาชิกกลุ่มซ่อม"
+
+#: content/_index.md:48
+msgid "**5 Reasons** to upgrade your old computer to Linux"
+msgstr "**5 เหตุผล** ที่จะอัพเกรดคอมพิวเตอร์เก่าของคุณเป็น Linux"
+
+#: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
+msgid ""
+"**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
+"of money, but several Linux operating systems are available for free. "
+"Software updates are also free, forever. You can of course show your support "
+"with donations!"
+msgstr ""
+"**ไม่ต้องซื้อฮาร์ดแวร์ใหม่ ไม่ต้องเสียค่าลิขสิทธิ์**{{< br >}} แล็ปท็อปเครื่องใหม่มีราคาแพงมาก "
+"แต่ระบบปฏิบัติการ Linux หลายระบบก็มีให้ใช้งานฟรี การอัปเดตซอฟต์แวร์ก็ฟรีตลอดไป "
+"แต่ก็คุณสามารถแสดงการสนับสนุนของคุณ ด้วยการบริจาคได้!"
+
+#: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
+msgid ""
+"**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
+"This slows down your computer, lets companies spy on you, and increases your "
+"energy bills."
+msgstr ""
+"**ความเป็นส่วนตัวที่เพิ่มขึ้น**{{< br >}} Windows มาพร้อมกับโฆษณาและสปายแวร์มากมาย "
+"สิ่งนี้ทำให้คอมพิวเตอร์ของคุณทำงานช้าลง ทำให้บริษัทต่างๆ สอดส่องคุณได้ และเพิ่ม ค่าไฟฟ้าของคุณ"
+
+#: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
+msgid ""
+"**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
+"of carbon emissions over its lifecycle. Keeping a functioning device longer "
+"is a hugely effective way to reduce emissions. With a Linux operating system "
+"you can use your device longer."
+msgstr ""
+"**ดีต่อโลก**{{< br >}} การผลิตคอมพิวเตอร์มีส่วนทำให้เกิดการปล่อยคาร์บอนมากกว่า 75+% "
+"ตลอดวงจรชีวิต การทำให้เครื่องทำงานได้นานขึ้น "
+"ถือเป็นวิธีที่มีประสิทธิภาพอย่างยิ่งในการลดการปล่อยคาร์บอน ด้วยระบบปฏิบัติการ Linux "
+"คุณจะสามารถใช้เครื่องได้นานขึ้น"
+
+#: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
+msgid ""
+"**Community & Professional Support**{{< br >}} There are local repair cafes "
+"and independent, professional services and computer shops available for "
+"providing you help. You can find support in online forums, too."
+msgstr ""
+"**การสนับสนุนจากผู้เชี่ยวชาญและชุมชน**{{< br >}} "
+"มีร้านซ่อมรถในพื้นที่และบริการอิสระและร้านคอมพิวเตอร์ที่พร้อมให้ความช่วยเหลือคุณ "
+"คุณสามารถหาการสนับสนุนได้จากฟอรัมออนไลน์เช่นกัน"
+
+#: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
+msgid ""
+"**Better User Control**{{< br >}} Linux grants you the four freedoms of "
+"software. You are free to use, study, share, and improve the program, for as "
+"long as you wish. You are in control of your device."
+msgstr ""
+"**การควบคุมผู้ใช้ที่ดีกว่า**{{< br >}} Linux มอบอิสระสี่ประการของซอฟต์แวร์ให้กับคุณ "
+"คุณสามารถใช้ ศึกษา แบ่งปัน และปรับปรุงโปรแกรมได้นานเท่าที่คุณต้องการ "
+"คุณสามารถควบคุมอุปกรณ์ของคุณได้"
+
+#: content/_index.md:69
+msgid "Supporters"
+msgstr "ผู้สนับสนุน"
+
+#: content/_index.md:71
+msgid "These organizations have joined us in support of the campaign."
+msgstr "องค์กรเหล่านี้เข้าร่วมกับเราเพื่อสนับสนุนแคมเปญนี้"
+
+#: content/_index.md:75
+msgid "Convinced?"
+msgstr "เชื่อใจ?"
+
+#: content/_index.md:77
+msgid ""
+"Then find your closest repair cafe or independent computer shop and enjoy "
+"your brand-new, old computer!"
+msgstr ""
+"จากนั้นค้นหาร้านซ่อมคอมพิวเตอร์หรือร้านอิสระที่ใกล้ที่สุด "
+"แล้วเพลิดเพลินไปกับคอมพิวเตอร์เครื่องใหม่และเก่าของคุณ!"
+
+#: content/_index.md:82
+msgid "Repair your old computer"
+msgstr "ซ่อมแซมคอมพิวเตอร์เก่าของคุณ"
+
+#: content/contribute.md:0
+msgid "Contribute"
+msgstr "มีส่วนช่วย"
+
+#: content/contribute.md:0
+msgid "Add a place or event"
+msgstr "เพิ่มสถานที่หรือกิจกรรม"
+
+#: content/contribute.md:9
+msgid ""
+"When can I publish our repair café or independent computer shop at endof10."
+"org?"
+msgstr "ฉันสามารถเผยแพร่ร้านซ่อมหรือร้านคอมพิวเตอร์อิสระของเราได้ที่ endof10.org เมื่อใด?"
+
+#: content/contribute.md:11
+msgid "If you offer Linux help, you can add your location right now!"
+msgstr "หากคุณเสนอความช่วยเหลือด้าน Linux คุณสามารถเพิ่มตำแหน่งของคุณได้ทันที!"
+
+#: content/contribute.md:13
+msgid ""
+"A description of the information we need [for places](https://invent.kde.org/"
+"websites/endof10-org#places) and [for events](https://invent.kde.org/"
+"websites/endof10-org#events) can be found at the Git repository's README. "
+"Send the information by email to endof10 [at] lists.posteo.de. If you can, "
+"help us out by providing that information in JSON format."
+msgstr ""
+"คำอธิบายข้อมูลที่เราต้องการ [สำหรับ สถานที่](https://invent.kde.org/websites/endof10-"
+"org#places) และ [สำหรับ กิจกรรม](https://invent.kde.org/websites/endof10-"
+"org#events) สามารถพบได้ใน README ของคลังเก็บ Git ส่งข้อมูลดังกล่าวทางอีเมลไปที่ endof10 "
+"[at] lists.posteo.de หากทำได้ โปรดช่วยเราโดยให้ข้อมูลดังกล่าวในรูปแบบ JSON"
+
+#: content/contribute.md:20
+msgid ""
+"If you have the technical know-how, you can also make a [Merge Request]"
+"(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
+"the End Of 10 website's repository."
+msgstr ""
+"หากคุณมีความรู้ด้านเทคนิค คุณยังสามารถสร้าง [คำขอ รวมข้อมูล](https://invent.kde.org/"
+"websites/endof10-org/-/tree/master/data) ด้วยตนเองได้ที่ที่เก็บของเว็บไซต์ End Of 10"
+
+#: content/contribute.md:24
+msgid "How can I get involved with the campaign?"
+msgstr "ฉันจะมีส่วนร่วมกับแคมเปญได้อย่างไร?"
+
+#: content/contribute.md:26
+msgid ""
+"There are many ways to get involved! Contact us so we can coordinate your "
+"efforts with ours."
+msgstr "มีหลายวิธีที่จะมีส่วนร่วม ติดต่อเราเพื่อให้เราสามารถประสานงาน ระหว่างคุณกับเราได้"
+
+#: content/contribute.md:28
+msgid ""
+"Put repair cafes and independent computer shops offering Linux support in "
+"touch with us"
+msgstr "ให้ร้านซ่อมและร้านคอมพิวเตอร์อิสระที่ให้บริการสนับสนุน Linux ติดต่อเรา"
+
+#: content/contribute.md:29
+msgid "Organize an installation event and let us know about it"
+msgstr "จัดงานติดตั้งและแจ้งให้เราทราบ"
+
+#: content/contribute.md:30
+msgid "Design materials for new users such as guides, promotional flyers, etc."
+msgstr "ออกแบบสื่อต่างๆ สำหรับผู้ใช้ใหม่ เช่น คู่มือ แผ่นพับส่งเสริมการขาย ฯลฯ"
+
+#: content/contribute.md:31
+msgid ""
+"Distribute materials in cafes, shops, universities, schools in your area"
+msgstr "กระจายวัสดุในร้านกาแฟ ร้านค้า มหาวิทยาลัย โรงเรียน ในพื้นที่ของคุณ"
+
+#: content/contribute.md:32
+msgid "Boost the campaign's online presence by sharing our social media posts"
+msgstr "เพิ่มการปรากฏของแคมเปญออนไลน์ด้วยการแบ่งปันโพสต์บนโซเชียลมีเดียของเรา"
+
+#: content/contribute.md:33
+msgid "Translate the website (more below), campaign materials, etc."
+msgstr "แปลเว็บไซต์ (เพิ่มเติมด้านล่าง) สื่อแคมเปญ ฯลฯ"
+
+#: content/contribute.md:34
+msgid ""
+"Volunteer with FOSS communities participating in the campaign (improving "
+"documentation, software debugging, design)"
+msgstr ""
+"อาสาสมัครกับชุมชน FOSS ที่เข้าร่วมในแคมเปญ (ปรับปรุงเอกสาร แก้ไขข้อผิดพลาดของซอฟต์แวร์ "
+"ออกแบบ)"
+
+#: content/contribute.md:36
+msgid "\\<your ideas\\>"
+msgstr "\\<ความคิดของคุณ\\>"
+
+#: content/contribute.md:38
+msgid "Which communication platforms does the End Of 10 campaign use?"
+msgstr "แคมเปญ End Of 10 ใช้แพลตฟอร์มการสื่อสารใดบ้าง?"
+
+#: content/contribute.md:40
+msgid ""
+"Write us at one of these public channels, introduce yourself, and let us "
+"know how you'd like to get involved:"
+msgstr ""
+"เขียนถึงเราในช่องทางสาธารณะเหล่านี้ แนะนำตัว และแจ้งให้เราทราบว่าคุณต้องการมีส่วนร่วมอย่างไร:"
+
+#: content/contribute.md:43
+msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
+msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
+
+#: content/contribute.md:44
+msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
+msgstr "Mailing list: https://lists.posteo.de/listinfo/endof10"
+
+#: content/contribute.md:46
+msgid "Is the campaign active on social media?"
+msgstr "มีแคมเปญผ่านโซเชียลมีเดียแล้วหรือยัง?"
+
+#: content/contribute.md:48
+msgid ""
+"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+"https://floss.social/@endof10"
+msgstr ""
+"เราอยู่ใน Fediverse! ติดตามบัญชี Mastodon ของเราและโปรโมตโพสต์ของเรา:https://floss."
+"social/@endof10"
+
+#: content/contribute.md:50
+msgid "How can I help with the translation of the endof10.org website?"
+msgstr "ฉันสามารถช่วยแปลเว็บไซต์ endof10.org ได้อย่างไร?"
+
+#: content/contribute.md:52
+msgid ""
+"The website is hosted by KDE and follows the translation workflow used for "
+"all of KDE's websites."
+msgstr "เว็บไซต์นี้โฮสต์โดย KDE และปฏิบัติตามเวิร์กโฟลว์การแปลที่ใช้สำหรับ เว็บไซต์ทั้งหมดของ KDE"
+
+#: content/contribute.md:55
+msgid "Find your language team: https://l10n.kde.org/."
+msgstr "ค้นหาทีมภาษาของคุณ: https://l10n.kde.org/"
+
+#: content/contribute.md:58
+msgid ""
+"Learn about the process: https://community.kde.org/Get_Involved/translation"
+msgstr ""
+"เรียนรู้เกี่ยวกับกระบวนการ: https://community.kde.org/Get_Involved/translation"
+
+#: content/contribute.md:61
+msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
+msgstr "คุณมีแผ่นพับ/โปสเตอร์โฆษณาแคมเปญ End Of 10 แล้วหรือยัง?"
+
+#: content/contribute.md:63
+msgid "You can find a leaflet in various languages here:"
+msgstr "คุณสามารถหาแผ่นพับในหลายภาษาได้ที่นี่:"
+
+#: content/contribute.md:65
+msgid ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
+msgstr ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
+
+#: content/contribute.md:67
+msgid "We are working on posters. Check here again soon."
+msgstr "เรากำลังทำโปสเตอร์ โปรดกลับมาตรวจสอบอีกครั้งเร็วๆ นี้"
+
+#: content/contribute.md:69
+msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
+msgstr "ทำไม \\<แทรก ดิสโตร ที่ชื่นชอบ\\> ถึงไม่ได้รับการโปรโมตบนเว็บไซต์?"
+
+#: content/contribute.md:71
+msgid ""
+"The End Of 10 website and outreach are intentionally distro-agnostic. The "
+"goal is to speak as a big FOSS family. We want the campaign and activities "
+"to represent all of our communities."
+msgstr ""
+"เว็บไซต์และช่องทางการติดต่อของ The End Of 10 นั้นตั้งใจให้มีความเป็นกลางต่อดิสโตร "
+"เป้าหมายคือการพูดในฐานะครอบครัวใหญ่ของ FOSS เราต้องการให้แคมเปญและกิจกรรมต่างๆ "
+"เหล่านี้เป็นตัวแทนของชุมชนทั้งหมดของเรา"
+
+#: content/contribute.md:73
+msgid ""
+"Does distro-agnostic mean FOSS communities cannot promote their own work?"
+msgstr ""
+"ความเป็นกลางต่อดิสโตรหมายความว่าชุมชน FOSS ไม่สามารถโปรโมตผลงานของตนเองได้หรือไม่?"
+
+#: content/contribute.md:75
+msgid ""
+"Individual FOSS communities are welcome to promote their own work in the "
+"context of the campaign, with two caveats: (i) it must be clear you are "
+"speaking for your community and not the campaign, and (ii) you must not "
+"speak negatively about the work of other communities."
+msgstr ""
+"ชุมชน FOSS แต่ละแห่งสามารถโปรโมตผลงานของตนเองในบริบทของแคมเปญได้ "
+"โดยมีเงื่อนไขสองประการคือ (i) ต้องชัดเจนว่าคุณกำลังพูดในนามชุมชนของคุณ "
+"ไม่ใช่ในนามของแคมเปญ และ (ii) คุณต้องไม่พูดใ นเชิงลบเกี่ยวกับผลงานของชุมชนอื่น"
+
+#: content/contribute.md:77
+msgid ""
+"For example, one of the planned activities is a \"Lists of 10\" social media "
+"campaign with the hashtag `#EndOf10`. In this context:"
+msgstr ""
+"ตัวอย่างเช่น หนึ่งในกิจกรรมที่วางแผนไว้คือแคมเปญโซเชียลมีเดีย \"Lists of 10\" ที่มีแฮชแท็ก "
+"`#EndOf10` ในบริบทนี้:"
+
+#: content/contribute.md:79
+msgid ""
+"The official End Of 10 social media account remains as neutral as possible "
+"(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
+"distro."
+msgstr ""
+"บัญชีโซเชียลมีเดียอย่างเป็นทางการของ End Of 10 ยังคงเป็นกลางมากที่สุดเท่าที่จะเป็นไปได้(เช่น "
+"\"10 เหตุผลที่ควรเปลี่ยนมาใช้ Linux\") และไม่ได้ส่งเสริมดิสโตรใด ๆ เป็นพิเศษ"
+
+#: content/contribute.md:80
+msgid ""
+"Your community does outreach on social media with a \"10 reasons to switch "
+"to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
+"you promote your own work. However, it would be unacceptable to speak "
+"negatively about any other FOSS community's work."
+msgstr ""
+"ชุมชนของคุณเข้าถึงผู้คนผ่านโซเชียลมีเดียด้วย \"10 เหตุผลที่ควรเปลี่ยนไปใช้ \\<โครงการของคุณ\\>"
+"\" พร้อมแฮชแท็ก `#EndOf10` ในรายการเหตุผล ที่คุณโปรโมตผลงานของคุณเอง อย่างไรก็ตาม "
+"การพูดในเชิงลบเกี่ยวกับผลงานของชุมชน FOSS อื่น ๆ ถือเป็นสิ่งที่ยอมรับไม่ได้"
+
+#: content/events/_index.md:0
+msgid "Upcoming Events"
+msgstr "กิจกรรมที่กำลังจะเกิดขึ้น"
+
+#: content/events/_index.md:0
+msgid "Events"
+msgstr "กิจกรรม"
+
+#: content/events/_index.md:12
+msgid ""
+"Here is a list of events where you can get help with Linux. You can also "
+"look for [places](/places/) that provide help more regularly. Please note "
+"that the information here is submitted by the organizers themselves and is "
+"not evaluated by the campaign. Responsibility for a device is with the "
+"owner. For corrections or concerns, please [contact us](https://endof10.org/"
+"contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
+msgstr ""
+"นี่คือรายการกิจกรรมที่คุณสามารถขอความช่วยเหลือเกี่ยวกับ Linux ได้ นอกจากนี้ "
+"คุณยังสามารถค้นหา[สถานที่ต่างๆ](/places/) ที่ให้ความช่วยเหลือเป็นประจำได้อีกด้วย โปรดทราบว่า "
+"ข้อมูลนี้ส่งมาโดยผู้จัดงานเองและไม่ได้รับการประเมินโดยแคมเปญ ความรับผิดชอบสำหรับอุปกรณ์อยู่ที่ "
+"เจ้าของ หากต้องการแก้ไขหรือมีข้อกังวลใดๆ โปรด [ติดต่อเรา] (https://endof10.org/"
+"contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)"
+
+#: content/events/_index.md:24
+msgid "Add your event"
+msgstr "เพิ่มกิจกรรมของคุณ"
+
+#: content/install.md:0
+msgid "DIY Install Guide"
+msgstr "คู่มือการติดตั้ง DIY"
+
+#: content/install.md:0
+msgid "DIY Install"
+msgstr "ติดตั้ง DIY"
+
+#: content/install.md:9
+msgid ""
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
+msgstr ""
+"เราขอแนะนำให้รับการสนับสนุนแบบตัวต่อตัวเพื่อประสบการณ์ที่ดีที่สุด อย่างไรก็ตาม "
+"หากคุณรู้สึกว่าคุณมีความรู้ทางเทคนิคเพียงพอที่จะทำด้วยตัวเอง นี่คือ คำแนะนำทั่วไปพร้อมขั้นตอนหลัก 3 "
+"ขั้นตอนที่จำเป็นในการติดตั้ง Linux"
+
+#: content/install.md:14
+msgid ""
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
+msgstr ""
+"เมื่อคุณเลือกช่องทางการจัดจำหน่ายแล้ว เว็บไซต์จะมีคำแนะนำโดยละเอียดเพิ่มเติมให้คุณปฏิบัติตาม "
+
+#: content/install.md:19
+msgid ""
+"Before you start, make sure to back up any important data from the computer "
+"you're about to reinstall!"
+msgstr "ก่อนเริ่มต้น โปรดแน่ใจว่าได้สำรองข้อมูลสำคัญใดๆ จากคอมพิวเตอร์ที่คุณกำลังจะติดตั้งใหม่!"
+
+#: content/install.md:24
+msgid ""
+"**Download a new OS**{{< br >}} Download the operating system you want to "
+"install. Search for Linux distributions for beginners to get some "
+"suggestions."
+msgstr ""
+"**ดาวน์โหลดระบบปฏิบัติการใหม่**{{< br >}} ดาวน์โหลดระบบปฏิบัติการที่คุณต้องการติดตั้ง "
+"ค้นหาระบบปฏิบัติการ Linux สำหรับผู้เริ่มต้น เพื่อรับคำแนะนำ"
+
+#: content/install.md:27
+msgid ""
+"**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
+"using a standard tool, such as Rufus. This will overwrite all data on the "
+"USB stick, so make sure to back up the files you want to keep. {{< "
+"buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target="
+"\"_blank\" >}}Get Rufus{{< /buttonLink >}}"
+msgstr ""
+"**แฟลชไปยังแฟลชไดรฟ์ USB**{{< br >}} แฟลชระบบปฏิบัติการไปยังแฟลชไดรฟ์ USB "
+"โดยใช้เครื่องมือมาตรฐาน เช่น Rufus การดำเนินการนี้จะเขียนทับข้อมูลทั้งหมด ในแฟลชไดรฟ์ USB "
+"ดังนั้นอย่าลืมสำรองไฟล์ที่คุณต้องการเก็บไว้ {{<buttonLink href=\"https://rufus.ie/en/\" "
+"class=\"btn_small btn_mt\"target=\"_blank\" >}}ดาวน์โหลด Rufus{{< /buttonLink "
+">}}"
+
+#: content/install.md:32
+msgid ""
+"**Boot and install on your computer**{{< br >}} Boot your computer from your "
+"USB stick. You will need to know the correct keyboard combination "
+"beforehand. At this point you will overwrite all data on the computer, so "
+"have a back up of the files you want to keep. Follow the instructions, and "
+"voilà! Welcome to your new, old computer!"
+msgstr ""
+"**บูตและติดตั้งบนคอมพิวเตอร์ของคุณ**{{< br >}} บูตคอมพิวเตอร์ของคุณ จากแฟลชไดรฟ์ USB "
+"ของคุณ คุณจะต้องทราบชุดแป้นพิมพ์ที่ถูกต้องก่อนในขั้นตอนนี้ คุณจะเขียนทับข้อมูลทั้งหมดในคอมพิวเตอร์ "
+"ดังนั้นให้สำรองไฟล์ที่คุณต้องการเก็บไว้ ทำตามคำแนะนำ แล้วvoila! "
+"ยินดีต้อนรับสู่คอมพิวเตอร์เครื่องเก่าเครื่องใหม่ของคุณ!"
+
+#: content/places/_index.md:0
+msgid "Where can I find Linux support?"
+msgstr "ฉันสามารถหาการสนับสนุน Linux ได้ที่ไหน"
+
+#: content/places/_index.md:0
+msgid "Places"
+msgstr "ที่"
+
+#: content/places/_index.md:12
+msgid ""
+"Here is a list of repair cafes, independent shops, organizations, groups, "
+"and collectives where you can get help with Linux on a regular basis. Please "
+"note that the information here is submitted by the organizations themselves "
+"and is not evaluated by the campaign. Responsibility for a device is with "
+"the owner. For corrections or concerns, please [contact us](https://endof10."
+"org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
+"use)."
+msgstr ""
+"นี่คือรายชื่อร้านซ่อม ร้านค้าอิสระ องค์กร กลุ่ม และกลุ่มรวมตัวที่คุณสามารถขอความช่วยเหลือเกี่ยวกับ "
+"Linux ได้เป็นประจำ โปรดทราบว่าข้อมูลนี้ส่งมาโดยองค์กรเองและไม่ได้รับการประเมินโดยแคมเปญ "
+"ความรับผิดชอบสำหรับอุปกรณ์อยู่ที่เจ้าของ หากต้องการแก้ไขหรือมีข้อกังวลใดๆ โปรด [ติดต่อเรา] "
+"(https://endof10.org/contribute/#which-communication-platforms-does-the-end-"
+"of-10-campaign-use)"
+
+#: content/places/_index.md:22
+msgid "Add your repair collective or other place"
+msgstr "เพิ่มกลุ่มซ่อมแซมของคุณหรือสถานที่อื่น"
+
+#: content/press/2025-05-28-press-release/index.md:0
+msgid "The end (of Windows 10) is nigh!"
+msgstr "การสิ้นสุด (ของ Windows 10) ใกล้จะมาถึงแล้ว!"
+
+#: content/press/2025-05-28-press-release/index.md:6
+msgid ""
+"*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
+"and bringing Linux to Windows 10 users!*"
+msgstr ""
+"*วันนี้เราเปิดตัว \"End Of 10\" ([endof10.org](https://endof10.org/))และนำ Linux "
+"ไปสู่ผู้ใช้ Windows 10!*"
+
+#: content/press/2025-05-28-press-release/index.md:8
+msgid ""
+"On 14 October 2025, Microsoft will end support for Windows 10. Microsoft "
+"will no longer provide updates for the system and this will turn an "
+"estimated 200 to 400 million laptops and computers worldwide into security "
+"risks and heavily polluting e-waste."
+msgstr ""
+"ในวันที่ 14 ตุลาคม 2025 Microsoft จะยุติการสนับสนุน Windows 10 Microsoft "
+"จะไม่ให้การอัปเดตสำหรับระบบอีกต่อไป และจะทำให้แล็ปท็อปและคอมพิวเตอร์ทั่วโลก ประมาณ 200 ถึง "
+"400 ล้านเครื่องกลายเป็นความเสี่ยงด้านความปลอดภัย "
+"และกลายเป็นขยะอิเล็กทรอนิกส์ที่ก่อมลพิษอย่างหนัก"
+
+#: content/press/2025-05-28-press-release/index.md:10
+msgid "Yours may be one of them."
+msgstr "ของคุณอาจเป็นหนึ่งในนั้น"
+
+#: content/press/2025-05-28-press-release/index.md:12
+msgid "<!--more-->\n"
+msgstr "<!--เพิ่มเติม-->\n"
+
+#: content/press/2025-05-28-press-release/index.md:14
+msgid ""
+"But what if you could make your current computer fast and secure again so "
+"you can continue to use it? There is an alternative to Windows, one that is "
+"free, receives regular updates and works on nearly all devices, from most "
+"smartphones and routers, to supercomputers that predict the weather and "
+"robots on Mars."
+msgstr ""
+"แต่จะเกิดอะไรขึ้นหากคุณสามารถทำให้คอมพิวเตอร์ปัจจุบันของคุณเร็วขึ้นและปลอดภัยอีกครั้ง "
+"เพื่อให้คุณสามารถใช้งานได้ต่อไป มีทางเลือกอื่นสำหรับ Windows ซึ่งฟรี มีการอัปเดตเป็นประจำ "
+"และใช้งานได้กับอุปกรณ์เกือบทั้งหมด ตั้งแต่สมาร์ทโฟนและเราเตอร์ส่วนใหญ่ "
+"ไปจนถึงซูเปอร์คอมพิวเตอร์ที่พยากรณ์อากาศและหุ่นยนต์บนดาวอังคาร"
+
+#: content/press/2025-05-28-press-release/index.md:16
+msgid ""
+"Yes, it's Linux. Linux is extremely flexible and adaptable, and it can work "
+"for you too. Linux can run smoothly on your latest laptop and on a machine "
+"from 10-20 years ago."
+msgstr ""
+"ใช่แล้ว มันคือ Linux. Linux มีความยืดหยุ่นและปรับเปลี่ยนได้มาก "
+"และมันสามารถทำงานได้สำหรับคุณเช่นกัน Linux "
+"สามารถทำงานได้อย่างราบรื่นบนแล็ปท็อปเครื่องล่าสุดของคุณและบนเครื่องที่เก่ากว่า 10-20 ปี"
+
+#: content/press/2025-05-28-press-release/index.md:18
+msgid ""
+"The cheapest and most environmentally-friendly computer is the one you "
+"already own."
+msgstr "คอมพิวเตอร์ที่ถูกที่สุดและเป็นมิตรต่อสิ่งแวดล้อมที่สุดคือคอมพิวเตอร์ที่คุณ เป็นเจ้าของอยู่แล้ว"
+
+#: content/press/2025-05-28-press-release/index.md:20
+msgid ""
+"Installing a new operating system may sound difficult, but the community "
+"behind the \"End Of 10\" is here to help! In towns and cities around the "
+"globe, there are people and places ready to lend you a hand or even install "
+"Linux for you. Many more helper groups get added every day."
+msgstr ""
+"การติดตั้งระบบปฏิบัติการใหม่อาจฟังดูยาก แต่ชุมชนที่อยู่เบื้องหลัง \"End Of 10\" "
+"อยู่ที่นี่เพื่อช่วยเหลือคุณ! ในเมืองต่างๆ ทั่วโลก มีผู้คนและสถานที่ต่างๆ "
+"ที่พร้อมให้ความช่วยเหลือคุณหรือแม้กระทั่งติดตั้ง Linux ให้คุณ มีกลุ่มช่วยเหลือเพิ่มขึ้นทุกวัน"
+
+#: content/press/2025-05-28-press-release/index.md:22
+msgid "Find help near you at our website:"
+msgstr "ค้นหาความช่วยเหลือใกล้ตัวคุณได้ที่เว็บไซต์ของเรา:"
+
+#: content/press/2025-05-28-press-release/index.md:24
+msgid "https://endof10.org/"
+msgstr "https://endof10.org/"
+
+#: content/press/2025-05-28-press-release/index.md:26
+msgid "Why can't I just migrate my current machine to Windows 11?"
+msgstr "ทำไมฉันถึงไม่สามารถย้ายเครื่องปัจจุบันของฉันไปเป็น Windows 11 ได้?"
+
+#: content/press/2025-05-28-press-release/index.md:28
+msgid ""
+"Because there is a good chance it won't meet the system requirements for "
+"Windows 11. There are several reasons for this, but one of the most "
+"questionable is that many devices are being rejected for not having a modern "
+"security module. From a technical standpoint, that’s hard to justify."
+msgstr ""
+"เนื่องจากมีโอกาสสูงที่อุปกรณ์จะไม่ตรงตามข้อกำหนดของระบบสำหรับWindows 11 มีหลายสาเหตุ "
+"แต่หนึ่งในสาเหตุที่น่าสงสัยที่สุด คืออุปกรณ์จำนวนมากถูกปฏิเสธเนื่องจากไม่มีโมดูลความปลอดภัยที่ทันสมัย ​​"
+"จากมุมมองทางเทคนิคแล้ว เป็นเรื่องยากที่จะหาเหตุผลมาอธิบาย"
+
+#: content/press/2025-05-28-press-release/index.md:30
+msgid ""
+"Ironically, it just so happens that 14 October is also \"[International E-"
+"Waste Day](https://weee-forum.org/iewd-about/)\". Shortly after follows "
+"\"[International Repair Day](https://openrepair.org/international-repair-"
+"day/)\" on 18 October. You can't make these things up!"
+msgstr ""
+"แปลก, ตรงที่วันที่ 14 ตุลาคมยังเป็น \"[วันขยะอิเล็กทรอนิกส์สากล](https://weee-forum.org/"
+"iewd-about/)\" อีกด้วย ไม่นานหลังจากนั้น ก็มี \"[วันซ่อมแซมสากล](https://openrepair."
+"org/international-repair- day/)\" ตามมาในวันที่ 18 ตุลาคม "
+"คุณไม่สามารถแต่งเรื่องขึ้นมาเองได้! "
+
+#: content/press/2025-05-28-press-release/index.md:32
+msgid ""
+"But Microsoft really wants Windows 10 users to buy new hardware. In fact, "
+"the company has [pushed full-screen notifications](https://arstechnica.com/"
+"gadgets/2024/11/microsoft-pushes-full-screen-ads-for-copilot-pcs-on-"
+"windows-10-users/) onto users' screens encouraging them to do just that — "
+"even for computers that are able to upgrade to Windows 11. This means "
+"manufacturing and transporting hundreds of millions of new devices, and this "
+"is perhaps the biggest waste of all. Hardware production alone consumes "
+"copious amounts of energy and has a disproportionate carbon footprint, all "
+"of which is for absolutely nothing when a working device lands in the bin."
+msgstr ""
+"แต่ Microsoft ต้องการให้ผู้ใช้ Windows 10 ซื้อฮาร์ดแวร์ใหม่จริงๆ "
+"บริษัทได้ส่ง[การแจ้งเตือนแบบเต็มหน้าจอ](https://arstechnica.com/gadgets/2024/11/"
+"microsoft-pushes-full-screen-ads-for-copilot-pcs-on-windows-10-users/) "
+"ให้กับผู้ใช้เพื่อสนับสนุนให้ผู้ใช้ทำเช่นนั้น แม้แต่กับคอมพิวเตอร์ที่สามารถอัปเกรดเป็น Windows 11 ได้ "
+"ซึ่งหมายความว่าต้องผลิตและขนส่งอุปกรณ์ใหม่หลายร้อยล้านเครื่อง "
+"ซึ่งอาจเป็นการสูญเสียครั้งใหญ่ที่สุดการผลิตฮาร์ดแวร์เพียงอย่างเดียวก็ใช้พลังงานจำนวนมากและมีรอยเท้าคาร์บอนที่ไม่สมดุล "
+"ซึ่งทั้งหมดนี้เกิดขึ้นโดยเปล่าประโยชน์เมื่ออุปกรณ์ที่ใช้งานได้ถูกทิ้งลงถังขยะ"
+
+#: content/press/2025-05-28-press-release/index.md:34
+msgid ""
+"On the other hand, when you choose Linux, you get everything you could ever "
+"want for daily use, and the same machine can be working for decades. Whether "
+"you need to work, run a company, stay connected, or relax, the software "
+"shipped with Linux is often beautiful, blazing fast, easy to use, and always "
+"under your control. Most concerns about Linux are now outdated or unfounded "
+"and your system will remain secure well beyond the end of Windows 10 date at "
+"no cost."
+msgstr ""
+"ในทางกลับกัน เมื่อคุณเลือก Linux คุณจะได้รับทุกสิ่งที่คุณต้องการสำหรับการใช้งานประจำวัน "
+"และเครื่องเดียวกันสามารถใช้งานได้นานหลายสิบปี ไม่ว่าคุณจะต้องทำงาน บริหารบริษัท เชื่อมต่อ "
+"หรือพักผ่อน ซอฟต์แวร์ที่มาพร้อมกับ Linux มักจะสวยงาม รวดเร็ว ใช้งานง่าย "
+"และอยู่ภายใต้การควบคุมของคุณเสมอ ความกังวลส่วนใหญ่เกี่ยวกับ Linux "
+"ในปัจจุบันล้าสมัยหรือไม่มีมูลความจริงและระบบของคุณจะยังคงปลอดภัยแม้หลังจาก Windows 10 "
+"หมดอายุโดยไม่มีค่าใช้จ่าย"
+
+#: content/press/2025-05-28-press-release/index.md:36
+msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
+msgstr "แคมเปญ End Of 10 ได้ระบุ 5 เหตุผลในการอัพเกรดเป็น Linux:"
+
+#: content/press/2025-05-28-press-release/index.md:57
+msgid ""
+"If you're a gamer, you might be wondering: Can I still play my games on "
+"Linux? Yes, you can, and it has never been easier! Thousands of popular AAA "
+"games now run seamlessly on Linux and, in many cases, performance is equal "
+"to or even better than on Windows, especially on older hardware."
+msgstr ""
+"หากคุณเป็นเกมเมอร์ คุณอาจสงสัยว่า: ฉันยังสามารถเล่นเกมบนLinux ได้หรือไม่? ได้ คุณทำได้ "
+"และไม่เคยง่ายอย่างนี้มาก่อน! ปัจจุบัน เกม AAA ยอดนิยมหลายพันเกมสามารถเล่นบน Linux "
+"ได้อย่างราบรื่น และในหลายๆ กรณี ประสิทธิภาพจะเท่าเทียมหรือดีกว่าบน Windows "
+"โดยเฉพาะบนฮาร์ดแวร์รุ่นเก่า"
+
+#: content/press/2025-05-28-press-release/index.md:59
+msgid ""
+"There is a growing list of Free & Open Source Software and repair "
+"organizations supporting the campaign, including:"
+msgstr ""
+"มีรายชื่อองค์กรซอฟต์แวร์โอเพ่นซอร์สและฟรีและองค์กรซ่อมแซมที่ สนับสนุนแคมเปญนี้เพิ่มขึ้นเรื่อยๆ "
+"รวมถึง:"
+
+#: content/press/2025-05-28-press-release/index.md:61
+msgid "anstiftung"
+msgstr "anstiftung"
+
+#: content/press/2025-05-28-press-release/index.md:62
+msgid "Associazione LibreItalia"
+msgstr "Associazione LibreItalia"
+
+#: content/press/2025-05-28-press-release/index.md:63
+msgid "Computertruhe e.V."
+msgstr "Computertruhe e.V."
+
+#: content/press/2025-05-28-press-release/index.md:64
+msgid "Debian"
+msgstr "Debian"
+
+#: content/press/2025-05-28-press-release/index.md:65
+msgid "/e/ Foundation"
+msgstr "/e/ Foundation"
+
+#: content/press/2025-05-28-press-release/index.md:66
+msgid "EU OS"
+msgstr "EU OS"
+
+#: content/press/2025-05-28-press-release/index.md:67
+msgid "FOSS United Foundation"
+msgstr "FOSS United Foundation"
+
+#: content/press/2025-05-28-press-release/index.md:68
+msgid "Free Software Foundation Europe"
+msgstr "Free Software Foundation Europe"
+
+#: content/press/2025-05-28-press-release/index.md:69
+msgid "GNOME Foundation"
+msgstr "GNOME Foundation"
+
+#: content/press/2025-05-28-press-release/index.md:70
+msgid "iFixit"
+msgstr "iFixit"
+
+#: content/press/2025-05-28-press-release/index.md:71
+msgid "Italian Linux Society"
+msgstr "Italian Linux Society"
+
+#: content/press/2025-05-28-press-release/index.md:72
+msgid "KDE e.V."
+msgstr "KDE e.V."
+
+#: content/press/2025-05-28-press-release/index.md:73
+msgid "KDE España"
+msgstr "KDE España"
+
+#: content/press/2025-05-28-press-release/index.md:74
+msgid "Kubuntu Focus"
+msgstr "Kubuntu Focus"
+
+#: content/press/2025-05-28-press-release/index.md:75
+msgid "Nextcloud"
+msgstr "Nextcloud"
+
+#: content/press/2025-05-28-press-release/index.md:76
+msgid "openSUSE"
+msgstr "openSUSE"
+
+#: content/press/2025-05-28-press-release/index.md:77
+msgid "Open Source Initiative"
+msgstr "Open Source Initiative"
+
+#: content/press/2025-05-28-press-release/index.md:78
+msgid "Repair Cafe International"
+msgstr "Repair Cafe International"
+
+#: content/press/2025-05-28-press-release/index.md:79
+msgid "Right To Repair Europe"
+msgstr "Right To Repair Europe"
+
+#: content/press/2025-05-28-press-release/index.md:80
+msgid "Runder Tisch Reparatur"
+msgstr "Runder Tisch Reparatur"
+
+#: content/press/2025-05-28-press-release/index.md:81
+msgid "Software Freedom Conservancy"
+msgstr "Software Freedom Conservancy"
+
+#: content/press/2025-05-28-press-release/index.md:82
+msgid "The Document Foundation"
+msgstr "The Document Foundation"
+
+#: content/press/2025-05-28-press-release/index.md:83
+msgid "Zorin OS"
+msgstr "Zorin OS"
+
+#: content/press/2025-05-28-press-release/index.md:85
+msgid ""
+"The End Of 10 campaign started in November 2024 at the South Tyrol Free "
+"Software Conference and has been attracting many new contributors since. "
+"This campaign is made possible by the enthusiastic contributions of a "
+"dedicated team. Learn more about the team at:"
+msgstr ""
+"แคมเปญ End Of 10 เริ่มต้นในเดือนพฤศจิกายน 2024 ที่งาน South Tyrol Free Software "
+"Conference และได้ดึงดูดผู้สนับสนุนใหม่ๆ จำนวนมากนับตั้งแต่นั้นมา "
+"แคมเปญนี้เกิดขึ้นได้ด้วยความทุ่มเทอย่างเต็มที่ของทีมงานที่ทุ่มเท เรียนรู้เพิ่มเติมเกี่ยวกับทีมงานได้ที่:"
+
+#: content/press/2025-05-28-press-release/index.md:87
+msgid "https://endof10.org/team/"
+msgstr "https://endof10.org/team/"
+
+#: content/press/2025-05-28-press-release/index.md:89
+msgid ""
+"And what if you already purchased a new computer with Windows pre-installed "
+"but want to install Linux on it instead? If you prefer using Linux or "
+"another OS, you still pay for Windows, even if you don’t use it. That’s "
+"unfair and often non-transparent. Refund4Freedom is an initiative from the "
+"Free Software Foundation Europe that defends consumers' right to choose "
+"their operating system and get refunds for unused pre-installed software — "
+"especially Microsoft Windows — on new computers. The Refund4Freedom campaign "
+"launches 29 May to help users get refunds for software they don't want. The "
+"initiative focuses first on the Italian market, but will be extended to "
+"other locations in the near future. Learn more here:"
+msgstr ""
+"หากคุณซื้อคอมพิวเตอร์เครื่องใหม่ที่มี Windows ติดตั้งไว้ล่วงหน้าแล้ว แต่ต้องการติดตั้ง Linux แทน? "
+"หากคุณต้องการใช้ Linux หรือ ระบบปฏิบัติการอื่น คุณยังคงต้องจ่ายสำหรับ Windows "
+"แม้ว่าคุณจะไม่ได้ใช้ก็ตาม นั่นเป็นการ ไม่ยุติธรรมและมักไม่โปร่งใส Refund4Freedom "
+"เป็นโครงการริเริ่มของ Free Software Foundation Europe "
+"ที่ปกป้องสิทธิของผู้บริโภคในการเลือก "
+"ระบบปฏิบัติการของตนและรับเงินคืนสำหรับซอฟต์แวร์ที่ติดตั้งไว้ล่วงหน้าที่ไม่ได้ใช้งาน — โดยเฉพาะ "
+"Microsoft Windows — บนคอมพิวเตอร์เครื่องใหม่ แคมเปญ Refund4Freedomจะเปิดตัวในวันที่ 29 "
+"พฤษภาคมเพื่อช่วยให้ผู้ใช้รับเงินคืนสำหรับซอฟต์แวร์ที่พวกเขาไม่ต้องการ "
+"โครงการริเริ่มนี้มุ่งเน้นไปที่ตลาดอิตาลีก่อน แต่จะขยายไปยัง สถานที่อื่นๆ ในอนาคตอันใกล้นี้ "
+"เรียนรู้เพิ่มเติมได้ที่นี่: "
+
+#: content/press/2025-05-28-press-release/index.md:91
+msgid "https://refund4freedom.org/"
+msgstr "https://refund4freedom.org/"
+
+#: content/press/2025-05-28-press-release/index.md:93
+msgid ""
+"Want future hardware to allow you to install any software you want? It's "
+"your hardware, after all! Device Neutrality, an initiative also from the "
+"Free Software Foundation Europe, aims to enable end-users to bypass "
+"gatekeepers to have a non-discriminatory use of software, including Free & "
+"Open Source Software, on their devices. Learn more here:"
+msgstr ""
+"คุณต้องการฮาร์ดแวร์ในอนาคตที่ช่วยให้คุณติดตั้งซอฟต์แวร์ใดๆ ก็ได้ตามต้องการใช่หรือไม่? "
+"นั่นก็เป็นฮาร์ดแวร์ของคุณเอง! Device Neutrality ซึ่งเป็นโครงการริเริ่มของ Free Software "
+"Foundation Europe มีเป้าหมายเพื่อให้ผู้ใช้ปลายทางสามารถข้าม "
+"ผู้ควบคุมประตูเพื่อให้สามารถใช้ซอฟต์แวร์ต่างๆ ได้อย่างไม่เลือกปฏิบัติ "
+"รวมถึงซอฟต์แวร์ฟรีและโอเพ่นซอร์สบนอุปกรณ์ของตน เรียนรู้เพิ่มเติมได้ที่นี่:"
+
+#: content/press/2025-05-28-press-release/index.md:95
+msgid "https://fsfe.org/activities/deviceneutrality/index"
+msgstr "https://fsfe.org/activities/deviceneutrality/index"
+
+#: content/team.md:0
+msgid "Team behind End of 10"
+msgstr "ทีมหลัง End of 10"
+
+#: content/team.md:0
+msgid "Team"
+msgstr "ทีม"
+
+#: content/team.md:9
+msgid ""
+"This campaign has been made possible by the enthusiastic contributions of "
+"the following people (listed in alphabetical order by last name):"
+msgstr ""
+"แคมเปญนี้เกิดขึ้นได้ด้วยความเต็มใจจากการสนับสนุนอย่างกระตือรือร้นของบุคคลต่อไปนี้ "
+"(เรียงตามลำดับตัวอักษรตามนามสกุล):"
+
+#: content/team.md:11
+msgid "Øjvind Fritjof Arnfred (Danish Translation)"
+msgstr "Øjvind Fritjof Arnfred (การแปลภาษาเดนมาร์ก)"
+
+#: content/team.md:12
+msgid "Albert Astals Cid (Translation)"
+msgstr "Albert Astals Cid (การแปล)"
+
+#: content/team.md:13
+msgid "Tobias Bernard (GNOME Design Team)"
+msgstr "Tobias Bernard (ทีมออกแบบ GNOME)"
+
+#: content/team.md:14
+msgid "Xavier Besnard (French Translation)"
+msgstr "Xavier Besnard (การแปลภาษาฝรั่งเศส)"
+
+#: content/team.md:15
+msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
+
+#: content/team.md:16
+msgid "Tobias Diekershoff (Outreach Events)"
+msgstr "Tobias Diekershoff (กิจกรรมส่งเสริม)"
+
+#: content/team.md:17
+msgid "Nico Düsing (Web Development)"
+msgstr "Nico Düsing (การพัฒนาเว็บไซต์)"
+
+#: content/team.md:18
+msgid "Finnjan Hofmann (Places/Events)"
+msgstr "Finnjan Hofmann (สถานที่/กิจกรรม)"
+
+#: content/team.md:19
+msgid "Matjaž Jeran (Slovenian Translation)"
+msgstr "Matjaž Jeran (การแปลภาษาสโลวีเนีย)"
+
+#: content/team.md:20
+msgid "Jannick Kremer (German Translation)"
+msgstr "Jannick Kremer (การแปลภาษาเยอรมัน)"
+
+#: content/team.md:21
+msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
+msgstr "Bettina Louis (การเข้าถึง, กิจกรรม, การเรียนรู้ตลอดชีวิต)"
+
+#: content/team.md:22
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
+msgstr "Harald Reingruber (ผู้สนับสนุนร้านซ่อมคาเฟ่และ FOSS)"
+
+#: content/team.md:23
+msgid "Bernard Sadaka (Outreach)"
+msgstr "Bernard Sadaka (การเข้าถึง)"
+
+#: content/team.md:24
+msgid "Gernot Schiller (Campaign Support)"
+msgstr "Gernot Schiller (การสนับสนุนโครงการ)"
+
+#: content/team.md:25
+msgid "Carl Schwan (Web Development)"
+msgstr "Carl Schwan (การพัฒนาเว็บไซต์)"
+
+#: content/team.md:26
+msgid "Carolina Silva Rode (Outreach Latin America)"
+msgstr "Carolina Silva Rode (การเข้าถึงละตินอเมริกา)"
+
+#: content/team.md:27
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr "Nicole Teale (KDE's Opt Green)"
+
+#: content/team.md:28
+msgid "Geoffrey Teale (Website)"
+msgstr "Geoffrey Teale (เว็บไซต์)"
+
+#: content/team.md:29
+msgid "Gerardo Zamudio (Outreach)"
+msgstr "Gerardo Zamudio (การเข้าถึง)"
+
+#: content/team.md:30
+msgid "KDE Translation Teams"
+msgstr "ทีมแปล KDE"
+
+#: content/team.md:31
+msgid "*and many more!*"
+msgstr "*และอื่นๆ อีกมากมาย!*"
+
+#: content/team.md:33
+msgid ""
+"Have you contributed to the project but your name is missing from this page? "
+"Contact the End Of 10 team, include a link to confirm your contributions, "
+"and we will update it as soon as we can!"
+msgstr ""
+"คุณเคยมีส่วนสนับสนุนโครงการแต่ไม่มีชื่อของคุณอยู่ในหน้านี้หรือไม่?ติดต่อทีมงาน End Of 10 "
+"พร้อมแนบลิงก์เพื่อยืนยันการมีส่วนสนับสนุนของคุณแล้วเราจะอัปเดตให้เร็วที่สุด!"
+
+#: i18n/en.yaml:0
+msgid "Languages"
+msgstr "ภาษาต่าง ๆ"
+
+#: i18n/en.yaml:0
+msgid "Website"
+msgstr "เว็บไซต์"
+
+#: i18n/en.yaml:0
+msgid "Telephone"
+msgstr "โทรศัพท์"
+
+#: i18n/en.yaml:0
+msgid "Email"
+msgstr "อีเมล"
+
+#: i18n/en.yaml:0
+msgid "costs"
+msgstr "ต้นทุน"
+
+#: i18n/en.yaml:0
+msgid "offline"
+msgstr "ออฟไลน์"
+
+#: i18n/en.yaml:0
+msgid "online"
+msgstr "ออนไลน์"
+
+#: i18n/en.yaml:0
+msgid "online or offline"
+msgstr "ออนไลน์หรือออฟไลน์"
+
+#: i18n/en.yaml:0
+msgid "opening hours: "
+msgstr "เวลาเปิดทำการ:"
+
+#: i18n/en.yaml:0
+msgid "The event starts at {{ . }}."
+msgstr "กิจกรรมจะเริ่มต้น {{ . }}"
+
+#: i18n/en.yaml:0
+msgid "The event ends at {{ . }}."
+msgstr "กิจกรรมจะสิ้นสุด {{ . }}"
+
+#: i18n/en.yaml:0
+msgid "Load Map"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "Hide Map"
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid ""
+"This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
+"osmfoundation.org/wiki/Privacy_Policy) of their server."
+msgstr ""
+
+#: i18n/en.yaml:0
+msgid "End of 10 website content"
+msgstr "เนื้อหาเว็บไซต์ End of 10"
+
+#: i18n/en.yaml:0
+msgid "is licensed under"
+msgstr "ได้รับอนุญาตภายใต้"
+
+#: i18n/en.yaml:0
+msgid ""
+" Thanks to KDE for supporting the project by hosting the website and "
+"providing the infrastructure. You can contact the [KDE Webmasters](mailto:"
+"kde-www@kde.org) (public mailing list) or see the [Privacy Policy](https://"
+"kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
+"whatiskde/impressum/) for more information."
+msgstr ""
+"ขอขอบคุณ KDE ที่สนับสนุนโครงการนี้ด้วยการโฮสต์เว็บไซต์ และจัดเตรียมโครงสร้างพื้นฐาน "
+"คุณสามารถติดต่อ [เว็บมาสเตอร์ KDE](mailto:kde-www@kde.org) "
+"(รายชื่อผู้รับจดหมายสาธารณะ) หรือดู[นโยบายความเป็นส่วนตัว](https://kde.org/"
+"privacypolicy/) และ [ประกาศทางกฎหมาย](https://kde.org/community/whatiskde/"
+"impressum/) เพื่อดูข้อมูลเพิ่มเติม"
+
+#: i18n/en.yaml:0
+msgid "Search…"
+msgstr "ค้นหา..."
+
+#: i18n/en.yaml:0
+msgid "Read more"
+msgstr "อ่านเพิ่มเติม"
+
+#: i18n/en.yaml:0
+msgid "Publication time"
+msgstr "เวลาเผยแพร่"
+
+#: i18n/en.yaml:0
+msgid "FRESH NEW<br>SOFTWARE"
+msgstr "ซอฟต์แวร์<br>ใหม่ล่าสุด"
+
+#: i18n/en.yaml:0
+msgid "YOUR OLD<br>COMPUTER"
+msgstr "คอมพิวเตอร์<vr>เก่าของคุณ"

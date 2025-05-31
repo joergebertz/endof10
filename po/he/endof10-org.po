@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-30 02:03+0000\n"
-"PO-Revision-Date: 2025-05-28 09:58+0300\n"
+"PO-Revision-Date: 2025-05-30 07:56+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
 "Language: he\n"
@@ -988,17 +988,19 @@ msgstr "האירוע מסתיים ב־{{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "טעינת מפה"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "הסתרת מפה"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"המפה מסופקת על ידי OpenStreetMap, זאת [מדיניות הפרטיות](https://"
+"osmfoundation.org/wiki/Privacy_Policy) של השרת שלהם."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-30 02:03+0000\n"
-"PO-Revision-Date: 2025-05-28 11:56+0200\n"
+"PO-Revision-Date: 2025-05-30 19:06+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -1044,17 +1044,19 @@ msgstr "De gebeurtenis eindigt om {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Kaart laden"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Kaart verbergen"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Deze kaart wordt geleverd door OpenStreetMap, zie de [Privacy Policy]"
+"(https://osmfoundation.org/wiki/Privacy_Policy) van hun server."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

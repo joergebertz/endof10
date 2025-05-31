@@ -1043,17 +1043,19 @@ msgstr "Etkinlik bitiş saati {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Haritayı Yükle"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Haritayı Gizle"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Bu harita, OpenStreetMap tarafından sağlanmaktadır; sunucularının [gizlilik "
+"politikalarına](https://osmfoundation.org/wiki/Privacy_Policy) bakın."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -1095,4 +1097,4 @@ msgstr "YENİ<br>YAZILIMLAR"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
-msgstr "ESKİ<br>BİLGİSAYARINIZ"
+msgstr "ESKİ<br>BİLGİSAYARIN"
