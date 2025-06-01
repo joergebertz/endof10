@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-30 02:03+0000\n"
-"PO-Revision-Date: 2025-05-28 08:48+0300\n"
+"PO-Revision-Date: 2025-05-31 08:25+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1044,17 +1044,19 @@ msgstr "Подія завершується о {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Завантажити карту"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Приховати карту"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Цю карту надано OpenStreetMap, див. [Правила конфіденційності](https://"
+"osmfoundation.org/wiki/Privacy_Policy) їхнього сервера."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"

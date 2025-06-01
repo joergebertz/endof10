@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-30 02:03+0000\n"
-"PO-Revision-Date: 2025-05-30 00:10+0200\n"
+"PO-Revision-Date: 2025-05-31 11:01+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
 "Language: eu\n"
@@ -96,7 +96,7 @@ msgstr "Eman izena konponketa kolektibo gisa"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
-msgstr "Zure ordenagailu zaharra Linux-kin bertsio berritzeko **5 arrazoi**"
+msgstr "Zure ordenagailu zaharra Linux-kin bertsio-berritzeko **5 arrazoi**"
 
 #: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
 msgid ""
@@ -139,7 +139,7 @@ msgid ""
 "providing you help. You can find support in online forums, too."
 msgstr ""
 "**Komunitatearen laguntza eta laguntza profesionala**{{< br >}} Laguntza "
-"emateko, tokiko konponketa kafeak eta zerbitzu profesional independenteak, "
+"emateko, tokiko konponketa-kafeak eta zerbitzu profesional independenteak, "
 "eta ordenagailu-dendak daude. Lerroko foroetan ere laguntza aurki dezakezu."
 
 #: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
@@ -170,7 +170,7 @@ msgid ""
 "your brand-new, old computer!"
 msgstr ""
 "Orduan aurkitu zugandik gertuen dagoen konponketa-kafea edo ordenagailu-"
-"denda independentea eta gozatu zure ordenagailu zahar berrituarekin!"
+"denda independentea eta gozatu zure ordenagailu zaharberrituarekin!"
 
 #: content/_index.md:82
 msgid "Repair your old computer"
@@ -230,6 +230,8 @@ msgid ""
 "Put repair cafes and independent computer shops offering Linux support in "
 "touch with us"
 msgstr ""
+"Linux euskarria eskaintzen duten konponketa-kafeak eta ordenagailu denda "
+"independenteak gurekin harremanean jarri"
 
 #: content/contribute.md:29
 msgid "Organize an installation event and let us know about it"
@@ -239,16 +241,19 @@ msgstr "Antolatu instalatzeko ekitaldi bat eta jakinarazi iezaguzu"
 msgid "Design materials for new users such as guides, promotional flyers, etc."
 msgstr ""
 "Diseinatu erabiltzaile berrientzako materialak, hala nola gidak, "
-"promoziorako esku-orriak, etab."
+"promoziorako eskuorriak, etab."
 
 #: content/contribute.md:31
 msgid ""
 "Distribute materials in cafes, shops, universities, schools in your area"
 msgstr ""
+"Banatu materialak zure inguruko kafetegi, denda, unibertsitate eta eskoletan"
 
 #: content/contribute.md:32
 msgid "Boost the campaign's online presence by sharing our social media posts"
 msgstr ""
+"Bultzatu gure kanpainaren lerroko presentzia gure hedabide sozialen postak "
+"partekatuz"
 
 #: content/contribute.md:33
 msgid "Translate the website (more below), campaign materials, etc."
@@ -259,78 +264,90 @@ msgid ""
 "Volunteer with FOSS communities participating in the campaign (improving "
 "documentation, software debugging, design)"
 msgstr ""
+"Boluntario gisa FOSS komunitateekin kanpainan parte hartu (dokumentazioa "
+"hobetuz, softwarea araztuz, diseinuan)"
 
 #: content/contribute.md:36
 msgid "\\<your ideas\\>"
-msgstr ""
+msgstr "\\<zeure ideiak\\>"
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End Of 10 campaign use?"
-msgstr ""
+msgstr "Zein komunikazio plataforma erabiltzen du 10aren azkena kanpainak?"
 
 #: content/contribute.md:40
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
 msgstr ""
+"Idatzi iezaguzu kanal publiko hauetako batera, zure burua aurkeztu, eta "
+"zertan parte hartu nahi duzun:"
 
 #: content/contribute.md:43
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
-msgstr ""
+msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
 
 #: content/contribute.md:44
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
-msgstr ""
+msgstr "Posta-zerrenda: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "Kanpaina sare sozialetan aktibo dago?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"Fedibertsoan gaude, jarraitu Mastodoneko gure kontua eta gure postak "
+"bultzatu: https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
-msgstr ""
+msgstr "Nola lagun dezaket endof10.org webgunearen itzulpenarekin?"
 
 #: content/contribute.md:52
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
 msgstr ""
+"Webgunea KDEk ostatatzen du eta KDEren webgune guztien itzulpen lan ildo "
+"bera jarraitzen du."
 
 #: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
-msgstr ""
+msgstr "Aurkitu zure hizkuntza-taldea: https://l10n.kde.org/."
 
 #: content/contribute.md:58
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
-msgstr ""
+msgstr "Ezagutu prozesua: https://community.kde.org/Get_Involved/translation"
 
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
 msgstr ""
+"Baduzu 10aren Azkena kanpainaren berri ematen duen eskuorri/poster bat?"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
 msgstr ""
+"Hemen hainbat hizkuntzatan dagoen eskuorri informatibo bat aurkituko duzu:"
 
 #: content/contribute.md:65
 msgid ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 msgstr ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 
 #: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
-msgstr ""
+msgstr "Posterrak lantzen ari gara. Begiratu hemen berriz noizean behin."
 
 #: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
 msgstr ""
+"Zergatik ez da \\<TXERTATU ZURE GOGOKO BANAKETA\\> webgunean sustatzen?"
 
 #: content/contribute.md:71
 msgid ""
@@ -586,6 +603,8 @@ msgstr ""
 #: content/press/2025-05-28-press-release/index.md:36
 msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
 msgstr ""
+"10aren Azkena kanpainak Linux-era bertsio-berritzeko 5 arrazoi identifikatu "
+"ditu:"
 
 #: content/press/2025-05-28-press-release/index.md:57
 msgid ""
@@ -594,6 +613,11 @@ msgid ""
 "games now run seamlessly on Linux and, in many cases, performance is equal "
 "to or even better than on Windows, especially on older hardware."
 msgstr ""
+"Bideo-jokalaria bazara, agian zeure buruari galdetuko diozu: Nire jokoak "
+"Linux-ekin joka al ditzaket? Bai, egin dezakezu, eta ez da inoiz horren "
+"erraza izan! Gaur egun milaka AAA joko ezagun arazorik gabe exekutatzen dira "
+"Linux-en eta, kasu askotan, errendimendua Windows-en berdina edo hobea da, "
+"batez ere hardware zaharragoan."
 
 #: content/press/2025-05-28-press-release/index.md:59
 msgid ""
@@ -798,7 +822,7 @@ msgstr "Bettina Louis (Dibulgazioa, ekitaldiak, etengabeko prestakuntza)"
 
 #: content/team.md:22
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
-msgstr "Harald Reingruber (Konponketa Kafea eta FOSS babeslea)"
+msgstr "Harald Reingruber (Konponketa-Kafea eta FOSS babeslea)"
 
 #: content/team.md:23
 msgid "Bernard Sadaka (Outreach)"
@@ -889,17 +913,19 @@ msgstr "Ekitaldia {{ . }}(e)an bukatzen da."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Zamatu mapa"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Ezkutatu mapa"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Mapa hau OpenStreetMap-ek eskaintzen du, begiratu haien zerbitzarien "
+"[pribatutasun gidalerroak](https://osmfoundation.org/wiki/Privacy_Policy)."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -917,6 +943,11 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
+"Eskerrak KDEri, webgunea ostatatuz eta azpiegitura eskainiz proiektua "
+"babesteagatik. Informazio gehiagorako [KDE web-arduradunarekin](mailto:kde-"
+"www@kde.org) (posta-zerrenda publikoa) harremanean jarri edo [pribatutasun "
+"gidalerroak](https://kde.org/privacypolicy/) eta [lege-oharrak](https://kde."
+"org/community/whatiskde/impressum/) begiratu ditzakezu."
 
 #: i18n/en.yaml:0
 msgid "Search…"
