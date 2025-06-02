@@ -1928,6 +1928,18 @@
     "estimatedCost": "free"
   },
   {
+    "name": "Peter Hausleitner",
+    "description": "Živnostník nielen pre pc. Linux však nie je biznis, ale spôsob života. / Small one person PC business. But I don't take Linux as business but as way of life.",
+    "url": "https://hausleitner.ph/",
+    "streetAddress": "Som pohyblivý / on-site support",
+    "addressRegion": "Nitra",
+    "addressCountry": "SK",
+    "latitude": 48.153971,
+    "longitude": 17.878302,
+    "email": "peter@hausleitner.ph",
+    "estimatedCost": "Konzultácie zdarma. Inštalácia/ zaškolenie - dobrovoľný príspevok. Free consultations. Installation/ basics guide - donation-based."
+  },
+  {
     "name": "Thai Linux User Community",
     "url": "https://thailinux.techtransthai.org",
     "streetAddress": "Jojo Café, 1359 Rama 4 Rd.",
