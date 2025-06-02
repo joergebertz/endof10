@@ -1451,5 +1451,22 @@
     "email": "kaltental@linuxcafe-stuttgart.de",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Atelier Numérique Linux 2025, 10am to 3pm CEST (UTC-4)",
+    "startDate": "2025-09-20T10:00:00+01:00",
+    "endDate": "2025-09-20T15:00:00+01:00",
+    "description": "Formation et Installation de Linux sur votre PC.",
+    "inLanguage": "fr",
+    "url": "https://www.pointlog.ca/?page_id=701",
+    "streetAddress": "1100 rue Notre-Dame Ouest",
+    "postalCode": "H3C 1K3",
+    "addressLocality": "Montreal",
+    "addressRegion": "Quebec",
+    "addressCountry": "CA",
+    "latitude": 45.49497,
+    "longitude": 73.56237,
+    "email": "lcayer@pointlog.ca",
+    "estimatedCost": "Gratuit"
   }
 ]
