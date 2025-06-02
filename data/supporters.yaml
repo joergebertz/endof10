@@ -14,6 +14,10 @@
   icon: logos/debian
   href: 'https://www.debian.org/'
 
+- name: EDRi
+  icon: logos/edri
+  href: 'https://edri.org/'
+
 - name: /e/ foundation
   icon: logos/efoundation
   href: 'https://e.foundation/'
