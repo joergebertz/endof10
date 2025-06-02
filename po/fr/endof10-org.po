@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-30 02:03+0000\n"
-"PO-Revision-Date: 2025-05-29 08:57+0200\n"
+"PO-Revision-Date: 2025-05-31 09:24+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
 "Language: fr\n"
@@ -1084,17 +1084,20 @@ msgstr "L'évènement se termine à {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Charger la carte"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Masquer la carte "
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Cette carte est fournie par OpenStreetMap. Veuillez consulter la [Politique "
+"de confidentialité](https://osmfoundation.org/wiki/Privacy_Policy) sur leur "
+"serveur."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
