@@ -886,6 +886,20 @@
     "estimatedCost": "Depends on amount of work"
   },
   {
+    "name": "Techniksprechstunde der dezentrale",
+    "url": "https://dezentrale.space/events/techniksprechstunde/",
+    "streetAddress": "Eisenbahnstraße 9 (Hinterhaus)",
+    "postalCode": "04315",
+    "addressLocality": "Leipzig",
+    "addressRegion": "Sachsen",
+    "addressCountry": "DE",
+    "latitude": 51.3464462,
+    "longitude": 12.396163926581426,
+    "openingHours": "Th 17:30-21:00",
+    "email": "info@techniksprechstunde.de",
+    "estimatedCost": "Free",
+  },
+  {
     "name": "Kanthaus",
     "url": "https://kanthaus.online",
     "streetAddress": "Kantstraße 20",
