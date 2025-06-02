@@ -1480,6 +1480,21 @@
     "estimatedCost": "Varies by service; Linux installs, hardware upgrading, consultation and support available."
   },
   {
+    "name": "Ufal Shop",
+    "url": "https://ufal.my.id/toko/",
+    "streetAddress": "Jalan Mayor Kusmanto 36 Semangkak Klaten Tengah",
+    "postalCode": "57415",
+    "addressLocality": "Klaten",
+    "addressRegion": "Jawa Tengah",
+    "addressCountry": "ID",
+    "latitude": -7.69782299352816,
+    "longitude": 110.60100400000063,
+    "email": "halo@ufal.my.id",
+    "telephone": "+6283840839522",
+    "openingHours": "Mo-Fr 10:00-16:00",
+    "estimatedCost": "Pay as you want"
+  },
+  {
     "name": "Codemaker Limited",
     "url": "https://www.codemaker.ie",
     "postalCode": "A94WE28",
