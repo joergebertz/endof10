@@ -914,6 +914,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Verwaltungslabor der FHVD",
+    "description": "Fachhochschule für Verwaltung und Dienstleistung",
+    "url": "https://verwaltungslabor.digital/",
+    "streetAddress": "Rehmkamp 10",
+    "postalCode": "24161",
+    "addressLocality": "Altenholz",
+    "addressRegion": "Schleswig-Holstein",
+    "addressCountry": "DE",
+    "latitude": 54.402054,
+    "longitude": 10.133115,
+    "email": "team@verwaltungslabor.digital",
+    "telephone": "+494313209250",
+    "openingHours": "Mo,Tu,We,Th 09:00-12:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Computerclub Itzehoe e.V.",
     "url": "https://www.cciz.de/",
     "streetAddress": "Carl-Stein-Straße 32",
