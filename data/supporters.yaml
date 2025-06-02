@@ -42,6 +42,10 @@
   icon: logos/gnome
   href: 'https://www.gnome.org/'
 
+- name: Homo Digitalis
+  icon: logos/homodigitalis
+  href: 'https://homodigitalis.gr'
+
 - name: iFixit
   icon: logos/ifixit
   href: 'https://www.ifixit.com/'
