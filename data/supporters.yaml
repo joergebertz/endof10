@@ -14,6 +14,10 @@
   icon: logos/debian
   href: 'https://www.debian.org/'
 
+- name: Digitale Gesellschaft
+  icon: logos/digitalegesellschaft
+  href: 'https://digitalegesellschaft.de/'
+
 - name: EDRi
   icon: logos/edri
   href: 'https://edri.org/'
