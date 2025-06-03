@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-05-30 02:03+0000\n"
-"PO-Revision-Date: 2025-05-30 06:29+0200\n"
+"PO-Revision-Date: 2025-06-02 07:14+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Lokalize 25.04.1\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -63,8 +63,8 @@ msgid ""
 "Installing an operating system may sound difficult, but you don't have to do "
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
-"Namestitev operacijskega sistema se morda sliši težka, vendar vam tega ni "
-"treba storiti sami. Z malo sreče so v vaši bližini ljudje, ki vam bodo "
+"Namestitev operacijskega sistema se morda zdi težka, vendar vam tega ni "
+"treba storiti sam. Z malo sreče so v vaši bližini ljudje, ki vam bodo "
 "pripravljeni pomagati!"
 
 #: content/_index.md:28
@@ -1087,7 +1087,7 @@ msgstr "Čas objave"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr "SVEŽA NOVA<br>PROGRAMSKA OPREMA"
+msgstr "SVEŽA NOVA<br>PROGRAM. OPREMA"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
