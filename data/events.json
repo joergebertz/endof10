@@ -794,6 +794,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Install Party in der KlimaWerkStadt",
+    "startDate": "2025-06-14T14:00:00+02:00",
+    "endDate": "2025-06-14T17:00:00+02:00",
+    "description": "Wir wollen Menschen dabei helfen, Linux auf ihren älteren Computern zu installieren, damit diese weiter genutzt werden können. Wir bieten dabei mit Unterstützung der Linux User Group in Bremen die Möglichkeit, Linux zu testen und zu installieren.",
+    "inLanguage": "de",
+    "url": "https://klimawerkstadt-bremen.de/",
+    "streetAddress": "Westerstraße 58",
+    "postalCode": "28199",
+    "addressLocality": "Bremen",
+    "addressRegion": "Bremen",
+    "addressCountry": "DE",
+    "latitude": 53.0737824,
+    "longitude": 8.7957499,
+    "email": "info@klimawerkstadt-bremen.de",
+    "telephone": "+4942169909502",
+    "estimatedCost": "Spende nach eigenem Ermessen",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Install Party in Platenlaase",
     "startDate": "2025-06-14T14:00:00+02:00",
     "endDate": "2025-06-14T17:00:00+02:00",
