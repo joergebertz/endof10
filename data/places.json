@@ -1,12 +1,13 @@
 [
   {
     "name": "انجمن فارسی اوبونتو",
+    "description": "پرسشی دارید؟ جامعهٔ کاربران اوبونتو ایران، آمادهٔ پاسخگویی به شماست. شما میتوانید در اینجا درباره‌ی هر توزیع و هر نرم افزار آزادی که میخواهید بپرسید.",
     "url": "https://forum.ubuntu-ir.org/",
     "streetAddress": "online forum",
     "addressCountry": "IR",
     "latitude": 32.906023742890056,
     "longitude": 54.237077001065444,
-    "openingHours": "7*24",
+    "openingHours": "24/7",
     "estimatedCost": "Free"
   },
   {
