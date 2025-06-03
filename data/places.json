@@ -1880,6 +1880,21 @@
     "estimatedCost": "50PLN+, free for teachers."
   },
   {
+    "name": "AYAX sp. z o.o.",
+    "description": "A small electronics and information technology services company. Long time Free Software users and contributors. / Mała firma świadcząca usługi z zakresu elektroniki i informatyki. Wieloletni użytkownicy i współtwórcy Wolnego Oprogramowania.",
+    "url": "https://ayax.pl/",
+    "streetAddress": "Franciszka Rybnickiego 3",
+    "postalCode": "44‑200",
+    "addressLocality": "Rybnik",
+    "addressRegion": "województwo śląskie",
+    "addressCountry": "PL",
+    "latitude": 50.09863,
+    "longitude": 18.54193,
+    "email": "koniec10@ayax.pl",
+    "openingHours": "booking only / terminy uzgadniane indywidualnie",
+    "estimatedCost": "300 zł (negotiable); alternatively, donation to Free Software projects / 300 zł (do negocjacji); alternatywnie wpłata na projekty Wolnego Oprogramowania"
+  },
+  {
     "name": "FTIT service",
     "url": "https://ftit.ru/",
     "streetAddress": "Lenskaya 28k1",
