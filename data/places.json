@@ -697,6 +697,22 @@
     "estimatedCost": "Spende nach eigenem Ermessen"
   },
   {
+    "name": "KlimaWerkStadt Bremen",
+    "description": "Die KlimaWerkStadt ist ein offener Raum für alle, die an Nachhaltigkeit, Klimaschutz und sozialer Gerechtigkeit interessiert sind. Zusammen mit dem Trägerverein Kulturpflanzen e.V. werden Workshops, Vorträge und Veranstaltungen zu verschiedenen Themen rund um Nachhaltigkeit angeboten, wie z.B. das wöchentliche Repair Café mittwochs.",
+    "url": "https://klimawerkstadt-bremen.de/",
+    "streetAddress": "Westerstraße 58",
+    "postalCode": "28199",
+    "addressLocality": "Bremen",
+    "addressRegion": "Bremen",
+    "addressCountry": "DE",
+    "latitude": 53.0737824,
+    "longitude": 8.7957499,
+    "email": "info@klimawerkstadt-bremen.de",
+    "telephone": "+4942169909502",
+    "openingHours": "Wed 17:00-20:00",
+    "estimatedCost": "Spende nach eigenem Ermessen"
+  },
+  {
     "name": "Linux User Group Bremen im Hackerspace Bremen",
     "url": "https://www.lug-bremen.de/",
     "streetAddress": "Bornstraße 14/15",
