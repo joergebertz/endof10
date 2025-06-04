@@ -935,6 +935,25 @@
     "estimatedCost": "Donation"
   },
   {
+    "name": "Linux-Installations-Café",
+    "startDate": "2025-06-28T11:00:00+02:00",
+    "endDate": "2025-06-28T13:00:00+02:00",
+    "description": "Mit Linux gegen E-Waste durch das Ende von Windows 10 – wir installieren Linux gemeinsam.",
+    "inLanguage": "de",
+    "url": "https://www.vhs-straubing.de/p/563-C-25-64051E",
+    "streetAddress": "Steinweg 56",
+    "postalCode": "94315",
+    "addressLocality": "Straubing",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.870596,
+    "longitude": 12.583038,
+    "email": "info@vhs-straubing.de",
+    "telephone": "+49942184570",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "openSUSE Conference 2025 -- End of 10 Install Workshop",
     "startDate": "2025-06-28T14:00:00+02:00",
     "endDate": "2025-06-28T15:00:00+02:00",
@@ -1281,6 +1300,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Online-Seminar: Linux: Kostenfreie Alternative zu Windows 10",
+    "startDate": "2025-09-23T19:00:00+02:00",
+    "endDate": "2025-09-23T20:30:00+02:00",
+    "description": "Im Vortrag zeigt der Dozent, was Linux ist, wie es genutzt (installiert) werden kann und welche Programme es mitbringt.",
+    "inLanguage": "de",
+    "url": "https://www.vhs-straubing.de/p/563-C-25-64643",
+    "streetAddress": "Steinweg 56",
+    "postalCode": "94315",
+    "addressLocality": "Straubing",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.870596,
+    "longitude": 12.583038,
+    "email": "info@vhs-straubing.de",
+    "telephone": "+49942184570",
+    "estimatedCost": "18,00 €",
+    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode"
+  },
+  {
     "name": "Linux Install Workshop FSFE ZH",
     "startDate": "2025-09-24T17:00:00+02:00",
     "endDate": "2025-09-24T20:00:00+02:00",
@@ -1364,6 +1402,25 @@
     "latitude": 50.770249,
     "longitude": 6.0732481,
     "estimatedCost": "kostenlos"
+  },
+  {
+    "name": "Linux-Installations-Café",
+    "startDate": "2025-10-18T11:00:00+02:00",
+    "endDate": "2025-10-18T13:00:00+02:00",
+    "description": "Mit Linux gegen E-Waste durch das Ende von Windows 10 – wir installieren Linux gemeinsam.",
+    "inLanguage": "de",
+    "url": "https://www.vhs-straubing.de/p/563-C-25-64052E",
+    "streetAddress": "Steinweg 56",
+    "postalCode": "94315",
+    "addressLocality": "Straubing",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.870596,
+    "longitude": 12.583038,
+    "email": "info@vhs-straubing.de",
+    "telephone": "+49942184570",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Repair-Café Oberhaching",

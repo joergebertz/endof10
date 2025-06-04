@@ -569,6 +569,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "VHS Straubing",
+    "description": "Linux-Installations-Café, Repair-Café und weitere Kurse an der VHS Straubing",
+    "url": "https://www.vhs-straubing.de/",
+    "streetAddress": "Steinweg 56",
+    "postalCode": "94315",
+    "addressLocality": "Straubing",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.870596,
+    "longitude": 12.583038,
+    "email": "info@vhs-straubing.de",
+    "telephone": "+49942184570",
+    "openingHours": "Mo-We 08:00-15:00, Th 08:00-18:30, Fr 08:00-12:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "berlinCreators e.V.",
     "url": "https://berlincreators.de/",
     "streetAddress": "Lehrter Straße 53",
