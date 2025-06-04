@@ -1791,6 +1791,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Repair Cafe Leeuwarden Huizum-west",
+    "description": "Om de 2 weken op vrijdagmiddag geopend, zie kalender gerarddou.nl",
+    "url": "https://gerarddou.nl/repaircafe-3/",
+    "streetAddress": "Gerard Doustraat 23-a",
+    "postalCode": "8932 JG",
+    "addressLocality": "Leeuwarden",
+    "addressRegion": "Friesland",
+    "addressCountry": "NL",
+    "latitude": 53.191499,
+    "longitude": 5.794609,
+    "email": "repaircafe@webzakenadvies.nl",
+    "telephone": "+31633853134",
+    "openingHours": "Fr 13:00-16:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Cafe Gorredijk",
     "url": "https://repaircafegorredijk.nl/",
     "streetAddress": "Schansburg 1",
