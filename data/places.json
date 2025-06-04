@@ -828,6 +828,20 @@
     "estimatedCost": "ungefähr 80 €"
   },
   {
+    "name": "Linux Werkstatt Oldenburg",
+    "description": "Monatliche Treffen mit Unterstützung für Linux und Vorträgen sowie dem geöffneten Computermuseum Oldenburg. Termine befinden sich auf der Homepage.",
+    "url": "https://linux-werkstatt-oldenburg.de/",
+    "streetAddress": "Bahnhofsplatz 10",
+    "postalCode": "26122",
+    "addressLocality": "Oldenburg",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude":  53.1439717,
+    "longitude": 8.2208227,
+    "email": "linux-werkstatt-oldenburg@posteo.de",
+    "estimatedCost": "5€"
+  },
+  {
     "name": "Repaircafe Rinteln",
     "url": "https://www.repaircafe-rinteln.de",
     "streetAddress": "Ostertorstr.2",
