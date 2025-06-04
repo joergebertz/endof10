@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-30 02:03+0000\n"
+"POT-Creation-Date: 2025-06-04 01:59+0000\n"
 "PO-Revision-Date: 2025-05-30 23:58+0300\n"
 "Last-Translator: Lasse Liehu-Inui <lasse.liehu@iki.fi>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -501,7 +501,9 @@ msgstr ""
 "Tervetuloa uuteen maailmaan!"
 
 #: content/places/_index.md:0
-msgid "Where can I find Linux support?"
+#, fuzzy
+#| msgid "Where can I find Linux support?"
+msgid "Find Linux Support"
 msgstr "Mistä löydän Linux-tukea?"
 
 #: content/places/_index.md:0

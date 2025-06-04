@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-30 02:03+0000\n"
+"POT-Creation-Date: 2025-06-04 01:59+0000\n"
 "PO-Revision-Date: 2025-06-01 11:47+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -512,7 +512,9 @@ msgstr ""
 "nya, gamla dator!"
 
 #: content/places/_index.md:0
-msgid "Where can I find Linux support?"
+#, fuzzy
+#| msgid "Where can I find Linux support?"
+msgid "Find Linux Support"
 msgstr "Var kan jag hitta support för Linux?"
 
 #: content/places/_index.md:0

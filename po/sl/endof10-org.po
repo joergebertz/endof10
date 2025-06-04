@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-30 02:03+0000\n"
-"PO-Revision-Date: 2025-06-02 07:14+0200\n"
+"POT-Creation-Date: 2025-06-04 01:59+0000\n"
+"PO-Revision-Date: 2025-06-03 07:07+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -512,7 +512,9 @@ msgstr ""
 "računalniku!"
 
 #: content/places/_index.md:0
-msgid "Where can I find Linux support?"
+#, fuzzy
+#| msgid "Where can I find Linux support?"
+msgid "Find Linux Support"
 msgstr "Kje lahko najdem podporo za Linux?"
 
 #: content/places/_index.md:0
@@ -1087,7 +1089,7 @@ msgstr "Čas objave"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr "SVEŽA NOVA<br>PROGRAM. OPREMA"
+msgstr "SVEŽA NOVA<br>PROGR. OPREMA"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"

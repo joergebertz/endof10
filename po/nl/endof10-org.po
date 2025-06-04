@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-30 02:03+0000\n"
+"POT-Creation-Date: 2025-06-04 01:59+0000\n"
 "PO-Revision-Date: 2025-05-30 19:06+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -519,7 +519,9 @@ msgstr ""
 "nieuw!"
 
 #: content/places/_index.md:0
-msgid "Where can I find Linux support?"
+#, fuzzy
+#| msgid "Where can I find Linux support?"
+msgid "Find Linux Support"
 msgstr "Waar kan ik Linux-ondersteuning vinden?"
 
 #: content/places/_index.md:0

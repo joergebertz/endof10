@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-30 02:03+0000\n"
+"POT-Creation-Date: 2025-06-04 01:59+0000\n"
 "PO-Revision-Date: 2025-04-03 19:44\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -497,7 +497,9 @@ msgstr ""
 "作，然后就能大功告成！你的旧电脑从此焕然一新！"
 
 #: content/places/_index.md:0
-msgid "Where can I find Linux support?"
+#, fuzzy
+#| msgid "Where can I find Linux support?"
+msgid "Find Linux Support"
 msgstr "我可以在哪里找到Linux支持？"
 
 #: content/places/_index.md:0

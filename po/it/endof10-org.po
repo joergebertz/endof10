@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-05-30 02:03+0000\n"
+"POT-Creation-Date: 2025-06-04 01:59+0000\n"
 "PO-Revision-Date: 2025-05-24 10:18+0200\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -522,7 +522,9 @@ msgstr ""
 "voilà: benvenuto nel tuo nuovo vecchio computer!"
 
 #: content/places/_index.md:0
-msgid "Where can I find Linux support?"
+#, fuzzy
+#| msgid "Where can I find Linux support?"
+msgid "Find Linux Support"
 msgstr "Dove posso trovare il supporto a Linux?"
 
 #: content/places/_index.md:0
