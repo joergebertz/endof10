@@ -1477,6 +1477,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Cité des Sciences et l'Industrie",
+    "description": "Carrefour numérique², un espace collaboratif dédié au numérique et à l’expérience utilisateur.",
+    "url": "https://www.cite-sciences.fr/fr/au-programme/lieux-ressources/carrefour-numerique2/",
+    "streetAddress": "30 avenue Corentin Cariou",
+    "postalCode": "75019",
+    "addressLocality": "Paris",
+    "addressRegion": "Île de France",
+    "addressCountry": "FR",
+    "latitude": 48.895687,
+    "longitude": 2.387032,
+    "email": " infocontact(at)universcience.fr",
+    "telephone": "+33 185539974",
+    "openingHours": "Tu-Sa 09:15-18:00, Su 09:15-19:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "La Seconde",
     "url": "https://la-seconde.fr/",
     "streetAddress": "128 rue d'Esquermes",
