@@ -612,6 +612,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "FIfF Berlin @ c-base",
+    "description": "We meet almost every first Wednesday at c-base. Write us to meet an hour earlier to install your google free phone or Linux.",
+    "url": "https://fiff.de/berlin",
+    "streetAddress": "Rungestraße 20",
+    "postalCode": "10179",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude":  52.5129738,
+    "longitude": 13.4201276,
+    "email": "berlin@fiff.de",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "LinuxWorks!",
     "url": "https://www.linux-works.de/",
     "streetAddress": "Kieztreff Undine, Hagenstr. 57",
