@@ -1132,6 +1132,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Install Party -- Hitzacker",
+    "startDate": "2025-07-19T10:30:00+02:00",
+    "endDate": "2025-07-19T16:30:00+02:00",
+    "description": "Linux ausprobieren und installieren",
+    "inLanguage": "de",
+    "url": "https://guteIT.info/aktion.php#installdorf",
+    "streetAddress": "Sarensecker Weg 8",
+    "postalCode": "29456",
+    "addressLocality": "Hitzacker",
+    "addressRegion": "Wendland",
+    "addressCountry": "DE",
+    "latitude": 53.139625,
+    "longitude": 11.034635,
+    "email": "post@guteit.info",
+    "telephone": "+4958643229891",
+    "estimatedCost": "Anmeldung erforderlich, Hutkasse",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Welthaus Aachen e.V.",
     "startDate": "2025-07-25T14:00:00+02:00",
     "endDate": "2025-07-25T19:00:00+02:00",
