@@ -2106,6 +2106,22 @@
     "estimatedCost": "free"
   },
   {
+    "name": "Viconia IT",
+    "description": "Service och butik",
+    "url": "https://viconia.se",
+    "streetAddress": "Storgatan 15",
+    "postalCode": "464 31",
+    "addressLocality": "Mellerud",
+    "addressRegion": "Västra Götaland",
+    "addressCountry": "SE",
+    "latitude": 58.69929192269306,
+    "longitude": 12.454092648039634,
+    "email": "info@viconia.se",
+    "telephone": "+46530759100",
+    "openingHours": "Mo-Fr 10:00-17:00",
+    "estimatedCost": "495-995 SEK"
+  },
+  {
     "name": "Peter Hausleitner",
     "description": "Živnostník nielen pre pc. Linux však nie je biznis, ale spôsob života. / Small one person PC business. But I don't take Linux as business but as way of life.",
     "url": "https://hausleitner.ph/",
