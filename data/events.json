@@ -1463,6 +1463,25 @@
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Premier Samedi du libre d'octobre",
+    "startDate": "2025-10-04T14:00:00+02:00",
+    "endDate": "2025-10-04T18:00:00+02:00",
+    "description": "Chaque premier samedi de chaque mois, de 14h00 à 18h00, des bénévoles passionnés de logiciels libres se retrouvent au Carrefour Numérique² de la Cité des Sciences, pour une install-party de distributions GNU/Linux, ainsi que des ateliers et des conférences.",
+    "inLanguage": "fr",
+    "url": "https://samedis-du-libre.org/Premier-Samedi-du-Libre",
+    "streetAddress": "30 avenue Corentin Carriou",
+    "postalCode": "75019",
+    "addressLocality": "Paris",
+    "addressRegion": "Île de France",
+    "addressCountry": "FR",
+    "latitude": 48.895687,
+    "longitude": 2.387032,
+    "email": "ca@lists.parinux.org",
+    "telephone": "+33 185539974",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Köln",
     "startDate": "2025-10-06T09:00:00+02:00",
     "endDate": "2025-10-08T16:30:00+02:00",
