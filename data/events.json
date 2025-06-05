@@ -1151,6 +1151,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux-Installationsparty",
+    "startDate": "2025-07-19T17:00:00+02:00",
+    "endDate": "2025-07-19T21:00:00+02:00",
+    "description": "Wir installieren gemeinsam Linux.",
+    "inLanguage": "de",
+    "url": "https://wiki.swablab.de/books/it/page/linux-installationsparty",
+    "streetAddress": "Friedrichstraße 17",
+    "postalCode": "72250",
+    "addressLocality": "Freudenstadt",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.4654541,
+    "longitude": 8.4111354,
+    "email": "info@swablab.de",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Welthaus Aachen e.V.",
     "startDate": "2025-07-25T14:00:00+02:00",
     "endDate": "2025-07-25T19:00:00+02:00",
