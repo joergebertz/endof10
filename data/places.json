@@ -1157,6 +1157,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Tampere Hacklab",
+    "description": "Tervetuloa tiistain avoimiin oviin hakemaan Linux-apua paikan päältä. Muina aikoina ota yhteyttä sähköpostitse. / You are welcome to our Tuesday open hours to get Linux help on premises. At other times, please contact via email.",
+    "url": "https://tampere.hacklab.fi/",
+    "streetAddress": "Ahlmanintie 56",
+    "postalCode": "33800",
+    "addressLocality": "Tampere",
+    "addressRegion": "Pirkanmaa",
+    "addressCountry": "FI",
+    "latitude": 61.48140,
+    "longitude": 23.78865,
+    "email": "info@tampere.hacklab.fi",
+    "telephone": "+358 93157 6905",
+    "openingHours": "Tu 18:00-21:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Savon Diginatiivit",
     "url": "https://diginatiivit.fi/",
     "streetAddress": "Kauppakatu 44",
