@@ -971,6 +971,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Cloudfield.IT GmbH",
+    "description": "Öffnen Sie die Tür zu einer neuen Software-Welt - Sie werden staunen …",
+    "url": "https://cloudfield.it/",
+    "streetAddress": "Collegienstrasse 62",
+    "postalCode": "06886",
+    "addressLocality": "Lutherstadt Wittenberg",
+    "addressRegion": "Sachsen-Anhalt",
+    "addressCountry": "DE",
+    "latitude": 51.8646322,
+    "longitude": 12.6500835,
+    "email": "info@cloudfield.it",
+    "telephone": "+4934916434343",
+    "openingHours": "Mo-Th 08:00-15:00",
+    "estimatedCost": "Bei Hilfe zur Selbsthilfe - kostenlos"
+  },
+  {
     "name": "Verwaltungslabor der FHVD",
     "description": "Fachhochschule für Verwaltung und Dienstleistung",
     "url": "https://verwaltungslabor.digital/",
