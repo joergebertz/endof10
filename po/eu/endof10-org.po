@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-06-03 21:56+0200\n"
+"PO-Revision-Date: 2025-06-04 18:43+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
 "Language: eu\n"
@@ -207,7 +207,7 @@ msgid ""
 "help us out by providing that information in JSON format."
 msgstr ""
 "[Lekuetarako](https://invent.kde.org/websites/endof10-org#places) eta "
-"[ekitaldietarako]](https://invent.kde.org/websites/endof10-org#events) behar "
+"[ekitaldietarako](https://invent.kde.org/websites/endof10-org#events) behar "
 "dugun informazioaren deskribapena Git gordetegiaren README fitxategian aurki "
 "daiteke. Bidali informazioa posta bidez endof10 [at] list.posteo.de "
 "helbidera. Ahal baduzu, lagundu iezaguzu informazio hori JSON formatuan "
@@ -337,7 +337,7 @@ msgstr "Ezagutu prozesua: https://community.kde.org/Get_Involved/translation"
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
 msgstr ""
-"Baduzu 10aren Azkena kanpainaren berri ematen duen eskuorri/poster bat?"
+"Baduzu 10aren azkena kanpainaren berri ematen duen eskuorri/poster bat?"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
@@ -708,7 +708,7 @@ msgstr ""
 #: content/press/2025-05-28-press-release/index.md:36
 msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
 msgstr ""
-"10aren Azkena kanpainak Linux-era bertsio-berritzeko 5 arrazoi identifikatu "
+"10aren azkena kanpainak Linux-era bertsio-berritzeko 5 arrazoi identifikatu "
 "ditu:"
 
 #: content/press/2025-05-28-press-release/index.md:57
@@ -888,7 +888,7 @@ msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr "10aren azkenaren atzetik dagoen taldea"
+msgstr "10aren azkenaren atzean dagoen taldea"
 
 #: content/team.md:0
 msgid "Team"

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-05-30 08:39+0200\n"
+"PO-Revision-Date: 2025-06-04 07:58+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca@valencia\n"
@@ -179,7 +179,7 @@ msgstr "Repara l'ordinador antic"
 
 #: content/contribute.md:0
 msgid "Contribute"
-msgstr "Col·laboreu-hi"
+msgstr "Col·labora-hi"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
@@ -528,10 +528,8 @@ msgstr ""
 "benvinguda al teu ordinador antic com si fora nou!"
 
 #: content/places/_index.md:0
-#, fuzzy
-#| msgid "Where can I find Linux support?"
 msgid "Find Linux Support"
-msgstr "A on puc trobar suport de Linux?"
+msgstr "Troba suport de Linux"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -568,7 +566,7 @@ msgid ""
 "*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
 "and bringing Linux to Windows 10 users!*"
 msgstr ""
-"*Hui llancem el «Final de la 10» ([endof10.org](https://endof10.org/ca-va)) "
+"*Hui llancem el «Final de la 10» ([endof10.org](https://endof10.org/ca-va/)) "
 "i portem Linux als usuaris de Windows 10!*"
 
 #: content/press/2025-05-28-press-release/index.md:8
@@ -1065,7 +1063,7 @@ msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
-"Este mapa l'ha subministrat OpenStreetMap, vegeu la [Política de privadesa]"
+"Este mapa l'ha subministrat OpenStreetMap, llig la [Política de privadesa]"
 "(https://osmfoundation.org/wiki/Privacy_Policy) del seu servidor."
 
 #: i18n/en.yaml:0

@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-06-03 05:42+0300\n"
+"PO-Revision-Date: 2025-06-04 10:27+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
 "Language: he\n"
@@ -485,10 +485,8 @@ msgstr ""
 "אחר ההוראות והיאח! ברוך בואך למחשב החדש-ישן שלך!"
 
 #: content/places/_index.md:0
-#, fuzzy
-#| msgid "Where can I find Linux support?"
 msgid "Find Linux Support"
-msgstr "איפה אפשר למצוא תמיכה בלינוקס?"
+msgstr "איתור תמיכה בלינוקס"
 
 #: content/places/_index.md:0
 msgid "Places"

@@ -1,12 +1,13 @@
 # SPDX-FileCopyrightText: 2025 hajime kugimiya <hajime110419@gmail.com>
+# SPDX-FileCopyrightText: 2025 Lemon73 <Lemonade.Flash.1164@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-05-28 15:42+0900\n"
-"Last-Translator: mellllonsoda <hajime110419@gmail.com>\n"
-"Language-Team: Japanese <kde-i18n-doc@kde.org>\n"
+"PO-Revision-Date: 2025-06-04 18:47+0900\n"
+"Last-Translator: Lemon73 <Lemonade.Flash.1164@gmail.com>\n"
+"Language-Team: Japanese <kde-jp@kde.org>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,9 +26,9 @@ msgid ""
 "Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
 "fast, secure, and help is available to get you started."
 msgstr ""
-"10のサポートは2025年10月14日で終わります。しかし新しいコンピューターを買う必"
-"要はありません ー Linux であなたのコンピューターを復活させましょう。高速で安"
-"全、そして使い始めるためのサポートも利用できます。"
+"Windows 10 のサポートは2025年10月14日で終わります。しかし新しいコンピューター"
+"を買う必要はありません ー Linux であなたのコンピューターを復活させましょう。"
+"高速で安全、そして使い始めるためのサポートも利用できます。"
 
 #: content/_index.md:0
 msgid "/laptop-thumbnail.png"
@@ -35,15 +36,16 @@ msgstr "/laptop-thumbnail.png"
 
 #: content/_index.md:8
 msgid "Use your old computer but with fresh new software."
-msgstr "あなたの古いコンピューターを新しい新鮮なソフトウェアで使う。"
+msgstr "あなたの古いコンピューターで新しい新鮮なソフトウェアを使う。"
 
 #: content/_index.md:10
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr "Windows 10のサポートは2025年10月14日で終わります。"
+msgstr "Windows 10 のサポートは2025年10月14日で終わります。"
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
-msgstr "Microsoft はあなたに新しいコンピューターを買わせたい。"
+msgstr ""
+"Microsoft は、あなたに新しいコンピューターを買って欲しいと思っています。"
 
 #: content/_index.md:14
 msgid "But what if you could make your current one fast and secure again?"
@@ -56,7 +58,7 @@ msgid ""
 "throw it out. By just installing an up-to-date Linux operating system you "
 "can keep using it for years to come."
 msgstr ""
-"2010年以降に購入したコンピューターであれば、捨てる理由は ほとんどないでしょ"
+"2010年以降に購入したコンピューターであれば、捨てる理由はほとんどないでしょ"
 "う。最新の Linux オペレーティングシステムをインストールするだけで、今後何年も"
 "使い続けることができます。"
 
@@ -65,9 +67,9 @@ msgid ""
 "Installing an operating system may sound difficult, but you don't have to do "
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
-"オペレーティングシステムのインストールは難しそうに聞こえるかもしれませんが、"
-"一人でやらなくても大丈夫です。運が良ければ、あなたの地域にも助けてくれる人が"
-"いますよ！"
+"オペレーティングシステムのインストールは難しそうに聞こえるかもしれませんが、1"
+"人でやらなくても大丈夫です。運が良ければ、あなたの地域にも助けてくれる人がい"
+"ますよ！"
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
@@ -75,7 +77,7 @@ msgstr "あなたを助けてくれる人を見つける"
 
 #: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
-msgstr "[自分で Linux をインストールする →] (/install)"
+msgstr "[自分で Linux をインストールする →](/install)"
 
 #: content/_index.md:36
 msgid ""
@@ -87,11 +89,11 @@ msgstr ""
 
 #: content/_index.md:40
 msgid "Sign up as repair collective"
-msgstr "修理団体に登録する"
+msgstr "修理団体として登録する"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
-msgstr "古いコンピュータを Linux にアップグレードする **5 つの理由**"
+msgstr "古いコンピュータを Linux にアップグレードする**5つの理由**"
 
 #: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
 msgid ""
@@ -149,11 +151,11 @@ msgstr ""
 
 #: content/_index.md:69
 msgid "Supporters"
-msgstr "サポーターたち"
+msgstr "サポーター"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the campaign."
-msgstr ""
+msgstr "これらの団体もこのキャンペーンの支援に加わりました。"
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -177,14 +179,14 @@ msgstr "貢献する"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr "場所かイベントを追加する"
+msgstr "場所やイベントを追加"
 
 #: content/contribute.md:9
 msgid ""
 "When can I publish our repair café or independent computer shop at endof10."
 "org?"
 msgstr ""
-"いつになったら、修理カフェや独立系コンピューターショップをendof10.org に掲載"
+"いつになったら、修理カフェや独立系コンピューターショップを endof10.org に掲載"
 "できますか？"
 
 #: content/contribute.md:11
@@ -199,11 +201,11 @@ msgid ""
 "Send the information by email to endof10 [at] lists.posteo.de. If you can, "
 "help us out by providing that information in JSON format."
 msgstr ""
-"必要な情報 [場所について] (https://invent.kde.org/websites/endof10-"
-"org#places) と [イベントについて] (https://invent.kde.org/websites/endof10-"
-"org#events) については、Git リポジトリの README をご覧ください。情報を "
-"endof10 [at] lists.posteo.de までメールでお送りください。可能であれば、JSON "
-"形式で情報をご提供いただければ幸いです。"
+"必要な情報[場所について](https://invent.kde.org/websites/endof10-org#places)"
+"と[イベントについて](https://invent.kde.org/websites/endof10-org#events)につ"
+"いては、Git リポジトリの README をご覧ください。情報を endof10 [at] lists."
+"posteo.de までメールでお送りください。可能であれば、JSON 形式で情報をご提供い"
+"ただければ幸いです。"
 
 #: content/contribute.md:20
 msgid ""
@@ -211,9 +213,9 @@ msgid ""
 "(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
 "the End Of 10 website's repository."
 msgstr ""
-"技術的な知識をお持ちの場合は、End Of 10 ウェブサイトのリポジトリで [マージリ"
-"クエスト] (https://invent.kde.org/websites/endof10-org/-/tree/master/data) を"
-"自分で作成することもできます。"
+"技術的な知識をお持ちの場合は、End Of 10 ウェブサイトのリポジトリで[マージリク"
+"エスト](https://invent.kde.org/websites/endof10-org/-/tree/master/data)を自分"
+"で作成することもできます。"
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
@@ -294,15 +296,15 @@ msgstr "メーリングリスト: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr "キャンペーンはソーシャル メディア上でも実施されていますか？"
+msgstr "キャンペーンはソーシャルメディア上でも実施されていますか？"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
-"Fediverseに参加しています！Mastodonアカウントをフォローして、投稿をブーストし"
-"てください：https://floss.social/@endof10"
+"私たちは Fediverse に参加しています！ Mastodon アカウントをフォローして、投稿"
+"をブーストしてください: https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -318,19 +320,18 @@ msgstr ""
 
 #: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
-msgstr "あなたの言語のチームを見つけてください: https://l10n.kde.org/。"
+msgstr "あなたの言語のチームを見つけてください: https://l10n.kde.org/"
 
 #: content/contribute.md:58
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr ""
-"プロセスについて詳しくは、https://community.kde.org/Get_Involved/translation "
-"をご覧ください。"
+"プロセスについてこちらをご覧ください: https://community.kde.org/Get_Involved/"
+"translation"
 
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr ""
-"「End Of 10」キャンペーンを宣伝するチラシやポスターはすでにお持ちですか？"
+msgstr "End Of 10 キャンペーンを宣伝するチラシやポスターはすでにお持ちですか？"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
@@ -349,7 +350,7 @@ msgstr "ポスターの制作に取り組んでいます。またここを確認
 #: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
 msgstr ""
-"\\<お気に入りのディストリビューション\\> が Web サイトで宣伝されないのはなぜ"
+"\\<お気に入りのディストリビューション\\> がウェブサイトで宣伝されないのはなぜ"
 "ですか？"
 
 #: content/contribute.md:71
@@ -358,16 +359,16 @@ msgid ""
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
-"End Of 10 の Web サイトとアウトリーチは、意図的にディストリビューションに依存"
-"しません。我々の目標は、大きな FOSS ファミリーとして発言することです。私たち"
-"はキャンペーンと活動を私たちのコミュニティすべてを代表するために。"
+"End Of 10 のウェブサイトとアウトリーチは、意図的にディストリビューションに依"
+"存しません。我々の目標は、大きな FOSS ファミリーとして発言することです。私た"
+"ちはキャンペーンと活動を私たちのコミュニティすべてを代表するために。"
 
 #: content/contribute.md:73
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
 "ディストリビューションに依存しないということは、FOSS コミュニティが自らの作品"
-"を宣伝できないことを意味しますか？"
+"を宣伝できないということですか？"
 
 #: content/contribute.md:75
 msgid ""
@@ -388,8 +389,8 @@ msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
-"例えば、計画されている活動のひとつに、#EndOf10 というハッシュタグを使った「10"
-"のリスト」ソーシャルメディアキャンペーンがあります。この文脈では:"
+"例えば、計画されている活動のひとつに、`#EndOf10` というハッシュタグを使った"
+"「10のリスト」ソーシャルメディアキャンペーンがあります。この文脈では:"
 
 #: content/contribute.md:79
 msgid ""
@@ -432,12 +433,11 @@ msgid ""
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
 "こちらは Linux のサポートを受けられるイベントの一覧です。また、より定期的に支"
-"援を提供している [支援場所] (/places/) もご覧いただけます。なお、掲載されてい"
-"る情報は主催者自身から提供されたものであり、キャンペーン側での評価や保証はあ"
-"りません。デバイスの管理・責任は所有者ご自身にありますのでださい。訂正やご不"
-"明な点がございましたら、[お問い合わせ] (https://endof10.org/contribute/"
-"#which-communication-platforms-does-the-end-of-10-campaign-use) までご連絡く"
-"ださい。"
+"援を提供している[支援場所](/places/)もご覧いただけます。なお、掲載されている"
+"情報は主催者自身から提供されたものであり、キャンペーン側での評価や保証はあり"
+"ません。デバイスの管理・責任は所有者ご自身にありますのでださい。訂正やご不明"
+"な点がございましたら、[お問い合わせ](https://endof10.org/contribute/#which-"
+"communication-platforms-does-the-end-of-10-campaign-use)までご連絡ください。"
 
 #: content/events/_index.md:24
 msgid "Add your event"
@@ -498,7 +498,7 @@ msgstr ""
 "**USB キーにフラッシュ**{{< br >}} Rufus などの標準ツールを使用して、オペレー"
 "ティングシステムを USB スティックにフラッシュします。これにより USB スティッ"
 "ク上のすべてのデータが上書きされるため、保存しておきたいファイルは必ずバック"
-"アップしておいてください。{{< buttonLink href=\"https://rufus.ie/en/\" class="
+"アップしておいてください。{{< buttonLink href=\"https://rufus.ie/ja/\" class="
 "\"btn_small btn_mt\" target=\"_blank\" >}} Rufus を入手{{< /buttonLink >}}"
 
 #: content/install.md:32
@@ -539,7 +539,7 @@ msgstr ""
 "ループ、共同体のリストをご紹介します。掲載されている情報は各団体から提供され"
 "たものであり、キャンペーンによって評価されたものではありませんのでご了承くだ"
 "さい。デバイスの責任は所有者にあります。訂正やご不明な点がございましたら、[お"
-"問い合わせ] (https://endof10.org/contribute/#which-communication-platforms-"
+"問い合わせ](https://endof10.org/contribute/#which-communication-platforms-"
 "does-the-end-of-10-campaign-use) までご連絡ください。"
 
 #: content/places/_index.md:22
@@ -556,7 +556,7 @@ msgid ""
 "and bringing Linux to Windows 10 users!*"
 msgstr ""
 "*本日、「End Of 10」([endof10.org](https://endof10.org/)) を立ち上げ、"
-"Windows 10ユーザーに Linux をお届けします！*"
+"Windows 10 ユーザーに Linux をお届けします！*"
 
 #: content/press/2025-05-28-press-release/index.md:8
 msgid ""
@@ -565,10 +565,10 @@ msgid ""
 "estimated 200 to 400 million laptops and computers worldwide into security "
 "risks and heavily polluting e-waste."
 msgstr ""
-"2025年10月14日、マイクロソフトは Windows 10のサポートを終了します。マイクロソ"
-"フトはシステムのアップデートを提供しなくなりますが、これにより、世界中で推定2"
-"億台から4億台のノートパソコンやコンピューターがセキュリティリスクと深刻な環境"
-"汚染を引き起こす電子廃棄物に変わることになります。"
+"2025年10月14日、マイクロソフトは Windows 10 のサポートを終了します。マイクロ"
+"ソフトはシステムのアップデートを提供しなくなりますが、これにより、世界中で推"
+"定2億台から4億台のノートパソコンやコンピューターがセキュリティリスクと深刻な"
+"環境汚染を引き起こす電子廃棄物に変わることになります。"
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
@@ -633,7 +633,7 @@ msgstr "https://endof10.org/"
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
 msgstr ""
-"なぜ今使っているパソコンをそのまま Windows 11に移行できないのでしょう？"
+"なぜ今使っているパソコンをそのまま Windows 11 に移行できないのでしょう？"
 
 #: content/press/2025-05-28-press-release/index.md:28
 msgid ""
@@ -642,6 +642,13 @@ msgid ""
 "questionable is that many devices are being rejected for not having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
+"なぜなら、あなたのデバイスが Windows 11 のシステム要件を満たしていない可能性"
+"が高いからです。その理由はいくつかありますが、特に疑問視されているのが、「最"
+"新のセキュリティモジュール (たとえば TPM 2.0) を備えているにもかかわらず、対"
+"象外とされるデバイスが数多く存在する」という点です。技術的に見れば、こうした"
+"制限には明確な根拠が乏しく、正当化するのは難しいとされています。実際、多くの"
+"ユーザーや専門家からは、「これはセキュリティのためというより、買い替えを促す"
+"ためではないか」といった批判の声も上がっています。"
 
 #: content/press/2025-05-28-press-release/index.md:30
 msgid ""
@@ -650,12 +657,13 @@ msgid ""
 "\"[International Repair Day](https://openrepair.org/international-repair-"
 "day/)\" on 18 October. You can't make these things up!"
 msgstr ""
-"皮肉なことに、10月14日はちょうど「国際電子ごみデー (International E-Waste "
-"Day)」にあたります。そしてそのすぐ後、10月18日には「国際修理デー "
-"(International Repair Day)」が続きます。まるで出来すぎた話のようですが、これ"
-"は事実です。使えるデバイスを廃棄し、新しいものを買わせようとする流れと、修理"
-"や再利用を促す国際的な取り組みが、数日のうちに並んで存在しているという現実"
-"は、私たちにとって非常に考えさせられるものです。"
+"皮肉なことに、10月14日はちょうど「[国際電子ごみデー (International E-Waste "
+"Day)]((https://weee-forum.org/iewd-about/))」にあたります。そしてそのすぐ後、"
+"10月18日には「[国際修理デー (International Repair Day)](https://openrepair."
+"org/international-repair-day/)」が続きます。まるで出来すぎた話のようですが、"
+"これは事実です。使えるデバイスを廃棄し、新しいものを買わせようとする流れと、"
+"修理や再利用を促す国際的な取り組みが、数日のうちに並んで存在しているという現"
+"実は、私たちにとって非常に考えさせられるものです。"
 
 #: content/press/2025-05-28-press-release/index.md:32
 msgid ""
@@ -669,10 +677,10 @@ msgid ""
 "copious amounts of energy and has a disproportionate carbon footprint, all "
 "of which is for absolutely nothing when a working device lands in the bin."
 msgstr ""
-"しかし、マイクロソフトは Windows 10ユーザーに対して、新しいハードウェアの購入"
-"を強く促しています。実際、同社は [全画面通知] (https://arstechnica.com/"
+"しかし、マイクロソフトは Windows 10 ユーザーに対して、新しいハードウェアの購"
+"入を強く促しています。実際、同社は[全画面通知](https://arstechnica.com/"
 "gadgets/2024/11/microsoft-pushes-full-screen-ads-for-copilot-pcs-on-"
-"windows-10-users/) という形で、ユーザーの画面に新しい PC の購入を勧める広告を"
+"windows-10-users/)という形で、ユーザーの画面に新しい PC の購入を勧める広告を"
 "表示しています。しかも、それは Windows 11 にアップグレード可能なコンピュー"
 "ターに対しても行われているのです。このような戦略は、数億台にも及ぶ新しいデバ"
 "イスの製造・輸送を意味し、環境への負担としては非常に大きなものになります。"
@@ -695,8 +703,8 @@ msgstr ""
 "できます。仕事、会社経営、接続、リラックスなど使用用途に関係なく、Linux に同"
 "梱されているソフトウェアは美しく、非常に高速で、使いやすく、常に あなたのコン"
 "トロール下にあります。Linux に関する懸念のほとんどは、今では時代遅れか根拠の"
-"ないものである Windows 10のサポート終了日以降もシステムは安全に保たれます。費"
-"用はかかりません。"
+"ないものである Windows 10 のサポート終了日以降もシステムは安全に保たれます。"
+"費用はかかりません。"
 
 #: content/press/2025-05-28-press-release/index.md:36
 msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
@@ -736,7 +744,7 @@ msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Computertruhe e.V."
-msgstr ""
+msgstr "Computertruhe e.V."
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
@@ -756,11 +764,11 @@ msgstr "FOSS United Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "Free Software Foundation Europe"
-msgstr ""
+msgstr "Free Software Foundation Europe"
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "GNOME Foundation"
-msgstr "GNOME Foundation"
+msgstr "GNOME 財団"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "iFixit"
@@ -918,7 +926,7 @@ msgstr "ザビエル・ベスナール (フランス語訳)"
 
 #: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr "ジョセフ・P・ドゥ・ヴォー＝ガイス (KDE Eco)"
+msgstr "ジョセフ・P・ドゥ・ヴォーグ=ガイス (KDE Eco)"
 
 #: content/team.md:16
 msgid "Tobias Diekershoff (Outreach Events)"
@@ -954,7 +962,7 @@ msgstr "バーナード・サダカ (アウトリーチ)"
 
 #: content/team.md:24
 msgid "Gernot Schiller (Campaign Support)"
-msgstr ""
+msgstr "ゲルノット・シラー (キャンペーンサポート)"
 
 #: content/team.md:25
 msgid "Carl Schwan (Web Development)"
@@ -1040,17 +1048,19 @@ msgstr "イベントは{{ . }}に終了します。"
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "地図を読み込む"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "地図を隠す"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"この地図は OpenStreetMap によって提供されています。サーバーの[プライバシーポ"
+"リシー](https://osmfoundation.org/wiki/Privacy_Policy)をご確認ください。"
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -1058,7 +1068,7 @@ msgstr "End of 10 のウェブサイトの内容"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr "はの元でライセンスされています、"
+msgstr "は次のライセンスにて公開されています: "
 
 #: i18n/en.yaml:0
 msgid ""
@@ -1069,10 +1079,10 @@ msgid ""
 "whatiskde/impressum/) for more information."
 msgstr ""
 "ウェブサイトのホスティングとインフラの提供を通じてプロジェクトを支援してくだ"
-"さった KDE に感謝いたします。詳しくは、[KDE Webmasters] (mailto:kde-www@kde."
+"さった KDE に感謝いたします。詳しくは、[KDE Webmasters](mailto:kde-www@kde."
 "org) (公開メーリングリスト) までお問い合わせいただくか、[プライバシーポリ"
-"シー] (https://kde.org/privacypolicy/) と [法的通知] (https://kde.org/"
-"community/whatiskde/impressum/) をご覧ください。"
+"シー](https://kde.org/privacypolicy/)と[法的通知](https://kde.org/community/"
+"whatiskde/impressum/)をご覧ください。"
 
 #: i18n/en.yaml:0
 msgid "Search…"
