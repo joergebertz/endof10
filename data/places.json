@@ -329,6 +329,21 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "swablab e.V.",
+    "description": "Die offene Werkstatt im Kreis Freudenstadt",
+    "url": "https://wiki.swablab.de/books/it/page/linux-installationsparty",
+    "streetAddress": "Friedrichstraße 17",
+    "postalCode": "72250",
+    "addressLocality": "Freudenstadt",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.4654541,
+    "longitude": 8.4111354,
+    "email": "info@swablab.de",
+    "openingHours": "Workshop-Termine siehe Wiki-Seite.",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "hacKNology e.V.",
     "description": "Hackerspace and Makerspace in Konstanz",
     "url": "https://www.hacknology.de/",
