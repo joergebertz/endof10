@@ -972,6 +972,21 @@
     "estimatedCost": "Depends on amount of work"
   },
   {
+    "name": "LUG Leipzig",
+    "description": "Stammtisch der Linux User Group Leipzig",
+    "url": "https://www.gaos.org",
+    "streetAddress": "Wittenberger Straße 26",
+    "postalCode": "04129",
+    "addressLocality": "Leipzig",
+    "addressRegion": "Sachsen",
+    "addressCountry": "DE",
+    "latitude": 51.3620879,
+    "longitude": 12.3863340,
+    "email": "vortrag@gaos.org",
+    "openingHours": "Last Tuesday of month 19:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Techniksprechstunde der dezentrale",
     "url": "https://dezentrale.space/events/techniksprechstunde/",
     "streetAddress": "Eisenbahnstraße 9 (Hinterhaus)",
@@ -2303,20 +2318,5 @@
     "email": "hola@resistenciaprogramada.org",
     "openingHours": "a coordinar",
     "estimatedCost": "Free"
-  },
-  {
-    "name": "LUG Leipzig",
-    "description": "Stammtisch der Linux User Group Leipzig",
-    "url": "https://www.gaos.org",
-    "streetAddress": "Wittenberger Straße 26",
-    "postalCode": "04129",
-    "addressLocality": "Leipzig",
-    "addressRegion": "Sachsen",
-    "addressCountry": "DE",
-    "latitude": 51.3620879,
-    "longitude": 12.3863340,
-    "email": "vortrag@gaos.org",
-    "openingHours": "Last Tuesday of month 19:00",
-    "estimatedCost": "Free"
-  }  
+  }
 ]
