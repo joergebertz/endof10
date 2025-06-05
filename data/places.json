@@ -41,6 +41,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "/dev/lol Hackerspace Linz",
+    "url": "https://devlol.org/",
+    "streetAddress": "Hofgasse 19",
+    "postalCode": "4020",
+    "addressLocality": "Linz",
+    "addressRegion": "Oberösterreich",
+    "addressCountry": "AT",
+    "latitude": 48.3057850,
+    "longitude": 14.2838235,
+    "email": "endof10@devlol.org",
+    "openingHours": "nach Vereinbarung",
+    "estimatedCost": "Free"
+  }
+  {
     "name": "VALUG - Voralpen Linux User Group",
     "url": "https://valug.at/",
     "streetAddress": "Dragonerstraße 22",
