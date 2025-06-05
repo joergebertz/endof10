@@ -1969,6 +1969,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "RIMS - Servicio Técnico",
+    "description": "Reparación de celulares, computadoras, consolas, impresoras y equipos electrónicos. También ofrecemos instalación de redes y videovigilancia para hogares y empresas",
+    "url": "https://tallerrims.com.mx",
+    "streetAddress": "Calle 6 Bosques Del Valle",
+    "postalCode": "34227",
+    "addressLocality": "Durango",
+    "addressRegion": "Durango",
+    "addressCountry": "MX",
+    "latitude": 24.053969209708818,
+    "longitude": -104.60824852947638,
+    "email": "contacto@tallerrims.com.mx",
+    "telephone": "+52 618 271 2009",
+    "openingHours": "Mo-Fr 09:00-19:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Bibliotheek Norg",
     "url": "https://www.drenthe.nl/locaties/1600556235/voorsteweg-norg",
     "streetAddress": "Brink 1",
