@@ -986,6 +986,21 @@
     "estimatedCost": "Spende (Donation)"
   },
   {
+    "name": "LUG Saar e.V.",
+    "description": "Wöchentliches Treffen der Linux User Group Saar e.V.",
+    "url": "https://www.lugsaar.de/",
+    "streetAddress": "Luxemburger Ring 8",
+    "postalCode": "66740",
+    "addressLocality": "Saarlouis",
+    "addressRegion": "Saarland",
+    "addressCountry": "DE",
+    "latitude": 49.31333,
+    "longitude": 6.74684,
+    "email": "info@lug-saar.de",
+    "openingHours": "Every Thursday from 19.00 / Jeden Donnerstag ab 19.00 Uhr",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "datenkollektiv.net GmbH & Co. KG",
     "url": "https://www.datenkollektiv.net/angebote/administration/linux_desktop",
     "streetAddress": "Böhmische Str. 14",
