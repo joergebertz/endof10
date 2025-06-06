@@ -2221,6 +2221,22 @@
     "estimatedCost": "Free."
   },
   {
+    "name": "Mobile PC Clinic",
+    "description": "When You're With Us You're Family! Closed Saturdays, open most holidays.  Average time from first call to arrival is 24-48 hours. Process includes backing up user files, installing latest version of Linux Mint Cinnamon, tweaking it for best user experience, and one hour of user training.",
+    "url": "https://MobilePCClinic.Net/",
+    "streetAddress": "171 Shamwood Avenue",
+    "postalCode": "92377",
+    "addressLocality": "Rialto",
+    "addressRegion": "California",
+    "addressCountry": "US",
+    "latitude": 34.1090,
+    "longitude": 117.2154,
+    "email": "Support@MobilePCClinic.Net",
+    "telephone": "+1-909-367-8003",
+    "openingHours": "Su-Th 8:00am-9:00pm, Fr 8:00am-4:00pm",
+    "estimatedCost": "$80"
+  },
+  {
     "name": "Sean's Technical Consulting",
     "url": "https://consulting.smarpo.com",
     "streetAddress": "On-Site/Remote Support",
