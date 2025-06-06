@@ -374,6 +374,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux: Ideen und Hilfe bei Umstellung von Windows",
+    "description": "Vom 1. August bis 30. Oktober: Linux ist eine kostenfreie Alternative nach Windows 10: Hier gibt's Infos, technische Ideen zu möglicher Aufrüstung von Hardware, Installation von Linux, Übernahme von Dateien vom Windows 10, Einrichtung von Programmen und weiteren Support.",
+    "url": "https://linktr.ee/trixpert",
+    "streetAddress": "Brunnwiesen 5",
+    "postalCode": "71397",
+    "addressLocality": "Leutenbach",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.8880297,
+    "longitude": 9.3985015,
+    "email": "trixpert@mail.de",
+    "estimatedCost": "80 Euro/Stunde"
+  },
+  {
     "name": "Ingenieurbüro Dr. Ostlender",
     "url": "http://www.ostlender-consulting.de",
     "streetAddress": "Kaltenbrunnenstrasse 9",
