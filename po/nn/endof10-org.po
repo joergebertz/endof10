@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-06-04 22:32+0200\n"
+"PO-Revision-Date: 2025-06-05 22:38+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@lister.huftis.org>\n"
 "MIME-Version: 1.0\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: nn\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.07.70\n"
+"X-Generator: Lokalize 25.04.1\n"
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
@@ -40,7 +40,7 @@ msgstr "Bruk den gamle datamaskina di, men med fersk programvare."
 
 #: content/_index.md:10
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr "Støtte for Windows 10 går ut den 14. oktober 2025."
+msgstr "Støtte for Windows 10 tek slutt den 14. oktober 2025."
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -56,9 +56,9 @@ msgid ""
 "throw it out. By just installing an up-to-date Linux operating system you "
 "can keep using it for years to come."
 msgstr ""
-"Har du kjøpt datamaskina etter 2010, treng du truleg ikkje kvitta deg med "
-"ho. Berre installer ei ny utgåve av operativ­systemet Linux, så kan du bruka "
-"ho i mange år til."
+"Har du kjøpt maskina etter år 2010, treng du truleg ikkje kvitta deg med ho. "
+"Berre installer ei ny utgåve av operativ­systemet Linux, så kan du bruka ho "
+"i mange år til."
 
 #: content/_index.md:22
 msgid ""
@@ -66,8 +66,8 @@ msgid ""
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
 "Det høyrest kanskje vanskeleg ut å installera eit operativ­system, men du "
-"treng ikkje gjera det åleine. Kanskje finst det folk i nærmiljøet som kan "
-"hjelpa!"
+"treng ikkje gjera det åleine. Det finst gjerne folk i nærmiljøet som kan "
+"hjelpa deg!"
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
@@ -75,7 +75,7 @@ msgstr "Finn nokon til å hjelpa deg"
 
 #: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
-msgstr "[Installer Linux sjølv→](/install)"
+msgstr "[Installer Linux sjølv →](/install)"
 
 #: content/_index.md:36
 msgid ""
@@ -102,7 +102,7 @@ msgid ""
 msgstr ""
 "**Inga ny maskinvare, ingen lisenskostnadar**{{< br >}} Ei ny datamaskin "
 "kostar mykje, men mange Linux-baserte operativsystem er tilgjengelege "
-"gratis. Program­oppdateringane er òg gratis, i all framtid. Me du kan "
+"gratis. Program­oppdateringane er òg gratis, for all framtid. Men du kan "
 "sjølvsagt òg visa di støtte ved å gje ei frivillig pengegåve!"
 
 #: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
@@ -111,9 +111,9 @@ msgid ""
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
-"**Betre personvern**{{< br >}} Windows har mykje reklame og spionprogram. "
-"Dette gjer maskina di tregare, lèt firma spionera på deg og gjev deg høgare "
-"straumrekningar."
+"**Betre personvern**{{< br >}} Windows har mykje reklame og spion­program. "
+"Dette gjer data­maskina di tregare, lèt firma spionera på deg og gjev deg "
+"høgare straumrekning."
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
 msgid ""
@@ -123,9 +123,9 @@ msgid ""
 "you can use your device longer."
 msgstr ""
 "**Bra for planeten**{{< br >}} Sjølve produksjonen av ei ny datamaskin "
-"utgjer minst 75 % av klima­utsleppa i livsløpet til maskina. Å ta vare på ho "
-"er ein svært effektiv måte å redusera utsleppa på. Med eit Linux-basert "
-"operativ­system kan du bruka maskina lenger."
+"utgjer minst 75 % av klima­utsleppa i livsløpet til maskina. Å ta vare på "
+"maskina er ein svært effektiv måte å redusera utsleppa på, og med eit Linux-"
+"basert operativ­system kan du bruka ho lenger."
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
 msgid ""
@@ -199,11 +199,11 @@ msgid ""
 "Send the information by email to endof10 [at] lists.posteo.de. If you can, "
 "help us out by providing that information in JSON format."
 msgstr ""
-"Du finn oversikt over kva [stads­detaljar](https://invent.kde.org/websites/"
-"endof10-org#places) og [arrangements­detaljar](https://invent.kde.org/"
-"websites/endof10-org#events) me treng i README-fila i Git-depotet. Send "
-"informasjonen på e-post til endof10 [krøllalfa] lists.posteo.de. Viss du "
-"kan, er det fint om du sender informasjonen i JSON-format."
+"I README-fila i Git-depotet vårt finn du oversikt over kva [stads­detaljar]"
+"(https://invent.kde.org/websites/endof10-org#places) og "
+"[arrangements­detaljar](https://invent.kde.org/websites/endof10-org#events) "
+"me treng . Send informasjonen på e-post til endof10 [krøllalfa] lists.posteo."
+"de. Viss du kan, er det fint om du sender informasjonen i JSON-format."
 
 #: content/contribute.md:20
 msgid ""
@@ -217,7 +217,7 @@ msgstr ""
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
-msgstr "Korleis kan eg bidra i kampanjen?"
+msgstr "Korleis kan eg bidra til kampanjen?"
 
 #: content/contribute.md:26
 msgid ""
@@ -268,16 +268,17 @@ msgid ""
 "documentation, software debugging, design)"
 msgstr ""
 "Meld deg som frivillig i eit av friprog-fellesskapa som deltar i kampanjen "
-"(du kan for eksempel forbetra dokumentasjonen, retta feil programvara eller "
-"hjelpa til med grafisk design)"
+"(du kan for eksempel forbetra dokumentasjonen, retta feil i programvara "
+"eller hjelpa til med grafisk design)"
 
 #: content/contribute.md:36
 msgid "\\<your ideas\\>"
 msgstr "\\<eigne idéar\\>"
 
+# Den engelske teksten er ganske klossete og passar ikkje heilt godt med det som kjem under overskrifta.
 #: content/contribute.md:38
 msgid "Which communication platforms does the End Of 10 campaign use?"
-msgstr "Kva kommunikasjons­plattformer brukar «Slutten for 10»-kampanjen?"
+msgstr "Korleis tek eg kontakt med «Slutten for 10»-kampanjen?"
 
 #: content/contribute.md:40
 msgid ""
@@ -304,8 +305,8 @@ msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
-"Me er på Allheimen! Følg Mastodon-kontoen, og framhev innlegga våre: https://"
-"floss.social/@endof10"
+"Me er på Allheimen! Følg Mastodon-kontoen vår, og framhev innlegga me skriv: "
+"https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
@@ -344,7 +345,7 @@ msgstr ""
 
 #: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
-msgstr "Me held å utforma plakatar. Kikk snart innom igjen."
+msgstr "Me held på å utforma plakatar. Kikk snart innom igjen."
 
 #: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
@@ -378,9 +379,9 @@ msgid ""
 "speak negatively about the work of other communities."
 msgstr ""
 "Dei einskilde friprog-fellsskapa kan gjerna reklamera for seg sjølve og "
-"arbeidet dei gjer, så lenge dei følgjer desse reglane: 1) Det framgå tydeleg "
-"at de uttalar dykk på vegner av dykkar eige fellesskap, ikkje heile "
-"kampanjen, og 2) De kan ikkje snakka negativt om arbeidet som dei andre "
+"arbeidet dei gjer, så lenge dei følgjer desse reglane: 1) Det framgår "
+"tydeleg at dei berre uttalar seg på vegner av eige fellesskap, ikkje heile "
+"kampanjen, og 2) Dei kan ikkje snakka negativt om arbeidet som dei andre "
 "fellesskapa gjer."
 
 #: content/contribute.md:77
@@ -409,9 +410,9 @@ msgid ""
 "negatively about any other FOSS community's work."
 msgstr ""
 "De kan leggja ut innlegg på sosiale medium med tittelen «10 grunnar til å "
-"byta til \\<DITT PROSJEKT\\>» og bruka emneknaggen `#EndOf10`. I lista over "
-"grunnar kan de framheva dykkar eige arbeid. Men det er ikkje greitt å snakka "
-"negativt om arbeidet til andre friprog-prosjekt."
+"byta til \\<DYKKAR PROSJEKT\\>» og bruka emneknaggen `#EndOf10`. I lista "
+"over grunnar kan de godt framheva dykkar eige arbeid. Men det er ikkje "
+"greitt å snakka negativt om arbeidet til andre friprog-prosjekt."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -430,13 +431,13 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
-"Her er ei oversikt over kommande arrangement der du kan få hjelp med Linux. "
-"Du kan òg finna [stadar](/places/) som tilbyr hjelp på meir regelmessig "
-"basis. Merk at all informasjonen her er send inn av arrangørane og er ikkje "
-"kvalitets­sikra av denne kampanjen. Ansvaret for datamaskina di ligg alltid "
-"hos deg. Ser du feil eller tvilsam informasjon, [ta kontakt](https://endof10."
-"org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
-"use)."
+"Her er ei oversikt over framtidige arrangement der du kan få hjelp med "
+"Linux. Du kan òg finna [stadar](/places/) som tilbyr hjelp på meir "
+"regelmessig basis. Merk at all informasjonen her er send inn av arrangørane "
+"og er ikkje kvalitets­sikra av denne kampanjen. Ansvaret for datamaskina di "
+"ligg alltid hos deg. Ser du feil eller tvilsam informasjon, [ta kontakt]"
+"(https://endof10.org/contribute/#which-communication-platforms-does-the-end-"
+"of-10-campaign-use)."
 
 #: content/events/_index.md:24
 msgid "Add your event"
@@ -458,7 +459,7 @@ msgid ""
 msgstr ""
 "Me tilrår at du får hjelp frå andre med å installera Linux. Men viss du "
 "meiner du er teknisk kyndig nok til å klara det sjølv, har du her ei "
-"generell rettleiing med dei tre hovudstega for installering."
+"generell rettleiing med dei tre hovudstega du må følgja."
 
 #: content/install.md:14
 msgid ""
@@ -473,7 +474,7 @@ msgid ""
 "Before you start, make sure to back up any important data from the computer "
 "you're about to reinstall!"
 msgstr ""
-"Før du set i gong, er det svært viktig at du tek ein reservekopi alle "
+"Før du set i gong, er det svært viktig at du tek ein reservekopi av alle "
 "viktige data du har på maskina!"
 
 #: content/install.md:24
@@ -484,7 +485,7 @@ msgid ""
 msgstr ""
 "**Last ned eit nytt operativsystem**{{< br >}} Last ned operativsystemet du "
 "vil installera. Søk etter Linux-distribusjonar for nybyrjarar for nokre "
-"forslag til kva du skal velja."
+"framlegg til kva system du skal velja."
 
 #: content/install.md:27
 msgid ""
@@ -496,9 +497,10 @@ msgid ""
 msgstr ""
 "**Overfør til USB-minnepinne**{{< br >}} Overfør operativsystemet til ein "
 "USB-minnepinne med eit eigna verktøy, som Rufus. Dette vil overskriva alt "
-"som finst på minne­pinnen frå før, så ta kopi av alle filer du vil ta vare "
-"på først. {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small "
-"btn_mt\" target=\"_blank\" >}}Last ned Rufus{{< /buttonLink >}}"
+"som finst på minne­pinnen frå før, så ta kopi av eventuelle filer du vil ta "
+"vare på først. {{< buttonLink href=\"https://rufus.ie/en/\" "
+"class=\"btn_small btn_mt\" target=\"_blank\" >}}Last ned Rufus{{< /"
+"buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -509,10 +511,10 @@ msgid ""
 "voilà! Welcome to your new, old computer!"
 msgstr ""
 "**Start maskina på nytt og installer**{{< br >}} Snart maskina frå USB-"
-"minnepinnen. Du må veta kva tastar du skal trykkja på for å starta denne "
+"minne­pinnen. Du må veta kva tastar du skal trykkja på for å starta denne "
 "prosessen. Du vil så overskriva alle dataa på maskina di, så det er viktig "
-"at du på førehand har tatt reservekopi av alle filene du vil ta vare på. "
-"Følg instruksjonane, og vips – velkommen til den nye gamle datamaskina di!"
+"at du på førehand har tatt reserve­kopi av alle filene du vil ta vare på. "
+"Følg instruksjonane, og vips – velkommen til den nye gamle data­maskina di!"
 
 #: content/places/_index.md:0
 msgid "Find Linux Support"
@@ -553,8 +555,8 @@ msgid ""
 "*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
 "and bringing Linux to Windows 10 users!*"
 msgstr ""
-"*I dag lanserer me «Slutten for 10» ([endof10.org](https://endof10.org/)) og "
-"bringar Linux til Windows 10-brukarar!*"
+"*I dag lanserer me kampanjen «Slutten for 10» ([endof10.org](https://endof10."
+"org/)) og bringar Linux til Windows 10-brukarar!*"
 
 #: content/press/2025-05-28-press-release/index.md:8
 msgid ""
@@ -674,7 +676,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:61
 msgid "anstiftung"
-msgstr ""
+msgstr "anstiftung"
 
 #: content/press/2025-05-28-press-release/index.md:62
 msgid "Associazione LibreItalia"
@@ -813,13 +815,15 @@ msgstr "Folka bak «Slutten for 10»"
 
 #: content/team.md:0
 msgid "Team"
-msgstr "Folka"
+msgstr "Folka bak"
 
 #: content/team.md:9
 msgid ""
 "This campaign has been made possible by the enthusiastic contributions of "
 "the following people (listed in alphabetical order by last name):"
 msgstr ""
+"Kampanjen har blitt til på grunn av entusiastiske bidrag frå desse folka "
+"(vist i alfabetisk rekkje­følgje etter etternamn):"
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
@@ -891,7 +895,7 @@ msgstr "Nicole Teale («Vel grønt»-kampanjen til KDE)"
 
 #: content/team.md:28
 msgid "Geoffrey Teale (Website)"
-msgstr "Geoffrey Teale (nettstad)"
+msgstr "Geoffrey Teale (nettstaden)"
 
 #: content/team.md:29
 msgid "Gerardo Zamudio (Outreach)"
@@ -899,7 +903,7 @@ msgstr "Gerardo Zamudio (formidling)"
 
 #: content/team.md:30
 msgid "KDE Translation Teams"
-msgstr "KDE-omsetjarlaga"
+msgstr "Dei ulike KDE-omsetjarlaga"
 
 #: content/team.md:31
 msgid "*and many more!*"
@@ -911,14 +915,18 @@ msgid ""
 "Contact the End Of 10 team, include a link to confirm your contributions, "
 "and we will update it as soon as we can!"
 msgstr ""
+"Har du hjelpt til, men ser ikkje namnet ditt på denne sida? Ta kontakt med "
+"«Slutten for 10»-gruppa og legg ved ei lenkje som stadfestar bidraga dine, "
+"så skal me få oppdatert sida så snøgt som råd."
 
 #: i18n/en.yaml:0
 msgid "Languages"
 msgstr "Språk"
 
+# Heimesida til ein organisasjon e.l.
 #: i18n/en.yaml:0
 msgid "Website"
-msgstr "Nettstad"
+msgstr "Heimeside"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
@@ -969,7 +977,7 @@ msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
-"Kartet er levert av OpenStreetMap. Sjå [personvern-sida](https://"
+"Kartet er levert av OpenStreetMap. Les gjerne [personvern-sida](https://"
 "osmfoundation.org/wiki/Privacy_Policy) for kart­tenesta deira."
 
 #: i18n/en.yaml:0
@@ -978,7 +986,7 @@ msgstr "Innhaldet på «Slutten for 10»-nettstaden"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr "er lisensisert under"
+msgstr "er tilgjengeleg under denne lisensen:"
 
 #: i18n/en.yaml:0
 msgid ""

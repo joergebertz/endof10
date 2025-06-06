@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-06-04 18:43+0200\n"
+"PO-Revision-Date: 2025-06-05 21:10+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
 "Language: eu\n"
@@ -521,10 +521,8 @@ msgstr ""
 "Jarraibideak jarraitu, eta hara! Ongi etorri zure ordenagailu zaharberritura!"
 
 #: content/places/_index.md:0
-#, fuzzy
-#| msgid "Where can I find Linux support?"
 msgid "Find Linux Support"
-msgstr "Non aurki dezaket Linux-en laguntza?"
+msgstr "Bilatu Linux-en laguntza"
 
 #: content/places/_index.md:0
 msgid "Places"

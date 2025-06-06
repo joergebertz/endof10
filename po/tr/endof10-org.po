@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-06-04 13:17+0300\n"
+"PO-Revision-Date: 2025-06-05 12:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -128,9 +128,10 @@ msgid ""
 "you can use your device longer."
 msgstr ""
 "**Gezegenimiz için iyi**{{< br >}} Bir bilgisayarın üretimi, yaşam döngüsü "
-"boyunca karbon emisyonlarının %75+’sını oluşturur. Çalışan bir aygıtı daha "
-"uzun süre tutmak, emisyonları azaltmanın son derece etkili bir yoludur. Bir "
-"Linux işletim sistemi ile aygıtınızı daha uzun süre kullanabilirsiniz."
+"boyunca karbon emisyonlarının yüzde 75’inden fazlasını oluşturur. Çalışan "
+"bir aygıtı daha uzun süre tutmak, emisyonları azaltmanın son derece etkili "
+"bir yoludur. Bir Linux işletim sistemi ile aygıtınızı daha uzun süre "
+"kullanabilirsiniz."
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
 msgid ""
@@ -516,7 +517,7 @@ msgid ""
 msgstr ""
 "**Bilgisayarınıza önyükleme yapın ve kurun**{{< br >}} Bilgisayarınızı "
 "USB’den başlatın; bunun için önceden doğru klavye kombinasyonunu bilmeniz "
-"gerekir. Bu noktada, bilgisayarınızdaki tüm verininiz üzerine yazacak "
+"gerekir. Bu noktada, bilgisayarınızdaki tüm verinizin üzerine yazılacak "
 "olduğunuzdan, saklamak istediğiniz dosyaların bir yedeğini almış "
 "olmalısınız. Ardından yönergeleri izleyin ve işte bu! Yeni, eski "
 "bilgisayarınıza hoş geldiniz!"
@@ -560,7 +561,7 @@ msgid ""
 "*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
 "and bringing Linux to Windows 10 users!*"
 msgstr ""
-"*Bugün, “10’un Sonu” ([endof10.org](https://endof10.org/)) kampanyasını "
+"*Bugün, “10’un Sonu” ([endof10.org](https://endof10.org/tr)) kampanyasını "
 "başlatıyor ve Linux’u Windows 10 kullanıcılarına getiriyoruz!*"
 
 #: content/press/2025-05-28-press-release/index.md:8
@@ -634,7 +635,7 @@ msgstr "Web sitemizde size yakın yerlerde yardım alabileceğiniz yerler bulun:
 
 #: content/press/2025-05-28-press-release/index.md:24
 msgid "https://endof10.org/"
-msgstr "https://endof10.org/"
+msgstr "https://endof10.org/tr/"
 
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
@@ -837,7 +838,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:87
 msgid "https://endof10.org/team/"
-msgstr "https://endof10.org/team/"
+msgstr "https://endof10.org/tr/team/"
 
 #: content/press/2025-05-28-press-release/index.md:89
 msgid ""
