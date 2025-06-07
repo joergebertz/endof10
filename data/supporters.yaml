@@ -62,9 +62,13 @@
   icon: logos/kde
   href: 'https://kde.org/'
 
-- name: Kubunut Focus
+- name: Kubuntu Focus
   icon: logos/kubuntufocus
   href: 'https://kfocus.org/'
+
+- name: Iuridicum Remedium 
+  icon: logos/iure
+  href: 'https://www.iure.org/'
 
 - name: Nextcloud
   icon: logos/nextcloud
