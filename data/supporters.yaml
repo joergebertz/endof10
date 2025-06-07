@@ -2,6 +2,10 @@
   icon: logos/anstiftung
   href: 'https://anstiftung.de/'
 
+- name: APELL
+  icon: logos/apell
+  href: 'https://apell.info'
+
 - name: Aspiration and Electronic Frontier
   icon: logos/aspiration
   href: 'https://aspirationtech.org/'
