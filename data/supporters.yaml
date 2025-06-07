@@ -1,3 +1,7 @@
+- name: ANSOL
+  icon: logos/ansol
+  href: 'https://ansol.org'
+
 - name: anstiftung
   icon: logos/anstiftung
   href: 'https://anstiftung.de/'
