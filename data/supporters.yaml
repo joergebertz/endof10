@@ -10,6 +10,10 @@
   icon: logos/libreitalia
   href: 'https://libreitalia.org/'
 
+- name: CNLL
+  icon: logos/cnll
+  href: 'https://cnll.fr/'
+
 - name: Computertruhe e. V.
   icon: logos/computertruhe
   href: 'https://computertruhe.de'
