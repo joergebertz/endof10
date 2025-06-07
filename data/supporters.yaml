@@ -94,6 +94,10 @@
   icon: logos/documentfoundation
   href: 'https://www.documentfoundation.org/'
 
+- name: Vrijschrift
+  icon: logos/vrijschrift
+  href: 'https://vrijschrift.org'
+
 - name: Zorin OS
   icon: logos/zorinos
   href: 'https://zorin.com/os/'
