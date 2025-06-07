@@ -1292,6 +1292,22 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Alameda Linux Installfest",
+    "startDate": "2025-08-30T10:00:00-07:00",
+    "endDate": "2025-08-30T17:00:00-07:00",
+    "description": "Get help installing and getting started with Linux",
+    "inLanguage": "en",
+    "url": "https://blog.zgp.org/alameda-linux-installfest/",
+    "streetAddress": "1550 Oak Street",
+    "postalCode": "94501",
+    "addressLocality": "Alameda",
+    "addressRegion": "California",
+    "addressCountry": "US",
+    "latitude": 37.766841443375,
+    "longitude": -122.242658283832,
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Premier Samedi du libre de septembre",
     "startDate": "2025-09-06T14:00:00+02:00",
     "endDate": "2025-09-06T18:00:00+02:00",
