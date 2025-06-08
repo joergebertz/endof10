@@ -255,6 +255,20 @@
     "estimatedCost": "CHF 100.- +"
   },
   {
+    "name": "Linux und Open Source Treff",
+    "url": "https://openki.net/course/iCSJJJ8ZhTkJshJ6a/linux-und-open-source-treff",
+    "postalCode": "8005",
+    "streetAddress": "Neue Hard 12",
+    "addressLocality": "Zürich",
+    "addressRegion": "Zürich",
+    "addressCountry": "CH",
+    "latitude": 47.3870318,
+    "longitude": 8.5204769,
+    "openingHours": "Jeder erste Mittwoch im Monat, 18:00 - 20:00",
+    "estimatedCost": "Gratis",
+    "description": "Wir unterstützen Einsteiger:innen beim Umstieg auf Linux und beantworten Fragen und lösen Probleme. Bring dein Notebook oder Desktop mit, du kannst vor Ort Linux installieren oder deine Installation vervollständigen und einrichten."
+  },
+  {
     "name": "brmlab, z.s.",
     "url": "https://brmlab.cz/",
     "streetAddress": "Pod Kapličkou 3155/20",
