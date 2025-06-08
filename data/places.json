@@ -2437,5 +2437,19 @@
     "email": "hola@resistenciaprogramada.org",
     "openingHours": "a coordinar",
     "estimatedCost": "Free"
-  }
+  },
+  {
+    "name": "GUILDE",
+    "description": "Guilde des Utilisateurs d'Informatique Libre du Dauphiné. Réunion les 3ème mardis du mois à la Turbine.",
+    "url": "https://guilde.asso.fr/",
+    "extendedAddress": "La Turbine",
+    "streetAddress": "5 Esplanade Andry Farcy",
+    "postalCode": "38000",
+    "addressLocality": "Grenoble",
+    "addressCountry": "FR",
+    "latitude": 45.18763,
+    "longitude": 5.70510,
+    "email": "contact@guilde.asso.fr",
+    "estimatedCost": "Free"
+  }  
 ]
