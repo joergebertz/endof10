@@ -904,6 +904,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Rencontre et atelier d'installation de Linux",
+    "startDate": "2025-06-17T19:00:00+02:00",
+    "endDate": "2025-06-17T21:00:00+02:00",
+    "description": "Aide à l'utilisation et l'installation de Linux",
+    "inLanguage": "fr",
+    "url": "https://www.agendadulibre.org/events/32050",
+    "extendedAddress": "La Turbine",
+    "streetAddress": "5 Esplanade Andry Farcy",
+    "postalCode": "38000",
+    "addressLocality": "Grenoble",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.18763,
+    "longitude": 5.70510,
+    "email": "contact@guilde.asso.fr",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Köln",
     "startDate": "2025-06-21T09:00:00+02:00",
     "endDate": "2025-06-21T16:30:00+02:00",
@@ -1081,6 +1100,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Hackbar Leipzig",
+    "startDate": "2025-06-29T16:00:00+02:00",
+    "endDate": "2025-06-29T20:00:00+02:00",
+    "description": "DIY, Technik-Sprechstunde, IT-Selbsthilfe, learn together: electronics and software",
+    "inLanguage": "de",
+    "url": "https://adi-leipzig.net/hackbar/",
+    "streetAddress": "Georg-Schwarz-Straße 19",
+    "postalCode": "04177",
+    "addressLocality": "Leipzig",
+    "addressRegion": "Sachsen",
+    "addressCountry": "DE",
+    "latitude": 51.3392843,
+    "longitude": 12.3265287,
+    "email": "hackbar@riseup.net",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },  
+  {
     "name": "ComputerCafe Stuttgart Kaltental",
     "startDate": "2025-07-05T13:00:00+02:00",
     "endDate": "2025-07-05T17:30:00+02:00",
@@ -1132,6 +1169,25 @@
     "latitude": 52.15430239330182,
     "longitude": 5.397514412153294,
     "estimatedCost": "Gratis"
+  },
+  {
+    "name": "Rencontre et atelier d'installation de Linux",
+    "startDate": "2025-07-15T19:00:00+02:00",
+    "endDate": "2025-07-15T21:00:00+02:00",
+    "description": "Aide à l'utilisation et l'installation de Linux",
+    "inLanguage": "fr",
+    "url": "https://www.agendadulibre.org/events/32051",
+    "extendedAddress": "La Turbine",
+    "streetAddress": "5 Esplanade Andry Farcy",
+    "postalCode": "38000",
+    "addressLocality": "Grenoble",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.18763,
+    "longitude": 5.70510,
+    "email": "contact@guilde.asso.fr",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Tossconf2025, India",
@@ -1258,6 +1314,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Rencontre et atelier d'installation de Linux",
+    "startDate": "2025-08-19T19:00:00+02:00",
+    "endDate": "2025-08-19T21:00:00+02:00",
+    "description": "Aide à l'utilisation et l'installation de Linux",
+    "inLanguage": "fr",
+    "url": "https://www.agendadulibre.org/events/32052",
+    "extendedAddress": "La Turbine",
+    "streetAddress": "5 Esplanade Andry Farcy",
+    "postalCode": "38000",
+    "addressLocality": "Grenoble",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.18763,
+    "longitude": 5.70510,
+    "email": "contact@guilde.asso.fr",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Dairsie Repair Cafe",
     "startDate": "2025-08-27T19:00:00+01:00",
     "endDate": "2025-08-28T21:30:00+01:00",
@@ -1271,9 +1346,7 @@
     "addressCountry": "Scotland",
     "latitude": 56.34373,
     "longitude": -2.95308,
-    "email": "dairsierepair@gmail.com",
-    "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+    "email": "dairsierepair@gmail.com"
   },
   {
     "name": "CCC + LUG Frankfurt",
@@ -1290,6 +1363,22 @@
     "latitude": 50.10895,
     "longitude": 8.65642,
     "estimatedCost": "kostenlos"
+  },
+  {
+    "name": "Alameda Linux Installfest",
+    "startDate": "2025-08-30T10:00:00-07:00",
+    "endDate": "2025-08-30T17:00:00-07:00",
+    "description": "Get help installing and getting started with Linux",
+    "inLanguage": "en",
+    "url": "https://blog.zgp.org/alameda-linux-installfest/",
+    "streetAddress": "1550 Oak Street",
+    "postalCode": "94501",
+    "addressLocality": "Alameda",
+    "addressRegion": "California",
+    "addressCountry": "US",
+    "latitude": 37.766841443375,
+    "longitude": -122.242658283832,
+    "estimatedCost": "Free"
   },
   {
     "name": "Premier Samedi du libre de septembre",
@@ -1360,6 +1449,25 @@
     "latitude": 48.74037,
     "longitude": 9.12912,
     "email": "kaltental@linuxcafe-stuttgart.de",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Rencontre et atelier d'installation de Linux",
+    "startDate": "2025-09-16T19:00:00+02:00",
+    "endDate": "2025-09-16T21:00:00+02:00",
+    "description": "Aide à l'utilisation et l'installation de Linux",
+    "inLanguage": "fr",
+    "url": "https://www.agendadulibre.org/events/32053",
+    "extendedAddress": "La Turbine",
+    "streetAddress": "5 Esplanade Andry Farcy",
+    "postalCode": "38000",
+    "addressLocality": "Grenoble",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.18763,
+    "longitude": 5.70510,
+    "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
@@ -1589,6 +1697,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Rencontre et atelier d'installation de Linux",
+    "startDate": "2025-10-21T19:00:00+02:00",
+    "endDate": "2025-10-21T21:00:00+02:00",
+    "description": "Aide à l'utilisation et l'installation de Linux",
+    "inLanguage": "fr",
+    "url": "https://www.agendadulibre.org/events/32054",
+    "extendedAddress": "La Turbine",
+    "streetAddress": "5 Esplanade Andry Farcy",
+    "postalCode": "38000",
+    "addressLocality": "Grenoble",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.18763,
+    "longitude": 5.70510,
+    "email": "contact@guilde.asso.fr",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Café Oberhaching",
     "startDate": "2025-10-22T18:00:00+02:00",
     "endDate": "2025-10-22T20:00:00+02:00",
@@ -1691,6 +1818,25 @@
     "estimatedCost": "59,00 €"
   },
   {
+    "name": "Rencontre et atelier d'installation de Linux",
+    "startDate": "2025-11-18T19:00:00+01:00",
+    "endDate": "2025-11-18T21:00:00+01:00",
+    "description": "Aide à l'utilisation et l'installation de Linux",
+    "inLanguage": "fr",
+    "url": "https://www.agendadulibre.org/events/32055",
+    "extendedAddress": "La Turbine",
+    "streetAddress": "5 Esplanade Andry Farcy",
+    "postalCode": "38000",
+    "addressLocality": "Grenoble",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.18763,
+    "longitude": 5.70510,
+    "email": "contact@guilde.asso.fr",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair Caf\u00e9 Bern",
     "startDate": "2025-12-06T10:00:00+02:00",
     "endDate": "2025-12-06T16:00:00+02:00",
@@ -1723,6 +1869,25 @@
     "latitude": 48.74037,
     "longitude": 9.12912,
     "email": "kaltental@linuxcafe-stuttgart.de",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Rencontre et atelier d'installation de Linux",
+    "startDate": "2025-12-16T19:00:00+01:00",
+    "endDate": "2025-12-16T21:00:00+01:00",
+    "description": "Aide à l'utilisation et l'installation de Linux",
+    "inLanguage": "fr",
+    "url": "https://www.agendadulibre.org/events/32056",
+    "extendedAddress": "La Turbine",
+    "streetAddress": "5 Esplanade Andry Farcy",
+    "postalCode": "38000",
+    "addressLocality": "Grenoble",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.18763,
+    "longitude": 5.70510,
+    "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }

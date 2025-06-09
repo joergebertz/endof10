@@ -255,6 +255,20 @@
     "estimatedCost": "CHF 100.- +"
   },
   {
+    "name": "Linux und Open Source Treff",
+    "url": "https://openki.net/course/iCSJJJ8ZhTkJshJ6a/linux-und-open-source-treff",
+    "postalCode": "8005",
+    "streetAddress": "Neue Hard 12",
+    "addressLocality": "Zürich",
+    "addressRegion": "Zürich",
+    "addressCountry": "CH",
+    "latitude": 47.3870318,
+    "longitude": 8.5204769,
+    "openingHours": "Jeder erste Mittwoch im Monat, 18:00 - 20:00",
+    "estimatedCost": "Gratis",
+    "description": "Wir unterstützen Einsteiger:innen beim Umstieg auf Linux und beantworten Fragen und lösen Probleme. Bring dein Notebook oder Desktop mit, du kannst vor Ort Linux installieren oder deine Installation vervollständigen und einrichten."
+  },
+  {
     "name": "brmlab, z.s.",
     "url": "https://brmlab.cz/",
     "streetAddress": "Pod Kapličkou 3155/20",
@@ -986,6 +1000,21 @@
     "estimatedCost": "Spende (Donation)"
   },
   {
+    "name": "LUG Saar e.V.",
+    "description": "Wöchentliches Treffen der Linux User Group Saar e.V.",
+    "url": "https://www.lugsaar.de/",
+    "streetAddress": "Luxemburger Ring 8",
+    "postalCode": "66740",
+    "addressLocality": "Saarlouis",
+    "addressRegion": "Saarland",
+    "addressCountry": "DE",
+    "latitude": 49.31333,
+    "longitude": 6.74684,
+    "email": "info@lug-saar.de",
+    "openingHours": "Every Thursday from 19.00 / Jeden Donnerstag ab 19.00 Uhr",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "datenkollektiv.net GmbH & Co. KG",
     "url": "https://www.datenkollektiv.net/angebote/administration/linux_desktop",
     "streetAddress": "Böhmische Str. 14",
@@ -999,6 +1028,20 @@
     "openingHours": "Mo-Fr 09:00-16:00",
     "estimatedCost": "Depends on amount of work"
   },
+  {
+    "name": "Hackbar Leipzig",
+    "description": "DIY, Technik-Sprechstunde, IT-Selbsthilfe, learn together: electronics and software",
+    "url": "https://adi-leipzig.net/hackbar/",
+    "streetAddress": "Georg-Schwarz-Straße 19",
+    "postalCode": "04177",
+    "addressLocality": "Leipzig",
+    "addressRegion": "Sachsen",
+    "addressCountry": "DE",
+    "latitude": 51.3392843,
+    "longitude": 12.3265287,
+    "email": "hackbar@riseup.net",
+    "estimatedCost": "Free"
+  },  
   {
     "name": "LUG Leipzig",
     "description": "Stammtisch der Linux User Group Leipzig",
@@ -1312,6 +1355,21 @@
     "latitude": 48.27104,
     "longitude": 7.45731,
     "email": "contact@lis67.eu",
+    "estimatedCost": "Free"
+  },
+  {
+    "name": "GUILDE",
+    "description": "Guilde des Utilisateurs d'Informatique Libre du Dauphiné. Réunion les 3ème mardis du mois à la Turbine.",
+    "url": "https://guilde.asso.fr/",
+    "extendedAddress": "La Turbine",
+    "streetAddress": "5 Esplanade Andry Farcy",
+    "postalCode": "38000",
+    "addressLocality": "Grenoble",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.18763,
+    "longitude": 5.70510,
+    "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free"
   },
   {
@@ -1643,7 +1701,7 @@
   {
     "name": "Ufal Shop",
     "url": "https://ufal.my.id/toko/",
-    "streetAddress": "Jalan Mayor Kusmanto 36 Semangkak Klaten Tengah",
+    "streetAddress": "Jalan Mayor Kusmanto 36, Semangkak, Klaten Tengah",
     "postalCode": "57415",
     "addressLocality": "Klaten",
     "addressRegion": "Jawa Tengah",
@@ -1652,8 +1710,8 @@
     "longitude": 110.60100400000063,
     "email": "halo@ufal.my.id",
     "telephone": "+6283840839522",
-    "openingHours": "Mo-Fr 10:00-16:00",
-    "estimatedCost": "Pay as you want"
+    "openingHours": "Mo-Fr 11:00-17:00",
+    "estimatedCost": "Rp50000 for installation, additional costs may vary depending on the service and support"
   },
   {
     "name": "Codemaker Limited",
@@ -1923,6 +1981,22 @@
     "longitude": 6.1407,
     "email": "endof10@syn2cat.lu",
     "openingHours": "Tuesdays 20h-22h",
+    "estimatedCost": "Free"
+  },
+  {
+    "name": "RIMS - Servicio Técnico",
+    "description": "Reparación de celulares, computadoras, consolas, impresoras y equipos electrónicos. También ofrecemos instalación de redes y videovigilancia para hogares y empresas",
+    "url": "https://tallerrims.com.mx",
+    "streetAddress": "Calle 6 Bosques Del Valle",
+    "postalCode": "34227",
+    "addressLocality": "Durango",
+    "addressRegion": "Durango",
+    "addressCountry": "MX",
+    "latitude": 24.053969209708818,
+    "longitude": -104.60824852947638,
+    "email": "contacto@tallerrims.com.mx",
+    "telephone": "+52 618 271 2009",
+    "openingHours": "Mo-Fr 09:00-19:00",
     "estimatedCost": "Free"
   },
   {
