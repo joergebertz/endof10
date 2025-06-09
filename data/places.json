@@ -1147,6 +1147,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Repair Cafe Nordvest",
+    "url": "https://repaircafedanmark.dk/cafes/nordvest/",
+    "streetAddress": "Smedetoften 12, 2400 København NV",
+    "postalCode": "2400",
+    "addressLocality": "Nordvest",
+    "addressRegion": "København",
+    "addressCountry": "DK",
+    "latitude": 55.42334,
+    "longtitude": 12.31205,
+    "openingHours": "Første tirsdag i måneden kl. 17-20. Spørg efter Rumle.",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Cryptohagen",
     "url": " https://cryptohagen.dk",
     "streetAddress": "Cafe Mellemrummet, Ravnsborggade 11",
