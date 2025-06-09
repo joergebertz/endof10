@@ -1701,7 +1701,7 @@
   {
     "name": "Ufal Shop",
     "url": "https://ufal.my.id/toko/",
-    "streetAddress": "Jalan Mayor Kusmanto 36 Semangkak Klaten Tengah",
+    "streetAddress": "Jalan Mayor Kusmanto 36, Semangkak, Klaten Tengah",
     "postalCode": "57415",
     "addressLocality": "Klaten",
     "addressRegion": "Jawa Tengah",
@@ -1710,8 +1710,8 @@
     "longitude": 110.60100400000063,
     "email": "halo@ufal.my.id",
     "telephone": "+6283840839522",
-    "openingHours": "Mo-Fr 10:00-16:00",
-    "estimatedCost": "Pay as you want"
+    "openingHours": "Mo-Fr 11:00-17:00",
+    "estimatedCost": "Rp50000 for installation, additional costs may vary depending on the service and support"
   },
   {
     "name": "Codemaker Limited",
