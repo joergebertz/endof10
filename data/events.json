@@ -1681,6 +1681,24 @@
     "estimatedCost": "12,00 €"
   },
   {
+    "name": "Freiburger Linux User Group",
+    "startDate": "2025-10-15T18:00:00+02:00",
+    "endDate": "2025-10-15T21:00:00+02:00",
+    "description": "Linux-Installparty der Freiburger Linux User Group im Haus des Engagements",
+    "inLanguage": "de",
+    "url": "https://lug-freiburg.de/end-of-10-linux-install-party.html",
+    "streetAddress": "Rehlingstraße 9",
+    "postalCode": "79100",
+    "addressLocality": "Freiburg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 47.989350,
+    "longitude": 7.839540,
+    "email": "installparty-okt2025@lug-freiburg.de",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Welthaus Aachen e.V.",
     "startDate": "2025-10-17T14:00:00+02:00",
     "endDate": "2025-10-17T19:00:00+02:00",
