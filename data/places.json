@@ -1969,6 +1969,20 @@
     "estimatedCost": "Offerta libera"
   },
   {
+    "name": "ElsaGLUG",
+    "description": "L'ElsaGLUG (Acronimo di ValdELSA Gnu/Linux User Group) è una associazione culturale senza fini di lucro che ha come oggetto sociale la diffusione del software libero, in particolare i sitemi operativi basati su kernel Linux.",
+    "url": "https://www.elsaglug.org/",
+    "streetAddress": "Via Dante, 39",
+    "postalCode": "53036",
+    "addressLocality": "Poggibonsi",
+    "addressRegion": "Toscana",
+    "addressCountry": "IT",
+    "latitude": 43.4714543,
+    "longitude": 11.1388035,
+    "email": "info@elsaglug.org",
+    "openingHours": "Ogni Sabato pomeriggio dalle 15 alle 18"
+  },
+  {
     "name": "Prato Linux User Group",
     "url": "https://www.linux.prato.it",
     "streetAddress": "via Galcianese 34",
