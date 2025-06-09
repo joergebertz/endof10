@@ -543,6 +543,21 @@
     "estimatedCost": "Spende - Was es Ihnen wert ist"
   },
   {
+    "name": "Erlanger Linux User Group e. V. (ERlug)",
+    "description": "Wir treffen uns regelmäßig an jedem ersten Mittwoch in Monat ab 19 Uhr zum gemeinsamen Essen, Tüfteln, Plaudern und Vernetzen. Du bist herzlich eingeladen!",
+    "url": "https://erlug.de/",
+    "streetAddress": "Spardorfer Straße 79",
+    "addressLocality": "Erlangen",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 49.6036844,
+    "longitude": 11.0223723,
+    "email": "info@erlug.de",
+    "telephone": "+4991319279945",
+    "openingHours": "1. Mittwoch im Monat, 19:00 Uhr (Gaststätte zur Eiche)",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "FabLab Nürnberg",
     "url": "https://fablab-nuernberg.de/veranstaltungen/repaircafe",
     "streetAddress": "Schwabacher  Str. 512",
