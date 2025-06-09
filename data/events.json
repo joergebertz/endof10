@@ -904,6 +904,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "ERLug Themenabend",
+    "startDate": "2025-06-17T19:00:00+02:00",
+    "endDate": "2025-06-16T22:00:00+02:00",
+    "description": "Wir leisten Starthilfe bei der Installation und mehr nach Anfrage",
+    "inLanguage": "de",
+    "url": "https://erlug.de/events/themenabend-juni-2025",
+    "streetAddress": "Berliner Platz 1 (Bürgertreff Röthelheim)",
+    "postalCode": "91052",
+    "addressLocality": "Erlangen",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 49.586299,
+    "longitude": 11.017992,
+    "email": "info@erlug.de",
+    "telephone": "+4991319279945",
+    "estimatedCost": "Spende",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Rencontre et atelier d'installation de Linux",
     "startDate": "2025-06-17T19:00:00+02:00",
     "endDate": "2025-06-17T21:00:00+02:00",
