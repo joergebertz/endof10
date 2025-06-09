@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-05-31 10:10+0200\n"
+"PO-Revision-Date: 2025-06-08 08:41+0200\n"
 "Last-Translator: Grzegorz Szymaszek <gszymaszek@short.pl>\n"
 "Language-Team: Polish <kde-i18n-doc@kde.org>\n"
 "Language: pl\n"
@@ -537,7 +537,7 @@ msgstr ""
 "grup i kolektywów, gdzie możesz regularnie uzyskać pomoc z Linuksem. "
 "Zaznaczamy, że informacje na tej stronie są przekazywane przez samych "
 "organizatorów i nie są weryfikowane przez kampanię. Za urządzenie odpowiada "
-"właściciel. W sprawie korekt lub wątpliwości prosimy[o kontakt](https://"
+"właściciel. W sprawie korekt lub wątpliwości prosimy [o kontakt](https://"
 "endof10.org/contribute/#which-communication-platforms-does-the-end-of-10-"
 "campaign-use)."
 
@@ -1040,17 +1040,19 @@ msgstr "Wydarzenia kończy się {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Wczytaj mapę"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Ukryj mapę"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Mapa jest dostarczana przez OpenStreetMap, zobacz [PolitykęPrywatności]"
+"(https://osmfoundation.org/wiki/Privacy_Policy) usługi."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
