@@ -1028,6 +1028,21 @@
     "estimatedCost": "Spende (Donation)"
   },
   {
+    "name": "Repair Cafe Much",
+    "url": "https://repaircafe-much.jimdofree.com/",
+    "streetAddress": "Klosterstraße/Ecke Sülzbergstraße",
+    "postalCode": "53804",
+    "addressLocality": "Much",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 50.903781,
+    "longitude": 7.408486,
+    "email": "harti04@gmx.de",
+    "telephone": "+4922455902",
+    "openingHours": "Geöffnet jeden ersten Mittwoch und Freitag im Monat von 17 bis 19 Uhr",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "LUG Saar e.V.",
     "description": "Wöchentliches Treffen der Linux User Group Saar e.V.",
     "url": "https://www.lugsaar.de/",
