@@ -1731,6 +1731,18 @@
     "estimatedCost": "Payez comme vous pouvez"
   },
   {
+    "name": "Services Informatiques Pays Basque",
+    "url": "https://sipb64.github.io",
+    "postalCode": "64600",
+    "addressLocality": "Anglet",
+    "addressRegion": "Nouvelle Aquitaine",
+    "addressCountry": "FR",
+    "latitude": 43.48000428121705,
+    "longitude": -1.5166202363224954,
+    "email": "sipb64@gmail.com",
+    "estimatedCost": "50€+"
+  },
+  {
     "name": "Médiathèque Léopold Sédar Senghor",
     "url": "https://mediatheques.saint-medard-en-jalles.fr/iguana/www.main.cls?surl=accueil",
     "streetAddress": "Place de la République",
