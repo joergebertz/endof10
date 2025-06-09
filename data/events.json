@@ -1081,6 +1081,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Hackbar Leipzig",
+    "startDate": "2025-06-29T16:00:00+02:00",
+    "endDate": "2025-06-29T20:00:00+02:00",
+    "description": "DIY, Technik-Sprechstunde, IT-Selbsthilfe, learn together: electronics and software",
+    "inLanguage": "de",
+    "url": "https://adi-leipzig.net/hackbar/",
+    "streetAddress": "Georg-Schwarz-Straße 19",
+    "postalCode": "04177",
+    "addressLocality": "Leipzig",
+    "addressRegion": "Sachsen",
+    "addressCountry": "DE",
+    "latitude": 51.3392843,
+    "longitude": 12.3265287,
+    "email": "hackbar@riseup.net",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },  
+  {
     "name": "ComputerCafe Stuttgart Kaltental",
     "startDate": "2025-07-05T13:00:00+02:00",
     "endDate": "2025-07-05T17:30:00+02:00",

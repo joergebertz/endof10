@@ -1000,6 +1000,20 @@
     "estimatedCost": "Depends on amount of work"
   },
   {
+    "name": "Hackbar Leipzig",
+    "description": "DIY, Technik-Sprechstunde, IT-Selbsthilfe, learn together: electronics and software",
+    "url": "https://adi-leipzig.net/hackbar/",
+    "streetAddress": "Georg-Schwarz-Straße 19",
+    "postalCode": "04177",
+    "addressLocality": "Leipzig",
+    "addressRegion": "Sachsen",
+    "addressCountry": "DE",
+    "latitude": 51.3392843,
+    "longitude": 12.3265287,
+    "email": "hackbar@riseup.net",
+    "estimatedCost": "Free"
+  },  
+  {
     "name": "LUG Leipzig",
     "description": "Stammtisch der Linux User Group Leipzig",
     "url": "https://www.gaos.org",
