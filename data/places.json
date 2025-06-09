@@ -1740,6 +1740,20 @@
     "estimatedCost": "Varies by service; Linux installs, hardware upgrading, consultation and support available."
   },
   {
+    "name": "It works",
+    "url": "https://itworks.hr/",
+    "postalCode": "20000",
+    "streetAddress": "Vukovarska 19",
+    "addressLocality": "Dubrovnik",
+    "addressRegion": "Dubrovacko-neretvanska",
+    "addressCountry": "HR",
+    "latitude": 42.651388,
+    "longitude": 18.090878,
+    "email": "maroje@itworks.hr",
+    "openingHours": "Mo-Fr 08:00-16:00",
+    "estimatedCost": "The installation is free, however we provide premium assistance."
+  },
+  {
     "name": "Ufal Shop",
     "url": "https://ufal.my.id/toko/",
     "streetAddress": "Jalan Mayor Kusmanto 36, Semangkak, Klaten Tengah",
