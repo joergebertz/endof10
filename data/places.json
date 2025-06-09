@@ -2720,4 +2720,18 @@
     "openingHours": "a coordinar",
     "estimatedCost": "Free"
   }
+  {
+    "name": "Centro Linux",
+    "url": "https://centrolinux.pt",
+    "description": "An iniciative to promote sharing of knowledge about Linux and Free Software, by allowing people meet fisically and having access to a computer lab, and a community of people eager to share and learn.",
+    "streetAddress": "Calçada do Moinho de Vento, 14B",
+    "postalCode": "1150-236",
+    "addressLocality": "Lisboa",
+    "addressCountry": "PT",
+    "latitude": 38.720428,
+    "longitude": -9.140966,
+    "email": "endof10@centrolinux.pt",
+    "openingHours": "Usually on the last Saturday of the month, after 11:30 until 19:00, however there are exceptions, alwasys check our agenda at https://centrolinux.pt/post/",
+    "estimatedCost": "Free as in gratis"
+  }
 ]
