@@ -115,6 +115,21 @@
     "estimatedCost": "Free for Basic Install, contact for more options"
   },
   {
+    "name": "Repair Cafe Perth",
+    "description": "Toss it? No Way!",
+    "url": "https://repaircafeperth.org.au",
+    "streetAddress": "North Perth Town Hall, 24 View Street",
+    "postalCode": "6006",
+    "addressLocality": "North Perth",
+    "addressRegion": "Western Australia",
+    "addressCountry": "AU",
+    "latitude": -31.931517311441766,
+    "longitude": 115.85665105482488,
+    "email": "info@repaircafeperth.org.au",
+    "openingHours": "Third Saturday of every month 09:30-11:30",
+    "estimatedCost": "Donation"
+  },
+  {
     "name": "Bruxelles Linux User Group (BxLUG)",
     "url": "https://www.bxlug.be/",
     "streetAddress": "on-site support",
