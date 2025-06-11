@@ -286,6 +286,22 @@
     "description": "Wir unterstützen Einsteiger:innen beim Umstieg auf Linux und beantworten Fragen und lösen Probleme. Bring dein Notebook oder Desktop mit, du kannst vor Ort Linux installieren oder deine Installation vervollständigen und einrichten."
   },
   {
+    "name": "KK Care Hackerspace",
+    "description": "a small Hackerspace and Makerspace in China",
+    "url": "https://kkcare.rbpi.cc/",
+    "streetAddress": "Da Yi Zi Pai, Gucheng Street",
+    "postalCode": "317000",
+    "addressLocality": "Linhai",
+    "addressRegion": "Zhejiang",
+    "addressCountry": "CN",
+    "latitude": 28.839375752010955,
+    "longitude": 121.16968857557553,
+    "email": "kk@rbpi.cc",
+    "telephone": "+86 151 5760 1901",
+    "openingHours": "Mo,Tu,We,Th,Fr 09:00-13:40",
+    "estimatedCost": "Pay as much as you want"
+  },
+  {
     "name": "brmlab, z.s.",
     "url": "https://brmlab.cz/",
     "streetAddress": "Pod Kapličkou 3155/20",
