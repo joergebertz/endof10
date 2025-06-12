@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-05-24 10:18+0200\n"
+"PO-Revision-Date: 2025-06-10 16:13+0200\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -102,7 +102,7 @@ msgstr ""
 "**Niente hardware nuovo, nessun costo di licenze**{{< br >}} Un nuovo "
 "computer costa un sacco di soldi, e molti sistemi operativi Linux sono "
 "disponibili gratuitamente. Anche gli aggiornamenti software sono gratuiti, e "
-"per sempre. Naturalmente puoi dimostrare il tuo sostegno con le donazioni!"
+"per sempre. Naturalmente puoi dimostrare il tuo sostegno con delle donazioni!"
 
 #: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
 msgid ""
@@ -112,7 +112,7 @@ msgid ""
 msgstr ""
 "**Riservatezza potenziata**{{< br >}} Al giorno d'oggi, Windows ti arriva "
 "già con un sacco di pubblicità e spyware. Ciò rallenta il computer, permette "
-"alle società di spiarti, e ti fa aumentare le tue bollette energetiche."
+"alle società di spiarti, e fa aumentare le tue bollette energetiche."
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
 msgid ""
@@ -122,9 +122,9 @@ msgid ""
 "you can use your device longer."
 msgstr ""
 "**Buono per il pianeta**{{< br >}} Durante la produzione, il computer emette "
-"più del 75% del carbonio nel suo ciclo di vita. Tenersi a lungo un "
-"dispositivo funzionante ha un grande impatto sulla riduzione delle "
-"emissioni. Con un sistema operativo Linux il tuo sistema dura più a lungo."
+"più del 75% del carbonio del suo ciclo di vita. Tenere un dispositivo "
+"funzionante più a lungo ha un grande impatto sulla riduzione delle "
+"emissioni. Con un sistema operativo Linux il tuo sistema dura di più."
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
 msgid ""
@@ -133,9 +133,8 @@ msgid ""
 "providing you help. You can find support in online forums, too."
 msgstr ""
 "**Supporto professionale e della comunità**{{< br >}} Ci sono repair cafe "
-"locali e indipendenti, i servizi professionali e i negozi di computer che "
-"sono disponibili ad aiutarti. Puoi trovare il supporto anche nei forum "
-"online."
+"locali e indipendenti, servizi professionali e negozi di computer che sono "
+"disponibili ad aiutarti. Puoi trovare il supporto anche nei forum online."
 
 #: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
 msgid ""
@@ -144,8 +143,8 @@ msgid ""
 "long as you wish. You are in control of your device."
 msgstr ""
 "**Miglior controllo dell'utente**{{< br >}} Linux ti garantisce le quattro "
-"del software: se libero di usare, di studiare, di condividere e di "
-"migliorare un programma, per tutto il tempo che vuoi. Tu hai il controllo "
+"del software: sei libero di usare, di studiare, di condividere e di "
+"migliorare un programma, e per tutto il tempo che vuoi. Tu hai il controllo "
 "del tuo dispositivo."
 
 #: content/_index.md:69
@@ -153,8 +152,6 @@ msgid "Supporters"
 msgstr "Sostenitori"
 
 #: content/_index.md:71
-#, fuzzy
-#| msgid "These organizations have joined us in support of the compaign."
 msgid "These organizations have joined us in support of the campaign."
 msgstr "Queste organizzazioni si sono unite a noi per sostenere la campagna."
 
@@ -236,7 +233,7 @@ msgid ""
 "touch with us"
 msgstr ""
 "Metti in contatto con noi i repair cafe e i negozi di computer indipendenti "
-"che offrono GNU/Linux"
+"che offrono supporto per GNU/Linux"
 
 #: content/contribute.md:29
 msgid "Organize an installation event and let us know about it"
@@ -522,10 +519,8 @@ msgstr ""
 "voilà: benvenuto nel tuo nuovo vecchio computer!"
 
 #: content/places/_index.md:0
-#, fuzzy
-#| msgid "Where can I find Linux support?"
 msgid "Find Linux Support"
-msgstr "Dove posso trovare il supporto a Linux?"
+msgstr "Trova supporto per Linux"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -544,7 +539,7 @@ msgstr ""
 "Ecco un elenco di repair cafe, negozi indipendenti, organizzazioni, gruppi e "
 "collettivi nei quali puoi trovare aiuto con Linux su basi più regolari. Nota "
 "però che queste informazioni sono state inviate dalle organizzazioni stesse, "
-"e non vengono valutate dalla campagna; inoltre, che la responsabilità del "
+"e non vengono valutate dalla campagna; inoltre, la responsabilità del "
 "dispositivo è del possessore. Per correzioni o dubbi, [contattaci](https://"
 "endof10.org/contribute/#which-communication-platforms-does-the-end-of-10-"
 "campaign-use)."
@@ -643,13 +638,6 @@ msgid "Why can't I just migrate my current machine to Windows 11?"
 msgstr "Perché non posso semplicemente migrare il mio computer a Windows 11?"
 
 #: content/press/2025-05-28-press-release/index.md:28
-#, fuzzy
-#| msgid ""
-#| "Because there is a good chance it won't meet the system requirements for "
-#| "Windows 11. There are several reasons for this, but one of the most "
-#| "questionable is that many devices are being rejected despite having a "
-#| "modern security module. From a technical standpoint, that’s hard to "
-#| "justify."
 msgid ""
 "Because there is a good chance it won't meet the system requirements for "
 "Windows 11. There are several reasons for this, but one of the most "
@@ -753,7 +741,7 @@ msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Computertruhe e.V."
-msgstr ""
+msgstr "Computertruhe e.V."
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
@@ -773,7 +761,7 @@ msgstr "FOSS United Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "Free Software Foundation Europe"
-msgstr ""
+msgstr "Free Software Foundation Europe"
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "GNOME Foundation"
@@ -919,7 +907,7 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
-msgstr "Øjvind Fritjof Arnfred (traduzione in Danese)"
+msgstr "Øjvind Fritjof Arnfred (traduzione in danese)"
 
 #: content/team.md:12
 msgid "Albert Astals Cid (Translation)"
@@ -931,7 +919,7 @@ msgstr "Tobias Bernard (della squadra di progettazione di GNOME)"
 
 #: content/team.md:14
 msgid "Xavier Besnard (French Translation)"
-msgstr "Jannick Kremer (traduzione in Francese)"
+msgstr "Jannick Kremer (traduzione in francese)"
 
 #: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
@@ -947,15 +935,15 @@ msgstr "Nico Düsing (sviluppo web)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "Finnjan Hofmann (Luoghi/eventi)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
-msgstr "Jannick Kremer (traduzione in Sloveno)"
+msgstr "Jannick Kremer (traduzione in sloveno)"
 
 #: content/team.md:20
 msgid "Jannick Kremer (German Translation)"
-msgstr "Jannick Kremer (traduzione in Tedesco)"
+msgstr "Jannick Kremer (traduzione in tedesco)"
 
 #: content/team.md:21
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
@@ -973,7 +961,7 @@ msgstr "Bernard Sadaka (attività di sensibilizzazione)"
 
 #: content/team.md:24
 msgid "Gernot Schiller (Campaign Support)"
-msgstr ""
+msgstr "Gernot Schiller (supporto alla campagna)"
 
 #: content/team.md:25
 msgid "Carl Schwan (Web Development)"
@@ -1059,17 +1047,19 @@ msgstr "L'evento termina alle {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Carica mappa"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Nascondi mappa"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Questa mappa è fornita da OpenStreetMap, leggi la [politica di riservatezza]"
+"(https://osmfoundation.org/wiki/Privacy_Policy) sul loro server."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
