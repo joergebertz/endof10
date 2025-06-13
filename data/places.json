@@ -845,6 +845,20 @@
     "estimatedCost": "Spende nach eigenem Ermessen"
   },
   {
+    "name": "FabLab Cottbus",
+    "url": "https://fablab-cottbus.de/blog/end-of-10",
+    "streetAddress": "Walther-Pauer-Straße 7",
+    "postalCode": "03046",
+    "addressLocality": "Cottbus",
+    "addressRegion": "Brandenburg",
+    "addressCountry": "DE",
+    "latitude": 51.7689937,
+    "longitude": 14.3221707,
+    "email": "info@fablab-cottbus.de",
+    "openingHours": "jeweils am 1. Samstag im Monat, 14–17 Uhr, weitere Termine siehe Webseite",
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "KlimaWerkStadt Bremen",
     "description": "Die KlimaWerkStadt ist ein offener Raum für alle, die an Nachhaltigkeit, Klimaschutz und sozialer Gerechtigkeit interessiert sind. Zusammen mit dem Trägerverein Kulturpflanzen e.V. werden Workshops, Vorträge und Veranstaltungen zu verschiedenen Themen rund um Nachhaltigkeit angeboten, wie z.B. das wöchentliche Repair Café mittwochs.",
     "url": "https://klimawerkstadt-bremen.de/",
