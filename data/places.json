@@ -1407,6 +1407,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Associació GNU/Linux València",
+    "description": "Nos reunimos en el edificio de Las Naves todos los meses para realizar una \"install party\" y resolvemos dudas tanto de GNU/Linux como Android.",
+    "url": "https://gnulinuxvalencia.org",
+    "streetAddress": "Avinguda Joan Verdeguer 16",
+    "postalCode": "46024",
+    "addressLocality": "València",
+    "addressRegion": "València",
+    "addressCountry": "ES",
+    "latitude": 39.45870,
+    "longitude": -0.33798,
+    "email": "correo@gnulinuxvalencia.org",
+    "openingHours": "Consulta la web.",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Tampere Hacklab",
     "description": "Tervetuloa tiistain avoimiin oviin hakemaan Linux-apua paikan päältä. Muina aikoina ota yhteyttä sähköpostitse. / You are welcome to our Tuesday open hours to get Linux help on premises. At other times, please contact via email.",
     "url": "https://tampere.hacklab.fi/",
