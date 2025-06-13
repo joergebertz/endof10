@@ -1082,6 +1082,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+   "name": "Apres midi réparation 14h - 18h ",
+   "startDate": "2025-06-28T14:00:00+02:00",
+   "endDate": "2025-06-28T18:00:00+02:00",
+   "description": "Installation de Linux ",
+   "inLanguage": "fr",
+   "url": "https://chanterie37.fr/fablab37110/doku.php?id=start:agenda#apres-midi_reparation_2024-2025",
+   "streetAddress": "64 Rue de Vauchevrier",
+   "postalCode": "37110",
+   "addressLocality": "Chateau-Renault",
+   "addressRegion": "Centre Val de Loire",
+   "addressCountry": "FR",
+   "latitude": 47.592352,
+   "longitude": 0.906825,
+   "email": "mjcfablab@gmail.com",
+   "telephone": "+33630730999",
+   "estimatedCost": "Don",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "openSUSE Conference 2025 -- End of 10 Install Workshop",
     "startDate": "2025-06-28T14:00:00+02:00",
     "endDate": "2025-06-28T15:00:00+02:00",
