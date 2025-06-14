@@ -1,0 +1,1118 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: websites-endof10-org 1.0\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-06-04 01:59+0000\n"
+"PO-Revision-Date: 2025-06-11 14:53+0500\n"
+"Last-Translator: \n"
+"Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+#: config.yaml:0 content/_index.md:0
+msgid "End of 10"
+msgstr "10 ning tugashi"
+
+#: content/_index.md:0
+msgid ""
+"Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
+"fast, secure, and help is available to get you started."
+msgstr ""
+"Windows 10 2025-yilda yakunlanadi. Yangi kompyuter sotib olmang — eski "
+"kompyuteringizni Linux bilan qayta jonlantiring. U tez, xavfsiz va "
+"boshlashingiz uchun yordam mavjud."
+
+#: content/_index.md:0
+msgid "/laptop-thumbnail.png"
+msgstr "/laptop-thumbnail.png"
+
+#: content/_index.md:8
+msgid "Use your old computer but with fresh new software."
+msgstr ""
+"Eski kompyuteringizni yangi, zamonaviy dasturiy ta'minot bilan ishlating."
+
+#: content/_index.md:10
+msgid "Support for Windows 10 ends on October 14, 2025."
+msgstr "Windows 10-ni qo‘llab-quvvatlash 2025-yil 14-oktabrda tugaydi."
+
+#: content/_index.md:12
+msgid "Microsoft wants you to buy a new computer."
+msgstr "Microsoft sizdan yangi kompyuter sotib olishingizni xohlaydi."
+
+#: content/_index.md:14
+msgid "But what if you could make your current one fast and secure again?"
+msgstr "Ammo agar siz hozirgisini tezroq va xavfsizroq qila olsangizchi?"
+
+#: content/_index.md:18
+msgid ""
+"If you bought your computer after 2010, there's most likely no reason to "
+"throw it out. By just installing an up-to-date Linux operating system you "
+"can keep using it for years to come."
+msgstr ""
+"Agar siz kompyuteringizni 2010 yildan keyin sotib olgan bo'lsangiz, uni "
+"tashlab yuborishga hech qanday sabab yo'q. Eng so'nggi Linux operatsion "
+"tizimini o'rnatish orqali siz undan ko'p yillar davomida foydalanishda davom "
+"etishingiz mumkin."
+
+#: content/_index.md:22
+msgid ""
+"Installing an operating system may sound difficult, but you don't have to do "
+"it alone. With any luck, there are people in your area ready to help!"
+msgstr ""
+"Operatsion tizimni o'rnatish qiyin tuyulishi mumkin, lekin buni yolg'iz "
+"bajarishingiz shart emas. Omad bo‘lsa,, sizning hududingizda yordam berishga "
+"tayyor odamlar bor!"
+
+#: content/_index.md:28
+msgid "Find someone to help&nbsp;you"
+msgstr "Sizga&nbsp;yordam beradigan odamni toping"
+
+#: content/_index.md:32
+msgid "[Install Linux yourself →](/install)"
+msgstr "[Linuxni o'zingiz o'rnating →](/install)"
+
+#: content/_index.md:36
+msgid ""
+"Would you like to help others keep their computer alive after "
+"Windows&nbsp;10?"
+msgstr ""
+"Windows&nbsp;10 dan keyin boshqalarga kompyuterlarini saqlab qolishlariga "
+"yordam berishni xohlaysizmi?"
+
+#: content/_index.md:40
+msgid "Sign up as repair collective"
+msgstr "Tuzatish jamoasi sifatida ro'yxatdan o'ting"
+
+#: content/_index.md:48
+msgid "**5 Reasons** to upgrade your old computer to Linux"
+msgstr "Eski kompyuteringizni Linuxga yangilash uchun **5 ta sabab**"
+
+#: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
+msgid ""
+"**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
+"of money, but several Linux operating systems are available for free. "
+"Software updates are also free, forever. You can of course show your support "
+"with donations!"
+msgstr ""
+"**Yangi uskuna yo‘q, litsenziya xarajatlari yo‘q**{{< br >}} Yangi noutbuk "
+"katta pul turadi, lekin bir nechta Linux operatsion tizimlari bepul mavjud. "
+"Dasturiy ta'minot yangilanishlari ham doimiy va bepul. Albatta, siz xayriya "
+"orqali qo‘llab-quvvatlashingiz mumkin!"
+
+#: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
+msgid ""
+"**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
+"This slows down your computer, lets companies spy on you, and increases your "
+"energy bills."
+msgstr ""
+"**Kengaytirilgan maxfiylik**{{< br >}} Windows ko'plab reklamalar va "
+"josuslik dasturlari bilan birga keladi. Bu sizning kompyuteringizni "
+"sekinlashtiradi, kompaniyalarga sizni josuslik qilishga imkon beradi va "
+"energiya to'lovlarini oshiradi."
+
+#: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
+msgid ""
+"**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
+"of carbon emissions over its lifecycle. Keeping a functioning device longer "
+"is a hugely effective way to reduce emissions. With a Linux operating system "
+"you can use your device longer."
+msgstr ""
+"**Sayyoramiz uchun foydali**{{< br >}} Kompyuter ishlab chiqarish uning "
+"hayoti davomidagi uglerod chiqindilarining 75+%ini tashkil qiladi. "
+"Ishlaydigan qurilmani uzoqroq saqlash - bu chiqindilarni kamaytirishning "
+"juda samarali usuli."
+
+#: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
+msgid ""
+"**Community & Professional Support**{{< br >}} There are local repair cafes "
+"and independent, professional services and computer shops available for "
+"providing you help. You can find support in online forums, too."
+msgstr ""
+"**Hamjamiyat yordami**{{< br >}} Agar kompyuteringiz bilan bog‘liq muammolar "
+"bo‘lsa, mahalliy ta’mirlash kafesi va mustaqil kompyuter do‘koni siz uchun. "
+"Siz hamjamiyat yordamini onlayn forumlarda topishingiz mumkin."
+
+#: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
+msgid ""
+"**Better User Control**{{< br >}} Linux grants you the four freedoms of "
+"software. You are free to use, study, share, and improve the program, for as "
+"long as you wish. You are in control of your device."
+msgstr ""
+"**Yaxshiroq foydalanuvchi nazorati**{{< br >}} Linux sizga dasturiy "
+"ta'minotning to'rtta erkinligini beradi. Siz xohlagancha dasturdan "
+"foydalanishingiz, o'rganishingiz, baham ko'rishingiz va yaxshilashingiz "
+"mumkin. Qurilmangizni siz nazorat qilasiz."
+
+#: content/_index.md:69
+msgid "Supporters"
+msgstr "Qo'llab-quvvatlovchilar"
+
+#: content/_index.md:71
+msgid "These organizations have joined us in support of the campaign."
+msgstr ""
+"Ushbu tashkilotlar kamapaniyani qo‘llab-quvvatlash uchun bizga qo‘shildi."
+
+#: content/_index.md:75
+msgid "Convinced?"
+msgstr "Ishondingizmi?"
+
+#: content/_index.md:77
+msgid ""
+"Then find your closest repair cafe or independent computer shop and enjoy "
+"your brand-new, old computer!"
+msgstr ""
+"Unda eng yaqin ta'mirlash kafesini yoki mustaqil kompyuter do'konini toping "
+"va yap-yangi, eski kompyuteringizdan zavqlaning!"
+
+#: content/_index.md:82
+msgid "Repair your old computer"
+msgstr "Eski kompyuteringizni ta'mirlang"
+
+#: content/contribute.md:0
+msgid "Contribute"
+msgstr "O'z hissangizni qo'shing"
+
+#: content/contribute.md:0
+msgid "Add a place or event"
+msgstr "Joy yoki tadbir qo‘shing"
+
+#: content/contribute.md:9
+msgid ""
+"When can I publish our repair café or independent computer shop at endof10."
+"org?"
+msgstr ""
+"Qachon endof10.org saytida ta'mirlash kafemiz yoki mustaqil kompyuter "
+"do'konimizni nashr qilishim mumkin?"
+
+#: content/contribute.md:11
+msgid "If you offer Linux help, you can add your location right now!"
+msgstr ""
+"Agar siz Linux yordamini taklif qilsangiz, joylashuvingizni hoziroq "
+"qo'shishingiz mumkin!"
+
+#: content/contribute.md:13
+msgid ""
+"A description of the information we need [for places](https://invent.kde.org/"
+"websites/endof10-org#places) and [for events](https://invent.kde.org/"
+"websites/endof10-org#events) can be found at the Git repository's README. "
+"Send the information by email to endof10 [at] lists.posteo.de. If you can, "
+"help us out by providing that information in JSON format."
+msgstr ""
+"Bizga kerak boʻlgan maʼlumotlarning tavsifini [joylar uchun](https://invent."
+"kde.org/websites/endof10-org#places) va [tadbirlar uchun](https://invent.kde."
+"org/websites/endof10-org#events) Git omborining README sahifasida "
+"topishingiz mumkin. Ma'lumotni elektron pochta orqali endof10 [at] lists."
+"posteo.de manziliga yuboring. Iloji bo'lsa, ushbu ma'lumotni JSON formatida "
+"taqdim etish orqali bizga yordam bering."
+
+#: content/contribute.md:20
+msgid ""
+"If you have the technical know-how, you can also make a [Merge Request]"
+"(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
+"the End Of 10 website's repository."
+msgstr ""
+"Agar texnik bilimga ega bo‘lsangiz, 10 ning tugashi veb-saytining "
+"repozitoriyasida o‘zingiz ham [Merge Request](https://invent.kde.org/"
+"websites/endof10-org/-/tree/master/data) yaratishingiz mumkin."
+
+#: content/contribute.md:24
+msgid "How can I get involved with the campaign?"
+msgstr "Kampaniyada qanday ishtirok etishim mumkin?"
+
+#: content/contribute.md:26
+msgid ""
+"There are many ways to get involved! Contact us so we can coordinate your "
+"efforts with ours."
+msgstr ""
+"Ishtirok etishning ko'plab usullari mavjud! Sizning sa'y-harakatlaringizni "
+"biz bilan muvofiqlashtirishimiz uchun biz bilan bog'laning."
+
+#: content/contribute.md:28
+msgid ""
+"Put repair cafes and independent computer shops offering Linux support in "
+"touch with us"
+msgstr ""
+"Biz bilan bog'laning, ta'mirlash kafelari va Linuxni qo'llab-quvvatlaydigan "
+"mustaqil kompyuter do'konlari oching"
+
+#: content/contribute.md:29
+msgid "Organize an installation event and let us know about it"
+msgstr "O'rnatish tadbirini tashkil qiling va bu haqda bizga xabar bering"
+
+#: content/contribute.md:30
+msgid "Design materials for new users such as guides, promotional flyers, etc."
+msgstr ""
+"Yangi foydalanuvchilar uchun qo‘llanmalar, reklama varaqalari va shunga "
+"o‘xshash materiallarni loyihalang."
+
+#: content/contribute.md:31
+msgid ""
+"Distribute materials in cafes, shops, universities, schools in your area"
+msgstr ""
+"O'zingizning hududingizdagi kafelar, do'konlar, universitetlar, maktablarda "
+"materiallarni tarqating"
+
+#: content/contribute.md:32
+msgid "Boost the campaign's online presence by sharing our social media posts"
+msgstr ""
+"Bizning ijtimoiy tarmoqlardagi postlarimizni ulashish orqali kampaniyaning "
+"onlayn faoliyatini kuchaytiring"
+
+#: content/contribute.md:33
+msgid "Translate the website (more below), campaign materials, etc."
+msgstr ""
+"Veb-saytni (quyida batafsilroq), kampaniya materiallarini va boshqalarni "
+"tarjima qiling."
+
+#: content/contribute.md:34
+msgid ""
+"Volunteer with FOSS communities participating in the campaign (improving "
+"documentation, software debugging, design)"
+msgstr ""
+"FOSS hamjamiyatlarida ko'ngilli sifatida ishtirok eting (hujjatlarni "
+"yaxshilash, dasturiy ta'minotni tuzatish, dizayn bilan shug‘ullanish)"
+
+#: content/contribute.md:36
+msgid "\\<your ideas\\>"
+msgstr "\\<sizning g‘oyalaringiz\\>"
+
+#: content/contribute.md:38
+msgid "Which communication platforms does the End Of 10 campaign use?"
+msgstr ""
+"''10 ning tugashi'' kampaniyasi qaysi aloqa platformalaridan foydalanadi?"
+
+#: content/contribute.md:40
+msgid ""
+"Write us at one of these public channels, introduce yourself, and let us "
+"know how you'd like to get involved:"
+msgstr ""
+"Bizga ushbu ommaviy kanallardan biriga yozing, o'zingizni tanishtiring va "
+"qanday ishtirok etishni xohlayotganingizni bizga xabar bering:"
+
+#: content/contribute.md:43
+msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
+msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
+
+#: content/contribute.md:44
+msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
+msgstr "Mailing list: https://lists.posteo.de/listinfo/endof10"
+
+#: content/contribute.md:46
+msgid "Is the campaign active on social media?"
+msgstr "Kampaniya ijtimoiy tarmoqlarda faolmi?"
+
+#: content/contribute.md:48
+msgid ""
+"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+"https://floss.social/@endof10"
+msgstr ""
+"Biz Fediverse-damiz! Mastodon akkauntimizni kuzatib boring va postlarimizni "
+"\"boost\" qiling: https://floss.social/@endof10"
+
+#: content/contribute.md:50
+msgid "How can I help with the translation of the endof10.org website?"
+msgstr "Endof10.org veb-saytini tarjima qilishda qanday yordam bera olaman?"
+
+#: content/contribute.md:52
+msgid ""
+"The website is hosted by KDE and follows the translation workflow used for "
+"all of KDE's websites."
+msgstr ""
+"Veb-sayt KDE tomonidan joylashtirilgan va barcha KDE veb-saytlari uchun "
+"ishlatiladigan tarjima qilish jarayoniga amal qiladi."
+
+#: content/contribute.md:55
+msgid "Find your language team: https://l10n.kde.org/."
+msgstr "Til jamoangizni toping: https://l10n.kde.org/."
+
+#: content/contribute.md:58
+msgid ""
+"Learn about the process: https://community.kde.org/Get_Involved/translation"
+msgstr ""
+"Jarayon haqida bilib oling: https://community.kde.org/Get_Involved/"
+"translation"
+
+#: content/contribute.md:61
+msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
+msgstr ""
+"Sizda allaqachon \"10 ning tugashi\" kampaniyasini reklama qiluvchi flayer/"
+"afisha bormi?"
+
+#: content/contribute.md:63
+msgid "You can find a leaflet in various languages here:"
+msgstr "Turli tillardagi varaqani bu yerda topishingiz mumkin:"
+
+#: content/contribute.md:65
+msgid ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
+msgstr ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
+
+#: content/contribute.md:67
+msgid "We are working on posters. Check here again soon."
+msgstr "Biz afishalar ustida ishlayapmiz. Tez orada yana tekshiring."
+
+#: content/contribute.md:69
+msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
+msgstr ""
+"Nima uchun \\<SEVIMLI DISTRONI KIRITISH\\> veb-saytda targ'ib qilinmaydi?"
+
+#: content/contribute.md:71
+msgid ""
+"The End Of 10 website and outreach are intentionally distro-agnostic. The "
+"goal is to speak as a big FOSS family. We want the campaign and activities "
+"to represent all of our communities."
+msgstr ""
+"\"10 ning tugashi\" sayti va targ‘iboti ataylab distroga bog‘lanmagan. "
+"Maqsad – katta FOSS oilasi sifatida gaplashishdir. Biz kampaniya va "
+"faoliyatlarimiz barcha hamjamiyatlarimizni ifodalashini xohlaymiz."
+
+#: content/contribute.md:73
+msgid ""
+"Does distro-agnostic mean FOSS communities cannot promote their own work?"
+msgstr ""
+"Distro-agnostic degani FOSS hamjamiyatlari o‘z ishlarini targ‘ib qila "
+"olmaydi deganimi?"
+
+#: content/contribute.md:75
+msgid ""
+"Individual FOSS communities are welcome to promote their own work in the "
+"context of the campaign, with two caveats: (i) it must be clear you are "
+"speaking for your community and not the campaign, and (ii) you must not "
+"speak negatively about the work of other communities."
+msgstr ""
+"Alohida FOSS hamjamiyatlari kampaniya kontekstida o'z ishlarini targ'ib "
+"qilishlari mumkin, ikkita ogohlantirish bilan: (i) siz kampaniya uchun emas, "
+"balki o'z jamoangiz nomidan gapirayotganingiz aniq bo'lishi kerak va (ii) "
+"boshqa hamjamiyatlar ishi haqida salbiy gapirmasligingiz kerak."
+
+#: content/contribute.md:77
+msgid ""
+"For example, one of the planned activities is a \"Lists of 10\" social media "
+"campaign with the hashtag `#EndOf10`. In this context:"
+msgstr ""
+"Masalan, rejalashtirilgan tadbirlardan biri `#EndOf10` xeshtegi bilan \"10 "
+"ning ro'yxatlari\" ijtimoiy media kampaniyasidir. Shu nuqtai nazardan:"
+
+#: content/contribute.md:79
+msgid ""
+"The official End Of 10 social media account remains as neutral as possible "
+"(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
+"distro."
+msgstr ""
+"Rasmiy End Of 10 ijtimoiy tarmoq hisobi imkon qadar neytral boʻlib qoladi "
+"(masalan, “Linux’ga oʻtish uchun 10 ta sabab”) va hech qanday maxsus distro "
+"tarqatishni targʻib qilmaydi."
+
+#: content/contribute.md:80
+msgid ""
+"Your community does outreach on social media with a \"10 reasons to switch "
+"to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
+"you promote your own work. However, it would be unacceptable to speak "
+"negatively about any other FOSS community's work."
+msgstr ""
+"Sizning hamjamiyatingiz ijtimoiy tarmoqlarda #EndOf10 xeshtegi bilan "
+"\"\\<LOYIHANGIZ\\> ga o‘tish uchun 10 sabab\" degan mavzuda targ‘ibot olib "
+"boradi. Bu sabablar ro‘yxatida o‘z ishingizni targ‘ib qilishingiz mumkin. "
+"Biroq, boshqa biror FOSS  hamjamiyatining ishini salbiy tarzda tilga olish "
+"mutlaqo maqbul emas."
+
+#: content/events/_index.md:0
+msgid "Upcoming Events"
+msgstr "Yaqqinlashib Kelayotgan Tadbirlar"
+
+#: content/events/_index.md:0
+msgid "Events"
+msgstr "Tadbirlar"
+
+#: content/events/_index.md:12
+#, fuzzy
+msgid ""
+"Here is a list of events where you can get help with Linux. You can also "
+"look for [places](/places/) that provide help more regularly. Please note "
+"that the information here is submitted by the organizers themselves and is "
+"not evaluated by the campaign. Responsibility for a device is with the "
+"owner. For corrections or concerns, please [contact us](https://endof10.org/"
+"contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
+msgstr ""
+"Bu yerda siz Linux bilan yordam olishingiz mumkin bo'lgan tadbirlar "
+"ro'yxati. Bundan tashqari, muntazam ravishda yordam beradigan [joylar](/"
+"joylar/) ni qidirib topishingiz mumkin. E'tibor bering, bu yerdagi "
+"ma'lumotlar tashkilotchilarning o'zlari tomonidan taqdim etiladi va "
+"kampaniya tomonidan baholanmaydi. Qurilma uchun javobgarlik egasida. "
+"Tuzatishlar yoki xavotirlar uchun [biz bilan bogʻlaning](https://endof10.org/"
+"contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
+
+#: content/events/_index.md:24
+msgid "Add your event"
+msgstr "Tadbiringizni qo'shing"
+
+#: content/install.md:0
+msgid "DIY Install Guide"
+msgstr "DIY o'rnatish uchun qo'llanma"
+
+#: content/install.md:0
+msgid "DIY Install"
+msgstr "DIY o'rnatish"
+
+#: content/install.md:9
+msgid ""
+"We recommend getting in-person support for the best experience. However, if "
+"you feel you're technically versed enough to do it yourself, here's a "
+"general guide with the three main steps needed to install Linux."
+msgstr ""
+"Eng yaxshi tajriba uchun biz yuzma-yuz yordam olishni tavsiya qilamiz. "
+"Biroq, agar siz o'zingizni texnik jihatdan yetarlicha tajribaga egaman deb "
+"hisoblaysiz va buni o‘zingiz bajarmoqchi bo‘lsangiz, Linux o‘rnatish uchun "
+"kerak bo‘ladigan uchta asosiy bosqichdan iborat umumiy qo‘llanmani taqdim "
+"etamiz."
+
+#: content/install.md:14
+msgid ""
+"Once you have picked a distribution, their website will have more detailed "
+"guides you can follow."
+msgstr ""
+"Biror distribusiyani tanlaganingizdan so‘ng, ularning rasmiy veb-saytida siz "
+"amal qilishingiz mumkin bo‘lgan batafsil qo‘llanmalar bo‘ladi."
+
+#: content/install.md:19
+msgid ""
+"Before you start, make sure to back up any important data from the computer "
+"you're about to reinstall!"
+msgstr ""
+"Ishni boshlashdan oldin, qayta o'rnatmoqchi bo'lgan kompyuteringizdagi "
+"barcha muhim ma'lumotlarning zaxira nusxasini yaratganingizga ishonch hosil "
+"qiling!"
+
+#: content/install.md:24
+msgid ""
+"**Download a new OS**{{< br >}} Download the operating system you want to "
+"install. Search for Linux distributions for beginners to get some "
+"suggestions."
+msgstr ""
+"**Yangi operatsion tizimni yuklab oling**{{< br >}} Oʻrnatmoqchi boʻlgan "
+"operatsion tizimni yuklab oling. Yangi boshlanuvchilar uchun ba'zi "
+"takliflarni olish uchun Linux distributivlarini qidiring."
+
+#: content/install.md:27
+#, fuzzy
+msgid ""
+"**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
+"using a standard tool, such as Rufus. This will overwrite all data on the "
+"USB stick, so make sure to back up the files you want to keep. {{< "
+"buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target="
+"\"_blank\" >}}Get Rufus{{< /buttonLink >}}"
+msgstr ""
+"**USB kalitiga ko‘chirish**{{< br >}} Rufus kabi standart asbob yordamida "
+"operatsion tizimni USB flesh-diskga o‘rnating. Bu USB flesh-diskidagi barcha "
+"ma'lumotlarni qayta yozadi, shuning uchun saqlamoqchi bo'lgan fayllarni "
+"zaxiralashni unutmang. {{< br >}} {{< buttonLink href=\"https://rufus.ie/en/"
+"\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Rufusni olish →{{< /"
+"buttonLink >}}"
+
+#: content/install.md:32
+msgid ""
+"**Boot and install on your computer**{{< br >}} Boot your computer from your "
+"USB stick. You will need to know the correct keyboard combination "
+"beforehand. At this point you will overwrite all data on the computer, so "
+"have a back up of the files you want to keep. Follow the instructions, and "
+"voilà! Welcome to your new, old computer!"
+msgstr ""
+"**Kompyuteringizni yuklang va oʻrnating**{{< br >}} Kompyuteringizni USB "
+"fleshkadan yuklang. Buning uchun siz to'g'ri klaviatura tugmalari "
+"kombinatsiyasini oldindan bilishingiz kerak bo‘ladi. Bu bosqichda "
+"kompyuterdagi barcha ma’lumotlar o‘chiriladi, shuning uchun saqlamoqchi "
+"bo‘lgan fayllaringizning zaxira nusxasini olib qo‘ying. Ko‘rsatmalarga amal "
+"qiling, va voilà! Yangi, eski kompyuteringizga xush kelibsiz!"
+
+#: content/places/_index.md:0
+msgid "Find Linux Support"
+msgstr "Linux yordamini toping"
+
+#: content/places/_index.md:0
+msgid "Places"
+msgstr "Joylar"
+
+#: content/places/_index.md:12
+msgid ""
+"Here is a list of repair cafes, independent shops, organizations, groups, "
+"and collectives where you can get help with Linux on a regular basis. Please "
+"note that the information here is submitted by the organizations themselves "
+"and is not evaluated by the campaign. Responsibility for a device is with "
+"the owner. For corrections or concerns, please [contact us](https://endof10."
+"org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
+"use)."
+msgstr ""
+"Bu yerda siz muntazam ravishda Linux bilan yordam olishingiz mumkin bo'lgan "
+"ta'mirlash kafelari, mustaqil do'konlar, tashkilotlar, guruhlar va jamoalar "
+"ro'yxati. E'tibor bering, bu yerdagi ma'lumotlar tashkilotlarning o'zlari "
+"tomonidan taqdim etiladi va kampaniya tomonidan baholanmaydi. Qurilma uchun "
+"uning egasi javobgar. Tuzatishlar yoki xavotirlar uchun [biz bilan "
+"bogʻlaning](https://endof10.org/contribute/#which-communication-platforms-"
+"does-the-end-of-10-campaign-use)."
+
+#: content/places/_index.md:22
+msgid "Add your repair collective or other place"
+msgstr "Ta'mirlash jamoangizni yoki boshqa joyni qo'shing"
+
+#: content/press/2025-05-28-press-release/index.md:0
+msgid "The end (of Windows 10) is nigh!"
+msgstr "(Windows 10 ning) Oxiri yaqin!"
+
+#: content/press/2025-05-28-press-release/index.md:6
+msgid ""
+"*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
+"and bringing Linux to Windows 10 users!*"
+msgstr ""
+"*Bugun biz “10 ning tugashi” ([endof10.org](https://endof10.org/))ni ishga "
+"tushirmoqdamiz va Linuxni Windows 10 foydalanuvchilariga yetkazamiz!*"
+
+#: content/press/2025-05-28-press-release/index.md:8
+msgid ""
+"On 14 October 2025, Microsoft will end support for Windows 10. Microsoft "
+"will no longer provide updates for the system and this will turn an "
+"estimated 200 to 400 million laptops and computers worldwide into security "
+"risks and heavily polluting e-waste."
+msgstr ""
+"2025-yil 14-oktabrda Microsoft Windows 10-ni qo‘llab-quvvatlashni "
+"to‘xtatadi. Microsoft endi tizim uchun yangilanishlarni taqdim etmaydi va bu "
+"butun dunyo bo‘ylab taxminan 200 dan 400 milliongacha noutbuk va "
+"kompyuterlarni xavfsizlik xavfiga va kuchli ifloslantiruvchi elektron "
+"chiqindilarga aylantiradi."
+
+#: content/press/2025-05-28-press-release/index.md:10
+msgid "Yours may be one of them."
+msgstr "Sizniki ulardan biri bo'lishi mumkin."
+
+#: content/press/2025-05-28-press-release/index.md:12
+msgid "<!--more-->\n"
+msgstr "<!--batafsil-->\n"
+
+#: content/press/2025-05-28-press-release/index.md:14
+msgid ""
+"But what if you could make your current computer fast and secure again so "
+"you can continue to use it? There is an alternative to Windows, one that is "
+"free, receives regular updates and works on nearly all devices, from most "
+"smartphones and routers, to supercomputers that predict the weather and "
+"robots on Mars."
+msgstr ""
+"Agar siz hozirgi kompyuteringizdan foydalanishda davom etishingiz uchun uni "
+"yana tez va xavfsiz holatga keltirsangiz olsangizchi? Windows-ga muqobil "
+"bo'lib, u bepul, muntazam yangilanishlarni oladi va deyarli barcha "
+"qurilmalarda ishlaydi, aksariyat smartfon va routerlardan tortib, Marsdagi "
+"ob-havo va robotlarni bashorat qiluvchi superkompyuterlargacha."
+
+#: content/press/2025-05-28-press-release/index.md:16
+msgid ""
+"Yes, it's Linux. Linux is extremely flexible and adaptable, and it can work "
+"for you too. Linux can run smoothly on your latest laptop and on a machine "
+"from 10-20 years ago."
+msgstr ""
+"Ha, bu Linux. Linux juda moslashuvchan va moslashuvchan va u siz uchun ham "
+"ishlashi mumkin. Linux eng so'nggi noutbukingizda va 10-20 yil oldingi "
+"mashinada muammosiz ishlay oladi."
+
+#: content/press/2025-05-28-press-release/index.md:18
+msgid ""
+"The cheapest and most environmentally-friendly computer is the one you "
+"already own."
+msgstr ""
+"Eng arzon va eng ekologik toza kompyuter bu sizda mavjud bo'lgan "
+"kompyuterdir."
+
+#: content/press/2025-05-28-press-release/index.md:20
+msgid ""
+"Installing a new operating system may sound difficult, but the community "
+"behind the \"End Of 10\" is here to help! In towns and cities around the "
+"globe, there are people and places ready to lend you a hand or even install "
+"Linux for you. Many more helper groups get added every day."
+msgstr ""
+"Yangi operatsion tizimni oʻrnatish qiyin boʻlib tuyulishi mumkin, ammo “10 "
+"ning tugashi” jamoasi yordam berish uchun shu yerda! Dunyo bo'ylab shahar va "
+"shaharchalarda sizga yordam berishga yoki hatto Linuxni o'rnatishga tayyor "
+"odamlar va joylar bor. Har kuni yana ko'plab yordamchi guruhlar qo'shiladi."
+
+#: content/press/2025-05-28-press-release/index.md:22
+msgid "Find help near you at our website:"
+msgstr "Bizning veb-saytimizda sizga yaqin bo'lgan yordamni toping:"
+
+#: content/press/2025-05-28-press-release/index.md:24
+msgid "https://endof10.org/"
+msgstr "https://endof10.org/"
+
+#: content/press/2025-05-28-press-release/index.md:26
+msgid "Why can't I just migrate my current machine to Windows 11?"
+msgstr "Nega men hozirgi mashinamni Windows 11 ga o'tkaza olmayman?"
+
+#: content/press/2025-05-28-press-release/index.md:28
+msgid ""
+"Because there is a good chance it won't meet the system requirements for "
+"Windows 11. There are several reasons for this, but one of the most "
+"questionable is that many devices are being rejected for not having a modern "
+"security module. From a technical standpoint, that’s hard to justify."
+msgstr ""
+"Chunki u Windows 11 uchun tizim talablariga javob bermasligi ehtimoli katta. "
+"Buning bir qancha sabablari bor, lekin eng shubhalilaridan biri shundaki, "
+"ko‘plab qurilmalar zamonaviy xavfsizlik moduliga ega bo‘lmagani uchun rad "
+"etilmoqda. Texnik nuqtai nazardan, buni oqlash qiyin."
+
+#: content/press/2025-05-28-press-release/index.md:30
+msgid ""
+"Ironically, it just so happens that 14 October is also \"[International E-"
+"Waste Day](https://weee-forum.org/iewd-about/)\". Shortly after follows "
+"\"[International Repair Day](https://openrepair.org/international-repair-"
+"day/)\" on 18 October. You can't make these things up!"
+msgstr ""
+"Ajablanarlisi shundaki, 14 oktyabr, shuningdek, \"[Xalqaro elektron "
+"chiqindilar kuni](https://weee-forum.org/iewd-about/)\". Ko'p o'tmay, 18 "
+"oktyabrda \"[Xalqaro ta'mirlash kuni](https://openrepair.org/international-"
+"repair-day/)\". Siz bu narsalarni uydira olmaysiz!"
+
+#: content/press/2025-05-28-press-release/index.md:32
+msgid ""
+"But Microsoft really wants Windows 10 users to buy new hardware. In fact, "
+"the company has [pushed full-screen notifications](https://arstechnica.com/"
+"gadgets/2024/11/microsoft-pushes-full-screen-ads-for-copilot-pcs-on-"
+"windows-10-users/) onto users' screens encouraging them to do just that — "
+"even for computers that are able to upgrade to Windows 11. This means "
+"manufacturing and transporting hundreds of millions of new devices, and this "
+"is perhaps the biggest waste of all. Hardware production alone consumes "
+"copious amounts of energy and has a disproportionate carbon footprint, all "
+"of which is for absolutely nothing when a working device lands in the bin."
+msgstr ""
+"Ammo Microsoft haqiqatan ham Windows 10 foydalanuvchilari yangi apparat "
+"sotib olishlarini xohlaydi. Haqiqatan ham, kompaniya [to'liq ekranli "
+"bildirishnomalarni] (https://arstechnica.com/gadgets/2024/11/microsoft-"
+"pushes-full-screen-ads-for-copilot-pcs-on-windows-10-users/) "
+"foydalanuvchilarning ekranlariga ularni xuddi shunday qilishga undadi - "
+"hatto Windows-ni yangilash uchun ham. Bu degani yuzlab millionlab yangi "
+"qurilmalarni tashish va bu, ehtimol, eng katta isrofgarchilikdir. Uskuna "
+"ishlab chiqarishning o'zi juda ko'p energiya sarflaydi va nomutanosib "
+"uglerod iziga ega, bularning barchasi ishlaydigan qurilma axlat qutisiga "
+"tushganda mutlaqo hech narsa emas."
+
+#: content/press/2025-05-28-press-release/index.md:34
+msgid ""
+"On the other hand, when you choose Linux, you get everything you could ever "
+"want for daily use, and the same machine can be working for decades. Whether "
+"you need to work, run a company, stay connected, or relax, the software "
+"shipped with Linux is often beautiful, blazing fast, easy to use, and always "
+"under your control. Most concerns about Linux are now outdated or unfounded "
+"and your system will remain secure well beyond the end of Windows 10 date at "
+"no cost."
+msgstr ""
+"Boshqa tomondan, siz Linuxni tanlaganingizda, siz kundalik foydalanish uchun "
+"xohlagan hamma narsani olasiz va bir xil mashina o'nlab yillar davomida "
+"ishlashi mumkin. Ishlashingiz, kompaniyani boshqarishingiz, aloqada "
+"bo'lishingiz yoki dam olishingiz kerak bo'ladimi, Linux bilan ta'minlangan "
+"dasturiy ta'minot ko'pincha chiroyli, tez, ishlatish uchun qulay va har doim "
+"sizning nazoratingiz ostidadir. Linux bilan bog'liq ko'plab xavotirlar endi "
+"eskirgan yoki asossiz va tizimingiz Windows 10 ning oxiridan keyin ham "
+"xavfsiz bo'lib qoladi."
+
+#: content/press/2025-05-28-press-release/index.md:36
+msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
+msgstr ""
+"10 ning oxiri kampaniyasi Linux-ga yangilash uchun 5 ta sababni aniqladi:"
+
+#: content/press/2025-05-28-press-release/index.md:57
+msgid ""
+"If you're a gamer, you might be wondering: Can I still play my games on "
+"Linux? Yes, you can, and it has never been easier! Thousands of popular AAA "
+"games now run seamlessly on Linux and, in many cases, performance is equal "
+"to or even better than on Windows, especially on older hardware."
+msgstr ""
+"Agar siz o‘yinchi bo‘lsangiz, shunday savol tug‘ilishi mumkin: “Linuxda "
+"o‘yinlarimni o‘ynashim mumkinmi?” Ha, mumkin, va hozir bu har qachongidan "
+"ham osonroq! Minglab mashhur AAA o'yinlari endi Linuxda uzluksiz ishlaydi va "
+"ko'p hollarda unumdorlik Windows bilan teng yoki undan ham yaxshiroq, "
+"ayniqsa eski qurilmalarda."
+
+#: content/press/2025-05-28-press-release/index.md:59
+msgid ""
+"There is a growing list of Free & Open Source Software and repair "
+"organizations supporting the campaign, including:"
+msgstr ""
+"Kampaniyani qo'llab-quvvatlovchi bepul va ochiq kodli dasturiy ta'minot va "
+"ta'mirlash tashkilotlarining ro'yxati ortib bormoqda, jumladan:"
+
+#: content/press/2025-05-28-press-release/index.md:61
+msgid "anstiftung"
+msgstr "anstiftung"
+
+#: content/press/2025-05-28-press-release/index.md:62
+msgid "Associazione LibreItalia"
+msgstr "Associazione LibreItalia"
+
+#: content/press/2025-05-28-press-release/index.md:63
+msgid "Computertruhe e.V."
+msgstr "Computertruhe e.V."
+
+#: content/press/2025-05-28-press-release/index.md:64
+msgid "Debian"
+msgstr "Debian"
+
+#: content/press/2025-05-28-press-release/index.md:65
+msgid "/e/ Foundation"
+msgstr "/e/ Foundation"
+
+#: content/press/2025-05-28-press-release/index.md:66
+msgid "EU OS"
+msgstr "EU OS"
+
+#: content/press/2025-05-28-press-release/index.md:67
+msgid "FOSS United Foundation"
+msgstr "FOSS United Foundation"
+
+#: content/press/2025-05-28-press-release/index.md:68
+msgid "Free Software Foundation Europe"
+msgstr "Free Software Foundation Europe"
+
+#: content/press/2025-05-28-press-release/index.md:69
+msgid "GNOME Foundation"
+msgstr "GNOME Foundation"
+
+#: content/press/2025-05-28-press-release/index.md:70
+msgid "iFixit"
+msgstr "iFixit"
+
+#: content/press/2025-05-28-press-release/index.md:71
+msgid "Italian Linux Society"
+msgstr "Italian Linux Society"
+
+#: content/press/2025-05-28-press-release/index.md:72
+msgid "KDE e.V."
+msgstr "KDE e.V."
+
+#: content/press/2025-05-28-press-release/index.md:73
+msgid "KDE España"
+msgstr "KDE España"
+
+#: content/press/2025-05-28-press-release/index.md:74
+msgid "Kubuntu Focus"
+msgstr "Kubuntu Focus"
+
+#: content/press/2025-05-28-press-release/index.md:75
+msgid "Nextcloud"
+msgstr "Nextcloud"
+
+#: content/press/2025-05-28-press-release/index.md:76
+msgid "openSUSE"
+msgstr "openSUSE"
+
+#: content/press/2025-05-28-press-release/index.md:77
+msgid "Open Source Initiative"
+msgstr "Open Source Initiative"
+
+#: content/press/2025-05-28-press-release/index.md:78
+msgid "Repair Cafe International"
+msgstr "Repair Cafe International"
+
+#: content/press/2025-05-28-press-release/index.md:79
+msgid "Right To Repair Europe"
+msgstr "Right To Repair Europe"
+
+#: content/press/2025-05-28-press-release/index.md:80
+msgid "Runder Tisch Reparatur"
+msgstr "Runder Tisch Reparatur"
+
+#: content/press/2025-05-28-press-release/index.md:81
+msgid "Software Freedom Conservancy"
+msgstr "Software Freedom Conservancy"
+
+#: content/press/2025-05-28-press-release/index.md:82
+#, fuzzy
+msgid "The Document Foundation"
+msgstr "The Document Foundation"
+
+#: content/press/2025-05-28-press-release/index.md:83
+msgid "Zorin OS"
+msgstr "Zorin OS"
+
+#: content/press/2025-05-28-press-release/index.md:85
+msgid ""
+"The End Of 10 campaign started in November 2024 at the South Tyrol Free "
+"Software Conference and has been attracting many new contributors since. "
+"This campaign is made possible by the enthusiastic contributions of a "
+"dedicated team. Learn more about the team at:"
+msgstr ""
+"10-ning oxiri kampaniyasi 2024-yil noyabr oyida South Tyrol Free Software "
+"Conference da boshlandi va shu vaqtdan beri ko‘plab yangi ishtirokchilarni "
+"jalb qilmoqda. Ushbu kampaniya fidoyi jamoaning g'ayratli hissasi tufayli "
+"amalga oshirildi. Jamoa haqida ko'proq ma'lumot oling:"
+
+#: content/press/2025-05-28-press-release/index.md:87
+msgid "https://endof10.org/team/"
+msgstr "https://endof10.org/team/"
+
+#: content/press/2025-05-28-press-release/index.md:89
+msgid ""
+"And what if you already purchased a new computer with Windows pre-installed "
+"but want to install Linux on it instead? If you prefer using Linux or "
+"another OS, you still pay for Windows, even if you don’t use it. That’s "
+"unfair and often non-transparent. Refund4Freedom is an initiative from the "
+"Free Software Foundation Europe that defends consumers' right to choose "
+"their operating system and get refunds for unused pre-installed software — "
+"especially Microsoft Windows — on new computers. The Refund4Freedom campaign "
+"launches 29 May to help users get refunds for software they don't want. The "
+"initiative focuses first on the Italian market, but will be extended to "
+"other locations in the near future. Learn more here:"
+msgstr ""
+"Agar siz allaqachon Windows o'rnatilgan yangi kompyuterni sotib olgan "
+"bo'lsangiz, lekin uning o'rniga Linuxni o'rnatmoqchi bo'lsangiz-chi? Agar "
+"siz Linux yoki boshqa operatsion tizimdan foydalanishni afzal ko'rsangiz, "
+"undan foydalanmasangiz ham, Windows uchun pul to'laysiz. Bu adolatsiz va "
+"ko'pincha shaffof emas. Refund4Freedom – Yevropa Free Software Foundation "
+"tashabbusi bo‘lib, u iste’molchilarning o‘z operatsion tizimini tanlash va "
+"foydalanilmagan, avvaldan o‘rnatilgan dasturiy ta’minot, ayniqsa, Microsoft "
+"Windows, yangi kompyuterlarda to‘lovni qaytarish huquqini himoya qiladi. "
+"Refund4Freedom kampaniyasi foydalanuvchilarga o'zlari istamagan dasturiy "
+"ta'minot uchun to'lovlarni qaytarishga yordam berish uchun 29-may kuni "
+"boshlanadi. Tashabbus birinchi navbatda Italiya bozoriga qaratilgan, ammo "
+"yaqin kelajakda boshqa joylarga ham kengaytiriladi. Batafsil bu yerda:"
+
+#: content/press/2025-05-28-press-release/index.md:91
+msgid "https://refund4freedom.org/"
+msgstr "https://refund4freedom.org/"
+
+#: content/press/2025-05-28-press-release/index.md:93
+#, fuzzy
+msgid ""
+"Want future hardware to allow you to install any software you want? It's "
+"your hardware, after all! Device Neutrality, an initiative also from the "
+"Free Software Foundation Europe, aims to enable end-users to bypass "
+"gatekeepers to have a non-discriminatory use of software, including Free & "
+"Open Source Software, on their devices. Learn more here:"
+msgstr ""
+"Kelajakda kerakli dasturiy ta'minotni o'rnatishga ruxsat berishni "
+"xohlaysizmi? Axir bu sizning apparatingiz! “Device Neutrality”, shuningdek, "
+"Yevropa Free Software Foundation tashabbusi bilan yakuniy foydalanuvchilarga "
+"oʻz qurilmalarida dasturiy taʼminotdan, jumladan, bepul va ochiq kodli "
+"dasturiy taʼminotdan kamsitmasdan foydalanish uchun darvozabonlarni chetlab "
+"oʻtishga imkon yaratishga qaratilgan. Batafsil bu yerda:"
+
+#: content/press/2025-05-28-press-release/index.md:95
+msgid "https://fsfe.org/activities/deviceneutrality/index"
+msgstr "https://fsfe.org/activities/deviceneutrality/index"
+
+#: content/team.md:0
+msgid "Team behind End of 10"
+msgstr "10 ning tugashi ortidagi jamoa"
+
+#: content/team.md:0
+msgid "Team"
+msgstr "Jamoa"
+
+#: content/team.md:9
+msgid ""
+"This campaign has been made possible by the enthusiastic contributions of "
+"the following people (listed in alphabetical order by last name):"
+msgstr ""
+"Ushbu kampaniya quyidagi odamlarning (familiyasi bo'yicha alifbo tartibida "
+"sanab o'tilgan) g'ayratli hissalari tufayli amalga oshirildi:"
+
+#: content/team.md:11
+msgid "Øjvind Fritjof Arnfred (Danish Translation)"
+msgstr "Øjvind Fritjof Arnfred (Daniya tarjima)"
+
+#: content/team.md:12
+msgid "Albert Astals Cid (Translation)"
+msgstr "Albert Astals Cid (Tarjima)"
+
+#: content/team.md:13
+msgid "Tobias Bernard (GNOME Design Team)"
+msgstr "Tobias Bernard (GNOME Dizayn Jamoasi)"
+
+#: content/team.md:14
+msgid "Xavier Besnard (French Translation)"
+msgstr "Xavier Besnard (Fransuzcha tarjima)"
+
+#: content/team.md:15
+msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
+
+#: content/team.md:16
+msgid "Tobias Diekershoff (Outreach Events)"
+msgstr "Tobias Diekershoff (Targ'ibot Tadbirlari)"
+
+#: content/team.md:17
+msgid "Nico Düsing (Web Development)"
+msgstr "Niko Düsing (Veb dasturlash)"
+
+#: content/team.md:18
+msgid "Finnjan Hofmann (Places/Events)"
+msgstr "Finnjan Hofmann (Joylar/Tadbirlar)"
+
+#: content/team.md:19
+msgid "Matjaž Jeran (Slovenian Translation)"
+msgstr "Matjaž Jeran (Slovencha tarjima)"
+
+#: content/team.md:20
+msgid "Jannick Kremer (German Translation)"
+msgstr "Jannik Kremer (Nemischa tarjima)"
+
+#: content/team.md:21
+#, fuzzy
+msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
+msgstr "Bettina Louis (Targ'ibot, Tadbirlar, Lifelong learning)"
+
+#: content/team.md:22
+msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
+msgstr "Xarald Reingruber (Ta’mirlash kafesi va FOSS qo‘llab-quvvatlovchisi)"
+
+#: content/team.md:23
+msgid "Bernard Sadaka (Outreach)"
+msgstr "Bernard Sadaka (Targ'ibot)"
+
+#: content/team.md:24
+#, fuzzy
+msgid "Gernot Schiller (Campaign Support)"
+msgstr "_Yordam savollari"
+
+#: content/team.md:25
+msgid "Carl Schwan (Web Development)"
+msgstr "Carl Schwan (Veb-dasturlash)"
+
+#: content/team.md:26
+#, fuzzy
+msgid "Carolina Silva Rode (Outreach Latin America)"
+msgstr "Carolina Silva Rode (Targ'ibot Lotin Amerikasi)"
+
+#: content/team.md:27
+msgid "Nicole Teale (KDE's Opt Green)"
+msgstr "Nicole Teale (KDE's Opt Green)"
+
+#: content/team.md:28
+msgid "Geoffrey Teale (Website)"
+msgstr "Geoffrey Teale (Veb-sayt)"
+
+#: content/team.md:29
+msgid "Gerardo Zamudio (Outreach)"
+msgstr "Gerardo Zamudio (Targ'ibot)"
+
+#: content/team.md:30
+msgid "KDE Translation Teams"
+msgstr "KDE tarjimon guruhlari"
+
+#: content/team.md:31
+msgid "*and many more!*"
+msgstr "*va yana ko‘plab boshqalar!*"
+
+#: content/team.md:33
+msgid ""
+"Have you contributed to the project but your name is missing from this page? "
+"Contact the End Of 10 team, include a link to confirm your contributions, "
+"and we will update it as soon as we can!"
+msgstr ""
+"Siz loyihaga o'z hissangizni qo'shgansiz, lekin sizning ismingiz bu sahifada "
+"yo'q? End Of 10 jamoasi bilan bog'laning, o'z hissalaringizni tasdiqlash "
+"uchun havolani qo'shing va biz uni imkon qadar tezroq yangilaymiz!"
+
+#: i18n/en.yaml:0
+msgid "Languages"
+msgstr "Tillar"
+
+#: i18n/en.yaml:0
+msgid "Website"
+msgstr "Web-sahifa"
+
+#: i18n/en.yaml:0
+msgid "Telephone"
+msgstr "Telefon"
+
+#: i18n/en.yaml:0
+msgid "Email"
+msgstr "Email"
+
+#: i18n/en.yaml:0
+msgid "costs"
+msgstr "xarajatlar"
+
+#: i18n/en.yaml:0
+msgid "offline"
+msgstr "oflayn"
+
+#: i18n/en.yaml:0
+msgid "online"
+msgstr "onlayn"
+
+#: i18n/en.yaml:0
+msgid "online or offline"
+msgstr "onlayn yoki oflayn"
+
+#: i18n/en.yaml:0
+#, fuzzy
+msgid "opening hours: "
+msgstr "ochilish vaqti: "
+
+#: i18n/en.yaml:0
+msgid "The event starts at {{ . }}."
+msgstr "Tadbir {{ . }} da boshlanadi."
+
+#: i18n/en.yaml:0
+msgid "The event ends at {{ . }}."
+msgstr "Tadbir {{ . }} da tugaydi."
+
+#: i18n/en.yaml:0
+msgid "Load Map"
+msgstr "Xaritani yuklash"
+
+#: i18n/en.yaml:0
+msgid "Hide Map"
+msgstr "Xaritani yashirish"
+
+#: i18n/en.yaml:0
+msgid ""
+"This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
+"osmfoundation.org/wiki/Privacy_Policy) of their server."
+msgstr ""
+"Ushbu xarita OpenStreetMap tomonidan taqdim etilgan, ularning serverining "
+"[Maxfiylik siyosatiga](https://osmfoundation.org/wiki/Privacy_Policy) qarang."
+
+#: i18n/en.yaml:0
+msgid "End of 10 website content"
+msgstr "10 ning tugashi veb-sayti kontenti"
+
+#: i18n/en.yaml:0
+msgid "is licensed under"
+msgstr "ostida litsenziyalangan"
+
+#: i18n/en.yaml:0
+#, fuzzy
+msgid ""
+" Thanks to KDE for supporting the project by hosting the website and "
+"providing the infrastructure. You can contact the [KDE Webmasters](mailto:"
+"kde-www@kde.org) (public mailing list) or see the [Privacy Policy](https://"
+"kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
+"whatiskde/impressum/) for more information."
+msgstr ""
+" Veb-saytni joylashtirish va infratuzilmani taqdim etish orqali loyihani "
+"qo'llab-quvvatlagani uchun KDE ga rahmat. Qoʻshimcha maʼlumot uchun [KDE "
+"Webmasters](mailto:kde-www@kde.org) (ommaviy pochta roʻyxati) bilan "
+"bogʻlanishingiz yoki [Maxfiylik siyosati](https://kde.org/privacypolicy/) va "
+"[Huquqiy eslatmalar](https://kde.org/community/whatiskde/impressum/) bilan "
+"bogʻlanishingiz mumkin."
+
+#: i18n/en.yaml:0
+msgid "Search…"
+msgstr "Qidiruv..."
+
+#: i18n/en.yaml:0
+msgid "Read more"
+msgstr "Batafsil o'qish"
+
+#: i18n/en.yaml:0
+msgid "Publication time"
+msgstr "Nashr vaqti"
+
+#: i18n/en.yaml:0
+msgid "FRESH NEW<br>SOFTWARE"
+msgstr "YAP YANGI<br>DASTUR"
+
+#: i18n/en.yaml:0
+msgid "YOUR OLD<br>COMPUTER"
+msgstr "ESKI<br>KOMPYUTERINGIZ"

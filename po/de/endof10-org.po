@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-05-26 22:29+0200\n"
+"PO-Revision-Date: 2025-06-11 22:05+0200\n"
 "Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -159,6 +159,8 @@ msgstr "Unterstützer"
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the campaign."
 msgstr ""
+"Diese Organisationen haben sich uns angeschlossen, um die Kampagne zu "
+"unterstützen."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -442,6 +444,13 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
+"Hier ist eine Liste von Veranstaltungen, wo Sie Unterstützung für Linux "
+"erhalten. Sie können auch nach [Orten](/places/) schauen, welche regelmäßig "
+"Hilfe anbieten. Bitte beachten Sie, dass diese Informationen von den "
+"Organisatoren selbst bereitgestellt und nicht von der Kampagne überprüft "
+"werden. Die Verantwortung für ein Gerät liegt beim Besitzer. [Kontaktieren "
+"Sie uns](https://endof10.org/de/contribute/#welche-kommunikationsplattformen-"
+"nutzt-die-kampagne-end-of-10) bitte für Korrekturen und bei Problemen."
 
 #: content/events/_index.md:24
 msgid "Add your event"
@@ -555,7 +564,7 @@ msgstr "Fügen Sie Ihr Repair Café oder anderen Ort hinzu"
 
 #: content/press/2025-05-28-press-release/index.md:0
 msgid "The end (of Windows 10) is nigh!"
-msgstr ""
+msgstr "Das Ende (von Windows 10) ist nah!"
 
 #: content/press/2025-05-28-press-release/index.md:6
 msgid ""
@@ -750,7 +759,7 @@ msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Computertruhe e.V."
-msgstr ""
+msgstr "Computertruhe e.V."
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
@@ -770,7 +779,7 @@ msgstr "FOSS United Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "Free Software Foundation Europe"
-msgstr ""
+msgstr "Free Software Foundation Europe"
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "GNOME Foundation"
@@ -861,6 +870,18 @@ msgid ""
 "initiative focuses first on the Italian market, but will be extended to "
 "other locations in the near future. Learn more here:"
 msgstr ""
+"Und was wenn Sie bereits einen neuen Computer mit vorinstalliertem Windows "
+"gekauft haben, aber stattdessen gerne Linux installieren würden? Falls Sie "
+"Linux oder ein anderes Betriebssystem bevorzugen, bezahlen Sie trotzdem für "
+"Windows, selbst wenn Sie es nicht verwenden. Das ist unfair und häufig nicht "
+"transparent. „Refund4Freedom“ ist eine Initiative der Free Software "
+"Foundation Europe, die das Recht von Nutzern schützt, ihr Betriebssystem zu "
+"wählen und eine Erstattung für ungenutzte, auf neuen Computern "
+"vorinstallierte Software zu erhalten — insbesondere Microsoft Windows. Die "
+"Refund4Freedom-Kampagne startet am 29. Mai um Nutzern zu helfen, "
+"Erstattungen für nicht verwendete Software zu erhalten. Die Initiative "
+"konzentriert sich vorerst auf den italienischen Markt, wird aber in naher "
+"Zukunft auf andere Standorte ausgeweitet. Hier erfahren Sie mehr:"
 
 #: content/press/2025-05-28-press-release/index.md:91
 msgid "https://refund4freedom.org/"
@@ -874,6 +895,12 @@ msgid ""
 "gatekeepers to have a non-discriminatory use of software, including Free & "
 "Open Source Software, on their devices. Learn more here:"
 msgstr ""
+"Möchten Sie, dass Sie auf Ihrer zukünftigen Hardware jede beliebige Software "
+"installieren können? Es ist immerhin Ihre Hardware! „Device Neutrality“, "
+"ebenfalls eine Initiative der Free Software Foundation Europe, soll es "
+"Endnutzern ermöglichen, Gatekeeper zu umgehen und ihre Software — "
+"einschließlich freier & Open-Source Software — auf uneingeschränkte Weise "
+"auf ihren Geräten zu verwenden. Hier erfahren Sie mehr:"
 
 #: content/press/2025-05-28-press-release/index.md:95
 msgid "https://fsfe.org/activities/deviceneutrality/index"
@@ -925,7 +952,7 @@ msgstr "Nico Düsing (Webentwicklung)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "Finnjan Hofmann (Orte/Veranstaltungen)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
@@ -950,7 +977,7 @@ msgstr "Bernard Sadaka (Öffentlichkeitsarbeit)"
 
 #: content/team.md:24
 msgid "Gernot Schiller (Campaign Support)"
-msgstr ""
+msgstr "Gernot Schiller (Kampagnenunterstützung)"
 
 #: content/team.md:25
 msgid "Carl Schwan (Web Development)"
@@ -1085,11 +1112,11 @@ msgstr "Veröffentlichungszeitpunkt"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr ""
+msgstr "FRISCHE NEUE<br>SOFTWARE"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
-msgstr ""
+msgstr "IHR ALTER<br>COMPUTER"
 
 #, fuzzy
 #~| msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
