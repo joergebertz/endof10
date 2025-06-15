@@ -2116,6 +2116,21 @@
     "estimatedCost": "Offerta libera"
   },
   {
+    "name": "ILS Torino",
+    "url": "https://torino.ils.org/",
+    "streetAddress": "Via Oddino Morgari 14",
+    "postalCode": "10125",
+    "addressLocality": "Torino",
+    "addressRegion": "Piemonte",
+    "addressCountry": "IT",
+    "latitude": 45.054081,
+    "longitude": 7.678215,
+    "email": "bob@linux.it",
+    "telephone": "+393487254214",
+    "openingHours": "We 18:00-19:30",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Sputnix Cafe",
     "url": "https://www.sputnix.it/jit/index.php?option=com_content&view=article&id=252",
     "streetAddress": "Via Antonio Marinuzzi, 57",
