@@ -2174,7 +2174,7 @@
   },
   {
     "name": "Linux020 Inloop",
-    "description": "Advice, Install and Support of GNU/Linux systems",
+    "description": "Advies, Installatie en Onderhoud van GNU/Linux systemen. Overschakelen van Windows naar Linux en andere Open Source software",
     "url": "https://linux020.nl/",
     "streetAddress": "WG-terrein, Ketelhuisplein 41",
     "postalCode": "1054RD",
@@ -2184,8 +2184,8 @@
     "latitude": 52.363581,
     "longitude": 4.869435,
     "email": "https://linux020.nl/l20/Main/ContactForm",
-    "openingHours": "Every first Saturday of Month 13:00-16:00",
-    "estimatedCost": "Pay as much as you want"
+    "openingHours": "Eerste zaterdag van de maand 13:00-16:00",
+    "estimatedCost": "Vrijwillige bijdrage"
   },
   {
     "name": "Bibliotheek Norg",
