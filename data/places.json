@@ -1820,6 +1820,22 @@
     "estimatedCost": "Basic Info & Chat: Free. Basic Installation £30."
   },
   {
+    "name": "Corrilan IT Consultancy Ltd",
+    "description": "We are Comptia Linux+ Certified with experience in using, configuring and installing Linux for over 20 years.",
+    "url": "https://www.corrilan.com/",
+    "streetAddress": "10 Church Road",
+    "postalCode": "SS6 8PN",
+    "addressLocality": "Rayleigh",
+    "addressRegion": "Essex",
+    "addressCountry": "GB",
+    "latitude": 51.58455,
+    "longitude": 0.61725,
+    "email": "enquiries@corrilan.com",
+    "telephone": "+441375403508",
+    "openingHours": "Monday-Friday 09:00am to 17:30pm",
+    "estimatedCost": "Estimated cost of £55 for a basic Linux installation at our office. Remote IT support is £55 per hour, on-site IT support is £85 per hour."
+  },
+  {
     "name": "Micro Hub",
     "url": "https://microhub.me/endof10/",
     "streetAddress": "Westercraigs",
