@@ -143,6 +143,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Repair Café de la FUNOC",
+    "description": "Service gratuit de réparation, mise à jour Windows, installation Linux, etc",
+    "url": "https://funoc.be/",
+    "streetAddress": "Avenue des alliés 17",
+    "postalCode": "6000",
+    "addressLocality": "Charleroi",
+    "addressRegion": "Charleroi",
+    "addressCountry": "BE",
+    "latitude": 50.41109355543901,
+    "longitude": 4.439777616273479,
+    "email": "s.marotte@funoc.be",
+    "telephone": "071 270 600",
+    "openingHours": "Mercredi après-midi",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux @ Kortrijk",
     "url": "https://linux-at-kortrijk.be/events",
     "streetAddress": "Leiestraat 30",
