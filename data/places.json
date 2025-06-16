@@ -507,6 +507,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Neustart-Linux.de",
+    "description": "Linux spezialisierter Dienstleister für Endanwender und Selbstständige (nebenberuflicher Kleinunternehmer, Vollzeit IT-Techniker)",
+    "url": "https://Neustart-Linux.de/",
+    "streetAddress": "Dorfstr. 29",
+    "postalCode": "73492",
+    "addressLocality": "Rainau",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.9106410,
+    "longitude": 10.1375510,
+    "email": "email@neustart-linux.de",
+    "telephone": "+49 160 96287343",
+    "openingHours": "Nur nach Absprache, da nebenberuflich",
+    "estimatedCost": "Kostenlose Beratungen, Proaktive Unterstützung ab 19,90€"
+  },
+  {
     "name": "Ganzheitlicher Medienberater",
     "url": "https://medienberater.info/",
     "streetAddress": "Ziegelwiese 14",
