@@ -143,6 +143,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux @ Kortrijk",
+    "url": "https://linux-at-kortrijk.be/events",
+    "streetAddress": "Leiestraat 30",
+    "addressLocality": "Kortrijk",
+    "addressRegion": "West-Vlaanderen",
+    "addressCountry": "BE",
+    "latitude": 50.8288409,
+    "longitude": 3.26448,
+    "email": "endof10@hammernet.be",
+    "openingHours": "See website for details",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "OpenQuatra Solutions",
     "url": "https://openquatra.com/",
     "streetAddress": "Gerena Area 268, Industrial Park Markovo",
