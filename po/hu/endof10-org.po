@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-06-04 21:32+0200\n"
+"PO-Revision-Date: 2025-06-15 16:28+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
 "Language: hu\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: Lokalize 25.04.2\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -98,6 +98,10 @@ msgid ""
 "Software updates are also free, forever. You can of course show your support "
 "with donations!"
 msgstr ""
+"**Nincs sem új hardver, sem licencköltség**{{< br >}} Egy új laptop sok "
+"pénzbe kerül, de számos Linux disztribúció érhető el ingyenesen. A "
+"szoftverfrissítések szintén ingyenesek, örökké. Természetesen kifejezheti "
+"támogatását adományokkal."
 
 #: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
 msgid ""
@@ -105,6 +109,9 @@ msgid ""
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
+"**Fokozott adatvédelem**{{< br >}} A Windows rengeteg reklámot és "
+"kémprogramot tartalmaz. Ezek lelassítják számítógépét, lehetővé teszik a "
+"cégeknek a kémkedést Ön után, és növelik a villanyszámlát."
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
 msgid ""
@@ -113,6 +120,11 @@ msgid ""
 "is a hugely effective way to reduce emissions. With a Linux operating system "
 "you can use your device longer."
 msgstr ""
+"**Jót tesz a bolygónak**{{< br >}} A számítógépek életciklusa során történő "
+"szén-dioxid-kibocsátás 75%-a a gyártás során keletkezik. Egy működőképes "
+"készülék hosszabb ideig történő fenntartása rendkívül hatékony módja a "
+"kibocsátás csökkentésének. Egy Linux operációs rendszerrel tovább "
+"használhatja készülékét."
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
 msgid ""
@@ -120,6 +132,10 @@ msgid ""
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
+"**Közösségi és szakmai támogatás**{{< br >>}} Helyi közösségi "
+"szerelőműhelyek, független, professzionális szolgáltatók és számítógép-"
+"kereskedések nyújthatnak Önnek segítséget, de online fórumokon is találhat "
+"támogatást."
 
 #: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
 msgid ""
@@ -127,6 +143,9 @@ msgid ""
 "software. You are free to use, study, share, and improve the program, for as "
 "long as you wish. You are in control of your device."
 msgstr ""
+"**Jobb felhasználói kontroll**{{< br >}}A Linux biztosítja a szoftver négy "
+"szabadságát: szabadon használhatja, tanulmányozhatja, megoszthatja és "
+"fejlesztheti a programot, ameddig csak akarja. Ön irányítja az eszközét."
 
 #: content/_index.md:69
 msgid "Supporters"
@@ -134,39 +153,44 @@ msgstr "Támogatók"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the campaign."
-msgstr ""
+msgstr "Ezek a szervezetek csatlakoztak hozzánk a kampány támogatásához."
 
 #: content/_index.md:75
 msgid "Convinced?"
-msgstr ""
+msgstr "Meggyőztük?"
 
 #: content/_index.md:77
 msgid ""
 "Then find your closest repair cafe or independent computer shop and enjoy "
 "your brand-new, old computer!"
 msgstr ""
+"Akkor keresse meg a legközelebbi közösségi szerelőműhelyt vagy független "
+"számítógép-kereskedést, és élvezze a vadonatúj, régi számítógépét!"
 
 #: content/_index.md:82
 msgid "Repair your old computer"
-msgstr ""
+msgstr "Javítsa meg régi számítógépét"
 
 #: content/contribute.md:0
 msgid "Contribute"
-msgstr ""
+msgstr "Közreműködés"
 
 #: content/contribute.md:0
 msgid "Add a place or event"
-msgstr ""
+msgstr "Helyszín vagy esemény hozzáadása"
 
 #: content/contribute.md:9
 msgid ""
 "When can I publish our repair café or independent computer shop at endof10."
 "org?"
 msgstr ""
+"Mikor tehetem közzé közösségi szerelőműhelyünket vagy független számítógépes "
+"boltunkat az endof10.org oldalon?"
 
 #: content/contribute.md:11
 msgid "If you offer Linux help, you can add your location right now!"
 msgstr ""
+"Ha Linux segítséget kínál, akkor most azonnal hozzáadhatja a helyszínét!"
 
 #: content/contribute.md:13
 msgid ""
@@ -243,11 +267,11 @@ msgstr ""
 
 #: content/contribute.md:43
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
-msgstr ""
+msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
 
 #: content/contribute.md:44
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
-msgstr ""
+msgstr "Levelezőlista: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
@@ -290,6 +314,7 @@ msgstr ""
 msgid ""
 "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 msgstr ""
+"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
 
 #: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
@@ -342,11 +367,11 @@ msgstr ""
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
-msgstr ""
+msgstr "Események a közeljövőben"
 
 #: content/events/_index.md:0
 msgid "Events"
-msgstr ""
+msgstr "Események"
 
 #: content/events/_index.md:12
 msgid ""
@@ -420,7 +445,7 @@ msgstr ""
 
 #: content/places/_index.md:0
 msgid "Places"
-msgstr ""
+msgstr "Helyek"
 
 #: content/places/_index.md:12
 msgid ""
@@ -569,11 +594,11 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:62
 msgid "Associazione LibreItalia"
-msgstr ""
+msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Computertruhe e.V."
-msgstr ""
+msgstr "Computertruhe e.V."
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
@@ -605,7 +630,7 @@ msgstr "iFixit"
 
 #: content/press/2025-05-28-press-release/index.md:71
 msgid "Italian Linux Society"
-msgstr ""
+msgstr "Italian Linux Society"
 
 #: content/press/2025-05-28-press-release/index.md:72
 msgid "KDE e.V."
@@ -629,31 +654,31 @@ msgstr "openSUSE"
 
 #: content/press/2025-05-28-press-release/index.md:77
 msgid "Open Source Initiative"
-msgstr ""
+msgstr "Open Source Initiative"
 
 #: content/press/2025-05-28-press-release/index.md:78
 msgid "Repair Cafe International"
-msgstr ""
+msgstr "Repair Cafe International"
 
 #: content/press/2025-05-28-press-release/index.md:79
 msgid "Right To Repair Europe"
-msgstr ""
+msgstr "Right To Repair Europe"
 
 #: content/press/2025-05-28-press-release/index.md:80
 msgid "Runder Tisch Reparatur"
-msgstr ""
+msgstr "Runder Tisch Reparatur"
 
 #: content/press/2025-05-28-press-release/index.md:81
 msgid "Software Freedom Conservancy"
-msgstr ""
+msgstr "Software Freedom Conservancy"
 
 #: content/press/2025-05-28-press-release/index.md:82
 msgid "The Document Foundation"
-msgstr ""
+msgstr "The Document Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:83
 msgid "Zorin OS"
-msgstr ""
+msgstr "Zorin OS"
 
 #: content/press/2025-05-28-press-release/index.md:85
 msgid ""
@@ -665,7 +690,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:87
 msgid "https://endof10.org/team/"
-msgstr ""
+msgstr "https://endof10.org/team/"
 
 #: content/press/2025-05-28-press-release/index.md:89
 msgid ""
@@ -683,7 +708,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:91
 msgid "https://refund4freedom.org/"
-msgstr ""
+msgstr "https://refund4freedom.org/"
 
 #: content/press/2025-05-28-press-release/index.md:93
 msgid ""
@@ -696,7 +721,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:95
 msgid "https://fsfe.org/activities/deviceneutrality/index"
-msgstr ""
+msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -714,23 +739,23 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
-msgstr ""
+msgstr "Øjvind Fritjof Arnfred (dán fordítás)"
 
 #: content/team.md:12
 msgid "Albert Astals Cid (Translation)"
-msgstr ""
+msgstr "Albert Astals Cid (fordítás)"
 
 #: content/team.md:13
 msgid "Tobias Bernard (GNOME Design Team)"
-msgstr ""
+msgstr "Tobias Bernard (GNOME Design Team)"
 
 #: content/team.md:14
 msgid "Xavier Besnard (French Translation)"
-msgstr ""
+msgstr "Xavier Besnard (francia fordítás)"
 
 #: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
-msgstr ""
+msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:16
 msgid "Tobias Diekershoff (Outreach Events)"
@@ -746,11 +771,11 @@ msgstr ""
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
-msgstr ""
+msgstr "Matjaž Jeran (szlovén fordítás)"
 
 #: content/team.md:20
 msgid "Jannick Kremer (German Translation)"
-msgstr ""
+msgstr "Jannick Kremer (német fordítás)"
 
 #: content/team.md:21
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
@@ -813,11 +838,11 @@ msgstr "Weboldal"
 
 #: i18n/en.yaml:0
 msgid "Telephone"
-msgstr ""
+msgstr "Telefon"
 
 #: i18n/en.yaml:0
 msgid "Email"
-msgstr ""
+msgstr "E-mail"
 
 #: i18n/en.yaml:0
 msgid "costs"

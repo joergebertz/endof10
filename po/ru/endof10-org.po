@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-05-30 10:12+0200\n"
+"PO-Revision-Date: 2025-06-15 21:40+0200\n"
 "Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 21.08.3\n"
+"X-Generator: Lokalize 25.04.2\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -520,10 +520,8 @@ msgstr ""
 "старый компьютер с новой системой!"
 
 #: content/places/_index.md:0
-#, fuzzy
-#| msgid "Where can I find Linux support?"
 msgid "Find Linux Support"
-msgstr "Где мне найти поддержку по Linux?"
+msgstr "Найти поддержку по Linux"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -1091,7 +1089,7 @@ msgstr "Время публикации"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr "НОВОЕ<br>ПРОГРАМНОЕ ОБЕСПЕЧНИЕ"
+msgstr "НОВОЕ<br>ПРОГРАММНОЕ<br>ОБЕСПЕЧЕНИЕ"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
