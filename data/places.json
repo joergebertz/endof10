@@ -173,6 +173,22 @@
   "estimatedCost": "Free"
   },
   {
+    "name": "International Inglês",
+    "url": "https://www.instagram.com/intertech.cursos/",
+    "description": "Antes do fim do suporte ao Windows 10, descubra como dar nova vida ao seu computador gratuitamente! Conheça nossa escola e mergulhe em nossos cursos de idiomas e tecnologias.",
+    "streetAddress": "Avenida T-1, 2638",
+    "postalCode": "742010-045",
+    "addressLocality": "Goiânia",
+    "addressRegion": "Goiás",
+    "addressCountry": "BR",
+    "latitude": -16.70599959222966,
+    "longitude": -49.26763616802907,
+    "email": "niltonperim@inglesinternational.com.br",
+    "telephone": "+556239282166",
+    "openingHours": "Agendar pelo e-mail ou pelo WhatsApp",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "GELOS (Grupo de Extensão em Livre & Open Source - USP)",
     "url": "https://gelos.club",
     "streetAddress": "Av. Trabalhador São Carlense, 400. ICMC, Sala 3-155 (Localizada no bloco 3)",
