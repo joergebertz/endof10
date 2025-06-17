@@ -1187,7 +1187,25 @@
     "email": "hackbar@riseup.net",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-  },  
+  },
+  {
+    "name": "Repair-Café Kahlgrund",
+    "startDate": "2025-07-05T10:30:00+02:00",
+    "endDate": "2025-07-05T16:00:00+02:00",
+    "description": "Repair-Café Kahlgrund - kostenlose und ehrenamtliche Reparaturen und nun auch 'EndOf10'.",
+    "inLanguage": "de",
+    "url": "https://www.kahlgrund.repair/",
+    "streetAddress": "Pfarrsaal St. Wendelin - Glockenfeldstraße",
+    "postalCode": "63776",
+    "addressLocality": "Mömbris OT Niedersteinbach",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 50.0859306,
+    "longitude": 9.153062,
+    "email": "web@kahlgrund.repair",
+    "estimatedCost": "Kostenlos, wir freuen uns über Spenden.",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
   {
     "name": "ComputerCafe Stuttgart Kaltental",
     "startDate": "2025-07-05T13:00:00+02:00",
