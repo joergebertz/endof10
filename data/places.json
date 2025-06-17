@@ -1582,6 +1582,22 @@
     "estimatedCost": "Free"
   },
   {
+   "name": "Castellab",
+   "description": "Les après-midi réparation à Chateaurenault, 1 samedi par mois",
+   "url": "https://chanterie37.fr/fablab37110",
+   "streetAddress": "64 rue de Vauchevrier",
+   "postalCode": "37110",
+   "addressLocality": "Chateau-Renault",
+   "addressRegion": "Centre Val de Loire",
+   "addressCountry": "FR",
+   "latitude": 47.592352,
+   "longitude": 0.906825,
+   "email": "mjcfablab@gmail.com",
+   "telephone": "+33630730999",
+   "openingHours": "Sat,14:00-18:00",
+   "estimatedCost": "Don"
+  },
+  {
     "name": "Ateliers Partagés de l'Estuaire",
     "description": "L'association anime un repair-café tous les deuxieme samedi du mois de 14h a 17h. N'hésitez pas à venir nous rencontrer pour votre passage sous Linux.",
     "url": "https://ateliers-partages-rochefort.fr/",
