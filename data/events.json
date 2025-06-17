@@ -1470,6 +1470,24 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Repair-Café Kahlgrund",
+    "startDate": "2025-09-06T10:30:00+02:00",
+    "endDate": "2025-09-06T16:00:00+02:00",
+    "description": "Repair-Café Kahlgrund - kostenlose und ehrenamtliche Reparaturen und nun auch 'EndOf10'.",
+    "inLanguage": "de",
+    "url": "https://kahlgrund.repair",
+    "streetAddress": "Alte Dreschhalle - Am Berg 4",
+    "postalCode": "63831",
+    "addressLocality": "Wiesen",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 50.114121874988975,
+    "longitude": 9.364920089752953,
+    "email": "web@kahlgrund.repair",
+    "estimatedCost": "Kostenlos, wir freuen uns über Spenden.",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Premier Samedi du libre de septembre",
     "startDate": "2025-09-06T14:00:00+02:00",
     "endDate": "2025-09-06T18:00:00+02:00",
