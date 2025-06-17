@@ -2918,6 +2918,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Hive76",
+    "url": "https://www.hive76.org",
+    "streetAddress": "2456 Jasper St",
+    "postalCode": "19125",
+    "addressLocality": "Philadelphia",
+    "addressRegion": "Pennsylvania",
+    "addressCountry": "US",
+    "latitude": 39.98616,
+    "longitude": -75.129685,
+    "email": "hive76@hive76.org",
+    "openingHours": "Su 14:00-17:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Lavojo: We move Windows Code to Linux",
     "url": "https://lavojo.org/",
     "postalCode": "24503",
