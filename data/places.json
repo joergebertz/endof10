@@ -1,5 +1,21 @@
 [
   {
+  "name": "Robits",
+  "description": "Brengen en ophalen met standaard uitleg om jou op weg te helpen. Linux install gratis als actie om de community te ondersteunen. Geavandeerde herstellingen en andere services beschikbaar. Why replace if you can repair? And yes, a Linux clock can show seconds!",
+  "url": "https://www.robits.be",
+  "streetAddress": "Dikke Eikstraat 8",
+  "postalCode": "3560",
+  "addressLocality": "Lummen",
+  "addressRegion": "Limburg",
+  "addressCountry": "BE",
+  "latitude": 50.9891642,
+  "longitude": 5.1665548,
+  "email": "info²robits.be",
+  "telephone": "+32488711253",
+  "openingHours": "On appointment",
+  "estimatedCost": "Gratis - free - buy me a coffee.  "
+  },
+  {
     "name": "Montún - Facultad de Informática - Universidad Nacional del Comahue",
     "description": "Grupo de usuarios de GNU/Linux y Software Libre de la Facultad de Informática de la Universidad Nacional del Comahue de Neuquén capital. Busca fomentar el uso de sistemas libres en la comunidad universitaria y también a otras personas e instituciones interesadas. Linux/GNU user group from the public university called Universidad Nacional del Comahue at Neuquén. The goal is to promote free (as in freedom) system usage at the university community, and also to interested people and institutions.",
     "url": "https://montun.fi.uncoma.edu.ar/",
@@ -1270,7 +1286,7 @@
     "estimatedCost": "Free"
   },
   {
-    "name": "<name>space Gera, Bürgernetz Gera-Greiz e.V.",
+    "name": "space Gera, Bürgernetz Gera-Greiz e.V.",
     "url": "https://buergernetz-gera-greiz.de/namespace",
     "streetAddress": "An der Salzstraße 13-15",
     "postalCode": "07551",
