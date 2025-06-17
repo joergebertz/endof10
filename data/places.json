@@ -2182,6 +2182,20 @@
     "estimatedCost": "100€+"
   },
   {
+    "name": "Il faro d'argento APS",
+    "url": "https://webradiofaro.it",
+    "streetAddress": "via Umberto Giordano, 95",
+    "postalCode": "00124",
+    "addressLocality": "Roma",
+    "addressRegion": "Lazio",
+    "addressCountry": "IT",
+    "latitude": 41.7412743,
+    "longitude": 12.3606016,
+    "email": "info@webradiofaro.it",
+    "openingHours": "Informazioni sul sito",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "ScrivoCodice",
     "url": "https://scrivocodice.it/",
     "streetAddress": "Via Valdinievole 8",
