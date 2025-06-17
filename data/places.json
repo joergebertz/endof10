@@ -2014,6 +2014,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Bergamo Linux Users Group/FabLab Bergamo",
+    "description": "BgLUG is the local Linux Users Group, since 2001; FabLab Bergamo is a volunteer-managed maker space.",
+    "url": "https://bglug.it/",
+    "streetAddress": "via Mauro Gavazzeni, 3",
+    "postalCode": "24125",
+    "addressLocality": "Bergamo",
+    "addressRegion": "Lombardy",
+    "addressCountry": "IT",
+    "latitude": 45.687061,
+    "longitude": 9.674492,
+    "email": "info@bglug.it",
+    "openingHours": "Tu 21:00-24:00, Sa 15:00-19:00",
+    "estimatedCost": "Donation 20€+/FabLab Bergamo Membership (35€/y) - Donazione da 20€ in su/Iscrizione a FabLab Bergamo (35€ l'anno)"
+  },
+  {
     "name": "Associazione PCOfficina",
     "url": "https://pcofficina.org",
     "streetAddress": "via Pimentel 5",
