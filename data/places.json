@@ -159,6 +159,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Robits",
+    "description": "Brengen en ophalen met standaard uitleg om jou op weg te helpen. Linux install gratis als actie om de community te ondersteunen. Geavandeerde herstellingen en andere services beschikbaar. Why replace if you can repair? And yes, a Linux clock can show seconds!",
+    "url": "https://www.robits.be",
+    "streetAddress": "Dikke Eikstraat 8",
+    "postalCode": "3560",
+    "addressLocality": "Lummen",
+    "addressRegion": "Limburg",
+    "addressCountry": "BE",
+    "latitude": 50.9891642,
+    "longitude": 5.1665548,
+    "email": "info@robits.be",
+    "telephone": "+32488711253",
+    "openingHours": "On appointment",
+    "estimatedCost": "Gratis - free - buy me a coffee."
+  },
+  {
     "name": "Linux @ Kortrijk",
     "url": "https://linux-at-kortrijk.be/events",
     "streetAddress": "Leiestraat 30",
