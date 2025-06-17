@@ -2356,6 +2356,20 @@
     "estimatedCost": "Offerta libera"
   },
   {
+    "name": "ILS Este",
+    "url": "https://este.linux.it",
+    "streetAddress": "Piazzale Ca' Pesaro",
+    "postalCode": "35042",
+    "addressLocality": "Este",
+    "addressRegion": "Veneto",
+    "addressCountry": "IT",
+    "latitude": 45.225862,
+    "longitude": 11.641117,
+    "email": "estelinux@mailbox.org",
+    "openingHours": "Informazioni sul sito",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "SYN2CAT - Level2 Hackerspace",
     "url": "https://www.syn2cat.lu/address/",
     "streetAddress": "87 route de Thionville",
