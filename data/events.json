@@ -1943,6 +1943,24 @@
     "estimatedCost": "59,00 €"
   },
   {
+    "name": "Repair-Café Kahlgrund",
+    "startDate": "2025-11-15T10:30:00+01:00",
+    "endDate": "2025-11-15T16:00:00+01:00",
+    "description": "Repair-Café Kahlgrund - kostenlose und ehrenamtliche Reparaturen und nun auch 'EndOf10'.",
+    "inLanguage": "de",
+    "url": "https://kahlgrund.repair",
+    "streetAddress": "Grundschule Geiselbach - Schulstraße 6",
+    "postalCode": "63826",
+    "addressLocality": "Geiselbach",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 50.12376565611462,
+    "longitude":  9.196322051295796,
+    "email": "web@kahlgrund.repair",
+    "estimatedCost": "Kostenlos, wir freuen uns über Spenden.",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Rencontre et atelier d'installation de Linux",
     "startDate": "2025-11-18T19:00:00+01:00",
     "endDate": "2025-11-18T21:00:00+01:00",
