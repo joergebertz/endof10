@@ -1261,7 +1261,7 @@
     "addressRegion": "København",
     "addressCountry": "DK",
     "latitude": 55.42334,
-    "longtitude": 12.31205,
+    "longitude": 12.31205,
     "openingHours": "Første tirsdag i måneden kl. 17-20. Spørg efter Rumle.",
     "estimatedCost": "Free"
   },
@@ -1274,7 +1274,7 @@
     "addressRegion": "København",
     "addressCountry": "DK",
     "latitude": 55.688623,
-    "longtitude": 12.561847,
+    "longitude": 12.561847,
     "openingHours": "Sidste søndag i måneden 13-17 på nær december. Se hjemmesiden for eventuelle afvigelser.",
     "estimatedCost": "Free"
   },
@@ -1300,7 +1300,7 @@
     "addressRegion": "Sjælland",
     "addressCountry": "DK",
     "latitude": 55.692973,
-    "longtitude": 12.160900,
+    "longitude": 12.160900,
     "email": "marup.brysch@mail.dk",
     "openingHours": "Typisk sidste mandag i måneden kl. 15-18. Se hjemmesiden foreventuelle afvigelser.",
     "estimatedCost": "Free"
@@ -1314,7 +1314,7 @@
     "addressRegion": "Sjælland",
     "addressCountry": "DK",
     "latitude": 55.651648,
-    "longtitude": 12.138240,
+    "longitude": 12.138240,
     "email": "kontakt@linuxroskilde.dk",
     "openingHours": "hver mandag kl. 17-21. Se hjemmesiden for eventuelle afvigelser",
     "estimatedCost": "Free"
