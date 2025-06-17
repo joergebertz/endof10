@@ -1582,8 +1582,8 @@
     "estimatedCost": "Free"
   },
   {
-    "name": "Ateliers Partages de l'Estuaire",
-    "description": "L'association anime un repair-cafe tous les deuxieme samedi du mois de 14h a 17h. N'hésitez pas à venir nous rencontrer pour votre passage sous Linux.",
+    "name": "Ateliers Partagés de l'Estuaire",
+    "description": "L'association anime un repair-café tous les deuxieme samedi du mois de 14h a 17h. N'hésitez pas à venir nous rencontrer pour votre passage sous Linux.",
     "url": "https://ateliers-partages-rochefort.fr/",
     "streetAddress": "1 chemin de la vieille forme",
     "postalCode": "17300",
@@ -1594,7 +1594,7 @@
     "longitude": 0.954887,
     "email": "contact@ateliers-partages-rochefort.fr",
     "telephone": "+33973361556",
-    "openingHours": "second Fr/month, 14:00-17:00",
+    "openingHours": "ouvert les deuxièmes samedis de chaque mois, 14:00-17:00",
     "estimatedCost": "Free"
   },
   {
