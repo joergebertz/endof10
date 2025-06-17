@@ -5,3 +5,4 @@ include:
   - project: sysadmin/ci-utilities
     file:
       - /gitlab-templates/website-hugo.yml
+      - /gitlab-templates/json-validation.yml
