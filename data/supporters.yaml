@@ -18,6 +18,10 @@
   icon: logos/libreitalia
   href: 'https://libreitalia.org/'
 
+- name: Bits und Bäume
+  icon: logos/bits-und-baeume
+  href: 'https://bits-und-baeume.org/'
+
 - name: CNLL
   icon: logos/cnll
   href: 'https://cnll.fr/'
