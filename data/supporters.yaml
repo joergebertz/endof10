@@ -54,6 +54,10 @@
   icon: logos/fsfe
   href: 'https://fsfe.org/'
 
+- name: 'FIfF e.V. - Forum InformatikerInnen für Frieden und gesellschaftliche Verantwortung'
+  icon: logos/fiff
+  href: 'https://www.fiff.de'
+
 - name: GNOME
   icon: logos/gnome
   href: 'https://www.gnome.org/'
