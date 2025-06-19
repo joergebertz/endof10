@@ -1013,6 +1013,23 @@
     "estimatedCost": "Gratuito"
   },
   {
+    "name": "IOEPC Robotics Club: Own Your Device, Save the Planet",
+    "startDate": "2025-06-22T10:00:00+05:45",
+    "endDate": "2025-06-22T17:00:00+05:45",
+    "description": "It's a Linux installation party, come and install linux on your PC, have fun talking/learning about Linux and FOSS and also Robotics if you are interested. Make sure to back up all your data before bringing your laptop/disk because it'll be formatted to it's initial state before installing Linux.",
+    "inLanguage": "ne",
+    "url": "https://robotics.ioepc.edu.np/blog/activities/linux-install-party/",
+    "streetAddress": "Gangalal Marga, Tinkune",
+    "postalCode": "56700",
+    "addressLocality": "Dharan",
+    "addressRegion": "Koshi Province",
+    "addressCountry": "NP",
+    "latitude": 26.7912579,
+    "longitude": 87.2931023,
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux Install & Android Liberation Party",
     "startDate": "2025-06-24T17:00:00+02:00",
     "endDate": "2025-06-24T21:00:00+02:00",
