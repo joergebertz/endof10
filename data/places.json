@@ -2644,6 +2644,19 @@
     "estimatedCost": "495-995 SEK"
   },
   {
+    "name": "Kompot",
+    "url": "https://kompot.si",
+    "streetAddress": "Linhartova 43",
+    "addressLocality": "Ljubljana",
+    "addressRegion": "Ljubljana",
+    "addressCountry": "SI",
+    "latitude": 46.067019,
+    "longitude": 14.522059,
+    "email": "info@kompot.si",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Peter Hausleitner",
     "description": "Živnostník nielen pre pc. Linux však nie je biznis, ale spôsob života. / Small one person PC business. But I don't take Linux as business but as way of life.",
     "url": "https://hausleitner.ph/",
