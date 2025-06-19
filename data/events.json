@@ -1049,6 +1049,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux-Install-Party der Datenpunks zum Tag der Freien Software",
+    "startDate": "2025-06-25T18:30:00+02:00",
+    "endDate": "2025-06-25T21:30:00+02:00",
+    "description": "Linux Install Party der Datenpunks Bielefeld in Gütersloh, bei Fragen post@datenpunks.de kontaktieren",
+    "inLanguage": "de",
+    "url": "https://wiki.fee-owl.de/FEE-OWL/2025-06-25",
+    "streetAddress": "Kökerstraße 17",
+    "postalCode": "33330",
+    "addressLocality": "Gütersloh",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude":  51.9062196,
+    "longitude": 8.3809396,
+    "email": "post@datenpunks.de",
+    "estimatedCost": "kostenlos (5€, falls USB-Stick mitgenommen werden soll)"
+  },
+  {
     "name": "Welthaus Aachen e.V.",
     "startDate": "2025-06-27T14:00:00+02:00",
     "endDate": "2025-06-27T19:00:00+02:00",
