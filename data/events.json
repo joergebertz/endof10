@@ -960,6 +960,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Digitale Selbstverteidigung",
+    "startDate": "2025-06-19T18:00:00+02:00",
+    "endDate": "2025-06-19T20:00:00+02:00",
+    "description": "Gemeinsame Linux Installation und Einführung ins Fediverse zusammen mit der Berliner Gruppe der Free Software Foundation Europe",
+    "inLanguage": "de",
+    "url": "https://hu.berlin/Digitale-Selbstverteidigung",
+    "streetAddress": "Medientheater, Georgenstraße 47",
+    "postalCode": "10117",
+    "addressLocality": "Berlin",
+    "addressRegion": "Mitte",
+    "addressCountry": "DE",
+    "latitude": 52.5203,
+    "longitude": 13.39002,
+    "email": "tobiasd@fsfe.org",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "VHS Köln",
     "startDate": "2025-06-21T09:00:00+02:00",
     "endDate": "2025-06-21T16:30:00+02:00",
