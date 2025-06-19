@@ -1013,6 +1013,21 @@
     "estimatedCost": "Frei"
   },
   {
+    "name": "Repaircafé Rostock",
+    "url": "https://repaircafe-rostock.de/",
+    "streetAddress": "Kuphalstraße 77",
+    "postalCode": "18069",
+    "addressLocality": "Rostock",
+    "addressRegion": "Mecklenburg-Vorpommern",
+    "addressCountry": "DE",
+    "latitude": 54.0949422,
+    "longitude": 12.0855542,
+    "email": "internet@repaircafe-rostock.de",
+    "telephone": "+4938189030415",
+    "openingHours": "Jeden zweiten Samstag im Monat von 10:00Uhr bis 14:00Uhr. Zeitzone: CET/CEST",
+    "estimatedCost": "Free / Spende"
+  },
+  {
     "name": "Port39 e.V.",
     "url": "https://port39.de/",
     "streetAddress": "Hafenstraße 20",
