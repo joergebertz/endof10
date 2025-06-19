@@ -709,6 +709,37 @@
     "estimatedCost": "kostenlos, freiwillige Spenden"
   },
   {
+    "name": "Repair Café Ramersdorf - Gustav-Adolf-Kirche",
+    "description": "Informieren Sie sich oder installieren Sie Linux in unserem regelmäßigen Repair Café",
+    "url": "https://gustav-adolf.de/gemeindeleben/repair-cafe-reparieren-statt-wegwerfen",
+    "streetAddress": "Hohenaschauer Str. 1",
+    "postalCode": "81669",
+    "addressLocality": "München",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.112915,
+    "longitude": 11.607777,
+    "email": "pfarramt.gustav-adolf.m@elkb.de",
+    "telephone": "+4989687253",
+    "openingHours": "Siehe Webseite",
+    "estimatedCost": "kostenlos"
+  },
+  {
+    "name": "Repair Café Trudering",
+    "description": "Informieren Sie sich oder installieren Sie Linux in unserem regelmäßigen Repair Café",
+    "url": "https://www.truderingimwandel.de/projekte/repaircafe/",
+    "streetAddress": "Truderinger Straße 265B",
+    "postalCode": "81825",
+    "addressLocality": "München",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.124622,
+    "longitude": 11.665764,
+    "email": "info@truderingimwandel.de",
+    "openingHours": "Siehe Webseite",
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Linux User Group Nürnberg",
     "url": "https://www.lug-noris.de/",
     "streetAddress": "Schnepfenreuther Hauptstr. 19",
