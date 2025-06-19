@@ -1,19 +1,20 @@
 #
 # SPDX-FileCopyrightText: 2025 Jan Papez (honyczek)
+# SPDX-FileCopyrightText: 2025 Vit Pelcak <vpelcak@suse.cz>
 msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-05-14 22:34+0200\n"
-"Last-Translator: Jan Papez (honyczek) <honyczek@centrum.cz>\n"
-"Language-Team: Czech <kde-i18n-cs@kde.org>\n"
+"PO-Revision-Date: 2025-06-17 09:55+0200\n"
+"Last-Translator: Vit Pelcak <vpelcak@suse.cz>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 25.04.2\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -24,24 +25,21 @@ msgid ""
 "Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
 "fast, secure, and help is available to get you started."
 msgstr ""
+"Podpora Windows 10 v roce 2025 končí. Ale nekupujte si kvůli tomu nový "
+"počítač — oživte ten svůj stávající díky Linuxu. Je rychlý, bezpečný a s "
+"dostupnou pomocí, abyste mohli začít."
 
 #: content/_index.md:0
 msgid "/laptop-thumbnail.png"
-msgstr ""
+msgstr "/laptop-thumbnail.png"
 
 #: content/_index.md:8
 msgid "Use your old computer but with fresh new software."
-msgstr ""
+msgstr "Používejte svůj starý počítač i s čerstvě vydaným softwarem."
 
 #: content/_index.md:10
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for "
-#| "Windows 10 ends on October 14, 2025."
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Podpora Windows 10 "
-"končí 14. října 2025."
+msgstr "Podpora Windows 10 končí 14. října 2025."
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -50,6 +48,8 @@ msgstr "Microsoft po vás chce, abyste si koupili nový počítač."
 #: content/_index.md:14
 msgid "But what if you could make your current one fast and secure again?"
 msgstr ""
+"Ale co byste řekli tomu, kdybychom dokázali zajistit, aby ten váš současný "
+"byl zase rychlý a bezpečný?"
 
 #: content/_index.md:18
 msgid ""
@@ -71,71 +71,51 @@ msgstr ""
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
-msgstr ""
+msgstr "Najít někoho, kdo mi pomůže"
 
 #: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
 msgstr "[Nainstaluji si Linux sám →](/install)"
 
 #: content/_index.md:36
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
 "Would you like to help others keep their computer alive after "
 "Windows&nbsp;10?"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}}Chtěli byste pomoci ostatním, aby si "
-"mohli ponechat stávající počítač i po konci Windows&nbsp;10?{{< /p >}}"
+"Chtěli byste pomoci ostatním, aby si mohli ponechat stávající počítač i po "
+"konci Windows&nbsp;10?"
 
 #: content/_index.md:40
 msgid "Sign up as repair collective"
-msgstr ""
+msgstr "Přihlásit se jako opravný kolektiv"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "**5 důvodů** proč přejít se starým počítačem na Linux"
 
 #: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
-#, fuzzy
-#| msgid ""
-#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
-#| "Repair cafes will often help you for free. Software updates are also "
-#| "free, forever. You can of course show your support for both with "
-#| "donations!"
 msgid ""
 "**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
 "of money, but several Linux operating systems are available for free. "
 "Software updates are also free, forever. You can of course show your support "
 "with donations!"
 msgstr ""
-"**Je to mnoooooohem levnější**{{<br>}} Nový počítač stojí spoustu peněz. "
-"Opravářské kavárny jsou místem, kde vám mohou zdarma pomoci. Aktualizace "
-"softwaru jsou také zdarma, navždycky. A vy samozřejmě můžete projevit "
-"podporu svým darem!"
+"**Žádný nový hardware, žádné licenční poplatky**{{<br>}} Nový počítač stojí "
+"spoustu peněz, ale mnoho linuxových operačních systémů je dostupných zdarma. "
+"Aktualizace softwaru jsou také zdarma, navždycky. A vy samozřejmě můžete "
+"projevit podporu obojímu svým darem!"
 
 #: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
-#, fuzzy
-#| msgid ""
-#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
-#| "spyware nowadays, slowing down your computer and increasing your energy "
-#| "bill."
 msgid ""
 "**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
-"**Žádné reklamy, žádné špehování**{{<br>}} Windows dnes přichází se spoustou "
-"reklam a špehovacího softwaru, které zpomalují váš počítač a zvyšují výdaje "
-"za energie."
+"**Vylepšené soukromí**{{<br>}} Windows přichází se spoustou reklam a "
+"spywaru. Ty zpomalují váš počítač, umožňují firmám, aby vás špehovaly, a "
+"také zvyšují vaše výdaje za energie."
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
-#, fuzzy
-#| msgid ""
-#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
-#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
-#| "longer is a hugely effective way to reduce emissions."
 msgid ""
 "**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
@@ -144,22 +124,18 @@ msgid ""
 msgstr ""
 "**Je to dobré pro planetu**{{<br>}} Výroba počítače představuje více než 75 "
 "% emisí uhlíku během jeho životního cyklu. Ponechání funkčního zařízení po "
-"delší dobu je velmi účinným způsobem, jak snížit emise."
+"delší dobu je velmi účinným způsobem, jak snížit emise. S operačním systémem "
+"Linux můžete vaše zařízení používat déle."
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
-#, fuzzy
-#| msgid ""
-#| "**Community support**{{< br >}} If you have any issues with your "
-#| "computer, the local repair cafe and independent computer shop are there "
-#| "for you. You can find community support in online forums, too."
 msgid ""
 "**Community & Professional Support**{{< br >}} There are local repair cafes "
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
-"**Komunitní podpora**{{<br>}} Pokud máte nějaké problémy s vaším počítačem, "
-"jsou tu pro vás místní opravářské kavárny a nezávislé obchody s počítači. "
-"Také můžete najít komunitní podporu na online fórech."
+"**Komunitní a profesionální podpora**{{<br>}} Pokud hledáte pomoc, jsou tu "
+"pro vás místní opravářské kavárny, nezávislé profesionální služby a obchody "
+"s počítači. Podporu také můžete najít na online fórech."
 
 #: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
 msgid ""
@@ -167,14 +143,18 @@ msgid ""
 "software. You are free to use, study, share, and improve the program, for as "
 "long as you wish. You are in control of your device."
 msgstr ""
+"**Uživatelé to mají pod větší kontrolou**{{< br >}} Linux vám dává čtyři "
+"svobody softwaru. Můžete jej svobodně používat, studovat, sdílet a "
+"vylepšovat jeho programy po dobu, jakou si přejete. Vaše zařízení máte pod "
+"vaší kontrolou."
 
 #: content/_index.md:69
 msgid "Supporters"
-msgstr ""
+msgstr "Podporovatelé"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the campaign."
-msgstr ""
+msgstr "Tyto organizace se s námi spojily a podporují tuto kampaň."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -190,7 +170,7 @@ msgstr ""
 
 #: content/_index.md:82
 msgid "Repair your old computer"
-msgstr ""
+msgstr "Opravte váš starý počítač"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -449,12 +429,17 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
+"Tady najdete seznam událostí, na kterých se vám může dostat pomoci s "
+"Linuxem. Také se můžete podívat na [místa](/places/), která vám poskytnou "
+"podporu častěji. Vezměte na vědomí, že tyto informace jsou odesílány "
+"samotnými organizátory a nejsou touto kampaní vyhodnocovány. Zodpovědnost za "
+"zařízení je na jeho vlastníkovi. Pro opravy nebo připomínky nás prosím "
+"[kontaktujte](https://endof10.org/contribute/#which-communication-platforms-"
+"does-the-end-of-10-campaign-use)."
 
 #: content/events/_index.md:24
-#, fuzzy
-#| msgid "Add a place or event"
 msgid "Add your event"
-msgstr "Přidat místo nebo událost"
+msgstr "Přidat vaši událost"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -484,18 +469,12 @@ msgstr ""
 "podrobnější příručku s postupem."
 
 #: content/install.md:19
-#, fuzzy
-#| msgid ""
-#| "{{< box severity=\"warning\" >}}Before you start, make sure to back up "
-#| "any important data from the computer you're about to reinstall!{{< /box "
-#| ">}}"
 msgid ""
 "Before you start, make sure to back up any important data from the computer "
 "you're about to reinstall!"
 msgstr ""
-"{{< box severity=\"warning\" >}}Před tím, než začnete, ujistěte se, že máte "
-"zazálohována veškerá důležitá data na počítači, vždyť jej budete "
-"přeinstalovávat!{{< /box >}}"
+"Před tím, než začnete, ujistěte se, že máte zazálohována veškerá důležitá "
+"data na počítači, vždyť jej budete přeinstalovávat!"
 
 #: content/install.md:24
 msgid ""
@@ -508,13 +487,6 @@ msgstr ""
 "začátečníky a tam najdete nějaké návrhy."
 
 #: content/install.md:27
-#, fuzzy
-#| msgid ""
-#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
-#| "stick using a standard tool, such as Rufus. This will overwrite all data "
-#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
-#| "br >}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small "
-#| "btn_mt\" target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -523,11 +495,11 @@ msgid ""
 "\"_blank\" >}}Get Rufus{{< /buttonLink >}}"
 msgstr ""
 "**Nahrání na USB flash disk**{{< br >}} Nahrajte vybraný operační systém na "
-"USB flash disk pomocí standardního nástoje, jako je Rufus. Ten přepíše "
+"USB flash disk pomocí standardního nástroje, jako je Rufus. Ten přepíše "
 "všechna data na USB disku, takže se ujistěte, že máte zazálohované všechny "
-"soubory, které si chcete nechat. {{< br >}} {{< buttonLink href=\"https://"
-"rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Získat Rufus "
-"→{{< /buttonLink >}}"
+"soubory, které si chcete nechat. {{< buttonLink href=\"https://rufus.ie/en/"
+"\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Získat Rufus{{< /"
+"buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -544,10 +516,8 @@ msgstr ""
 "instrukce a voilà! Vítejte na vašem staronovém počítači!"
 
 #: content/places/_index.md:0
-#, fuzzy
-#| msgid "Where can I find Linux support?"
 msgid "Find Linux Support"
-msgstr "Kde mohu najít podporu Linuxu?"
+msgstr "Najít linuxovou podporu"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -563,10 +533,17 @@ msgid ""
 "org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-"
 "use)."
 msgstr ""
+"Tady najdete seznam opravárenských kaváren, nezávislých obchodů, organizací, "
+"skupin a sdružení, kde vám mohou s Linuxem pravidelně pomoci. Vezměte na "
+"vědomí, že tyto informace jsou odesílány samotnými organizacemi a nejsou "
+"touto kampaní vyhodnocovány. Zodpovědnost za zařízení je na jeho "
+"vlastníkovi. Pro opravy nebo připomínky nás prosím [kontaktujte](https://"
+"endof10.org/contribute/#which-communication-platforms-does-the-end-of-10-"
+"campaign-use)."
 
 #: content/places/_index.md:22
 msgid "Add your repair collective or other place"
-msgstr ""
+msgstr "Přidat váš opravný kolektiv nebo jiné místo"
 
 #: content/press/2025-05-28-press-release/index.md:0
 msgid "The end (of Windows 10) is nigh!"
@@ -577,6 +554,8 @@ msgid ""
 "*Today we're launching \"End Of 10\" ([endof10.org](https://endof10.org/)) "
 "and bringing Linux to Windows 10 users!*"
 msgstr ""
+"*Dnes spouštíme \"Konec desítek\" ([endof10.org](https://endof10.org/)) a "
+"přinášíme Linux uživatelům Windows 10!*"
 
 #: content/press/2025-05-28-press-release/index.md:8
 msgid ""
@@ -585,6 +564,11 @@ msgid ""
 "estimated 200 to 400 million laptops and computers worldwide into security "
 "risks and heavily polluting e-waste."
 msgstr ""
+"Dne 14. října 2025 Microsoft ukončí podporu Windows 10. To znamená, že "
+"Microsoft již nebude dále vydávat aktualizace tohoto systému. Tím uvede "
+"zhruba 200 až 400 milionů notebooků a stolních počítačů po celém světě do "
+"bezpečnostního rizika a následně způsobí těžké znečištění elektronickým "
+"odpadem."
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
@@ -592,7 +576,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
-msgstr ""
+msgstr "<!--více-->\n"
 
 #: content/press/2025-05-28-press-release/index.md:14
 msgid ""
@@ -630,7 +614,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:24
 msgid "https://endof10.org/"
-msgstr ""
+msgstr "https://endof10.org/"
 
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
@@ -700,11 +684,11 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:62
 msgid "Associazione LibreItalia"
-msgstr ""
+msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Computertruhe e.V."
-msgstr ""
+msgstr "Computertruhe e.V."
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
@@ -712,7 +696,7 @@ msgstr "Debian"
 
 #: content/press/2025-05-28-press-release/index.md:65
 msgid "/e/ Foundation"
-msgstr ""
+msgstr "/e/ Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:66
 msgid "EU OS"
@@ -720,15 +704,15 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:67
 msgid "FOSS United Foundation"
-msgstr ""
+msgstr "FOSS United Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "Free Software Foundation Europe"
-msgstr ""
+msgstr "Free Software Foundation Europe"
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "GNOME Foundation"
-msgstr ""
+msgstr "GNOME Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "iFixit"
@@ -736,7 +720,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:71
 msgid "Italian Linux Society"
-msgstr ""
+msgstr "Italian Linux Society"
 
 #: content/press/2025-05-28-press-release/index.md:72
 msgid "KDE e.V."
@@ -744,11 +728,11 @@ msgstr "KDE e.V."
 
 #: content/press/2025-05-28-press-release/index.md:73
 msgid "KDE España"
-msgstr ""
+msgstr "KDE España"
 
 #: content/press/2025-05-28-press-release/index.md:74
 msgid "Kubuntu Focus"
-msgstr ""
+msgstr "Kubuntu Focus"
 
 #: content/press/2025-05-28-press-release/index.md:75
 msgid "Nextcloud"
@@ -760,11 +744,11 @@ msgstr "openSUSE"
 
 #: content/press/2025-05-28-press-release/index.md:77
 msgid "Open Source Initiative"
-msgstr ""
+msgstr "Open Source Initiative"
 
 #: content/press/2025-05-28-press-release/index.md:78
 msgid "Repair Cafe International"
-msgstr ""
+msgstr "Repair Cafe International"
 
 #: content/press/2025-05-28-press-release/index.md:79
 msgid "Right To Repair Europe"
@@ -772,19 +756,19 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:80
 msgid "Runder Tisch Reparatur"
-msgstr ""
+msgstr "Runder Tisch Reparatur"
 
 #: content/press/2025-05-28-press-release/index.md:81
 msgid "Software Freedom Conservancy"
-msgstr ""
+msgstr "Software Freedom Conservancy"
 
 #: content/press/2025-05-28-press-release/index.md:82
 msgid "The Document Foundation"
-msgstr ""
+msgstr "The Document Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:83
 msgid "Zorin OS"
-msgstr ""
+msgstr "Zorin OS"
 
 #: content/press/2025-05-28-press-release/index.md:85
 msgid ""
@@ -796,7 +780,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:87
 msgid "https://endof10.org/team/"
-msgstr ""
+msgstr "https://endof10.org/team/"
 
 #: content/press/2025-05-28-press-release/index.md:89
 msgid ""
@@ -814,7 +798,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:91
 msgid "https://refund4freedom.org/"
-msgstr ""
+msgstr "https://refund4freedom.org/"
 
 #: content/press/2025-05-28-press-release/index.md:93
 msgid ""
@@ -847,11 +831,11 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
-msgstr ""
+msgstr "Øjvind Fritjof Arnfred (dánský překlad)"
 
 #: content/team.md:12
 msgid "Albert Astals Cid (Translation)"
-msgstr ""
+msgstr "Albert Astals Cid (překlad)"
 
 #: content/team.md:13
 msgid "Tobias Bernard (GNOME Design Team)"
@@ -859,17 +843,15 @@ msgstr "Tobias Bernard (Designový tým GNOME)"
 
 #: content/team.md:14
 msgid "Xavier Besnard (French Translation)"
-msgstr ""
+msgstr "Xavier Besnard (francouzský překlad)"
 
 #: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:16
-#, fuzzy
-#| msgid "Tobias Diekershoff (FSFE)"
 msgid "Tobias Diekershoff (Outreach Events)"
-msgstr "Tobias Diekershoff (FSFE)"
+msgstr "Tobias Diekershoff (dosah událostí)"
 
 #: content/team.md:17
 msgid "Nico Düsing (Web Development)"
@@ -877,15 +859,15 @@ msgstr "Nico Düsing (vývoj webu)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "Finnjan Hofmann (místa/události)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
-msgstr ""
+msgstr "Matjaž Jeran (slovinský překlad)"
 
 #: content/team.md:20
 msgid "Jannick Kremer (German Translation)"
-msgstr ""
+msgstr "Jannick Kremer (německý překlad)"
 
 #: content/team.md:21
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
@@ -893,7 +875,7 @@ msgstr "Bettina Louis (dosah, události, celoživotní vzdělávání)"
 
 #: content/team.md:22
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
-msgstr ""
+msgstr "Harald Reingruber (opravárenská kavárna a podporovatel FOSS)"
 
 #: content/team.md:23
 msgid "Bernard Sadaka (Outreach)"
@@ -901,13 +883,12 @@ msgstr "Bernard Sadaka (dosah)"
 
 #: content/team.md:24
 msgid "Gernot Schiller (Campaign Support)"
-msgstr ""
+msgstr "Gernot Schiller (podpora kampaně)"
 
+# 54068 AttribValues/label
 #: content/team.md:25
-#, fuzzy
-#| msgid "Nico Düsing (Web Development)"
 msgid "Carl Schwan (Web Development)"
-msgstr "Nico Düsing (vývoj webu)"
+msgstr "Carl Schwan (vývoj webu)"
 
 #: content/team.md:26
 msgid "Carolina Silva Rode (Outreach Latin America)"
@@ -931,7 +912,7 @@ msgstr "Překladatelské týmy KDE"
 
 #: content/team.md:31
 msgid "*and many more!*"
-msgstr ""
+msgstr "*a mnohem více!*"
 
 #: content/team.md:33
 msgid ""
@@ -939,6 +920,9 @@ msgid ""
 "Contact the End Of 10 team, include a link to confirm your contributions, "
 "and we will update it as soon as we can!"
 msgstr ""
+"Přispěli jste do tohoto projektu, ale vaše jméno chybí na této stránce? "
+"Kontaktujte tým End Of 10 a přiložte odkaz, který potvrzuje vaše příspěvky, "
+"abychom mohli tuto stránku aktualizovat co nejdříve!"
 
 #: i18n/en.yaml:0
 msgid "Languages"
@@ -974,29 +958,31 @@ msgstr "online nebo offline"
 
 #: i18n/en.yaml:0
 msgid "opening hours: "
-msgstr ""
+msgstr "otevírací doba: "
 
 #: i18n/en.yaml:0
 msgid "The event starts at {{ . }}."
-msgstr ""
+msgstr "Událost začíná v {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "The event ends at {{ . }}."
-msgstr ""
+msgstr "Událost končí v {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Načíst mapu"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Skrýt mapu"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Tuto mapu poskytuje OpenStreetMap, přečtěte si [politiku soukromí](https://"
+"osmfoundation.org/wiki/Privacy_Policy) na jejich serveru."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -1030,15 +1016,15 @@ msgstr "Více informací"
 
 #: i18n/en.yaml:0
 msgid "Publication time"
-msgstr ""
+msgstr "Čas uveřejnění"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr ""
+msgstr "NEJNOVĚJŠÍ<br> SOFTWARE"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
-msgstr ""
+msgstr "VÁŠ STARÝ<BR>POČÍTAČ"
 
 #, fuzzy
 #~| msgid "{{< div class=\"spacer\" >}} {{< /div >}}"

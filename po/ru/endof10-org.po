@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-06-15 21:40+0200\n"
+"PO-Revision-Date: 2025-06-18 10:30+0200\n"
 "Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -26,9 +26,9 @@ msgid ""
 "Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
 "fast, secure, and help is available to get you started."
 msgstr ""
-"Поддержка Windows 10 прекращается в 2025 году. Дайте вторую жизнь своему "
-"компьютеру, используя Linux, а не покупайте новый. Это быстро, безопасно, и "
-"всегда можно получить помощь, чтобы начать."
+"Поддержка Windows 10 прекращается в 2025 году. Вдохните новую жизнь в свой "
+"старый компьютер, используя Linux, а не покупайте новый. Это быстро, "
+"безопасно, и всегда можно найти помощь, чтобы начать."
 
 #: content/_index.md:0
 msgid "/laptop-thumbnail.png"
@@ -40,7 +40,7 @@ msgstr "Используйте свой старый компьютер, но с
 
 #: content/_index.md:10
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr "Поддержка Windows 10 прекращается начиная с 14 октября 2025 года."
+msgstr "Поддержка Windows 10 прекращается 14 октября 2025 года."
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -1089,7 +1089,7 @@ msgstr "Время публикации"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr "НОВОЕ<br>ПРОГРАММНОЕ<br>ОБЕСПЕЧЕНИЕ"
+msgstr "НОВАЯ<br>СИСТЕМА"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
