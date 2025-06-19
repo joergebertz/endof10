@@ -996,6 +996,25 @@
     "estimatedCost": "Gratuito"
   },
   {
+    "name": "Linux Install & Android Liberation Party",
+    "startDate": "2025-06-24T17:00:00+02:00",
+    "endDate": "2025-06-24T21:00:00+02:00",
+    "description": "Part of endof10 campaign",
+    "inLanguage": "sl",
+    "url": "https://dogodki.kompot.si/events/e681a185-3043-4350-88c7-422c1d71be25",
+    "extendedAddress": "Ljubljana",
+    "streetAddress": "Linhartova 43",
+    "postalCode": "1000",
+    "addressLocality": "Ljubljana",
+    "addressRegion": "Ljubljana",
+    "addressCountry": "SI",
+    "latitude": 45.18763,
+    "longitude": 5.70510,
+    "email": "info@kompot.si",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Welthaus Aachen e.V.",
     "startDate": "2025-06-27T14:00:00+02:00",
     "endDate": "2025-06-27T19:00:00+02:00",
