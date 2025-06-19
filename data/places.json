@@ -2691,12 +2691,29 @@
     "url": "https://kompot.si",
     "streetAddress": "Linhartova 43",
     "addressLocality": "Ljubljana",
-    "addressRegion": "Ljubljana",
+    "addressRegion": "Osrednjeslovenska",
     "addressCountry": "SI",
     "latitude": 46.067019,
     "longitude": 14.522059,
     "email": "info@kompot.si",
     "openingHours": "By Appointment",
+    "estimatedCost": "Free"
+  },
+
+  {
+    "name": "Delavnica RSO",
+    "description": "Collecting and renewal of used computers",
+    "url": "https://racunalniki.duh-casa.si/",
+    "streetAddress": "Latinski trg 6",
+    "postalCode": "1000",
+    "addressLocality": "Ljubljana",
+    "addressRegion": "Osrednjeslovenska",
+    "addressCountry": "SI",
+    "latitude": 46.0626096,
+    "longitude": 14.5437215,
+    "email": "racunalniki@duh-casa.si",
+    "telephone": "+38668154063",
+    "openingHours": "Mo-Fr 11:00-15:30",
     "estimatedCost": "Free"
   },
   {
