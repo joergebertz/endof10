@@ -1414,6 +1414,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "AlsLUG - AlsSund Linux User Group ",
+    "url": "https://alslug.dk/",
+    "streetAddress": "Bakkensbro 6 -  1.sal - midt for, Ullerup",
+    "postalCode": "6400",
+    "addressLocality": "Sønderborg",
+    "addressRegion": "Sønderjylland",
+    "addressCountry": "DK",
+    "latitude": 54.964,
+    "longitude": 9.6543,
+    "email": "bestyrelse@alslug.dk",
+    "openingHours": "Se hjemmesiden for tidspunkter",
+    "estimatedCost": "Donation"
+  },
+  {
     "name": "Repair Café Furesø",
     "url": "https://www.facebook.com/repaircafefuresoe/",
     "streetAddress": "Galaksen, Bymidten 48",
