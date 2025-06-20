@@ -1432,6 +1432,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Morsø Linux User Group",
+    "url": "https://mlug.dk/",
+    "streetAddress": "Holgersgade 7",
+    "postalCode": "7900",
+    "addressLocality": "Nykøbing Mors",
+    "addressRegion": "Nordjylland",
+    "addressCountry": "DK",
+    "latitude": 56.7968070,
+    "longitude":  8.8612370,
+    "openingHours": "Hver 3. tirsdag - se kalenderen på vores hjemmeside for kommende møder og aktiviteter",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Ubuntu Randers",
     "url": "https://www.facebook.com/groups/ubunturanders",
     "streetAddress": "Andreaskirken",
