@@ -1361,6 +1361,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Unix-Freunde Süd-Ost-Oberbayern",
+    "description": "Wirtshausstammtisch",
+    "url": "https://Unix-Freunde.mro.name",
+    "streetAddress": "Bürgerwaldstr. 7",
+    "postalCode": "83278",
+    "addressLocality": "Traunstein",
+    "addressRegion": "Süd-Ost-Oberbayern",
+    "addressCountry": "DE",
+    "latitude": 47.865385,
+    "longitude": 12.647758,
+    "email": "Unix-Freunde@mro.name",
+    "openingHours": "monthly 3rd Mo 19:00-22:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "space Gera, Bürgernetz Gera-Greiz e.V.",
     "url": "https://buergernetz-gera-greiz.de/namespace",
     "streetAddress": "An der Salzstraße 13-15",
