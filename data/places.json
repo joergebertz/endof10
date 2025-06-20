@@ -1660,6 +1660,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux Arverne",
+    "description": "LUG - Groupe d'Utilisateurs de Logiciels Libres sur Clermont-Ferrand et ses environs. Rencontres les jeudis soirs.",
+    "url": "https://linuxarverne.org/association/nous-rencontrer",
+    "streetAddress": "Centre Associatif - 21 rue Jean Richepin",
+    "postalCode": "63160",
+    "addressLocality": "Clermont-Ferrand",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.781627,
+    "longitude": 3.085189,
+    "email": "contact@linuxarverne.org",
+    "openingHours": "Th 20:00-22:00",
+    "estimatedCost": "Pay as much as you want"
+  },
+  {
     "name": "GUILDE",
     "description": "Guilde des Utilisateurs d'Informatique Libre du Dauphiné. Réunion les 3ème mardis du mois à la Turbine.",
     "url": "https://guilde.asso.fr/",
