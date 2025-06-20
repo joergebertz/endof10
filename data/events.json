@@ -1493,6 +1493,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name":"AlsLUG - AlsSund Linux User Group",
+    "startDate":"2025-08-09T13:00:00+02:00",
+    "endDate":"2025-08-09T16:00:00+02:00",
+    "description":"Linux Install-fest - hæjlp til installation af din linuxPC  - følg skiltene med pingvinen",
+    "inLanguage":"DK",
+    "url":"https://alslug.dk",
+    "streetAddress": "Bakkensbro 6 - 1.sal - midt for, Ullerup",
+    "postalCode": "6400",
+    "addressLocality": "Sønderborg",
+    "addressRegion": "Sønderjylland",
+    "addressCountry": "DK",
+    "latitude": 54.964,
+    "longitude": 9.6543,
+    "email": "bestyrelse@alslug.dk",
+    "estimatedCost": "Donation",
+    "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Bradford Linux Users Group meeting at BCB Radio",
     "startDate": "2025-08-12T19:00:00+01:00",
     "endDate": "2025-08-12T21:00:00+01:00",
