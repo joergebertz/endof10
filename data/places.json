@@ -1631,6 +1631,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Association Infini",
+    "description": "Pour un internet émancipateur, neutre, libre et solidaire",
+    "url": "https://infini.fr/",
+    "streetAddress": "186 rue Anatole France",
+    "postalCode": "29200",
+    "addressLocality": "Brest",
+    "addressRegion": "Bretagne",
+    "addressCountry": "FR",
+    "latitude": 48.38339,
+    "longitude": -4.51728,
+    "email": "contact@infini.fr",
+    "telephone": "+33298804751",
+    "openingHours": "Tu-Fr 09:30-11:30",
+    "estimatedCost":"Free"
+  },
+  {
     "name": "Linux Quimper",
     "url": "https://linuxquimper.org/",
     "streetAddress": "Centre des Abeilles, 4 rue du sergent Le Flao",
