@@ -2045,6 +2045,19 @@
     "estimatedCost": "Rp50000 for installation, additional costs may vary depending on the service and support"
   },
   {
+    "name": "TOG Hackerspace",
+    "url": "https://www.tog.ie",
+    "postalCode": "D12CF6V",
+    "addressLocality": "Bluebell",
+    "addressRegion": "Dublin",
+    "addressCountry": "IE",
+    "latitude": 53.33013,
+    "longitude": -6.34605,
+    "email": "info@tog.ie",
+    "openingHours": "See calendar for repair cafe days",
+    "estimatedCost": "Free for personal use"
+  },
+  {
     "name": "Codemaker Limited",
     "url": "https://www.codemaker.ie",
     "postalCode": "A94WE28",
