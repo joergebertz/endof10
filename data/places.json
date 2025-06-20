@@ -1361,6 +1361,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Alltags Laptops",
+    "description": "mieten oder kaufen",
+    "url": "https://mro.name/laptop",
+    "streetAddress": "Schützenstr. 29",
+    "postalCode": "83278",
+    "addressLocality": "Traunstein",
+    "addressRegion": "Süd-Ost-Oberbayern",
+    "addressCountry": "DE",
+    "latitude": 47.871294,
+    "longitude": 12.647495,
+    "telephone": "0861 2007 6293",
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "estimatedCost": "Free on rented Laptop"
+  },
+  {
     "name": "Unix-Freunde Süd-Ost-Oberbayern",
     "description": "Wirtshausstammtisch",
     "url": "https://Unix-Freunde.mro.name",
