@@ -392,6 +392,21 @@
     "estimatedCost": "Zdarma/Free"
   },
   {
+    "name": "Computer Treff Bondorf",
+    "description": "Gemeinwesenreferat Bondorf",
+    "url": "https://www.bondorf.de/engagement-freizeit/einrichtungen-der-gemeinde/computertreff#c21823",
+    "streetAddress": "Hindenburgstr. 2",
+    "postalCode": "71149",
+    "addressLocality": "Bondorf",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.520418,
+    "longitude": 8.829799,
+    "email": "ComputerTreffBondorf@web.de",
+    "openingHours": "Mi 16:00-18:00",
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Makerspace im Jugendzentrum Crailsheim",
     "description": "Offene Werkstatt im ersten Stock",
     "url": "https://juze-cr.de/makerspace/",
