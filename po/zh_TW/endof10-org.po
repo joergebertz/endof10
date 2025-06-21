@@ -1,47 +1,44 @@
 #
 # SPDX-FileCopyrightText: 2025 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2025 Jeff Huang <s8321414@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-05-05 23:36+0900\n"
-"Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
-"Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
+"PO-Revision-Date: 2025-06-20 20:59+0800\n"
+"Last-Translator: Jeff Huang <s8321414@gmail.com>\n"
+"Language-Team: Chinese <zh-l10n@linux.org.tw>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 25.07.70\n"
+"X-Generator: Lokalize 25.04.2\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
-msgstr ""
+msgstr "10 之終結"
 
 #: content/_index.md:0
 msgid ""
 "Windows 10 ends in 2025. Don’t buy a new PC — revive yours with Linux. It's "
 "fast, secure, and help is available to get you started."
 msgstr ""
+"Windows 10 將於 2025 年終止支援。不需要購買新的電腦 ── 使用 Linux 讓您的電腦"
+"重獲新生。它快速、安全，我們可以協助您開始使用。"
 
 #: content/_index.md:0
 msgid "/laptop-thumbnail.png"
-msgstr ""
+msgstr "/laptop-thumbnail.png"
 
 #: content/_index.md:8
 msgid "Use your old computer but with fresh new software."
-msgstr ""
+msgstr "使用您的舊電腦，但搭配全新的軟體。"
 
 #: content/_index.md:10
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Support for "
-#| "Windows 10 ends on October 14, 2025."
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr ""
-"{{< div class=\"homeTeaser\" >}} {{< div >}}{{< md >}} Windows 10 的支援將於 "
-"2025 年 10 月 14 日結束。"
+msgstr "Windows 10 的支援將於 2025 年 10 月 14 日結束。"
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -49,7 +46,7 @@ msgstr "Microsoft 希望您買一台新電腦。"
 
 #: content/_index.md:14
 msgid "But what if you could make your current one fast and secure again?"
-msgstr ""
+msgstr "但是，如果您能讓目前的機器重新變得又快又安全呢？"
 
 #: content/_index.md:18
 msgid ""
@@ -70,68 +67,48 @@ msgstr ""
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
-msgstr ""
+msgstr "找人協助您"
 
 #: content/_index.md:32
 msgid "[Install Linux yourself →](/install)"
 msgstr "[自己安裝 Linux →](/install)"
 
 #: content/_index.md:36
-#, fuzzy
-#| msgid ""
-#| "{{< div class=\"card\" >}} {{< p >}}Would you like to help others keep "
-#| "their computer alive after Windows&nbsp;10?{{< /p >}}"
 msgid ""
 "Would you like to help others keep their computer alive after "
 "Windows&nbsp;10?"
 msgstr ""
-"{{< div class=\"card\" >}} {{< p >}}您希望幫別人在 Windows&nbsp;10 終止支援之"
-"後還能繼續活躍使用嗎？{{< /p >}}"
+"您希望幫別人在 Windows&nbsp;10 終止支援之後還能繼續繼續使用他們的電腦嗎？"
 
 #: content/_index.md:40
 msgid "Sign up as repair collective"
-msgstr ""
+msgstr "註冊為維修共同體"
 
 #: content/_index.md:48
 msgid "**5 Reasons** to upgrade your old computer to Linux"
 msgstr "**5 大理由** 來讓您的舊電腦升級成 Linux"
 
 #: content/_index.md:50 content/press/2025-05-28-press-release/index.md:38
-#, fuzzy
-#| msgid ""
-#| "**It's waaaaay cheaper**{{< br >}} A new laptop costs a lot of money. "
-#| "Repair cafes will often help you for free. Software updates are also "
-#| "free, forever. You can of course show your support for both with "
-#| "donations!"
 msgid ""
 "**No New Hardware, No Licensing Costs**{{< br >}} A new laptop costs a lot "
 "of money, but several Linux operating systems are available for free. "
 "Software updates are also free, forever. You can of course show your support "
 "with donations!"
 msgstr ""
-"**便宜多了**{{< br >}} 一台新筆電需要很多錢。修理咖啡廳經常能夠免費幫助您。軟"
-"體更新也是永久免費的。當然歡迎您捐款資助修理咖啡廳或各個軟體！"
+"**不需要新硬體、不需要授權費**{{< br >}} 一台新的筆記型電腦要花很多錢，但有一"
+"些 Linux 作業系統是免費提供的。軟體更新也是永久免費的。當然，您也可以用捐款來"
+"表示您的支持！"
 
 #: content/_index.md:54 content/press/2025-05-28-press-release/index.md:42
-#, fuzzy
-#| msgid ""
-#| "**No ads, no spying**{{< br >}} Windows comes with lots of ads and "
-#| "spyware nowadays, slowing down your computer and increasing your energy "
-#| "bill."
 msgid ""
 "**Enhanced Privacy**{{< br >}} Windows comes with lots of ads and spyware. "
 "This slows down your computer, lets companies spy on you, and increases your "
 "energy bills."
 msgstr ""
-"**沒有廣告，沒有監控**{{< br >}} 現在的 Windows 內建許多廣告和監控您的軟體，"
-"也讓您的電腦變慢、增加您的電費。"
+"**隱私強化**{{< br >}} Windows 內建大量廣告與間諜軟體。這會拖慢您的電腦速度，"
+"讓公司監視您，並讓您的電費變貴。"
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
-#, fuzzy
-#| msgid ""
-#| "**Good for the planet**{{< br >}} Production of a computer accounts for "
-#| "75+% of carbon emissions over its lifecycle. Keeping a functioning device "
-#| "longer is a hugely effective way to reduce emissions."
 msgid ""
 "**Good For The Planet**{{< br >}} Production of a computer accounts for 75+% "
 "of carbon emissions over its lifecycle. Keeping a functioning device longer "
@@ -139,21 +116,17 @@ msgid ""
 "you can use your device longer."
 msgstr ""
 "**對地球友善**{{< br >}} 電腦的生產佔它的生命週期的碳排放的 75% 以上。繼續使"
-"用一台能用的裝置是降低碳排的很有效的方法。"
+"用一台能用的裝置是降低碳排的很有效的方法。有了 Linux 作業系統，就可以讓您的裝"
+"置壽命更長久。"
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
-#, fuzzy
-#| msgid ""
-#| "**Community support**{{< br >}} If you have any issues with your "
-#| "computer, the local repair cafe and independent computer shop are there "
-#| "for you. You can find community support in online forums, too."
 msgid ""
 "**Community & Professional Support**{{< br >}} There are local repair cafes "
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
-"**社群支援**{{< br >}} 如果您對您的電腦有任何問題，您附近的修復咖啡廳和獨立電"
-"腦商店都能夠幫助您。您也可以在線上論壇找到社群支援。"
+"**社群支援與專業支援**{{< br >}} 有在地的維修咖啡館、獨立的專業服務與電腦商店"
+"可為您提供協助。您也可以在線上論壇找到支援。"
 
 #: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
 msgid ""
@@ -161,14 +134,16 @@ msgid ""
 "software. You are free to use, study, share, and improve the program, for as "
 "long as you wish. You are in control of your device."
 msgstr ""
+"** 更好的使用者控制***{{< br >}} Linux 賦予您軟體的四大自由。只要您願意，您可"
+"以自由使用、研究、分享與改進程式。您可以控制您的裝置。"
 
 #: content/_index.md:69
 msgid "Supporters"
-msgstr ""
+msgstr "支持者"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the campaign."
-msgstr ""
+msgstr "這些組織已加入我們的行列，支持這項活動。"
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -182,7 +157,7 @@ msgstr "您可以去找您附近的修復咖啡廳或獨立電腦商店，然後
 
 #: content/_index.md:82
 msgid "Repair your old computer"
-msgstr ""
+msgstr "修復您的舊電腦"
 
 #: content/contribute.md:0
 msgid "Contribute"
@@ -196,11 +171,11 @@ msgstr "加入地點或活動"
 msgid ""
 "When can I publish our repair café or independent computer shop at endof10."
 "org?"
-msgstr ""
+msgstr "何時能在 endof10.org 發佈我們的維修咖啡館或獨立電腦商店？"
 
 #: content/contribute.md:11
 msgid "If you offer Linux help, you can add your location right now!"
-msgstr ""
+msgstr "若您提供 Linux 協助，現在就可以加入您的位置！"
 
 #: content/contribute.md:13
 msgid ""

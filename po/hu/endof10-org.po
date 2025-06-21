@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-06-15 16:28+0200\n"
+"PO-Revision-Date: 2025-06-20 21:25+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
 "Language: hu\n"
@@ -132,7 +132,7 @@ msgid ""
 "and independent, professional services and computer shops available for "
 "providing you help. You can find support in online forums, too."
 msgstr ""
-"**Közösségi és szakmai támogatás**{{< br >}} Helyi közösségi "
+"**Közösségi és szakmai támogatás**{{< br >>}} Helyi közösségi "
 "szerelőműhelyek, független, professzionális szolgáltatók és számítógép-"
 "kereskedések nyújthatnak Önnek segítséget, de online fórumokon is találhat "
 "támogatást."
@@ -200,6 +200,12 @@ msgid ""
 "Send the information by email to endof10 [at] lists.posteo.de. If you can, "
 "help us out by providing that information in JSON format."
 msgstr ""
+"A [helyszínekhez](https://invent.kde.org/websites/endof10-org#places) és "
+"[eseményekhez](https://invent.kde.org/websites/endof10-org#events) szükséges "
+"informáciük a Git tároló README fájljában találhatók. Küldje el az "
+"információkat e-mailben az endof10 [kukac] lists.posteo.de címre. Ha teheti, "
+"segítsen nekünk azzal, hogy ezeket az információkat JSON formátumban adja "
+"meg."
 
 #: content/contribute.md:20
 msgid ""
@@ -207,63 +213,80 @@ msgid ""
 "(https://invent.kde.org/websites/endof10-org/-/tree/master/data) yourself at "
 "the End Of 10 website's repository."
 msgstr ""
+"Ha megvan hozzá a technikai tudása, Ön is küldhet [beolvasztási kérést]"
+"(https://invent.kde.org/websites/endof10-org/-/tree/master/data) a 10 vége "
+"weboldal tárolójába."
 
 #: content/contribute.md:24
 msgid "How can I get involved with the campaign?"
-msgstr ""
+msgstr "Hogyan vehetek részt a kampányban?"
 
 #: content/contribute.md:26
 msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
 msgstr ""
+"Sokféleképpen be lehet kapcsolódni! Vegye fel velünk a kapcsolatot, hogy "
+"összehangolhassuk az Ön és a mi erőfeszítéseinket."
 
 #: content/contribute.md:28
 msgid ""
 "Put repair cafes and independent computer shops offering Linux support in "
 "touch with us"
 msgstr ""
+"Kössön össze minket Linux támogatást nyújtó közösségi szerelőműhelyekkel és "
+"független számítógép-kereskedésekkel"
 
 #: content/contribute.md:29
 msgid "Organize an installation event and let us know about it"
-msgstr ""
+msgstr "Szervezzen telepítési eseményt, és értesítsen minket róla"
 
 #: content/contribute.md:30
 msgid "Design materials for new users such as guides, promotional flyers, etc."
 msgstr ""
+"Tervezzen anyagokat az új felhasználók számára, például útmutatókat, "
+"promóciós szórólapokat, stb."
 
 #: content/contribute.md:31
 msgid ""
 "Distribute materials in cafes, shops, universities, schools in your area"
 msgstr ""
+"Terjesszen anyagokat a közeli kávézókban, üzletekben, egyetemeken, iskolákban"
 
 #: content/contribute.md:32
 msgid "Boost the campaign's online presence by sharing our social media posts"
 msgstr ""
+"Fokozza a kampány online jelenlétét a közösségi médiában közzétett "
+"bejegyzéseink megosztásával"
 
 #: content/contribute.md:33
 msgid "Translate the website (more below), campaign materials, etc."
-msgstr ""
+msgstr "Fordítsa le a honlapot (bővebben alább), a kampányanyagokat, stb."
 
 #: content/contribute.md:34
 msgid ""
 "Volunteer with FOSS communities participating in the campaign (improving "
 "documentation, software debugging, design)"
 msgstr ""
+"Jelentkezzen önkéntesnek a kampányban résztvevő szabad szoftveres "
+"szervezetekhez (dokumentáció fejlesztésében, szoftverek hibakeresésében, "
+"tervezésben)"
 
 #: content/contribute.md:36
 msgid "\\<your ideas\\>"
-msgstr ""
+msgstr "\\<az Ön ötletei\\>"
 
 #: content/contribute.md:38
 msgid "Which communication platforms does the End Of 10 campaign use?"
-msgstr ""
+msgstr "Milyen kommunikációs platformokat használ a 10 vége kampány?"
 
 #: content/contribute.md:40
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
 msgstr ""
+"Írjon nekünk az alábbi nyilvános csatornák egyikén, mutatkozzon be, és "
+"tudassa velünk, hogyan szeretne részt venni a munkában:"
 
 #: content/contribute.md:43
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
@@ -275,40 +298,45 @@ msgstr "Levelezőlista: https://lists.posteo.de/listinfo/endof10"
 
 #: content/contribute.md:46
 msgid "Is the campaign active on social media?"
-msgstr ""
+msgstr "A kampány aktív a közösségi médiában?"
 
 #: content/contribute.md:48
 msgid ""
 "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
 "https://floss.social/@endof10"
 msgstr ""
+"Ott vagyunk a Fediverse-ben! Kövesse Mastodon fiókunkat, és tolja meg "
+"bejegyzéseinket: https://floss.social/@endof10"
 
 #: content/contribute.md:50
 msgid "How can I help with the translation of the endof10.org website?"
-msgstr ""
+msgstr "Hogyan segíthetek az endof10.org weboldal fordításában?"
 
 #: content/contribute.md:52
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
 msgstr ""
+"A weboldalt a KDE üzemelteti, és a KDE összes weboldalán alkalmazott "
+"fordítási munkafolyamatot követi."
 
 #: content/contribute.md:55
 msgid "Find your language team: https://l10n.kde.org/."
-msgstr ""
+msgstr "Találja meg a nyelvi csapatát: https://l10n.kde.org/."
 
 #: content/contribute.md:58
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr ""
+"Ismerje meg a folyamatot: https://community.kde.org/Get_Involved/translation"
 
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr ""
+msgstr "Van már szórólapja/plakátja, amely a 10 vége kampányt hirdeti?"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
-msgstr ""
+msgstr "Itt találhat egy szórólapot különböző nyelveken:"
 
 #: content/contribute.md:65
 msgid ""
@@ -318,11 +346,12 @@ msgstr ""
 
 #: content/contribute.md:67
 msgid "We are working on posters. Check here again soon."
-msgstr ""
+msgstr "Dolgozunk a plakátokon. Nézzen be ide újra később."
 
 #: content/contribute.md:69
 msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
 msgstr ""
+"Miért nem népszerűsítik a \\<KEDVENC DISZTRIBÚCIÓ HELYE\\> a weboldalon?"
 
 #: content/contribute.md:71
 msgid ""
@@ -330,11 +359,16 @@ msgid ""
 "goal is to speak as a big FOSS family. We want the campaign and activities "
 "to represent all of our communities."
 msgstr ""
+"A 10 vége weboldal és a tájékoztató szándékosan disztribúciófüggetlen. A "
+"célja, hogy egy nagy szabad szoftveres családként szóljunk. Azt szeretnénk, "
+"ha a kampány és a tevékenységek valamennyi közösségünket képviselnék."
 
 #: content/contribute.md:73
 msgid ""
 "Does distro-agnostic mean FOSS communities cannot promote their own work?"
 msgstr ""
+"A disztribúciófüggetlenség azt jelenti, hogy a szabad szoftveres közösségek "
+"nem népszerűsíthetik saját munkájukat?"
 
 #: content/contribute.md:75
 msgid ""
@@ -913,12 +947,12 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "Publication time"
-msgstr ""
+msgstr "Közzététel ideje"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr ""
+msgstr "FRISS, ÚJ<br>SZOFTVER"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
-msgstr ""
+msgstr "RÉGI<br>SZÁMÍTÓGÉPE"
