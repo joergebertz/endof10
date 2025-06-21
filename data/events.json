@@ -1632,6 +1632,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Face Vendée : Ne changez pas d'ordinateur ! Offrez lui une seconde vie libre et durable.",
+    "startDate": "2025-09-12T14:00:00+02:00",
+    "endDate": "2025-09-12T16:00:00+02:00",
+    "description": "Votre ordinateur est trop lent ? Windows 10 arrive à sa fin ? Pas besoin de jeter votre PC. Des solutions simples, gratuites et durables existent. Venez découvrir Linux, tester par vous-même, et poser vos questions dans une ambiance conviviale.",
+    "inLanguage": "fr",
+    "url": "https://face-vendee.fr/",
+    "streetAddress": "106 rue du Général Guérin",
+    "postalCode": "85000",
+    "addressLocality": "La Roche-sur-Yon",
+    "addressRegion": "Vendée",
+    "addressCountry": "FR",
+    "latitude": 46.660824862685686,
+    "longitude": -1.4046270982545757,
+    "estimatedCost": "Gratuit",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-09-13T09:00:00+02:00",
     "endDate": "2025-09-13T12:00:00+02:00",
@@ -1892,6 +1909,23 @@
     "latitude": 48.59425418252043,
     "longitude": 8.873392539866835,
     "estimatedCost": "12,00 €"
+  },
+    {
+    "name": "Face Vendée : Ne changez pas d'ordinateur ! Offrez lui une seconde vie libre et durable.",
+    "startDate": "2025-10-10T14:00:00+02:00",
+    "endDate": "2025-10-10T16:00:00+02:00",
+    "description": "Votre ordinateur est trop lent ? Windows 10 arrive à sa fin ? Pas besoin de jeter votre PC. Des solutions simples, gratuites et durables existent. Venez découvrir Linux, tester par vous-même, et poser vos questions dans une ambiance conviviale.",
+    "inLanguage": "fr",
+    "url": "https://face-vendee.fr/",
+    "streetAddress": "106 rue du Général Guérin",
+    "postalCode": "85000",
+    "addressLocality": "La Roche-sur-Yon",
+    "addressRegion": "Vendée",
+    "addressCountry": "FR",
+    "latitude": 46.660824862685686,
+    "longitude": -1.4046270982545757,
+    "estimatedCost": "Gratuit",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Freiburger Linux User Group",
