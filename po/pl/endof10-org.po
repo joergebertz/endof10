@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-04 01:59+0000\n"
-"PO-Revision-Date: 2025-06-08 08:41+0200\n"
+"PO-Revision-Date: 2025-06-21 20:41+0200\n"
 "Last-Translator: Grzegorz Szymaszek <gszymaszek@short.pl>\n"
 "Language-Team: Polish <kde-i18n-doc@kde.org>\n"
 "Language: pl\n"
@@ -113,7 +113,7 @@ msgid ""
 msgstr ""
 "**Ulepszona prywatność**{{< br >}} Windows zawiera mnóstwo reklam "
 "i oprogramowania szpiegującego. To spowalnia Twój komputer, pozwala firmom "
-"Cię szpiegować i zwiększa Twoje wydatki na prąd."
+"Cię śledzić i zwiększa Twoje wydatki na prąd."
 
 #: content/_index.md:57 content/press/2025-05-28-press-release/index.md:45
 msgid ""
@@ -153,7 +153,7 @@ msgstr "Patroni"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the campaign."
-msgstr "Te organizacji dołączyły do nas we wspieraniu kampanii."
+msgstr "Te organizacje dołączyły do nas wspierając kampanię."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -514,10 +514,8 @@ msgstr ""
 "Witaj na swoim nowym starym komputerze!"
 
 #: content/places/_index.md:0
-#, fuzzy
-#| msgid "Where can I find Linux support?"
 msgid "Find Linux Support"
-msgstr "Gdzie znajdę wsparcie dla Linuksa?"
+msgstr "Znajdź wsparcie dla Linuksa"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -1051,7 +1049,7 @@ msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
-"Mapa jest dostarczana przez OpenStreetMap, zobacz [PolitykęPrywatności]"
+"Mapa jest dostarczana przez OpenStreetMap, zobacz [Politykę prywatności]"
 "(https://osmfoundation.org/wiki/Privacy_Policy) usługi."
 
 #: i18n/en.yaml:0
