@@ -1260,22 +1260,6 @@
     "estimatedCost": "Free"
   },
   {
-    "name": "Linux-Hilfe bei SEMPRIA in Düsseldorf",
-    "description": "Als begeisterte Linux-Experten in Düsseldorf (NRW) mit über 30 Jahren Erfahrung bieten wir Beratung und konkrete Hilfestellung zu Linux: Installation, Konfiguration, Hardware-Auswahl, Netzwerk, Backup, Upgrades, Datenrettung u.v.m.",
-    "url": "https://www.sempria.de/hop/sempria/linux-doktor",
-    "streetAddress": "Grafenberger Allee 277",
-    "postalCode": "40237",
-    "addressLocality": "Düsseldorf",
-    "addressRegion": "NRW",
-    "addressCountry": "DE",
-    "latitude": 51.23393132736156,
-    "longitude": 6.818442154246224,
-    "email": "info at sempria.de",
-    "telephone": "+4921156669359",
-    "openingHours": "Mo-Fr: nach Vereinbarung",
-    "estimatedCost": "1,20 EUR pro Minute (erste 10 Minuten kostenlos)"
-  },
-  {
     "name": "LUG Saar e.V.",
     "description": "Wöchentliches Treffen der Linux User Group Saar e.V.",
     "url": "https://www.lugsaar.de/",
