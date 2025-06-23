@@ -87,6 +87,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Curiola",
+    "description": "Cloud and IT consulting based in the Riverina",
+    "url": "https://www.curiola.com/",
+    "streetAddress": "Rainbow Drive, Estella",
+    "postalCode": "2650",
+    "addressLocality": "Wagga Wagga",
+    "addressRegion": "New South Wales",
+    "addressCountry": "AU",
+    "latitude": -35.076623,
+    "longitude":147.3469616,
+    "email": "support@curiola.com",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Free for Basic Install, contact for more options"
+  },
+  {
     "name": "Serious Cybernetics",
     "url": "https://sericyb.com.au/",
     "streetAddress": "3/12 Smith Street",
