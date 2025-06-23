@@ -1385,6 +1385,24 @@
     "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Repair Cafe OBA javaplein",
+    "startDate": "2025-07-12T13:00:00+02:00",
+    "endDate": "2025-07-12T16:00:00+02:00",
+    "description": "We installeren linux, showroom computers aanwezig",
+    "inLanguage": "nl",
+    "url": "https://www.repaircafe.org/cafe/linux-repair-cafe-amsterdam-javaplein/",
+    "streetAddress": "Javaplein 2",
+    "postalCode": "1094 HW",
+    "addressLocality": "Amsterdam",
+    "addressRegion": "Noord-Holland",
+    "addressCountry": "NL",
+    "latitude": 52.36453,
+    "longitude": 4.93881,
+    "email": "linuxrepaircafe-1@protonmail.com",
+    "estimatedCost": "Pay as you like",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode "
+  },
+  {
     "name": "Rencontre et atelier d'installation de Linux",
     "startDate": "2025-07-15T19:00:00+02:00",
     "endDate": "2025-07-15T21:00:00+02:00",
