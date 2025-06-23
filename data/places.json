@@ -2016,6 +2016,21 @@
     "estimatedCost": "Adhésion à l'association : prix libre"
   },
   {
+    "name": "AviGNU",
+    "description": "Association locale du grand Avignon et des Pays de Vaucluse œuvrant autour de GNU/Linux, des logiciels libres et des standards ouverts",
+    "url": "https://www.avignu.com/",
+    "streetAddress": "27 bis, avenue de la Trillade",
+    "postalCode": "84 000",
+    "addressLocality": "Avignon",
+    "addressRegion": "Vaucluse",
+    "addressCountry": "FR",
+    "latitude": 43.94121,
+    "longitude": 4.81705,
+    "email": "contact@avignu.com",
+    "openingHours": "voir le site",
+    "estimatedCost": "cotisation annuelle 10€"
+  },
+  {
     "name": "K'rément Libre",
     "description": "Association pour la promotion et la défense des logiciels libres et des cultures alternatives sur le territoire vendéen.",
     "url": "https://www.krementlibre.org/",
