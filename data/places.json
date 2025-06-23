@@ -1346,6 +1346,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Krinfo - Kritische Informatik Halle",
+    "description": "Hochschulgruppe der Martin-Luther-Universität für nachhaltige Digitalisierung. Wir helfen dir gerne dabei, auf Linux und/oder andere Open Source Technologie umzusteigen.",
+    "url": "https://pixelfed.social/Krinfo_Halle",
+    "streetAddress": "Theodor-Lieser-Straße 5",
+    "postalCode": "06120",
+    "addressLocality": "Halle (Saale)",
+    "addressRegion": "Sachsen-Anhalt",
+    "addressCountry": "DE",
+    "latitude": 51.4962147,
+    "longitude": 11.9321862,
+    "email": "kritische.informatik@informatik.uni-halle.de",
+    "openingHours": "Mi 15:00-17:00, schreib uns am besten vorher an",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Cloudfield.IT GmbH",
     "description": "Öffnen Sie die Tür zu einer neuen Software-Welt - Sie werden staunen …",
     "url": "https://cloudfield.it/",
