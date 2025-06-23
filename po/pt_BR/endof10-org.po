@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-06-04 01:59+0000\n"
+"POT-Creation-Date: 2025-06-23 02:00+0000\n"
 "PO-Revision-Date: 2025-05-28 19:18-0300\n"
 "Last-Translator: Geraldo Simiao <geraldosimiao@fedoraproject.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -801,6 +801,14 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:95
 msgid "https://fsfe.org/activities/deviceneutrality/index"
+msgstr ""
+
+#: content/press/_index.md:0
+msgid "Press"
+msgstr ""
+
+#: content/press/_index.md:0
+msgid "Press releases about the End of 10 campaign"
 msgstr ""
 
 #: content/team.md:0
