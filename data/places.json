@@ -3220,5 +3220,19 @@
     "email": "hola@resistenciaprogramada.org",
     "openingHours": "a coordinar",
     "estimatedCost": "Free"
+  },
+  {
+    "name": "RedRock IT",
+    "url": "https://www.redrockit.com/",
+    "streetAddress": "28633 Sandy Pkwy",
+    "postalCode": "84070",
+    "addressLocality": "Sandy",
+    "addressRegion": "Utah",
+    "addressCountry": "US",
+    "latitude": 40.59450,
+    "longitude": -111.90451,
+    "email": "support@redrockit.com",
+    "openingHours": "By Appointment Mo,We,Fr 10:00-16:00",
+    "estimatedCost": "$50"
   }
 ]
