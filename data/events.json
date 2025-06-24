@@ -2244,23 +2244,5 @@
     "latitude": 45.18763,
     "longitude": 5.70510,
     "email": "contact@guilde.asso.fr",
-    "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-  },
-  {
-    "name": "Kochi FOSS Meetup, India",
-    "startDate": "2025-06-28T10:00:00+05:30",
-    "endDate": "2025-06-28T16:00:00+05:30",
-    "description": "Meetup with Installation Party",
-    "inLanguage": "ml",
-    "url": "https://kochifoss.org/",
-    "streetAddress": "Thapasya Hall, Infopark",
-    "addressLocality": "Kochi",
-    "addressRegion": "Kerala",
-    "addressCountry": "IN",
-    "latitude": 10.0102086,
-    "longitude": 76.3605011,
-    "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
 ]
