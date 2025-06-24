@@ -132,6 +132,21 @@
     "estimatedCost": "AU$30+"
   },
   {
+    "name": "Repair Cafe Belmont",
+    "description": "Toss it away? No way!",
+    "url": "https://facebook.com/repaircafebelmont/events",
+    "email": "repaircafebelmont@gmail.com",
+    "streetAddress": "324 Belmont Avenue",
+    "postalCode": "6105",
+    "addressLocality": "Kewdale",
+    "addressRegion": "Western Australia",
+    "addressCountry": "AU",
+    "latitude": -31.97062951567654,
+    "longitude": 115.93932847124312,
+    "openingHours": "2nd Saturday of each month, 1:00pm-2:30pm",
+    "estimatedCost": "Donation"
+  },
+  {
     "name": "L.Y. The IT Guy",
     "url": "https://www.lytheitguy.com.au",
     "streetAddress": "2B/375 Charles Street",
