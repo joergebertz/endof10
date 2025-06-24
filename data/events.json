@@ -1275,7 +1275,7 @@
     "longitude": 4.93881,
      "email": "linuxrepaircafe-1@protonmail.com",
     "estimatedCost": "Pay as you like",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode "
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Hackbar Leipzig",
