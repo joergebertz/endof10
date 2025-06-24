@@ -2244,7 +2244,6 @@
     "addressCountry": "IN",
     "latitude": 10.0102086,
     "longitude": 76.3605011,
-    "email": "",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
