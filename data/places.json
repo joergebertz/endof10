@@ -2181,6 +2181,19 @@
     "estimatedCost": "£20 first hour, £5 qtr hour thereafter"
   },
   {
+    "name": "MAFTX Limited",
+    "url": "https://maft.co.uk",
+    "addressLocality": "Bingley",
+    "addressRegion": "West Yorkshire",
+    "addressCountry": "GB",
+    "latitude": 53.848535,
+    "longitude": -1.832261,
+    "email": "mail@maft.co.uk",
+    "telephone": "+447725686939",
+    "openingHours": "Mon-Sat 09:00-19:00",
+    "estimatedCost": "Basic install £40; Additional charge for data backup/migration, hardware upgrades etc"
+  },
+  {
     "name": "Tenebra Studios",
     "url": "https://tenebrastudios.com/",
     "streetAddress": "50 Themistokleous Street",
