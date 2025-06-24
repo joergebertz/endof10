@@ -890,11 +890,11 @@ msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/press/_index.md:0
 msgid "Press"
-msgstr ""
+msgstr "Basın"
 
 #: content/press/_index.md:0
 msgid "Press releases about the End of 10 campaign"
-msgstr ""
+msgstr "10’un Sonu kampanyası ile ilgili basın duyuruları"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
