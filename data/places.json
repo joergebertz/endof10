@@ -3192,16 +3192,5 @@
     "email": "hola@resistenciaprogramada.org",
     "openingHours": "a coordinar",
     "estimatedCost": "Free"
-  },
-  {
-    "name": "Kochi FOSS Meetups",
-    "url": "https://kochifoss.org/",
-    "streetAddress": "XMPP/Matrix/Telegram group or Kakkanad, Kochi",
-    "addressRegion": "Kochi",
-    "addressCountry": "IN",
-    "latitude": 10.018178,
-    "longitude": 76.345254,
-    "openingHours": "Online or 4th saturday every month",
-    "estimatedCost": "Free"
   }
 ]
