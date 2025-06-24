@@ -2277,6 +2277,18 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Kochi FOSS Meetups",
+    "url": "https://kochifoss.org/",
+    "streetAddress": "Kakkanad or XMPP/Matrix/Telegram group",
+    "addressLocality": "Kochi",
+    "addressRegion": "Kerala",
+    "addressCountry": "IN",
+    "latitude": 10.018178,
+    "longitude": 76.345254,
+    "openingHours": "Online or 4th Saturday every month",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Tamil Linux Community",
     "url": "https://forums.tamillinuxcommunity.org",
     "streetAddress": "Kaniyam Foundation, G4, Subiksha Apartments, 42, Viyasar Street, East Tambaram",
