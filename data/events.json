@@ -1168,6 +1168,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "PyLadies Berlin -- End Of 10 at Ecosia",
+    "startDate": "2025-06-28T13:00:00+02:00",
+    "endDate": "2025-06-28T17:30:00+02:00",
+    "description": "Please sign up to attend.",
+    "inLanguage": "en",
+    "url": "https://www.meetup.com/pyladies-berlin/events/308461732/",
+    "streetAddress": "Ecosia, Gerichtstrasse 23",
+    "postalCode": "13347",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.545109,
+    "longitude": 13.373534,
+    "estimatedCost": "free"
+  },
+  {
    "name": "Apres midi réparation 14h - 18h ",
    "startDate": "2025-06-28T14:00:00+02:00",
    "endDate": "2025-06-28T18:00:00+02:00",
