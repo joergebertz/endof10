@@ -2617,6 +2617,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Kaunas Makerspace",
+    "url": "https://makerspace.lt/",
+    "streetAddress": "Raudondvario pl. 86A",
+    "postalCode": "47179",
+    "addressLocality": "Kaunas",
+    "addressRegion": "Lithuania",
+    "addressCountry": "LT",
+    "latitude": 54.90790,
+    "longitude": 23.87096,
+    "email": "labas@makerspace.lt",
+    "openingHours": "Wednesdays 19h-23h",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "SYN2CAT - Level2 Hackerspace",
     "url": "https://www.syn2cat.lu/address/",
     "streetAddress": "87 route de Thionville",
