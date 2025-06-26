@@ -1598,6 +1598,23 @@
     "estimatedCost": "kostenlos"
   },
   {
+  "name": "Repair-Café von DIE LINKE Heidelberg",
+  "startDate": "2025-07-26T13:00:00+02:00",
+  "endDate": "2025-07-26T18:00:00+02:00",
+  "description": "Wir schauen uns gemeinsam eine einfache Linux-Version an, helfen euch auf Wunsch dabei, sie zu installieren, und zeigen euch, wie ihr damit eure gewohnten Dinge macht. Erfahrene Linux-Nutzer*innen stehen dabei zur Seite. Auch für die Reparatur von Gegenständen unterschiedlichster Art findet ihr bei uns Unterstützung mit Werkzeug und Rat. Immer am letzten Samstag im Monat; eintrudeln könnt ihr zwischen 13 und 17 Uhr. Unser Repair-Café ist offen für Alle; es ist keine Mitgliedschaft nötig. We speak English, too.",
+  "inLanguage": "de",
+  "url": "https://dielinke-hd.de/",
+  "streetAddress": "Theodor-Körner-Str. 7",
+  "postalCode": "69115",
+  "addressLocality": "Heidelberg",
+  "addressRegion": "Baden-Württemberg",
+  "addressCountry": "DE",
+  "latitude": 49.407741,
+  "longitude": 8.670941,
+  "estimatedCost": "Free",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Ballarat Repair Cafe",
     "startDate": "2025-07-26T13:00:00+10:00",
     "endDate": "2025-07-26T16:00:00+10:00",
