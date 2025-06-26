@@ -13,9 +13,7 @@ function toGeoJSONFeatures() {
       }
       return {
         type: "Feature",
-        properties: {
-          description: place.innerHTML,
-        },
+        properties: { description: place.innerHTML },
         geometry: {
           type: "Point",
           coordinates: [match[2], match[1]],
@@ -65,6 +63,19 @@ function addMap(containerId) {
       });
 
       const features = toGeoJSONFeatures();
+
+      map.addControl(
+        new maplibregl.NavigationControl({
+          visualizePitch: true,
+          visualizeRoll: true,
+          showZoom: true,
+          showCompass: false,
+        }),
+        "top-right",
+      );
+
+      const geolocate = new maplibregl.GeolocateControl({});
+      map.addControl(geolocate);
 
       map.on("load", () => {
         map.addSource("places", {
