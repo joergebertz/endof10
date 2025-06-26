@@ -3264,5 +3264,18 @@
     "email": "hola@resistenciaprogramada.org",
     "openingHours": "a coordinar",
     "estimatedCost": "Free"
+  },
+  {
+    "name": "うきはテック (Ukiha Tech)",
+    "description": "IT相談所でLinux導入もお手伝いさせていただきます。",
+    "url": "https://ukihatech.org",
+    "streetAddress": "756 Ukiha-machi Ukiha",
+    "addressLocality": "Ukiha-shi",
+    "addressRegion": "Fukuoka",
+    "addressCountry": "JA",
+    "latitude": 33.331312,
+    "longitude": 130.785185,
+    "openingHours": "毎週木曜日10〜12時、要予約",
+    "estimatedCost": "500円"
   }
 ]
