@@ -117,6 +117,22 @@
     "estimatedCost": "Free for Basic Install, contact for more options"
   },
   {
+    "name": "Burwood Neighbourhood House",
+    "description": "We are a community neighbourhood centre that will help put Linux Mint or Google Chrome OS Flex on your old computer, giving it a new lease of life.",
+    "url": "https://www.burwoodneighbourhoodhouse.org.au/news-events/revive-your-old-computer",
+    "streetAddress": "1 Church St",
+    "postalCode": "3125",
+    "addressLocality": "Burwood",
+    "addressRegion": "Victoria",
+    "addressCountry": "AU",
+    "latitude": -37.85104351265854,
+    "longitude": 145.09619635092463,
+    "email": "contact@burwoodneighbourhoodhouse.org.au",
+    "telephone": "+61398086292",
+    "openingHours": "Fr 12:00-15:00",
+    "estimatedCost": "Suggested donation of 2% of your computer's original purchase price"
+  },
+  {
     "name": "Serious Cybernetics",
     "url": "https://sericyb.com.au/",
     "streetAddress": "3/12 Smith Street",
