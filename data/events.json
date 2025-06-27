@@ -1415,7 +1415,7 @@
     "email": "contact@vanlug.ca",
     "telephone": "(604) 231-6401",
     "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name":"AlsLUG - AlsSund Linux User Group",
