@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-23 02:00+0000\n"
-"PO-Revision-Date: 2025-05-21 18:08+0400\n"
+"PO-Revision-Date: 2025-06-26 11:11+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -534,7 +534,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
-msgstr ""
+msgstr "<!--more-->\n"
 
 #: content/press/2025-05-28-press-release/index.md:14
 msgid ""
@@ -650,7 +650,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
-msgstr ""
+msgstr "دبيان"
 
 #: content/press/2025-05-28-press-release/index.md:65
 msgid "/e/ Foundation"
@@ -666,15 +666,15 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "Free Software Foundation Europe"
-msgstr ""
+msgstr "مؤسسة البرمجيات الحرة في أوروبا"
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "GNOME Foundation"
-msgstr ""
+msgstr "مؤسسة جنوم"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "iFixit"
-msgstr ""
+msgstr "آيفكست"
 
 #: content/press/2025-05-28-press-release/index.md:71
 msgid "Italian Linux Society"
@@ -682,7 +682,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:72
 msgid "KDE e.V."
-msgstr ""
+msgstr "كِيدِي e.V."
 
 #: content/press/2025-05-28-press-release/index.md:73
 msgid "KDE España"
@@ -694,15 +694,15 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:75
 msgid "Nextcloud"
-msgstr ""
+msgstr "نِكست‌كلاود"
 
 #: content/press/2025-05-28-press-release/index.md:76
 msgid "openSUSE"
-msgstr ""
+msgstr "أوبن سوزي"
 
 #: content/press/2025-05-28-press-release/index.md:77
 msgid "Open Source Initiative"
-msgstr ""
+msgstr "مبادرة المصدر المفتوح"
 
 #: content/press/2025-05-28-press-release/index.md:78
 msgid "Repair Cafe International"
@@ -718,7 +718,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:81
 msgid "Software Freedom Conservancy"
-msgstr ""
+msgstr "صيانة البرمجيات الحرة"
 
 #: content/press/2025-05-28-press-release/index.md:82
 msgid "The Document Foundation"
@@ -726,7 +726,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:83
 msgid "Zorin OS"
-msgstr ""
+msgstr "زورين أو إس"
 
 #: content/press/2025-05-28-press-release/index.md:85
 msgid ""
@@ -773,7 +773,7 @@ msgstr ""
 
 #: content/press/_index.md:0
 msgid "Press"
-msgstr ""
+msgstr "الصحافة"
 
 #: content/press/_index.md:0
 msgid "Press releases about the End of 10 campaign"
