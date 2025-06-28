@@ -2244,6 +2244,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Install Workshop FSFE ZH",
+    "startDate": "2025-10-25T17:00:00+02:00",
+    "endDate": "2025-10-25T21:00:00+02:00",
+    "description": "Die Lokalgruppe Zürich der Free Software Foundation Europe hilft Dir dabei, ein Linux Betriebssystem auf deinem Computer zu installieren. In der zweiten Hälfte des Events zeigen wir einen zum Thema passenden Film. The local group Zurich of the Free Software Foundation Europe assists you in installing a Linux operating system on your device. In the second half of the event, we will show a thematically related movie.",
+    "url": "https://gath.io/rtltYmcuCLTEqAWlmJEHh",
+    "streetAddress": "Josefstrasse 102",
+    "postalCode": "8005",
+    "addressLocality": "Zürich",
+    "addressRegion": "Zürich",
+    "addressCountry": "CH",
+    "latitude": 47.383488,
+    "longitude": 8.530270,
+    "estimatedCost": "Gratis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Herrenberg",
     "startDate": "2025-11-08T09:00:00+01:00",
     "endDate": "2025-11-08T15:00:00+01:00",
