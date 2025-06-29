@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-23 02:00+0000\n"
-"PO-Revision-Date: 2025-06-20 21:25+0200\n"
+"PO-Revision-Date: 2025-06-28 22:06+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
 "Language: hu\n"
@@ -377,12 +377,18 @@ msgid ""
 "speaking for your community and not the campaign, and (ii) you must not "
 "speak negatively about the work of other communities."
 msgstr ""
+"Az egyes szabad szoftveres közösségek a kampány keretében népszerűsíthetik "
+"saját munkájukat, két kikötéssel: (i) egyértelműnek kell lennie, hogy a "
+"saját közösségüket képviselik, nem pedig a kampányt, és (ii) nem "
+"beszélhetnek negatívan más közösségek munkájáról."
 
 #: content/contribute.md:77
 msgid ""
 "For example, one of the planned activities is a \"Lists of 10\" social media "
 "campaign with the hashtag `#EndOf10`. In this context:"
 msgstr ""
+"A tervezett tevékenységek egyike például egy „Lists of 10” közösségi média "
+"kampány az „#EndOf10” hashtaggel. Ebben az összefüggésben:"
 
 #: content/contribute.md:79
 msgid ""
@@ -390,6 +396,9 @@ msgid ""
 "(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
 "distro."
 msgstr ""
+"A hivatalos End Of 10 közösségi média fiók a lehető legsemlegesebb marad "
+"(pl. „10 érv a Linuxra váltás mellett”) és nem népszerűsít semmilyen konkrét "
+"disztribúciót."
 
 #: content/contribute.md:80
 msgid ""
@@ -419,7 +428,7 @@ msgstr ""
 
 #: content/events/_index.md:24
 msgid "Add your event"
-msgstr ""
+msgstr "Esemény hozzáadása"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -767,11 +776,11 @@ msgstr ""
 
 #: content/team.md:0
 msgid "Team behind End of 10"
-msgstr ""
+msgstr "Az End of 10 mögött álló csapat"
 
 #: content/team.md:0
 msgid "Team"
-msgstr ""
+msgstr "Csapat"
 
 #: content/team.md:9
 msgid ""
@@ -805,11 +814,11 @@ msgstr ""
 
 #: content/team.md:17
 msgid "Nico Düsing (Web Development)"
-msgstr ""
+msgstr "Nico Düsing (webfejlesztés)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr ""
+msgstr "Finnjan Hofmann (Helyek/Események)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
@@ -837,7 +846,7 @@ msgstr ""
 
 #: content/team.md:25
 msgid "Carl Schwan (Web Development)"
-msgstr ""
+msgstr "Carl Schwan (webfejlesztés)"
 
 #: content/team.md:26
 msgid "Carolina Silva Rode (Outreach Latin America)"
@@ -916,11 +925,11 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Térkép betöltése"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Térkép elrejtése"
 
 #: i18n/en.yaml:0
 msgid ""
@@ -930,11 +939,11 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
-msgstr ""
+msgstr "Az End of 10 weboldal tartalmának"
 
 #: i18n/en.yaml:0
 msgid "is licensed under"
-msgstr ""
+msgstr "licence:"
 
 #: i18n/en.yaml:0
 msgid ""
