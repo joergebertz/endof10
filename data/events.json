@@ -1582,6 +1582,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "DebConf '25 Debian Install Workshop",
+    "startDate": "2025-07-19T14:00:00+02:00",
+    "endDate": "2025-07-19T17:00:00+02:00",
+    "description": "Venez discuter Debian et/ou installer Debian sur votre ordinateur dans le PAPI d'Infini. Come discuss and/or install Debian on your computer at the Infini PAPI.",
+    "url": "https://mobilizon.infini.fr/events/7a70fc53-28d3-42dc-9d48-f454660b6964",
+    "streetAddress": "186 rue Anatole France",
+    "postalCode": "29200",
+    "addressLocality": "Brest",
+    "addressRegion": "Brittany",
+    "addressCountry": "FR",
+    "latitude": 48.38338,
+    "longitude": -4.51726,
+    "estimatedCost": "Gratis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Welthaus Aachen e.V.",
     "startDate": "2025-07-25T14:00:00+02:00",
     "endDate": "2025-07-25T19:00:00+02:00",
