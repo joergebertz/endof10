@@ -15,6 +15,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "DFK-Consult",
+    "description": "Computer Reuse | Linux installations + Setup + Training",
+    "url": "https://dfk-consult.eu/linux",
+    "streetAddress": "Julius Raab Promenade 43",
+    "postalCode": "3100",
+    "addressLocality": "St. Pölten",
+    "addressRegion": "Niederösterreich",
+    "addressCountry": "AT",
+    "latitude": 48.202756,
+    "longitude": 15.621416,
+    "email": "f.kalchmair@gmx.at",
+    "telephone": "+4367763461957",
+    "openingHours": "Mo-Th 09:00-12:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Cafe Otelo Linz",
     "url": "https://www.otelolinz.at/",
     "streetAddress": "Wüstenrotplatz 2",
