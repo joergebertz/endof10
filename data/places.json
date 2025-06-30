@@ -2079,6 +2079,20 @@
     "estimatedCost": "50€+"
   },
   {
+    "name": "IEL24",
+    "description": "Association Informatique & Libertés de Dordogne qui milite pour la démocratisation d'une informatique libre et pour la protection des données personnelles. Vous pouvez trouvez nos bénévoles en ligne en suivant notre lien. Nous pourrons convenir ensemble d'un lieu pour vous aider à prolonger la durée de vie de votre machine. Ce peut, par exemple, être à la Maison des Associations de Périgueux.",
+    "url": "https://trouver.iel24.org/",
+    "streetAddress": "Maison des associations, 12 cours Fénelon",
+    "postalCode": "24000",
+    "addressLocality": "Périgueux",
+    "addressRegion": "Nouvelle-Aquitaine",
+    "addressCountry": "FR",
+    "latitude": 45.181712,
+    "longitude": 0.720383,
+    "email": "contact@iel24.org",
+    "estimatedCost": "Libre"
+  },
+  {
     "name": "Médiathèque Léopold Sédar Senghor",
     "url": "https://mediatheques.saint-medard-en-jalles.fr/iguana/www.main.cls?surl=accueil",
     "streetAddress": "Place de la République",
