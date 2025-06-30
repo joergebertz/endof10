@@ -1649,6 +1649,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Weg vom Fenster! Die Linux Install Party im Chaosdorf",
+    "startDate": "2025-07-26T14:00:00+02:00",
+    "endDate": "2025-07-26T18:00:00+02:00",
+    "description": "Wir wollen mit euch zusammen Linux installieren.",
+    "inLanguage": "de",
+    "url": "https://chaosdorf.de/2025/06/linux-install-party/",
+    "streetAddress": "Sonnenstraße 58",
+    "postalCode": "40227",
+    "addressLocality": "Düsseldorf",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.212573,
+    "longitude": 6.799614,
+    "email": "mail@chaosdorf.de",
+    "telephone": "+4921174958156",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name":"AlsLUG - AlsSund Linux User Group",
     "startDate":"2025-08-09T13:00:00+02:00",
     "endDate":"2025-08-09T16:00:00+02:00",
