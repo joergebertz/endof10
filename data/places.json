@@ -2461,6 +2461,34 @@
     "estimatedCost": "100€+"
   },
   {
+    "name": "labcyberfem",
+    "url": "https://labcyberfem.women.it",
+    "streetAddress": "Via del piombo 5",
+    "postalCode": "40125",
+    "addressLocality": "Bologna",
+    "addressRegion": "Emilia Romagna",
+    "addressCountry": "IT",
+    "latitude": 44.4884737,
+    "longitude": 11.3560062,
+    "email": "visionarie@women.it",
+    "openingHours": "Giovedì: 18:30 PM – 20:30 PM",
+    "estimatedCost": "Offerta libera"
+  },
+  {
+    "name": "ofPCina",
+    "url": "https://ofpcina.net/",
+    "streetAddress": "via Guelfa 40/4",
+    "postalCode": "40138",
+    "addressLocality": "Bologna",
+    "addressRegion": "Emilia Romagna",
+    "addressCountry": "IT",
+    "latitude": 44.4921373,
+    "longitude": 11.3839199,
+    "email": "info@ofpcina.net",
+    "openingHours": "Vedi sito: https://ofpcina.net/events/",
+    "estimatedCost": "Offerta libera"
+  },
+  {
     "name": "Il faro d'argento APS",
     "url": "https://webradiofaro.it",
     "streetAddress": "via Umberto Giordano, 95",
