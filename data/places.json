@@ -3366,21 +3366,5 @@
     "longitude": 130.785185,
     "openingHours": "毎週木曜日10〜12時、要予約",
     "estimatedCost": "500円"
-  },
-  {
-    "name": "PNLUG APS",
-    "description": "Il PNLUG (Acronimo di Pordenone Linux User Group) è una associazione culturale senza fini di lucro che ha come oggetto sociale la diffusione del software libero, in particolare i sistemi operativi basati su kernel Linux, ed anche l'hardware libero, in particolare Arduino e le sue applicazioni.",
-    "url": "https://pnlug.it/",
-    " telephone": "+393661315465",
-    "streetAddress": "Via Roveredo ,20/b",
-    "postalCode": "33170",
-    "addressLocality": "Pordenone",
-    "addressRegion": "Friuli Venezia Giulia",
-    "addressCountry": "IT",
-    "latitude": 45.99193,
-    "longitude": 12.63555,
-    "email": "info@pnlug.it",
-    "openingHours": "Ogni martedì sera dalle 19:30 alle 22:00"
   }
-
 ]
