@@ -2420,6 +2420,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Apres midi réparation 14h - 18h ",
+    "startDate": "2025-11-29T14:00:00+01:00",
+    "endDate": "2025-11-29T18:00:00+01:00",
+    "description": "Installation de Linux au Castel'lab de Chateau-Renault ",
+    "inLanguage": "fr",
+    "url": "https://chanterie37.fr/fablab37110",
+    "streetAddress": "64 Rue de Vauchevrier",
+    "postalCode": "37110",
+    "addressLocality": "Chateau-Renault",
+    "addressRegion": "Centre Val de Loire",
+    "addressCountry": "FR",
+    "latitude": 47.592352,
+    "longitude": 0.906825,
+    "email": "castelrepar@gmail.com",
+    "telephone": "+33630730999",
+    "estimatedCost": "Don",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair Caf\u00e9 Bern",
     "startDate": "2025-12-06T10:00:00+02:00",
     "endDate": "2025-12-06T16:00:00+02:00",
