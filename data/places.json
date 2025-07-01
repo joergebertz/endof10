@@ -3329,6 +3329,22 @@
     "estimatedCost": "$50"
   },
   {
+    "name": "Alchemicode",
+    "description": "We offer full service IT/MSP to individuals and small buisinesses. We'd be happy to help you upgrade your older computers to a modern, secure Linux operating system. We'll also help you choose what works best for you!",
+    "url": "https://alchemicode.com",
+    "streetAddress": "699 Holy Cross Rd #B",
+    "postalCode": "05446",
+    "addressLocality": "Colchester",
+    "addressRegion": "Vermont",
+    "addressCountry": "US",
+    "latitude": 44.5476462175717,
+    "longitude": -73.26292383203632,
+    "email": "support@alchemicode.com",
+    "telephone": "+18024951195",
+    "openingHours": "Mo-Fr 09:00-5:00",
+    "estimatedCost": "$20"
+  },
+  {
     "name": "Lavojo: We move Windows Code to Linux",
     "url": "https://lavojo.org/",
     "postalCode": "24503",
