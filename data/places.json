@@ -600,8 +600,10 @@
     "addressCountry": "DE",
     "latitude": 48.8880297,
     "longitude": 9.3985015,
-    "email": "trixpert@mail.de",
-    "estimatedCost": "80 Euro/Stunde"
+    "email": "https://ogy.de/trixpert-mail",
+    "estimatedCost": "80 Euro/Stunde",
+    "openingHours": "Nach Absprache",
+    "estimatedCost": "Nach Absprache"
   },
   {
     "name": "Ingenieurbüro Dr. Ostlender",
