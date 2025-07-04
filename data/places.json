@@ -2274,6 +2274,21 @@
     "estimatedCost": "Basic Info & Chat: Free. Basic Installation £30."
   },
   {
+    "name": "Minifree Ltd",
+    "description": "Libreboot free BIOS preinstallation, plus Debian Linux with KDE",
+    "url": "https://minifree.org/",
+    "streetAddress": "19 Hilton Road",
+    "postalCode": "SS89QA",
+    "addressLocality": "Canvey Island",
+    "addressRegion": "Essex",
+    "addressCountry": "GB",
+    "latitude": 51.5304157,
+    "longitude": 0.5808547,
+    "email": "info@minifree.org",
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "estimatedCost": "GBP250"
+  },
+  {
     "name": "Corrilan IT Consultancy Ltd",
     "description": "We are Comptia Linux+ Certified with experience in using, configuring and installing Linux for over 20 years.",
     "url": "https://www.corrilan.com/",
