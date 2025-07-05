@@ -3456,5 +3456,20 @@
     "longitude": 130.785185,
     "openingHours": "毎週木曜日10〜12時、要予約",
     "estimatedCost": "500円"
+  },
+  {
+    "name": "UN-Hack-Bar e.V.",
+    "description": "Der Hackspace für Unna und Umgebung",
+    "url": "https://www.un-hack-bar.de/",
+    "streetAddress": "Hochstraße 10",
+    "postalCode": "59425",
+    "addressLocality": "Unna",
+    "addressRegion": "NRW",
+    "addressCountry": "DE",
+    "latitude": 51.5239805,
+    "longitude": 7.6913314,
+    "email": "info@un-hack-bar.de",
+    "openingHours": "Do. 18:00-23:00, 1. So. im Monat 11:00-16:00",
+    "estimatedCost": "Kostenlos"
   }
 ]
