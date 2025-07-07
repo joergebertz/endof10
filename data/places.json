@@ -2260,6 +2260,22 @@
     "estimatedCost": "£10"
   },
   {
+    "name": "Chobble",
+    "description": "Open source and transparent tech consultant in Prestwich, Manchester offering Linux conversions and other open source web dev type work",
+    "url": "https://chobble.com/services/linux-conversions/",
+    "streetAddress": "27 The Crescent",
+    "postalCode": "M25 1FL",
+    "addressLocality": "Prestwich",
+    "addressRegion": "Manchester",
+    "addressCountry": "GB",
+    "latitude": 53.530340,
+    "longitude": -2.277364,
+    "email": "hello@chobble.com",
+    "telephone": "+447441125952",
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "estimatedCost": "£100-200"
+  },
+  {
     "name": "Blue Penguin Computing",
     "url": "https://www.blue-penguin-computing.co.uk",
     "addressLocality": "Sheffield",
