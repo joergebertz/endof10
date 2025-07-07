@@ -1650,6 +1650,25 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Tschüss Windows 10 – Hallo Linux!",
+    "startDate": "2025-07-26T12:00:00+02:00",
+    "endDate": "2025-07-26T15:00:00+02:00",
+    "description": "Wir laden dich herzlich ein zu unserem offenen Linux-Installations-Workshop im Hacklabor. Entdecke mit uns die Welt freier und nachhaltiger Betriebssysteme!",
+    "inLanguage": "de",
+    "url": "https://hacklabor.de/2025/07/Linux-Install-Workshop/",
+    "streetAddress": "Hagenowerstr. 73",
+    "postalCode": "19061",
+    "addressLocality": "Schwerin",
+    "addressRegion": "Mecklenburg",
+    "addressCountry": "DE",
+    "latitude": 53.6011,
+    "longitude": 11.4183,
+    "email": "inbox@hacklabor.de",
+    "telephone": "+493853993365",
+    "estimatedCost": "kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
   "name": "Repair-Café von DIE LINKE Heidelberg",
   "startDate": "2025-07-26T13:00:00+02:00",
   "endDate": "2025-07-26T18:00:00+02:00",
