@@ -2266,6 +2266,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux: Kostenfreie Alternative zu Windows 10",
+    "startDate": "2025-10-22T19:00:00+02:00",
+    "endDate": "2025-10-22T20:30:00+02:00",
+    "description": "Im Vortrag zeigt der Dozent, was Linux ist, wie es genutzt (installiert) werden kann und welche Programme es mitbringt. Kursnummer: 2525211",
+    "inLanguage": "de",
+    "url": "https://www.vhs-ludwigsburg.de/Veranstaltung/cmx681af0ba90338.html ",
+    "streetAddress": "Seestraße 16",
+    "postalCode": "71638",
+    "addressLocality": "Ludwigsburg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.8945972,
+    "longitude": 9.1901789,
+    "estimatedCost": "22 Euro",
+    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Café Oberhaching",
     "startDate": "2025-10-22T18:00:00+02:00",
     "endDate": "2025-10-22T20:00:00+02:00",
