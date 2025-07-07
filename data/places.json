@@ -707,6 +707,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Werkstatt-Café",
+    "description": "Ein Projekt der Bürgerstiftung Wiesloch",
+    "url": "https://buergerstiftung-wiesloch.de/bsw-arbeit/nachhaltigkeit/werkstatt/",
+    "streetAddress": "Friedrichstr. 5 ",
+    "postalCode": "69168",
+    "addressLocality": "Wiesloch",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 49.294340,
+    "longitude": 8.696454,
+    "email": "werkstatt@buergerstiftung-wiesloch.de",
+    "openingHours": "Termine sind auf unserer Homepage veröffentlicht und finden samstags von 10
+    bis 13 Uhr statt",
+    "estimatedCost": "Spende"
+  },
+  {
     "name": "Linux User Group Augsburg",
     "url": "https://www.luga.de/",
     "streetAddress": "Alter Postweg 101",
