@@ -122,6 +122,10 @@
   icon: logos/documentfoundation
   href: 'https://www.documentfoundation.org/'
 
+- name: TuxDigital
+  icon: logos/tuxdigital
+  href: 'https://tuxdigital.com/'
+
 - name: Vrijschrift
   icon: logos/vrijschrift
   href: 'https://vrijschrift.org'
