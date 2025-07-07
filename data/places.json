@@ -1135,6 +1135,19 @@
     "estimatedCost": "Free / Spende"
   },
   {
+    "name": "Familienzentrum Aurich",
+    "description": "Reparaturen, Kaufberatung und mehr, für Smartphones, Spielekonsolen und andere Elektronik! Alles ehrenamtlich und auf Freiwilligenbasis, ohne Kosten für Sie.",
+    "url": "https://subrapier.space/repair/",
+    "streetAddress": "Jahnstraße 2",
+    "addressLocality": "Aurich",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 53.47439,
+    "longitude": 7.47902,
+    "openingHours": "Donnerstags 14-18 Uhr",
+    "estimatedCost": "Kostenlos"
+  },
+  {
     "name": "Repair Café Bad Zwischenahn",
     "url": "https://www.weniger-ist-machbar.de/home_83-.html",
     "streetAddress": "Schillerstraße 2",
