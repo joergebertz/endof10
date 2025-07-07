@@ -1335,6 +1335,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linuxtreff Mülheim an der Ruhr",
+    "description": "Wir beraten interessierte Bürger rund um das Thema Linux. Die Installation auf dem eigenen PC gehört dazu.",
+    "url": "https://linuxtreff-muelheim.de",
+    "streetAddress": "Siehe Webseite",
+    "addressLocality": "Mülheim",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.428993,
+    "longitude": 6.882454,
+    "email": "info@linuxtreff-muelheim.de",
+    "openingHours": "jeden 2. Samstag im Monat im Medienhaus",
+    "estimatedCost": "Kostenlos"
+  },
+  {
    "name": "Linux-Cafe Velbert",
    "description": "Linux-Cafe im Gebrauchtwarenhaus Velbert",
    "url": "https://velug.de",
