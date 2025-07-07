@@ -1756,6 +1756,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Install Party @ Auray",
+    "startDate": "2025-08-20T10:00:00+02:00",
+    "endDate": "2025-08-20T16:00:00+02:00",
+    "description": "Découvrir, tester, installer Linux avec l’aide des bénévoles de la FABrique du Loch (horaires à confirmer)",
+    "inLanguage": "fr",
+    "url": "https://www.lafabriqueduloch.org/",
+    "streetAddress": "2 Place Raoul Dautry",
+    "postalCode": "56400",
+    "addressLocality": "Auray",
+    "addressRegion": "Bretagne",
+    "addressCountry": "FR",
+    "latitude": 47.679946,
+    "longitude": -2.998881,
+    "email": "lafabriqueduloch@gmail.com",
+    "telephone": "+33789028357",
+    "estimatedCost": "Gratuit, prix libre",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Biel/Bienne Dev & P15",
     "startDate": "2025-08-22T13:00:00+02:00",
     "endDate": "2025-08-22T17:00:00+02:00",

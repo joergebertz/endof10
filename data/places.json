@@ -1827,6 +1827,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "La FABrique du Loch",
+    "description": "Atelier de fabrication inclusif (fablab), qui permet l’accès à des ressources et le partage des savoir-faire pour propager la créativité sur le territoire (autour d’Auray). Facilement accessible en vélo, bus ou train !",
+    "url": "https://www.lafabriqueduloch.org/",
+    "streetAddress": "2 Place Raoul Dautry",
+    "postalCode": "56400",
+    "addressLocality": "Auray",
+    "addressRegion": "Bretagne",
+    "addressCountry": "FR",
+    "latitude": 47.679946,
+    "longitude": -2.998881,
+    "email": "lafabriqueduloch@gmail.com",
+    "openingHours": "Tu 14:00-22:00, We,Fr 14:00-18:00, Sa 9:00-12:30",
+    "estimatedCost": "Gratuit, prix libre"
+  },
+  {
     "name": "Club Informatique Lassourie",
     "url": "http://lasourie29380.free.fr/",
     "streetAddress": "Passage Auguste Brizeux",
