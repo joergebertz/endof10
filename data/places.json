@@ -1137,6 +1137,22 @@
     "estimatedCost": "Free / Spende"
   },
   {
+    "name": "Hacklabor.de",
+    "description": "Das Hacklabor ist ein Schweriner Hackspace für Menschen mit Interesse am kreativen Umgang mit Technik. Hier geht es um Hardware, Software, gesellschaftliche Themen und das Drumherum.",
+    "url": "https://hacklabor.de",
+    "streetAddress": "Hagenowerstr. 73",
+    "postalCode": "19061",
+    "addressLocality": "Schwerin",
+    "addressRegion": "Mecklenburg",
+    "addressCountry": "DE",
+    "latitude": 53.6011,
+    "longitude": 11.4183,
+    "email": "inbox@hacklabor.de",
+    "telephone": "+493853993365",
+    "openingHours": "We,Fr 19:00-22:00",
+    "estimatedCost": "Kostenlos"
+  },
+  {
     "name": "Port39 e.V.",
     "url": "https://port39.de/",
     "streetAddress": "Hafenstraße 20",
