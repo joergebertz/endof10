@@ -1435,6 +1435,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux installation fest by FSUG TVM",
+    "startDate": "2025-07-10T13:30:00+05:30",
+    "endDate": "2025-07-10T16:30:00+05:30",
+    "description": "Introduction to FOSS community, BOF and Linux installation. Open to everyone.",
+    "inLanguage": "ml",
+    "url": "https://tvm.events/events/8da82922-31d5-4618-8f72-dfbdb6b1a532",
+    "streetAddress": "St Thomas Institute for Science and Technology, Narikkal, Chandavila",
+    "postalCode": "695584",
+    "addressLocality": "Thiruvananthapuram",
+    "addressRegion": "Kerala",
+    "addressCountry": "IN",
+    "latitude": 8.5932623,
+    "longitude": 76.8913706,
+    "email": "libreinator@disroot.org",
+    "telephone": "+919400468722",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name":"AlsLUG - AlsSund Linux User Group",
     "startDate":"2025-07-12T13:00:00+02:00",
     "endDate":"2025-07-12T16:00:00+02:00",
