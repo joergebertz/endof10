@@ -905,11 +905,11 @@ msgstr "https://fsfe.org/activities/deviceneutrality/index.de.html"
 
 #: content/press/_index.md:0
 msgid "Press"
-msgstr ""
+msgstr "Presse"
 
 #: content/press/_index.md:0
 msgid "Press releases about the End of 10 campaign"
-msgstr ""
+msgstr "Pressemitteilungen über die „End Of 10“-Kampagne"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
