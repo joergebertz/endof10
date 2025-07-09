@@ -472,6 +472,18 @@
     "estimatedCost": "Pay as much as you want"
   },
   {
+    "name": "Servicios IT Bogotá",
+    "description": "Taller independiente para instalación de Linux en hardware antiguo. Guías paso a paso y soporte remoto.",
+    "url": "https://serviciosit.pro",
+    "streetAddress": "Cra 112 A 19 05",
+    "addressLocality": "Bogotá",
+    "addressCountry": "CO",
+    "latitude": 4.682531,
+    "longitude": -74.150382,
+    "email": "talentohumano@serviciosit.pro",
+    "openingHours": "Lun‑Vie 18:00‑22:00",
+  },
+  {
     "name": "brmlab, z.s.",
     "url": "https://brmlab.cz/",
     "streetAddress": "Pod Kapličkou 3155/20",
