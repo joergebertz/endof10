@@ -149,6 +149,22 @@
     "estimatedCost": "Free for Basic Install, contact for more options"
   },
   {
+    "name": "Wollongong Linux User Group",
+    "description": "Further example details",
+    "url": "https://codeberg.org/Wollongong_LUG/End_of_10",
+    "streetAddress": "41 Burelli St",
+    "postalCode": "12345",
+    "addressLocality": "Wollongong",
+    "addressRegion": "New South Wales",
+    "addressCountry": "AU",
+    "latitude": -34.427030,
+    "longitude": 150.898826,
+    "email": "wollongong.lug@proton.me",
+    "telephone": "+61 0242277414",
+    "openingHours": "4th Saturday of the month, 09:30-11:30",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Burwood Neighbourhood House",
     "description": "We are a community neighbourhood centre that will help put Linux Mint or Google Chrome OS Flex on your old computer, giving it a new lease of life.",
     "url": "https://www.burwoodneighbourhoodhouse.org.au/news-events/revive-your-old-computer",
