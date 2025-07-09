@@ -1564,6 +1564,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Installationsparty in Villingen-Schwenningen",
+    "startDate": "2025-07-18T17:00:00+02:00",
+    "endDate": "2025-07-18T21:00:00+02:00",
+    "description": "Linux Installation und Persönliche Beratung von Langjährigen Nutzern",
+    "inLanguage": "de",
+    "url": "https://lug-vs.org/Installationsparty",
+    "streetAddress": "Am Krebsgraben 15",
+    "postalCode": "78048",
+    "addressLocality": "VS-Villingen",
+    "addressRegion": "Baden Würtemberg",
+    "addressCountry": "DE",
+    "latitude": 48.067719,
+    "longitude": 8.443974,
+    "email": "lpd@lug-vs.org",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "EndOf10 - Linux install event - c-base",
     "startDate": "2025-07-19T14:00:00+02:00",
     "endDate": "2025-07-19T18:00:00+02:00",
