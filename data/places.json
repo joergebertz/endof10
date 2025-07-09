@@ -1325,6 +1325,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "RepaCafé",
+    "description": "Installation und Einführung",
+    "url": "https://bibliothek.bergkamen.de/Treffs-Clubs/RepaCafe",
+    "streetAddress": "Am Stadtmarkt 1",
+    "postalCode": "59192",
+    "addressLocality": "Bergkamen",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.617367,
+    "longitude": 7.637469,
+    "email": "repacafe@bergkamen.info",
+    "telephone": "+4915754152423",
+    "openingHours": "jeden 2. Samstag 10:30-15:00",
+    "estimatedCost": "Spende"
+  },
+  {
     "name": "Datenpunks Bielefeld",
     "url": "https://datenpunks.de",
     "streetAddress": "Mühlenstraße 5",
