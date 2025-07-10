@@ -2994,6 +2994,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Hogeland Linux",
+    "description": "Linux migratie service voor Windows 10 end-of-life. Professionele installatie, data migratie en ondersteuning.",
+    "url": "https://hogelandlinux.nl",
+    "streetAddress": "De Vennen 5",
+    "postalCode": "9967PC",
+    "addressLocality": "Eenrum",
+    "addressRegion": "Groningen",
+    "addressCountry": "NL",
+    "latitude": 53.36045,
+    "longitude": 6.46010,
+    "email": "info@chemistry.software",
+    "telephone": "+31 6 13804594",
+    "openingHours": "Op afspraak",
+    "estimatedCost": "Neem contact op voor prijzen"
+  },
+  {
     "name": "Repair Cafe Gorredijk",
     "url": "https://repaircafegorredijk.nl/",
     "streetAddress": "Schansburg 1",
