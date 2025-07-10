@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-23 02:00+0000\n"
-"PO-Revision-Date: 2025-07-06 21:58+0200\n"
+"PO-Revision-Date: 2025-07-09 22:03+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
 "Language: hu\n"
@@ -407,6 +407,10 @@ msgid ""
 "you promote your own work. However, it would be unacceptable to speak "
 "negatively about any other FOSS community's work."
 msgstr ""
+"Az Ön közössége a „10 érv az \\<ÖN PROJEKTJÉRE\\> váltás” címkével érhető el "
+"a közösségi médiában. A listában népszerűsítheti saját munkáját. "
+"Elfogadhatatlan lenne azonban rossz színben feltüntetni más szabad "
+"szoftveres közösségek munkáját."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -425,6 +429,13 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
+"Íme egy lista azokról az eseményekről, ahol segítséget kaphat a Linuxhoz. "
+"Ezen kívül kereshet olyan [helyeket](/places/) is, amelyek gyakrabban "
+"nyújtanak segítséget. Fontos megjegyezni, hogy az itt felsorolt eseményeket "
+"a szervezők küldik be, a kampány nem ellenőrzi azokat. Az eszközökért a "
+"felelősség a tulajdonost terheli. Javaslataival vagy aggályaival [keressen "
+"meg minket](https://endof10.org/contribute/#which-communication-platforms-"
+"does-the-end-of-10-campaign-use)."
 
 #: content/events/_index.md:24
 msgid "Add your event"
@@ -432,11 +443,11 @@ msgstr "Esemény hozzáadása"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
-msgstr ""
+msgstr "Csináld magad telepítési útmutató"
 
 #: content/install.md:0
 msgid "DIY Install"
-msgstr ""
+msgstr "Csináld magad telepítés"
 
 #: content/install.md:9
 msgid ""
@@ -444,18 +455,25 @@ msgid ""
 "you feel you're technically versed enough to do it yourself, here's a "
 "general guide with the three main steps needed to install Linux."
 msgstr ""
+"A lehető legjobb élmény érdekében ajánljuk, hogy személyes támogatást vegyen "
+"igénybe. Ugyanakkor ha eléggé felkészültnek érzi magát, itt találhat egy "
+"három fő lépésből álló általános leírást a Linux telepítéséhez."
 
 #: content/install.md:14
 msgid ""
 "Once you have picked a distribution, their website will have more detailed "
 "guides you can follow."
 msgstr ""
+"Miután kiválasztott egy disztribúciót, a honlapján bővebb információkat "
+"találhat."
 
 #: content/install.md:19
 msgid ""
 "Before you start, make sure to back up any important data from the computer "
 "you're about to reinstall!"
 msgstr ""
+"Mielőtt hozzákezdene, mindenképpen készítsen biztonsági mentést az "
+"újratelepítésre szánt számítógépen található fontos adatairól!"
 
 #: content/install.md:24
 msgid ""
@@ -463,6 +481,9 @@ msgid ""
 "install. Search for Linux distributions for beginners to get some "
 "suggestions."
 msgstr ""
+"**Új OS letöltése**{{< br >}} Töltse le a telepíteni kívánt operációs "
+"rendszert. Keressen a kezdőknek szánt Linux disztribúciók között "
+"javaslatokért."
 
 #: content/install.md:27
 msgid ""
@@ -472,6 +493,12 @@ msgid ""
 "buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target="
 "\"_blank\" >}}Get Rufus{{< /buttonLink >}}"
 msgstr ""
+"**Írás USB-kulcsra**{{< br >}} Írja ki az operációs rendszert egy USB-"
+"kulcsra egy általános eszközzel, például a Rufusszal. Ez felülír minden "
+"adatot az USB-kulcson, ezért bizonyosodjon meg róla, hogy van biztonsági "
+"másolata a megőrizni kívánt fájlokról. {{< buttonLink href=\"https://rufus."
+"ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}A Rufus "
+"letöltése{{< /buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -481,10 +508,15 @@ msgid ""
 "have a back up of the files you want to keep. Follow the instructions, and "
 "voilà! Welcome to your new, old computer!"
 msgstr ""
+"**Betöltés és telepítés a számítógépére**{{< br >}} Indítsa el számítógépét "
+"az USB-kulcsról. Ehhez előbb nézzen utána a helyes billentyűkombinációnak. "
+"Ezen a ponton felülíródik az összes adat a számítógépén, ezért készítsen "
+"biztonsági mentést a megőrizni kívánt fájlokról. Kövesse az utasításokat, és "
+"kész! Üdvözli az új, régi számítógépe!"
 
 #: content/places/_index.md:0
 msgid "Find Linux Support"
-msgstr ""
+msgstr "Linux támogatás keresése"
 
 #: content/places/_index.md:0
 msgid "Places"
