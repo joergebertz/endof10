@@ -1616,6 +1616,25 @@
     "estimatedCost": "Kostenfrei"
   },
   {
+    "name": "Linux Install Party in der KlimaWerkStadt",
+    "startDate": "2025-07-19T14:00:00+02:00",
+    "endDate": "2025-07-19T17:00:00+02:00",
+    "description": "Wir helfen Menschen dabei, Linux auf ihren alten Computern zu installieren, damit diese weiter genutzt werden können. Wir bieten dabei mit Unterstützung der Linux User Group in Bremen die Möglichkeit, Linux auszuprobieren und zu installieren.",
+    "inLanguage": "de",
+    "url": "https://klimawerkstadt-bremen.de/",
+    "streetAddress": "Westerstraße 58",
+    "postalCode": "28199",
+    "addressLocality": "Bremen",
+    "addressRegion": "Bremen",
+    "addressCountry": "DE",
+    "latitude": 53.0737824,
+    "longitude": 8.7957499,
+    "email": "info@klimawerkstadt-bremen.de",
+    "telephone": "+4942169909502",
+    "estimatedCost": "Spende nach eigenem Ermessen",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Install Party -- Hitzacker",
     "startDate": "2025-07-19T10:30:00+02:00",
     "endDate": "2025-07-19T16:30:00+02:00",
@@ -1807,6 +1826,25 @@
     "latitude": 53.7971818,
     "longitude": -1.7577295,
     "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Linux Install Party in der KlimaWerkStadt",
+    "startDate": "2025-08-16T14:00:00+02:00",
+    "endDate": "2025-08-16T17:00:00+02:00",
+    "description": "Wir helfen Menschen dabei, Linux auf ihren alten Computern zu installieren, damit diese weiter genutzt werden können. Wir bieten dabei mit Unterstützung der Linux User Group in Bremen die Möglichkeit, Linux auszuprobieren und zu installieren.",
+    "inLanguage": "de",
+    "url": "https://klimawerkstadt-bremen.de/",
+    "streetAddress": "Westerstraße 58",
+    "postalCode": "28199",
+    "addressLocality": "Bremen",
+    "addressRegion": "Bremen",
+    "addressCountry": "DE",
+    "latitude": 53.0737824,
+    "longitude": 8.7957499,
+    "email": "info@klimawerkstadt-bremen.de",
+    "telephone": "+4942169909502",
+    "estimatedCost": "Spende nach eigenem Ermessen",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
