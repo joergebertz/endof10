@@ -1582,6 +1582,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Repami @ Zukunftskiez -- Mit Linux Gegen E-Waste",
+    "startDate": "2025-07-19T14:00:00+02:00",
+    "endDate": "2025-07-19T17:00:00+02:00",
+    "description": " Mit Linux gegen E-Waste: ein praktischer Workshop für digitale Selbstermächtigung (Anmeldung bitte über: repaircafe@yesilcember.eu)",
+    "inLanguage": "de",
+    "url": "https://repami.de/events",
+    "streetAddress": "Zukunftskiez am Dammweg 216",
+    "postalCode": "12057",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.472360,
+    "longitude": 13.467634,
+    "email": "bettina-endof10@posteo.de",
+    "estimatedCost": "Kostenfrei"
+  },
+  {
     "name": "EndOf10 - Linux install event - c-base",
     "startDate": "2025-07-19T14:00:00+02:00",
     "endDate": "2025-07-19T18:00:00+02:00",
