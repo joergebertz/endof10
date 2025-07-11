@@ -1801,6 +1801,22 @@
     "openingHours": "Ca. en gang per måned. Se vores facebook for tidspunkter."
   },
   {
+    "name": "Radeeff Pro Services",
+    "description": "IT consultancy boutique specializing in Linux solutions and business technology. Services include Linux Consulting, Business IT Solutions, System Architecture. Payment methods: Cash, Wise Transfer, Cryptocurrency.",
+    "url": "https://youdo.blog",
+    "streetAddress": "CITE TIKSEBT",
+    "postalCode": "39006",
+    "addressLocality": "EL-OUED",
+    "addressRegion": "El-Oued Province",
+    "addressCountry": "DZ",
+    "latitude": 33.378805952977224,
+    "longitude": 6.845587517607035,
+    "email": "biz@youdo.blog",
+    "telephone": "+213665016195",
+    "openingHours": "Mo,Tu,Th 18:00-22:00",
+    "estimatedCost": "20 euros",
+  },
+  {
     "name": "Dyonix OÜ",
     "url": "https://www.dyonix.com/",
     "streetAddress": "Sepapaja tn 6",
