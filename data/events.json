@@ -2339,6 +2339,25 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Linux Probier- und Installationsworkshop in Lüchow",
+    "startDate": "2025-10-10T17:00:00+02:00",
+    "endDate": "2025-10-11T14:00:00+02:00",
+    "description": "We install Linux together! Mit dem Dozierendenteam von der GutenIT.info",
+    "inLanguage": "de",
+    "url": "https://www.allesbildung.de/",
+    "streetAddress": "Tarmitzer Str. 7",
+    "postalCode": "29439 ",
+    "addressLocality": "Lüchow",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 52.9685284,
+    "longitude": 11.1605581,
+    "email": "servicel@allesbildung.de",
+    "telephone": "+49 5841 4882",
+    "estimatedCost": "47 Euro",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux-Installations-Café",
     "startDate": "2025-10-18T11:00:00+02:00",
     "endDate": "2025-10-18T13:00:00+02:00",
