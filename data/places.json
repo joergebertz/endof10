@@ -2876,6 +2876,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "HackInPovo",
+    "description": "Vogliamo aiutare più persone possibili nella transizione a Linux. Viva l'informatica libera <3",
+    "url": "https://git.hackinpovo.it",
+    "streetAddress": "Via Madonnina 1",
+    "postalCode": "38123",
+    "addressLocality": "Povo",
+    "addressRegion": "Trentino-Alto Adige/Trentino-Südtirol",
+    "addressCountry": "IT",
+    "latitude": 46.0662262,
+    "longitude": 11.1560390,
+    "email": "info@hackinpovo.it",
+    "openingHours": "Giovedì 20:00-23:45",
+    "estimatedCost": "Offerta libera"
+  },
+  {
     "name": "Associazione Azza, in ricordo di Francesco",
     "streetAddress": "Via Borgo Pieve, 122",
     "postalCode": "31033",
