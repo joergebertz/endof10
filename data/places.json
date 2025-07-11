@@ -1033,6 +1033,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Win10/Linux-Sprechstunde",
+    "url": "https://moeckernkiez-ev.de/Wordpress_MK/werkraum/#linux-sprechstunde",
+    "streetAddress": "Möckernkiez 1",
+    "postalCode": "10963",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.492162,
+    "longitude": 13.377381,
+    "email": "bettina-endof10@posteo.de",
+    "openingHours": "Mo 16:00-17:30",
+    "estimatedCost": "auf Spendenbasis"
+  },
+  {
     "name": "Repaircafé Hüfnerhaus Beeskow",
     "url": "https://www.huefnerhaus.de",
     "streetAddress": "Adrianstraße 11",
