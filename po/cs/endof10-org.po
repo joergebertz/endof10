@@ -6,15 +6,15 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-23 02:00+0000\n"
-"PO-Revision-Date: 2025-06-17 09:55+0200\n"
-"Last-Translator: Vit Pelcak <vpelcak@suse.cz>\n"
-"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
+"PO-Revision-Date: 2025-07-11 23:37+0200\n"
+"Last-Translator: Jan Papez (honyczek) <honyczek@centrum.cz>\n"
+"Language-Team: Czech <kde-i18n-cs@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 25.04.2\n"
+"X-Generator: Lokalize 25.04.3\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -547,7 +547,7 @@ msgstr "Přidat váš opravný kolektiv nebo jiné místo"
 
 #: content/press/2025-05-28-press-release/index.md:0
 msgid "The end (of Windows 10) is nigh!"
-msgstr ""
+msgstr "Konec (Windows 10) je blízko!"
 
 #: content/press/2025-05-28-press-release/index.md:6
 msgid ""
@@ -572,7 +572,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
-msgstr ""
+msgstr "Ten váš může být jedním z nich."
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
@@ -586,6 +586,11 @@ msgid ""
 "smartphones and routers, to supercomputers that predict the weather and "
 "robots on Mars."
 msgstr ""
+"Ale co byste řekli tomu, kdybychom dokázali zajistit, aby ten váš současný "
+"byl zase rychlý a bezpečný, abyste jej mohli nadále používat? Existuje "
+"alternativa k Windows, která je zdarma, dostává pravidelné aktualizace a "
+"pracuje téměř na všech zařízeních, od většiny chytrých telefonů a routerů k "
+"superpočítačům, které předvídají počasí, a robotům na Marsu."
 
 #: content/press/2025-05-28-press-release/index.md:16
 msgid ""
@@ -593,12 +598,17 @@ msgid ""
 "for you too. Linux can run smoothly on your latest laptop and on a machine "
 "from 10-20 years ago."
 msgstr ""
+"Ano, je to Linux. Linux je neskutečně flexibilní a přizpůsobitelný, takže "
+"může fungovat i podle vašich představ. Linux je hladce běží jak na "
+"nejnovějším notebooku, tak i 10-20 let starém stroji."
 
 #: content/press/2025-05-28-press-release/index.md:18
 msgid ""
 "The cheapest and most environmentally-friendly computer is the one you "
 "already own."
 msgstr ""
+"Nejlevnější a nejvíce přátelský k životnímu prostředí je ten počítač, který "
+"již vlastníte."
 
 #: content/press/2025-05-28-press-release/index.md:20
 msgid ""
@@ -607,10 +617,14 @@ msgid ""
 "globe, there are people and places ready to lend you a hand or even install "
 "Linux for you. Many more helper groups get added every day."
 msgstr ""
+"Instalace nového operačního systému může znít jako obtížný úkol, ale "
+"komunita \"End of 10\" vám s tím může pomoci! Ve městech po celém světě "
+"najdete lidi a místa, kde najdete pomocnou ruku, nebo vám dokonce Linux "
+"nainstalují. Každý den přibývají další skupiny poskytující pomoc."
 
 #: content/press/2025-05-28-press-release/index.md:22
 msgid "Find help near you at our website:"
-msgstr ""
+msgstr "Najděte nejbližší pomoc na naší webové stránce:"
 
 #: content/press/2025-05-28-press-release/index.md:24
 msgid "https://endof10.org/"
@@ -618,7 +632,7 @@ msgstr "https://endof10.org/"
 
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
-msgstr ""
+msgstr "Proč nemůžu prostě zmigrovat současný počítač na Windows 11?"
 
 #: content/press/2025-05-28-press-release/index.md:28
 msgid ""
@@ -627,6 +641,10 @@ msgid ""
 "questionable is that many devices are being rejected for not having a modern "
 "security module. From a technical standpoint, that’s hard to justify."
 msgstr ""
+"Protože je tady velká šance, že nebude splňovat systémové požadavky na "
+"Windows 11. Je to z více důvodů, ale jedním z nich těch problematických je, "
+"že mnohá zařízení jsou odmítnuta jen proto, že neobsahují moderní "
+"bezpečnostní modul. Z technického hlediska je to těžké prokázat."
 
 #: content/press/2025-05-28-press-release/index.md:30
 msgid ""
@@ -635,6 +653,10 @@ msgid ""
 "\"[International Repair Day](https://openrepair.org/international-repair-"
 "day/)\" on 18 October. You can't make these things up!"
 msgstr ""
+"Jako ironie je datum 14. října, který je také znám jako  \"[Mezinárodní den "
+"elektronického odpadu](https://weee-forum.org/iewd-about/)\". Krátce po něm "
+"18. října následuje \"[Mezinárodní opravářský den](https://openrepair.org/"
+"international-repair-day/)\". To byste nevymysleli!"
 
 #: content/press/2025-05-28-press-release/index.md:32
 msgid ""
@@ -648,6 +670,15 @@ msgid ""
 "copious amounts of energy and has a disproportionate carbon footprint, all "
 "of which is for absolutely nothing when a working device lands in the bin."
 msgstr ""
+"Microsoft ale opravdu chce, aby si uživatelé Windows 10 koupili nový "
+"hardware. Dokonce tato společnost [vyslala celoobrazovková upozornění]"
+"(https://arstechnica.com/gadgets/2024/11/microsoft-pushes-full-screen-ads-"
+"for-copilot-pcs-on-windows-10-users/) na uživatelské obrazovky, aby je "
+"povzbudila k nákupu — dokonce i u počítačů, které jsou schopny přejít na "
+"Windows 11. To znamená výrobu a přepravu stovek milionů nových zařízení, a "
+"to je snad vůbec největší plýtvání. Samotná výroba hardwaru spotřebuje "
+"ohromné množství energie a má neúměrně velkou uhlíkovou stopu, a to všechno "
+"zcela zbytečně, když pak další funkční zařízení skončí v odpadu."
 
 #: content/press/2025-05-28-press-release/index.md:34
 msgid ""
@@ -659,10 +690,17 @@ msgid ""
 "and your system will remain secure well beyond the end of Windows 10 date at "
 "no cost."
 msgstr ""
+"Na druhou stranu, když si vyberete Linux, dostanete všechno, co potřebujete "
+"pro každodenní činnost, a to na tom stejném stroji, na kterém pracujete "
+"léta. Ať jej potřebujete pro práci, provoz společnosti, udržení spojení se "
+"světem nebo pro odpočinek. Software dodávaný k Linuxu je často pěkný, "
+"bleskově rychlý, snadno použitelný a vždy pod vaší kontrolou. Většina obav "
+"kolem Linuxu je nyní zastaralá nebo nepodložená a váš systém může zůstat "
+"nadále bezpečný i po konci Windows 10 a to bez jakýchkoliv dalších nákladů."
 
 #: content/press/2025-05-28-press-release/index.md:36
 msgid "The End Of 10 campaign has identified 5 reasons to upgrade to Linux:"
-msgstr ""
+msgstr "Kampaň End Of 10 představuje 5 důvodů proč přejít na Linux:"
 
 #: content/press/2025-05-28-press-release/index.md:57
 msgid ""
@@ -671,16 +709,22 @@ msgid ""
 "games now run seamlessly on Linux and, in many cases, performance is equal "
 "to or even better than on Windows, especially on older hardware."
 msgstr ""
+"Pokud jste počítačový hráč, může vás zajímat: Mohu na Linuxu nadále hrát své "
+"hry? Ano, můžete, a nikdy dřív to nebylo jednodušší! Tisíce populárních AAA "
+"her nyní bez rozdílu běží na Linuxu a v mnoha případech je výkon stejný ba "
+"dokonce lepší než na Windows, zvláště u staršího hardwaru."
 
 #: content/press/2025-05-28-press-release/index.md:59
 msgid ""
 "There is a growing list of Free & Open Source Software and repair "
 "organizations supporting the campaign, including:"
 msgstr ""
+"Existuje rozšiřující se seznam Svobodného softwaru s otevřeným zdrojovým "
+"kódem a také počet opravářských organizací podporující tuto kampaň včetně:"
 
 #: content/press/2025-05-28-press-release/index.md:61
 msgid "anstiftung"
-msgstr ""
+msgstr "anstiftung"
 
 #: content/press/2025-05-28-press-release/index.md:62
 msgid "Associazione LibreItalia"
@@ -700,7 +744,7 @@ msgstr "/e/ Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:66
 msgid "EU OS"
-msgstr ""
+msgstr "EU OS"
 
 #: content/press/2025-05-28-press-release/index.md:67
 msgid "FOSS United Foundation"
@@ -716,7 +760,7 @@ msgstr "GNOME Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "iFixit"
-msgstr ""
+msgstr "iFixit"
 
 #: content/press/2025-05-28-press-release/index.md:71
 msgid "Italian Linux Society"
@@ -752,7 +796,7 @@ msgstr "Repair Cafe International"
 
 #: content/press/2025-05-28-press-release/index.md:79
 msgid "Right To Repair Europe"
-msgstr ""
+msgstr "Right To Repair Europe"
 
 #: content/press/2025-05-28-press-release/index.md:80
 msgid "Runder Tisch Reparatur"
@@ -777,6 +821,10 @@ msgid ""
 "This campaign is made possible by the enthusiastic contributions of a "
 "dedicated team. Learn more about the team at:"
 msgstr ""
+"Kampaň End of 10 začala v listopadu 2024 v Jižním Tyrolsku na konferenci "
+"Free Software Conference a od té doby zajímá mnoho nových přispěvatelů. Tato "
+"kampaň se stala skutečností díky nadšeneckým příspěvkům týmu lidí, které "
+"toto zajímá. Zjistěte více o tomto týmu na:"
 
 #: content/press/2025-05-28-press-release/index.md:87
 msgid "https://endof10.org/team/"
@@ -795,6 +843,17 @@ msgid ""
 "initiative focuses first on the Italian market, but will be extended to "
 "other locations in the near future. Learn more here:"
 msgstr ""
+"A pokud jste si již zakoupili nový počítač s předinstalovaným Windows, ale "
+"chcete místo toho provozovat Linux? Pokud dáváte přednost Linuxu nebo jinému "
+"operačnímu systému, stále platíte za Windows, i když je nepoužíváte. To je "
+"nefér a často netransparentní. Iniciativa Refund4Freedom z nadace Free "
+"Software Foundation Europe brání práva spotřebitelů si vybrat svůj operační "
+"systém a získat tak peníze zpět za nepoužitý předinstalovaný software — "
+"zvláště Microsoft Windows — na nových počítačích. Kampaň Refund4Freedom se "
+"spouští 29. května, aby pomohla uživatelům získat peníze zpět za software, "
+"který nechtějí. Tato iniciativa se především soustředí na italský trh, ale "
+"bude v blízké budoucnosti rozšířena na další místa. Více se můžete dozvědět "
+"zde:"
 
 #: content/press/2025-05-28-press-release/index.md:91
 msgid "https://refund4freedom.org/"
@@ -808,18 +867,24 @@ msgid ""
 "gatekeepers to have a non-discriminatory use of software, including Free & "
 "Open Source Software, on their devices. Learn more here:"
 msgstr ""
+"Chcete v budoucnu hardware, který vám dovolí nainstalovat software, jaký "
+"chcete? Vždyť je to váš hardware! Iniciativa Neutralita zařízení z nadace "
+"Free Software Foundation Europe má za cíl dovolit koncovým uživatelům obejít "
+"ty, kdo hlídají brány, aby mohli na svých zařízeních bez jakékoliv "
+"diskriminace používat software, včetně Svobodného softwaru s otevřeným "
+"zdrojovým kódem. Více si můžete přečíst zde:"
 
 #: content/press/2025-05-28-press-release/index.md:95
 msgid "https://fsfe.org/activities/deviceneutrality/index"
-msgstr ""
+msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/press/_index.md:0
 msgid "Press"
-msgstr ""
+msgstr "Stiskněte"
 
 #: content/press/_index.md:0
 msgid "Press releases about the End of 10 campaign"
-msgstr ""
+msgstr "Tiskové zprávy o kampani End of 10"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
