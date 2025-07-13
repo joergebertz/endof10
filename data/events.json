@@ -1652,6 +1652,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Chester Repair Cafe",
+    "startDate": "2025-07-19T10:30:00+01:00",
+    "endDate": "2025-07-19T12:30:00+01:00",
+    "description": "We offer Linux installations and repair broken or faulty household items for free or a small donation",
+    "inLanguage": "en",
+    "url": "https://chesterfoe.co.uk/chester-repair-cafe/",
+    "streetAddress": "Hoole Community Centre, Westminster Road",
+    "postalCode": "CH2 3AP",
+    "addressLocality": "Chester",
+    "addressRegion": "Cheshire",
+    "addressCountry": "GB",
+    "latitude": 53.197953,
+    "longitude": -2.873917,
+    "email": "chesterrepaircafe@gmail.com",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Install Party -- Hitzacker",
     "startDate": "2025-07-19T10:30:00+02:00",
     "endDate": "2025-07-19T16:30:00+02:00",
