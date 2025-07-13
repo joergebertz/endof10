@@ -661,6 +661,21 @@
     "estimatedCost": "Frei"
   },
   {
+    "name": "Repair-Café Marbach",
+    "description": "Meistens im Treff Q in der Marktstraße 15, gelegentlich auch woanders. Mit Linux-Beratungs-Ecke für die Nachsorge nach dem Workshop.",
+    "url": "https://repaircafe-marbach.de/Linux/",
+    "streetAddress": "Marktstraße 15",
+    "postalCode": "71672",
+    "addressLocality": "Marbach",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.9401066280882,
+    "longitude": 9.25768580975931,
+    "email": "linux@repaircafe-marbach.de",
+    "openingHours": "Ca. alle 6 Wochen samstags 9:00-13:00, siehe https://repaircafe-marbach.de/Termine/",
+    "estimatedCost": "auf Spendenbasis"
+  },
+  {
     "name": "Offener Computerraum im TiP",
     "url": "https://www.freiesoftwareog.org/",
     "streetAddress": "Stegermattstraße 22",
