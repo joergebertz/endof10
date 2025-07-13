@@ -2836,5 +2836,23 @@
     "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+ {
+   "name": "the-nt.space RepairCafe #14 mit endof10 Umstiegshilfe",
+   "startDate": "2025-07-19T11:00:00+02:00",
+   "endDate": "2025-07-19T17:00:00+02:00",
+   "description": "Bring deinen Rechner mit, wir unterstützen dich beim Umstieg auf Linux",
+   "inLanguage": "de",
+   "url": "https://the-nt.space/",
+   "streetAddress": "Hechinger Str. 12",
+   "postalCode": "72622",
+   "addressLocality": "Nürtingen",
+   "addressRegion": "Baden-Württemberg",
+   "addressCountry": "DE",
+   "latitude": 48.62932106788674,
+   "longitude": 9.337501664609734,
+   "email": "info@the-nt.space",
+   "estimatedCost": "Spende erbeten",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
 ]
