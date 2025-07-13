@@ -2195,6 +2195,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Info-Abend des Repair-Cafés Marbach zum Umstieg auf Linux Mint Cinnamon",
+    "startDate": "2025-09-23T19:00:00+02:00",
+    "endDate": "2025-09-23T21:00:00+02:00",
+    "description": "Infos, Vorbereitungen und Anmeldung für den folgenden Installationsworkshop am 27.9.",
+    "inLanguage": "de",
+    "url": "https://repaircafe-marbach.de/Linux/",
+    "streetAddress": "Marktstraße 15",
+    "postalCode": "71672",
+    "addressLocality": "Marbach",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.9401066280882,
+    "longitude": 9.25768580975931,
+    "email": "linux@repaircafe-marbach.de",
+    "estimatedCost": "auf Spendenbasis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Online-Seminar: Linux: Kostenfreie Alternative zu Windows 10",
     "startDate": "2025-09-23T19:00:00+02:00",
     "endDate": "2025-09-23T20:30:00+02:00",
@@ -2281,6 +2299,24 @@
     "longitude": 4.884206,
     "telephone": "+33437571717",
     "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Linux-Installations-Workshop des Repair-Cafés Marbach",
+    "startDate": "2025-09-27T13:30:00+02:00",
+    "endDate": "2025-09-27T17:00:00+02:00",
+    "description": "Hands-On Workshop zur Installation von Linux Mint Cinnamon. Anmeldung erforderlich, Teilnahme an dem vorhergehenden Info-Abend am 23.9. dringend empfohlen.",
+    "inLanguage": "de",
+    "url": "https://repaircafe-marbach.de/Linux/",
+    "streetAddress": "Marktstraße 15",
+    "postalCode": "71672",
+    "addressLocality": "Marbach",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.9401066280882,
+    "longitude": 9.25768580975931,
+    "email": "linux@repaircafe-marbach.de",
+    "estimatedCost": "auf Spendenbasis",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
