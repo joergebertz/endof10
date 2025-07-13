@@ -1582,6 +1582,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Repaircafé Hilversum",
+    "startDate": "2025-07-19T11:00:00+02:00",
+    "endDate": "2025-07-19T14:00:00+02:00",
+    "description": "We installeren Linux en helpen je op weg. Demolaptop aanwezig",
+    "inLanguage": "nl",
+    "url": "https://www.hilversumrepareert.nl/nieuws/verleng-het-leven-van-je-computer-stap-over-op-linux/",
+    "streetAddress": "Zoutmanlaan 3",
+    "postalCode": " 1215 PR",
+    "addressLocality": "Hilversum",
+    "addressRegion": "Noord-Holland",
+    "addressCountry": "NL",
+    "latitude": 52.21045,
+    "longitude": 5.152743,
+    "estimatedCost": "Donatie",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repami @ Zukunftskiez -- Mit Linux Gegen E-Waste",
     "startDate": "2025-07-19T14:00:00+02:00",
     "endDate": "2025-07-19T17:00:00+02:00",
