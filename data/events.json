@@ -2480,6 +2480,7 @@
     "estimatedCost": "kostenlos"
   },
   {
+<<<<<<< HEAD
     "name": "Linux Probier- und Installationsworkshop in Lüchow",
     "startDate": "2025-10-10T17:00:00+02:00",
     "endDate": "2025-10-11T14:00:00+02:00",
@@ -2496,6 +2497,23 @@
     "email": "servicel@allesbildung.de",
     "telephone": "+49 5841 4882",
     "estimatedCost": "47 Euro",
+=======
+    "name": "Chester Repair Cafe",
+    "startDate": "2025-09-20T10:30:00+01:00",
+    "endDate": "2025-09-20T12:30:00+01:00",
+    "description": "We offer Linux installations and repair broken or faulty household items for free or a small donation",
+    "inLanguage": "en",
+    "url": "https://chesterfoe.co.uk/chester-repair-cafe/",
+    "streetAddress": "Hoole Community Centre, Westminster Road",
+    "postalCode": "CH2 3AP",
+    "addressLocality": "Chester",
+    "addressRegion": "Cheshire",
+    "addressCountry": "GB",
+    "latitude": 53.197953,
+    "longitude": -2.873917,
+    "email": "chesterrepaircafe@gmail.com",
+    "estimatedCost": "Free",
+>>>>>>> 073474e (added event on 2025-10-18 at Chester Repair Cafe)
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
