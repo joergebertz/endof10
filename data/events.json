@@ -1757,6 +1757,22 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Taller de instalación y ayuda de GNU/Linux València",
+    "startDate": "2025-07-25T17:00:00+02:00",
+    "endDate": "2025-07-25T18:30:00+02:00",
+    "description": "Todos los meses nos reunimos en Las Naves para ayudar y ser ayudados en la instalación de GNU/Linux y otras formas de liberar máquinas.",
+    "inLanguage": "es",
+    "url": "https://gnulinuxvalencia.org/2025-07-25-taller-dinstallacio/",
+    "streetAddress": "Carrer Joan Verdeguer 16",
+    "postalCode": "46024",
+    "addressLocality": "València",
+    "addressRegion": "València",
+    "addressCountry": "ES",
+    "latitude": 39.45870,
+    "longitude": -0.33798,
+    "estimatedCost": "Entrada libre"
+  },
+  {
     "name": "Tschüss Windows 10 – Hallo Linux!",
     "startDate": "2025-07-26T12:00:00+02:00",
     "endDate": "2025-07-26T15:00:00+02:00",
