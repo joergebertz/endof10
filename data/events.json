@@ -2194,6 +2194,23 @@
     "latitude": 52.21045,
     "longitude": 5.152743,
     "estimatedCost": "Donatie",
+  },
+  {
+    "name": "Chester Repair Cafe",
+    "startDate": "2025-09-20T10:30:00+01:00",
+    "endDate": "2025-09-20T12:30:00+01:00",
+    "description": "We offer Linux installations and repair broken or faulty household items for free or a small donation",
+    "inLanguage": "en",
+    "url": "https://chesterfoe.co.uk/chester-repair-cafe/",
+    "streetAddress": "Hoole Community Centre, Westminster Road",
+    "postalCode": "CH2 3AP",
+    "addressLocality": "Chester",
+    "addressRegion": "Cheshire",
+    "addressCountry": "GB",
+    "latitude": 53.197953,
+    "longitude": -2.873917,
+    "email": "chesterrepaircafe@gmail.com",
+    "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
