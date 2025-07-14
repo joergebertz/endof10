@@ -2194,6 +2194,7 @@
     "latitude": 52.21045,
     "longitude": 5.152743,
     "estimatedCost": "Donatie",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Chester Repair Cafe",
@@ -2496,6 +2497,7 @@
     "email": "servicel@allesbildung.de",
     "telephone": "+49 5841 4882",
     "estimatedCost": "47 Euro",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Chester Repair Cafe",
