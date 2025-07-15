@@ -209,7 +209,7 @@ msgstr ""
 "org/websites/endof10-org#places) und [für Veranstaltungen](https://invent."
 "kde.org/websites/endof10-org#events) finden Sie in der Readme-Datei des Git-"
 "Repositorys. Senden Sie die Informationen per E-Mail an endof10 [at] lists."
-"posteo. Falls möglich, helfen Sie uns indem Sie die Informationen im JSON-"
+"posteo.de. Falls möglich, helfen Sie uns indem Sie die Informationen im JSON-"
 "Format bereitstellen."
 
 #: content/contribute.md:20
