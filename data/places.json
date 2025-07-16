@@ -676,6 +676,19 @@
     "estimatedCost": "auf Spendenbasis"
   },
   {
+    "name": "the-nt.space e. V.",
+    "url": "https://the-nt.space",
+    "streetAddress": "Sigmaringer Str. 14",
+    "addressLocality": "Nuertingen",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.62966947238528,
+    "longitude": 9.338210139248217,
+    "email": "info@the-nt.space",
+    "openingHours": "Mo 18:00-22:00",
+    "estimatedCost": "Kostenlos"
+  },
+  {
     "name": "Offener Computerraum im TiP",
     "url": "https://www.freiesoftwareog.org/",
     "streetAddress": "Stegermattstraße 22",
