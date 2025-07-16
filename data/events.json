@@ -1741,6 +1741,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Reading Repair Cafe",
+    "startDate": "2025-07-20T12:30:00+01:00",
+    "endDate": "2025-07-20T16:30:00+01:00",
+    "description": "We offer help with Linux installations and repair broken or faulty household items",
+    "inLanguage": "en",
+    "url": "https://www.readingrepaircafe.org.uk/",
+    "streetAddress": "(RISC) Reading International Solidarity Centre 35-39 London Street",
+    "postalCode": "RG1 4PS",
+    "addressLocality": "Reading",
+    "addressRegion": "Berkshire",
+    "addressCountry": "GB",
+    "latitude": 51.452889,
+    "longitude": -0.967556,
+    "email": "repaircafe@transitionreading.org.uk",
+    "estimatedCost": "Donation",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Welthaus Aachen e.V.",
     "startDate": "2025-07-25T14:00:00+02:00",
     "endDate": "2025-07-25T19:00:00+02:00",
