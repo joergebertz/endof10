@@ -1423,6 +1423,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "EE Computer",
+    "description": "Computer, Notebooks und Service",
+    "url": "https://www.eecomputer.com/",
+    "streetAddress": "Kirchstrasse 28",
+    "postalCode": "53332",
+    "addressLocality": "Bornheim",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 50.777382,
+    "longitude": 6.922020,
+    "email": "kontakt@eecomputer.com",
+    "telephone": "+492227933976",
+    "openingHours": "Mit Termin siehe https://www.eecomputer.com",
+  },
+  {
     "name": "Repair Cafe Dalborn",
     "url": "https://repaircafe.lebendiges-miteinander.de/",
     "streetAddress": "Hauptstrasse 22",
