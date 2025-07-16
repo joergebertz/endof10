@@ -1409,6 +1409,21 @@
     "estimatedCost": "Free / Spende"
   },
   {
+    "name": "Repair Cafe Dalborn",
+    "url": "https://repaircafe.lebendiges-miteinander.de/",
+    "streetAddress": "Hauptstrasse 22",
+    "postalCode": "32825",
+    "addressLocality": "Blomberg",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.97867730258903,
+    "longitude": 8.982723275657149,
+    "email": "repaircafe@lebendiges-miteinander.de",
+    "telephone": "+491751960516",
+    "openingHours": "zweiter Freitag im Monat 18:30-20:30",
+    "estimatedCost": "Spende (Donation)"
+  },
+  {
     "name": "Datenburg e.V.",
     "url": "https://datenburg.org/",
     "streetAddress": "Bornheimer Straße 25",
@@ -1436,21 +1451,6 @@
     "email": "kontakt@eecomputer.com",
     "telephone": "+492227933976",
     "openingHours": "Mit Termin siehe https://www.eecomputer.com",
-  },
-  {
-    "name": "Repair Cafe Dalborn",
-    "url": "https://repaircafe.lebendiges-miteinander.de/",
-    "streetAddress": "Hauptstrasse 22",
-    "postalCode": "32825",
-    "addressLocality": "Blomberg",
-    "addressRegion": "Nordrhein-Westfalen",
-    "addressCountry": "DE",
-    "latitude": 51.97867730258903,
-    "longitude": 8.982723275657149,
-    "email": "repaircafe@lebendiges-miteinander.de",
-    "telephone": "+491751960516",
-    "openingHours": "zweiter Freitag im Monat 18:30-20:30",
-    "estimatedCost": "Spende (Donation)"
   },
   {
     "name": "Linux-Hilfe bei SEMPRIA in Düsseldorf",
