@@ -1541,7 +1541,22 @@
    "telephone": "+4916094481887",
    "openingHours": "Siehe Webseite",
    "estimatedCost": "Kostenlos"
-},
+  },
+  {
+    "name": "Hackerscheune Alsheim",
+    "description": "Computerhilfe im Ort Alsheim, Jugendtreff",
+    "url": "https://www.hackerscheune.de/",
+    "streetAddress": "Bachstraße 37",
+    "postalCode": "67577",
+    "addressLocality": "Alsheim",
+    "addressRegion": "Rheinland-Pfalz",
+    "addressCountry": "DE",
+    "latitude": 49.76581,
+    "longitude": 8.34032,
+    "email": "fabian@hackerscheune.de",
+    "openingHours": "Mi 17:00-18:30",
+    "estimatedCost": "Kostenlos"
+  },
   {
     "name": "LUG Saar e.V.",
     "description": "Wöchentliches Treffen der Linux User Group Saar e.V.",
