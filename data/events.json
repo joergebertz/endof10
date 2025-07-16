@@ -2042,6 +2042,23 @@
     "email": "dairsierepair@gmail.com"
   },
   {
+    "name": "3. Klimacamp Südtirol/Alto Adige in der Festhalle Latsch (Vinschgau)",
+    "startDate": "2025-08-29T12:00:00+02:00",
+    "endDate": "2025-08-31T18:00:00+02:00",
+    "description": "Im Rahmen des Klimacamps helfen wir bei der Auswahl von Distributionen von Linux und zeigen, wie man sie installiert und sicher einrichtet. \n Nell'ambito del Klimacamp, forniamo assistenza nella scelta delle distribuzioni Linux e mostriamo come installarle e configurarle in modo sicuro.",
+    "url": "https://talk.lugbz.org/t/linux-meets-klimacamp/9583",
+    "streetAddress": "Marktstraße 50",
+    "postalCode": "39021",
+    "addressLocality": "Latsch/Laces",
+    "addressRegion": "Südtirol/AltoAdige",
+    "addressCountry": "IT",
+    "latitude": 46.609867,
+    "longitude": 10.858757,
+    "email": "linux-treff-bx@mailbox.org",
+    "estimatedCost": "free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "CCC + LUG Frankfurt",
     "startDate": "2025-08-30T11:00:00+02:00",
     "endDate": "2025-08-30T17:00:00+02:00",
