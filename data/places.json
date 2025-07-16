@@ -1323,6 +1323,20 @@
     "estimatedCost": "ungefähr 80 €"
   },
   {
+    "name": "Linux User Group Celle",
+    "url": "https://lug-celle.de/",
+    "streetAddress": "KESS, Herzogin-Agnes-Platz 1",
+    "postalCode": "29336",
+    "addressLocality": "Nienhagen",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 52.55536,
+    "longitude": 10.10731,
+    "email": "info@lug-celle.de",
+    "openingHours": "Jeden 3. Donnerstag im Monat, s. Webseite",
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Linux Werkstatt Oldenburg",
     "description": "Monatliche Treffen mit Unterstützung für Linux und Vorträgen sowie dem geöffneten Computermuseum Oldenburg. Termine befinden sich auf der Homepage.",
     "url": "https://linux-werkstatt-oldenburg.de/",
