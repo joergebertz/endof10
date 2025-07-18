@@ -1920,6 +1920,22 @@
     "openingHours": "See Website for further details, local UK, US and German contact details",
     "estimatedCost": "First consultation free. We also offer services for business customers moving to Linux"
   },
+    {
+    "name": "K-SPACE",
+    "description": "Non-profit hackerspace / collective of tech and computer enthusiasts. Open to the public Thursdays 18:00-21:00. Don't ask, just come in - we can help you with your Linux problems.",
+    "url": "https://www.k-space.ee",
+    "streetAddress": "Akadeemia tee 21/1",
+    "postalCode": "12618",
+    "addressLocality": "Tallinn",
+    "addressRegion": "Harjumaa",
+    "addressCountry": "EE",
+    "latitude": 59.39833056,
+    "longitude": 24.65963889,
+    "email": "info@k-space.ee",
+    "telephone": "+372 665 9651",
+    "openingHours": "Th 18:00-21:00",
+    "estimatedCost": "Tasuta / Free"
+  },
   {
     "name": "OSLUZ - Oficina de Software Libre de la Universidad de Zaragoza",
     "url": "https://osluz.unizar.es",
