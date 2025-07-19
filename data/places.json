@@ -1294,6 +1294,23 @@
     "estimatedCost": "Free"
   },
   {
+  "name": "PC-SPEZIALIST Hannover",
+  "description": "Erstklassigen IT-Service – von A bis Z aus einer Hand – bekommen Firmen und private Nutzer",
+  "url": "https://pcspezialist-hannover.de",
+  "streetAddress": "Deisterstraße 27",
+  "postalCode": "30449",
+  "addressLocality": "Hannover",
+  "addressRegion": "Niedersachsen",
+  "addressCountry": "DE",
+  "latitude": 52.365505,
+  "longitude": 19.719113,
+  "email": "info@pcspezialist-hannover.de",
+  "telephone": "+49511451061",
+  "openingHours": "Mo,Tu,We,Th,Fr 10:00-17:00",
+  "estimatedCost": "99€+"
+}
+
+  {
     "name": "Repair Cafe Hemmingen",
     "url": "https://www.reparatur-initiativen.de/repair-cafe-hemmingen-nds",
     "streetAddress": "Rathausplatz 1",
