@@ -1922,7 +1922,7 @@
   },
     {
     "name": "K-SPACE",
-    "description": "Non-profit hackerspace / collective of tech and computer enthusiasts. Open to the public Thursdays 18:00-21:00. Don't ask, just come in - we can help you with your Linux problems.",
+    "description": "Tehnika- ja arvutientusiastide kollektiiv. Avatud kõigile neljapäeviti 18:00-21:00. Ära küsi, lihtsalt tule kohale - aitame sul Linuxile üle kolida. / Non-profit collective of tech and computer enthusiasts. Open to the public Thursdays 18:00-21:00. Don't ask, just come in - we can help you move to Linux.",
     "url": "https://www.k-space.ee",
     "streetAddress": "Akadeemia tee 21/1",
     "postalCode": "12618",
@@ -1933,7 +1933,7 @@
     "longitude": 24.65963889,
     "email": "info@k-space.ee",
     "telephone": "+372 665 9651",
-    "openingHours": "Th 18:00-21:00",
+    "openingHours": "Th 18:00-21:00: https://k-space.ee/chaostreffs",
     "estimatedCost": "Tasuta / Free"
   },
   {
