@@ -1543,6 +1543,22 @@
    "estimatedCost": "Kostenlos"
   },
   {
+    "name": "Repair Cafe Xanten",
+    "description": " Im Repair Café möchten wir gemeinsam reparieren, Wissen teilen und Hilfe zur Selbsthilfe geben. Unter diesen Aspekten erhalten die Besucher Unterstützung von ehrenamtlichen Reparaturhelfern. Diese Unterstützung umfasst: Untersuchung des Defekts und Beratung, Bereitstellung von Werkzeugen, Messgeräten und eventuell zur Reparatur benötigte Materialien in geringem Umfang. Das Angebot ist nicht kommerziell ausgelegt und erfolgt unentgeltlich. Das Angebot ist im Wege der Nachbarschaftshilfe und als Gefälligkeit zu verstehen. Ein Anspruch auf Reparatur, Erfolg oder Wiederzusammenbau (bei Abbruch einer Reparatur), besteht nicht.",
+    "url": "https://www.reparatur-initiativen.de/repair-cafe-xanten",
+    "streetAddress": "Karthaus 12",
+    "postalCode": "46509",
+    "addressLocality": "Xanten",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.65877,
+    "longitude": 6.45297,
+    "email": "repaircafe-xanten@domrath.de",
+    "telephone": "+491639255389",
+    "openingHours": "letzter Samstag im Monat 11:00-14:00",
+    "estimatedCost": "Kostenlos"
+  },
+  {
     "name": "Hackerscheune Alsheim",
     "description": "Computerhilfe im Ort Alsheim, Jugendtreff",
     "url": "https://www.hackerscheune.de/",
