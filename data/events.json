@@ -2025,6 +2025,24 @@
     "estimatedCost": "free"
   },
   {
+    "name": "EndOf10 - Linux install Event in der Volkshochschule Karlsruhe",
+    "startDate": "2025-08-23T10:00:00+02:00",
+    "endDate": "2025-08-23T16:00:00+02:00",
+    "description": "Windows 10 läuft aus – entdecken Sie Linux als Alternative zur Weiternutzung Ihrer Geräte (Information und Hilfe bei Installation von Linux auf dem eigenen Gerät) – Um Anmeldung wird gebeten",
+    "inLanguage": "de",
+    "url": "https://www.vhs-karlsruhe.de/p/699-C-252-67050",
+    "streetAddress": "Kaiserallee 12e",
+    "postalCode": "76133",
+    "addressLocality": "Karlsruhe",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 49.011303,
+    "longitude": 8.375922,
+    "email": "linux@vhs-karlsruhe.de",
+    "estimatedCost": "Kostenlos dank ehrenamtlichem Engagement (eine Spende ist aber immer willkommen)",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux Install & Android Liberation Party",
     "startDate": "2025-08-27T17:00:00+02:00",
     "endDate": "2025-08-27T21:00:00+02:00",
@@ -2040,8 +2058,7 @@
     "latitude": 46.067020,
     "longitude": 14.522059,
     "email": "info@kompot.si",
-    "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+    "estimatedCost": "Free"
   },
   {
     "name": "Dairsie Repair Cafe",
