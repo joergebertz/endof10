@@ -2802,6 +2802,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+      "name": "Linux Install & Android Liberation Party",
+      "startDate": "2025-10-29T17:00:00+01:00",
+      "endDate": "2025-10-29T21:00:00+01:00",
+      "description": "Vsako zadnjo sredo v mesecu na Placu skupaj nameščamo in posodabljamo GNU/Linux operacijske sisteme.",
+      "inLanguage": "sl",
+      "url": "https://dogodki.kompot.si/events/42494bcb-5686-4361-88ff-7fd7d58b02c1",
+      "extendedAddress": "Ljubljana",
+      "streetAddress": "Linhartova 43",
+      "postalCode": "1000",
+      "addressLocality": "Ljubljana",
+      "addressRegion": "Ljubljana",
+      "addressCountry": "SI",
+      "latitude": 46.067020,
+      "longitude": 14.522059,
+      "email": "info@kompot.si",
+      "estimatedCost": "Free",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Herrenberg",
     "startDate": "2025-11-08T09:00:00+01:00",
     "endDate": "2025-11-08T15:00:00+01:00",
