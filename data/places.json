@@ -1527,6 +1527,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux User im Probierwerk Opladen",
+    "description": "Ausbesserungswert Leverkusen e. V. - Wir bieten u.A. Unterstützung bei Installation, Ersteinrichtung, Einführung/Bedienung, Datensicherung und Suche nach geeigneten Anwendungsprogrammen.",
+    "url": "https://ausbesserungswert.de/linux-user-group/",
+    "streetAddress": "Stauffenbergstr. 14-20 (Zugang über „Zur alten Fabrik“)",
+    "postalCode": "51379",
+    "addressLocality": "Leverkusen",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.06799,
+    "longitude": 7.01153,
+    "email": "info@ausbesserungswert.de",
+    "openingHours": "Jeden ersten Donnerstag im Monat von 19:00 bis 21:00 Uhr",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Cafe Much",
     "url": "https://repaircafe-much.jimdofree.com/",
     "streetAddress": "Klosterstraße/Ecke Sülzbergstraße",
