@@ -1952,6 +1952,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Hacklab Logout",
+    "description": "Dia de consultes obertes cada 2n dijous de mes. En el CSA Can Vies. Aviseu per e-mail amb antelació i porteu berenar per compartir! :)",
+    "url": "https://sindominio.net/logout/web/about/",
+    "streetAddress": "Carrer dels Jocs Florals, 42",
+    "postalCode": "08014",
+    "addressLocality": "Barcelona",
+    "addressRegion": "Catalunya",
+    "addressCountry": "ES",
+    "latitude": 41.374102,
+    "longitude": 2.134682,
+    "email": "logout@sindominio.net",
+    "openingHours": "Th 19:30-22:30",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Banco de Reciclaxe Electrónica con Software Libre de Vigo",
     "description": "Trae o teu PC e axudámosche a alongar a súa vida útil empregando software libre.",
     "url": "https://galicia.isf.es",
