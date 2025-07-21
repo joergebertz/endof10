@@ -181,6 +181,21 @@
     "estimatedCost": "Suggested donation of 2% of your computer's original purchase price"
   },
   {
+    "name": "Connected Community Hackerspace (CCHS)",
+    "description": "We are a self-funded community of creatives and techies who would be happy to lend you a hand. Reach out on our Discord (link on our website) or email us to organize a time. Best to show up just after we open so there's plenty of time 🙂 -Denver",
+    "url": "https://www.hackmelbourne.org/",
+    "streetAddress": "5 Kent Lane",
+    "postalCode": "3122",
+    "addressLocality": "Hawthorn",
+    "addressRegion": "Victoria",
+    "addressCountry": "AU",
+    "latitude": -37.8234484,
+    "longitude": 145.0388110,
+    "email": "secretary@hackmelbourne.org",
+    "openingHours": "Tu, Th 18:00-21:00 (we're a community space, so please organize a time over Discord or email first so somebody can be free to help you out!)",
+    "estimatedCost": "Donation to CCHS organization (only for those that can)"
+  },
+  {
     "name": "Serious Cybernetics",
     "url": "https://sericyb.com.au/",
     "streetAddress": "3/12 Smith Street",
