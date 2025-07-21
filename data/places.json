@@ -3322,6 +3322,19 @@
     "estimatedCost": "495-995 SEK"
   },
   {
+    "name": "Institute Rhea",
+    "url": "https://www.rhea.si",
+    "streetAddress": "Šegova ulica 18",
+    "addressLocality": "Novo mesto",
+    "addressRegion": "Jugovzhodna regija",
+    "addressCountry": "SI",
+    "latitude": 45.798736,
+    "longitude": 15.156957,
+    "email": "info@rhea.si",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Kompot",
     "url": "https://kompot.si",
     "streetAddress": "Linhartova 43",
@@ -3401,7 +3414,7 @@
     "addressLocality": "Conway, AR",
     "addressRegion": "Arkansas",
     "addressCountry": "US",
-    "latitude": 35.09260687530285, 
+    "latitude": 35.09260687530285,
     "longitude": -92.46910407602388,
     "email": "contact@mcmackins.org",
     "openingHours": "Wednesdays 5pm - 8pm",
