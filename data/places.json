@@ -3078,6 +3078,21 @@
     "estimatedCost": "Vrijwillige bijdrage"
   },
   {
+    "name": "Repaircafé Zonneplein",
+    "description": "Repair cafe en tevens Linux installatie en advies",
+    "url": "https://www.repaircafe.org/cafe/repair-cafe-amsterdam-noord-zonneplein-tuindorp",
+    "streetAddress": "Zonneplein 11",
+    "postalCode": "1033EJ",
+    "addressLocality": "Amsterdam",
+    "addressRegion": "Amsterdam",
+    "addressCountry": "NL",
+    "latitude": 52.41372,
+    "longitude": 4.89025,
+    "email": "repaircafezonneplein@gmail.com",
+    "openingHours": "Eerste zaterdag van de maand 12:30-15:00",
+    "estimatedCost": "Vrijwillige bijdrage"
+  },
+  {
     "name": "Bibliotheek Norg",
     "url": "https://www.drenthe.nl/locaties/1600556235/voorsteweg-norg",
     "streetAddress": "Brink 1",
