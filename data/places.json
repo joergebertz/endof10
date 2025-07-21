@@ -299,6 +299,21 @@
     "estimatedCost": "Gratis - free - buy me a coffee."
   },
   {
+    "name": "Atelier 404",
+    "description": "Atelier de réparation d’ordinateurs géré par des étudiants Technicien en Informatique, IFOSUP Wavre, Belgique",
+    "url": "https://ifosup.wavre.be",
+    "streetAddress": "Rue de la Limite 6",
+    "postalCode": "1300",
+    "addressLocality": "Wavre",
+    "addressRegion": "Wallonia",
+    "addressCountry": "BE",
+    "latitude": 50.71828441477181,
+    "longitude": 4.608083100371183,
+    "email": "support@ifosup.wavre.be",
+    "openingHours": "Tu, 13:30-17:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux @ Kortrijk",
     "url": "https://linux-at-kortrijk.be/events",
     "streetAddress": "Leiestraat 30",
