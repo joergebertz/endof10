@@ -414,6 +414,19 @@
     "estimatedCost": "130$ CAD, free for teachers and others under certain conditions. Guaranteed service including data backup and 1Y tech support."
   },
   {
+    "name": "Guillaume Tronix",
+    "description": "Tech support and Linux enthusiast - English/Français",
+    "url": "https://gtronix.tech",
+    "streetAddress": "on-site/remote support",
+    "addressLocality": "Sherbrooke",
+    "addressRegion": "Quebec",
+    "addressCountry": "CA",
+    "latitude": 45.4006,
+    "longitude": -71.8890,
+    "email": "info@gtronix.tech",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux User Group Bern",
     "url": "https://lugbe.ch/",
     "streetAddress": "B\u00fchlstr. 57",
