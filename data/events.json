@@ -2058,7 +2058,8 @@
     "latitude": 46.067020,
     "longitude": 14.522059,
     "email": "info@kompot.si",
-    "estimatedCost": "Free"
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Dairsie Repair Cafe",
