@@ -3037,24 +3037,5 @@
     "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-  },
-  {
-    "name": "Válts Windows 10-ről a könyvtárban",
-    "startDate": "2025-09-03T16:00:00+01:00",
-    "endDate": "2025-09-03T18:00:00+01:00",
-    "description": "Ingyenes segítség laptopod frissítéséhez Linuxra",
-    "inLanguage": "hu",
-    "url": "https://10utan.hu",
-    "extendedAddress": "Méliusz Juhász Péter Könyvtár - Központi Könyvtár",
-    "streetAddress": "Bem tér 19/D",
-    "postalCode": "4026",
-    "addressLocality": "Debrecen",
-    "addressRegion": "Hajdú-Bihar",
-    "addressCountry": "HU",
-    "latitude": 47.542080, 
-    "longitude": 21.626066,
-    "email": "info@10utan.hu",
-    "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
 ]
