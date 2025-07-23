@@ -2199,7 +2199,7 @@
     "openingHours": "Th 20:00-22:00",
     "estimatedCost": "Pay as much as you want"
   },
-    {
+  {
     "name": "Linux07",
     "description": "Association locale en Ardèche du Nord autour de GNU/Linux, des logiciels libres et des standards ouverts",
     "url": "https://blog.linux07.fr/",
@@ -2214,7 +2214,6 @@
     "openingHours": "Tous les deuxièmes Mercedi du mois de 18h00 à 23h30 de septembre à Juillet (voir mobilizon.linux07.fr/@linux07)",
     "estimatedCost": "Gratuit (optionnel Don ou Adhésion)"
   },
-
   {
     "name": "GUILDE",
     "description": "Guilde des Utilisateurs d'Informatique Libre du Dauphiné. Réunion les 3ème mardis du mois à la Turbine.",
