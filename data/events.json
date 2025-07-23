@@ -1883,7 +1883,7 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
-    "name": "LM Presents: End of 10, 1pm to 7pm EDT (UTC-4)",
+    "name": "LM Presents: End of 10",
     "startDate": "2025-08-08T13:00:00-04:00",
     "endDate": "2025-08-08T19:00:00-04:00",
     "description": "An informational install event to help users install Linux.",
