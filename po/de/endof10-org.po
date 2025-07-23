@@ -1,20 +1,21 @@
 #
 # SPDX-FileCopyrightText: 2025 nic <nicole.teale@kde.org>
 # SPDX-FileCopyrightText: 2025 Alois Spitzbart <spitz234@hotmail.com>
+# SPDX-FileCopyrightText: 2025 Philipp Kiemle <l10n@prly.mozmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-06-23 02:00+0000\n"
-"PO-Revision-Date: 2025-06-11 22:05+0200\n"
-"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
+"PO-Revision-Date: 2025-07-13 22:10+0200\n"
+"Last-Translator: Philipp Kiemle <l10n@prly.mozmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: Lokalize 25.04.3\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -39,7 +40,7 @@ msgstr "Nutzen Sie Ihren alten Computer mit neuer Software weiter."
 
 #: content/_index.md:10
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr "Der Support für Windows 10 endet am 14. Oktober 2025."
+msgstr "Die Unterstützung für Windows 10 endet am 14. Oktober 2025."
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -104,7 +105,7 @@ msgid ""
 msgstr ""
 "**Keine neue Hardware, keine Lizenzgebühren**{{< br >}} Ein neuer Laptop "
 "kostet viel Geld, aber die meisten Linux-Betriebssysteme stehen gratis zur "
-"Verfügung. Software-Updates sind ebenfalls kostenlos — für immer. "
+"Verfügung. Softwareaktualisierungen sind ebenfalls kostenlos — für immer. "
 "Selbstverständlich können Sie Ihre Unterstützung durch Spenden zum Ausdruck "
 "bringen!"
 
@@ -528,10 +529,8 @@ msgstr ""
 "den Anweisungen, und voilà! Willkommen auf Ihrem neuen, alten Computer!"
 
 #: content/places/_index.md:0
-#, fuzzy
-#| msgid "Where can I find Linux support?"
 msgid "Find Linux Support"
-msgstr "Wo finde ich Support für Linux?"
+msgstr "Unterstützung für Linux finden"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -578,11 +577,11 @@ msgid ""
 "estimated 200 to 400 million laptops and computers worldwide into security "
 "risks and heavily polluting e-waste."
 msgstr ""
-"Am 14. Oktober 2025 wird Microsoft den Support für Windows 10 einstellen. "
-"Microsoft wird keine Updates mehr für das System bereitstellen, was "
-"schätzungsweise 200 bis 400 Millionen Laptops und Computer weltweit in "
-"Sicherheitsrisiken und stark umweltbelastenden Elektroschrott verwandeln "
-"wird."
+"Am 14. Oktober 2025 wird Microsoft die Unterstützung für Windows 10 "
+"einstellen. Microsoft wird keine Aktualisierungen mehr für das System "
+"bereitstellen, was schätzungsweise 200 bis 400 Millionen Laptops und "
+"Computer weltweit in Sicherheitsrisiken und stark umweltbelastenden "
+"Elektroschrott verwandeln wird."
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
@@ -1068,17 +1067,20 @@ msgstr "Die Veranstaltung endet am {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Karte laden"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Karte ausblenden"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Diese Karte wird von OpenStreetMap zur Verfügung gestellt. Siehe "
+"[Datenschutzrichtlinie](https://osmfoundation.org/wiki/Privacy_Policy) von "
+"deren Server."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -1105,7 +1107,7 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "Search…"
-msgstr "Suchen …"
+msgstr "Suchen …"
 
 #: i18n/en.yaml:0
 msgid "Read more"

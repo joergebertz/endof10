@@ -1883,6 +1883,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "LM Presents: End of 10",
+    "startDate": "2025-08-08T13:00:00-04:00",
+    "endDate": "2025-08-08T19:00:00-04:00",
+    "description": "An informational install event to help users install Linux.",
+    "inLanguage": "en",
+    "url": "https://lowellmakes.spaces.nexudus.com/events/1415559022/lm-presents-end-of-10",
+    "streetAddress": "130 Western Avenue",
+    "postalCode": "01851",
+    "addressLocality": "Lowell",
+    "addressRegion": "Massachusetts",
+    "addressCountry": "US",
+    "latitude": 42.63973968565732,
+    "longitude":  -71.32015444787497,
+    "email": "skippy@lowellmakes.com",
+    "telephone": "+1 978-905-8123",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name":"AlsLUG - AlsSund Linux User Group",
     "startDate":"2025-08-09T13:00:00+02:00",
     "endDate":"2025-08-09T16:00:00+02:00",
