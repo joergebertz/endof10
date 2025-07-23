@@ -2305,21 +2305,6 @@
     "estimatedCost": "Prix libre"
   },
   {
-    "name": "Linux07",
-    "description": "Association locale en Ardèche du Nord autour de GNU/Linux, des logiciels libres et des standards ouverts",
-    "url": "https://blog.linux07.fr/",
-    "streetAddress": "1227, chemin de la Grange de Bosc",
-    "postalCode": "07270",
-    "addressLocality": "Saint-Prix",
-    "addressRegion": "Ardèche",
-    "addressCountry": "FR",
-    "latitude": 44.95034,
-    "longitude": 4.50319,
-    "email": "contact@linux07.fr",
-    "openingHours": "Tous les deuxièmes Mercedi du mois de 18h00 à 23h30 (voir sur le site)",
-    "estimatedCost": "Gratuit (optionnel Don ou Adhésion)"
-  },
-  {
     "name": "La Labomedia",
     "description": "accompagnement à l'installation de Linux les mercredi et jeudi après-midi, café réparation numérique le dernier samedi du mois",
     "url": "https://labomedia.org/",
