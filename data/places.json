@@ -1825,6 +1825,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Bytespeicher Erfurt",
+    "description": "Der Hackspace vom Verein zur Förderung von Technikkultur in Erfurt e.V. seit 2013.",
+    "url": "https://www.bytespeicher.org",
+    "streetAddress": "Liebknechtstraße 8",
+    "postalCode": "99085",
+    "addressLocality": "Erfurt",
+    "addressRegion": "Thüringen",
+    "addressCountry": "DE",
+    "latitude": 50.982817,
+    "longitude": 11.039435,
+    "email": "vorstand@technikkultur-erfurt.de",
+    "openingHours": "We, 18:00-22:00",
+    "estimatedCost": "Kostenlos"
+  },
+  {
     "name": "Repair Cafe Nordvest",
     "url": "https://repaircafedanmark.dk/cafes/nordvest/",
     "streetAddress": "Smedetoften 12, 2400 København NV",
