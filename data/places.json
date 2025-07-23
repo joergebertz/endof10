@@ -3528,6 +3528,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Free Geek Arkansas",
+    "description": "Free Geek of Arkansas is a 501(c)(3) nonprofit organization established in 2007. We are dedicated to keeping electronics out of landfills and serving the local community by providing low-cost electronics within an atmosphere that promotes sharing knowledge and learning.",
+    "url": "https://www.freegeekarkansas.org/",
+    "streetAddress": "521 W Ash St",
+    "postalCode": "72703",
+    "addressLocality": "Fayetteville",
+    "addressRegion": "Arkansas",
+    "addressCountry": "US",
+    "latitude": 36.086290,
+    "longitude": -94.165698,
+    "email": "info@freegeekarkansas.org",
+    "telephone": "+14799669512",
+    "openingHours": "We-Fr 12:00-18:00; Sa 11:00-18:00",
+    "estimatedCost": "$20"
+  },
+  {
     "name": "Sacramento Valley IT",
     "url": "https://sacvalit.com/",
     "streetAddress": "3594 Scotland Dr #IT",
