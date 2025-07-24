@@ -2292,6 +2292,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Kieler Linux Tage (Kielux)",
+    "startDate": "2025-09-18T15:00:00+02:00",
+    "endDate": "2025-09-20T18:00:00+02:00",
+    "description": "Im Rahmen der Kieler Open Source und Linux Tage geben wir Starthilfe für Unetschlossene in Form von USB-Sticks - solange der Vorrat reicht. Auf unserem Kielux-Stick findet ihr das anfängerfreundliche LinuxMint und Einführungstexte. Mit diesem USB-Stick könnt ihr Linux auf euerem Computer sowohl unverbindlich ausprobieren als auch installieren. Den Stick könnt ihr zum Selbstkostenpreis bei uns kaufen. Auf Wusnch erhaltet ihr auch Beratung dazu.",
+    "inLanguage": "de",
+    "url": "https://kielux.de",
+    "streetAddress": "Schauenburgerstraße 116",
+    "postalCode": "24118",
+    "addressLocality": "Kiel",
+    "addressRegion": "Schleswig-Holstein",
+    "addressCountry": "DE",
+    "latitude": 54.335021,
+    "longitude": 10.119379,
+    "estimatedCost": "Eintritt kostenlos, Beratung kostenlos, USB-Stick: Selbstkostenpreis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "LugBE Turrican Days",
     "startDate": "2025-09-19T14:00:00+02:00",
     "endDate": "2025-10-21T15:00:00+02:00",
