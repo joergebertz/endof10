@@ -1868,10 +1868,11 @@
   {
     "name": "Linux support - Egmont Højskolen",
     "description": "Our IT-department offers Linux support for new users",
-    "url": "https://egmont-hs.dk/",
+    "url": "https://www.egmont-hs.dk/om-skolen/personale/afdeling/it/",
     "streetAddress": "Villavej 25",
     "postalCode": "8300",
     "addressLocality": "Odder",
+    "addressRegion": "Midtjylland",
     "addressCountry": "DK",
     "latitude": 55.922094,
     "longitude": 10.251886,
