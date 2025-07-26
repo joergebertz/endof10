@@ -2963,6 +2963,25 @@
     "estimatedCost": "59,00 €"
   },
   {
+    "name": "EndOf10 @ SFSCON",
+    "startDate": "2025-11-08T10:00:00+01:00",
+    "endDate": "2025-11-08T12:00:00+01:00",
+      "description": "2 hours, 10 old PCs, 1 GNU/Linux life: join FUSS & LUGBZ to turn e-waste into free, functional computers. Install, learn, take one home - because closing Windows can open doors.",
+    "inLanguage": "en",
+    "url": "https://www.sfscon.it/workshops/endof10-sfscon/",
+    "streetAddress": "A.-Volta-Straße 13/A - Via A. Volta, 13/A",
+    "postalCode": "39100",
+    "addressLocality": "Bozen-Bolzano",
+    "addressRegion": "South Tyrol",
+    "addressCountry": "IT",
+    "latitude": 46.477388,
+    "longitude": 11.331190,
+    "email": "info@fuss.bz.it",
+    "telephone": "+390471411371",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Café Kahlgrund",
     "startDate": "2025-11-15T10:30:00+01:00",
     "endDate": "2025-11-15T16:00:00+01:00",
