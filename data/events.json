@@ -2146,6 +2146,24 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Anarchist Repair Cafe",
+    "startDate": "2025-09-01T19:00:00+02:00",
+    "endDate": "2025-09-01T22:00:00+02:00",
+    "description": "We help you switch to Linux",
+    "inLanguage": "en",
+    "url": "https://radar.squat.net/en/event/anarchist-repair-cafe/2025-09-01/repair-cafe-end-10",
+    "streetAddress": "MKZ, Eerste Schinkelstraat 16",
+    "postalCode": "1075TX",
+    "addressLocality": "Amsterdam",
+    "addressRegion": "Noord-Holland",
+    "addressCountry": "NL",
+    "latitude":  52.3539315,
+    "longitude": 4.8542756,
+    "email": "deversterking@riseup.net",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Válts Windows 10-ről a könyvtárban",
     "startDate": "2025-09-03T16:00:00+02:00",
     "endDate": "2025-09-03T18:00:00+02:00",
@@ -2645,6 +2663,24 @@
     "longitude": 8.873392539866835,
     "estimatedCost": "12,00 €"
   },
+  {
+    "name": "Anarchist Repair Cafe",
+    "startDate": "2025-10-06T19:00:00+02:00",
+    "endDate": "2025-10-06T22:00:00+02:00",
+    "description": "We help you switch to Linux",
+    "inLanguage": "en",
+    "url": "https://radar.squat.net/en/event/anarchist-repair-cafe/2025-10-06/repair-cafe-end-10",
+    "streetAddress": "MKZ, Eerste Schinkelstraat 16",
+    "postalCode": "1075TX",
+    "addressLocality": "Amsterdam",
+    "addressRegion": "Noord-Holland",
+    "addressCountry": "NL",
+    "latitude":  52.3539315,
+    "longitude": 4.8542756,
+    "email": "deversterking@riseup.net",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
     {
     "name": "FACE Vendée : Ne changez pas d'ordinateur ! Offrez lui une seconde vie libre et durable.",
     "startDate": "2025-10-10T14:00:00+02:00",
@@ -2947,6 +2983,24 @@
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Anarchist Repair Cafe",
+    "startDate": "2025-11-03T19:00:00+02:00",
+    "endDate": "2025-11-03T22:00:00+02:00",
+    "description": "We help you switch to Linux",
+    "inLanguage": "en",
+    "url": "https://radar.squat.net/en/event/anarchist-repair-cafe/2025-11-03/repair-cafe-end-10",
+    "streetAddress": "MKZ, Eerste Schinkelstraat 16",
+    "postalCode": "1075TX",
+    "addressLocality": "Amsterdam",
+    "addressRegion": "Noord-Holland",
+    "addressCountry": "NL",
+    "latitude":  52.3539315,
+    "longitude": 4.8542756,
+    "email": "deversterking@riseup.net",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Herrenberg",
     "startDate": "2025-11-08T09:00:00+01:00",
     "endDate": "2025-11-08T15:00:00+01:00",
@@ -3035,6 +3089,24 @@
     "email": "castelrepar@gmail.com",
     "telephone": "+33630730999",
     "estimatedCost": "Don",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Anarchist Repair Cafe",
+    "startDate": "2025-12-01T19:00:00+02:00",
+    "endDate": "2025-12-01T22:00:00+02:00",
+    "description": "We help you switch to Linux",
+    "inLanguage": "en",
+    "url": "https://radar.squat.net/en/event/anarchist-repair-cafe/2025-12-01/repair-cafe-end-10",
+    "streetAddress": "MKZ, Eerste Schinkelstraat 16",
+    "postalCode": "1075TX",
+    "addressLocality": "Amsterdam",
+    "addressRegion": "Noord-Holland",
+    "addressCountry": "NL",
+    "latitude":  52.3539315,
+    "longitude": 4.8542756,
+    "email": "deversterking@riseup.net",
+    "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
