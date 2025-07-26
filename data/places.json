@@ -2619,6 +2619,21 @@
     "estimatedCost": "À la carte"
   },
   {
+    "name": "Axul",
+    "description": "Association du pays d'aiX des Utilisateurs de Linux et des Logiciels Libres",
+    "url": "https://www.axul.org/",
+    "streetAddress": "Centre social et culturel des amandiers - 8 allée des Amandiers",
+    "postalCode": "13090",
+    "addressLocality": "Aix-en-Provence",
+    "addressRegion": "Provence-Alpes-Côtes d'Azur",
+    "addressCountry": "FR",
+    "latitude": 43.532047,
+    "longitude": 5.412287,
+    "email": "contact@axul.org",
+    "openingHours": "Premier samedi du mois - voir site",
+    "estimatedCost": "Cotisation annuelle de 20€"
+  },
+  {
     "name": "Wilde IT",
     "url": "https://wilde-it.co.uk",
     "streetAddress": "Staplake Road",
