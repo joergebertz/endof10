@@ -3898,6 +3898,20 @@
     "estimatedCost": "ROI-return-based. Free with donations to Free Software providers."
   },
   {
+    "name": "DTech Seattle",
+    "description": "Drako offers on site tech support in Seattle, WA, USA -- and is joining End of 10 to help keep computers from the landfill.",
+    "url": "https://dtech.bigbig.com",
+    "streetAddress": "3440 14th Ave S",
+    "postalCode": "98144",
+    "addressLocality": "Seattle",
+    "addressRegion": "WA",
+    "addressCountry": "US",
+    "latitude": 47.572672,
+    "longitude": -122.314389,
+    "email": "drako.s.claw@gmail.com",
+    "estimatedCost": "Pay what you want"
+  },
+  {
     "name": "Resistencia Programada",
     "url": "https://resistenciaprogramada.org",
     "streetAddress": "Itinerante",
