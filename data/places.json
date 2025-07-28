@@ -2246,6 +2246,21 @@
     "estimatedCost": "Gratuit (optionnel Don ou Adhésion)"
   },
   {
+    "name": "Axul",
+    "description": "Association du pays d'aiX des Utilisateurs de Linux et des Logiciels Libres",
+    "url": "https://www.axul.org/",
+    "streetAddress": "Centre social et culturel des amandiers - 8 allée des Amandiers",
+    "postalCode": "13090",
+    "addressLocality": "Aix-en-Provence",
+    "addressRegion": "Bouches-du-Rhône",
+    "addressCountry": "FR",
+    "latitude": 43.532047,
+    "longitude": 5.412287,
+    "email": "contact@axul.org",
+    "openingHours": "Premier samedi du mois - voir site",
+    "estimatedCost": "Cotisation annuelle de 20€"
+  },
+  {
     "name": "La FABrique du Loch",
     "description": "Atelier de fabrication inclusif (fablab), qui permet l’accès à des ressources et le partage des savoir-faire pour propager la créativité sur le territoire (autour d’Auray). Facilement accessible en vélo, bus ou train !",
     "url": "https://www.lafabriqueduloch.org/",
@@ -2617,21 +2632,6 @@
     "telephone": "+33680945986",
     "openingHours": "Lundi au Samedi - 9h/18h",
     "estimatedCost": "À la carte"
-  },
-  {
-    "name": "Axul",
-    "description": "Association du pays d'aiX des Utilisateurs de Linux et des Logiciels Libres",
-    "url": "https://www.axul.org/",
-    "streetAddress": "Centre social et culturel des amandiers - 8 allée des Amandiers",
-    "postalCode": "13090",
-    "addressLocality": "Aix-en-Provence",
-    "addressRegion": "Provence-Alpes-Côtes d'Azur",
-    "addressCountry": "FR",
-    "latitude": 43.532047,
-    "longitude": 5.412287,
-    "email": "contact@axul.org",
-    "openingHours": "Premier samedi du mois - voir site",
-    "estimatedCost": "Cotisation annuelle de 20€"
   },
   {
     "name": "Wilde IT",
