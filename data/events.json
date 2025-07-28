@@ -3037,23 +3037,5 @@
     "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-  },
-  {
-    "name": "Atelier 404",
-    "startDate": "2026-01-05T13:30:00+01:00",
-    "endDate": "2026-06-30T17:00:00+02:00",
-    "description": "Nos étudiants Techniciens en Informatique réparent et installent votre Système d’Exploitation Linux dans notre Atelier 404 (tous les mardis après-midi)",
-    "inLanguage": "fr",
-    "url": "https://ifosup.wavre.be",
-    "streetAddress": "Rue de la Limite 6",
-    "postalCode": "1300",
-    "addressLocality": "Wavre",
-    "addressRegion": "Wallonia",
-    "addressCountry": "BE",
-    "latitude": 50.71828441477181,
-    "longitude": 4.608083100371183,
-    "email": "support@ifosup.wavre.be",
-    "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
 ]
