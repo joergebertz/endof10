@@ -429,6 +429,22 @@
     "estimatedCost": "130$ CAD, free for teachers and others under certain conditions. Guaranteed service including data backup and 1Y tech support."
   },
   {
+    "name": "La Porte Logique",
+    "description": "Services informatiques et ordinateurs d'occasion, à prix abordables à Montréal !",
+    "url": "https://laportelogique.com/",
+    "streetAddress": "358 Fairmount Ouest",
+    "postalCode": "H2V 2G4",
+    "addressLocality": "Montreal",
+    "addressRegion": "Quebec",
+    "addressCountry": "CA",
+    "latitude": 45.52023,
+    "longitude": -73.59763,
+    "email": "aroumy@gmail.com",
+    "telephone": "+1-514-726-1163",
+    "openingHours": "Mo-Fri 11h00-19h00, Sat 11h00-17h00, Sun By Appointment",
+    "estimatedCost": "75$ CAD, hourly rates."
+  },
+  {
     "name": "Guillaume Tronix",
     "description": "Tech support and Linux enthusiast - English/Français",
     "url": "https://gtronix.tech",
