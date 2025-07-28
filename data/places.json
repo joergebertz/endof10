@@ -2215,6 +2215,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux07",
+    "description": "Association locale en Ardèche du Nord autour de GNU/Linux, des logiciels libres et des standards ouverts",
+    "url": "https://blog.linux07.fr/",
+    "streetAddress": "Place de la Chapelle, Rue de la Chapelle",
+    "postalCode": "07270",
+    "addressLocality": "Saint-Prix",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 44.95034,
+    "longitude": 4.50319,
+    "email": "contact@linux07.fr",
+    "openingHours": "Tous les deuxièmes Mercedi du mois de 18h00 à 23h30 de septembre à Juillet (voir mobilizon.linux07.fr/@linux07)",
+    "estimatedCost": "Gratuit (optionnel Don ou Adhésion)"
+  },
+  {
     "name": "La FABrique du Loch",
     "description": "Atelier de fabrication inclusif (fablab), qui permet l’accès à des ressources et le partage des savoir-faire pour propager la créativité sur le territoire (autour d’Auray). Facilement accessible en vélo, bus ou train !",
     "url": "https://www.lafabriqueduloch.org/",
