@@ -3412,6 +3412,23 @@
     "openingHours": "Mo-Sa 09:00-12:00",
     "estimatedCost": "89€"
   },
+
+  {
+    "name": "Klik-A-Snap Photography and Printing Services―Software Engineering Division",
+    "description": "REBEL against corporate greed. REVEL in Free and Open Source Software. Join the movement to making this world a better place, one step at a time!",
+    "url": "https://www.facebook.com/KlikASnap",
+    "streetAddress": "B17 L17 Phase 2 31st Lane, Windward Hills Subd., Congressional Avenue",
+    "postalCode": "4114",
+    "addressLocality": "Dasmariñas City",
+    "addressRegion": "Cavite",
+    "addressCountry": "PH",
+    "latitude": 14.32647,
+    "longitude": 120.9626823,
+    "email": "klikasnap@gmail.com",
+    "telephone": "+639195527563",
+    "openingHours": "By appointment",
+    "estimatedCost": "250 PHP"
+  },
   {
     "name": "Hackerspace Wrocław",
     "url": "https://hswro.org",
