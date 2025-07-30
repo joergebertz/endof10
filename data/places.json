@@ -2664,6 +2664,15 @@
     "estimatedCost": "Basic Info & Chat: Free. Basic Installation £30."
   },
   {
+  "name": "Devon and Cornwall Linux Users group",
+  "description": "A group of GNU/Linux and Free software enthusiasts holding some monthly meetings and having an e-mail discussion list, Matrix and IRC Channels.",
+  "url": "https://www.dcglug.org.uk/",
+  "addressCountry": "GB",
+  "email": "Mailinglist: https://mailman.dcglug.org.uk/postorius/lists/",
+  "openingHours": "Mo-Th 01:00-23:59",
+  "estimatedCost": "Free to join"
+}
+  {
     "name": "Minifree Ltd",
     "description": "Libreboot free BIOS preinstallation, plus Debian Linux with KDE",
     "url": "https://minifree.org/",
