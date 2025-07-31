@@ -33,11 +33,11 @@ msgstr ""
 
 #: content/_index.md:8
 msgid "Use your old computer but with fresh new software."
-msgstr ""
+msgstr "继续使用旧电脑，但安装全新软件。"
 
 #: content/_index.md:10
 msgid "Support for Windows 10 ends on October 14, 2025."
-msgstr ""
+msgstr "Windows 10 的支持将于 2025 年 10 月 14 日结束。"
 
 #: content/_index.md:12
 msgid "Microsoft wants you to buy a new computer."
@@ -123,7 +123,7 @@ msgstr ""
 
 #: content/_index.md:69
 msgid "Supporters"
-msgstr ""
+msgstr "支持者"
 
 #: content/_index.md:71
 msgid "These organizations have joined us in support of the campaign."
@@ -373,7 +373,7 @@ msgstr ""
 
 #: content/events/_index.md:24
 msgid "Add your event"
-msgstr ""
+msgstr "添加活动"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -436,7 +436,7 @@ msgstr ""
 
 #: content/places/_index.md:0
 msgid "Find Linux Support"
-msgstr ""
+msgstr "寻找 Linux 支持"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -519,7 +519,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:24
 msgid "https://endof10.org/"
-msgstr ""
+msgstr "https://endof10.org/"
 
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
@@ -597,15 +597,15 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
-msgstr ""
+msgstr "Debian"
 
 #: content/press/2025-05-28-press-release/index.md:65
 msgid "/e/ Foundation"
-msgstr ""
+msgstr "/e/ 基金会"
 
 #: content/press/2025-05-28-press-release/index.md:66
 msgid "EU OS"
-msgstr ""
+msgstr "EU OS"
 
 #: content/press/2025-05-28-press-release/index.md:67
 msgid "FOSS United Foundation"
@@ -617,11 +617,11 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "GNOME Foundation"
-msgstr ""
+msgstr "GNOME 基金会"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "iFixit"
-msgstr ""
+msgstr "iFixit"
 
 #: content/press/2025-05-28-press-release/index.md:71
 msgid "Italian Linux Society"
@@ -629,7 +629,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:72
 msgid "KDE e.V."
-msgstr ""
+msgstr "KDE e.V."
 
 #: content/press/2025-05-28-press-release/index.md:73
 msgid "KDE España"
@@ -637,19 +637,19 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:74
 msgid "Kubuntu Focus"
-msgstr ""
+msgstr "Kubuntu Focus"
 
 #: content/press/2025-05-28-press-release/index.md:75
 msgid "Nextcloud"
-msgstr ""
+msgstr "Nextcloud"
 
 #: content/press/2025-05-28-press-release/index.md:76
 msgid "openSUSE"
-msgstr ""
+msgstr "openSUSE"
 
 #: content/press/2025-05-28-press-release/index.md:77
 msgid "Open Source Initiative"
-msgstr ""
+msgstr "开放源代码促进会"
 
 #: content/press/2025-05-28-press-release/index.md:78
 msgid "Repair Cafe International"
@@ -665,15 +665,15 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:81
 msgid "Software Freedom Conservancy"
-msgstr ""
+msgstr "软件自由保护组织"
 
 #: content/press/2025-05-28-press-release/index.md:82
 msgid "The Document Foundation"
-msgstr ""
+msgstr "文档基金会"
 
 #: content/press/2025-05-28-press-release/index.md:83
 msgid "Zorin OS"
-msgstr ""
+msgstr "Zorin OS"
 
 #: content/press/2025-05-28-press-release/index.md:85
 msgid ""
@@ -685,7 +685,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:87
 msgid "https://endof10.org/team/"
-msgstr ""
+msgstr "https://endof10.org/team/"
 
 #: content/press/2025-05-28-press-release/index.md:89
 msgid ""
@@ -703,7 +703,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:91
 msgid "https://refund4freedom.org/"
-msgstr ""
+msgstr "https://refund4freedom.org/"
 
 #: content/press/2025-05-28-press-release/index.md:93
 msgid ""
@@ -716,7 +716,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:95
 msgid "https://fsfe.org/activities/deviceneutrality/index"
-msgstr ""
+msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/press/_index.md:0
 msgid "Press"
@@ -818,7 +818,7 @@ msgstr "Gerardo Zamudio（外联）"
 
 #: content/team.md:30
 msgid "KDE Translation Teams"
-msgstr ""
+msgstr "KDE 翻译团队"
 
 #: content/team.md:31
 msgid "*and many more!*"
@@ -912,7 +912,7 @@ msgstr ""
 
 #: i18n/en.yaml:0
 msgid "Search…"
-msgstr ""
+msgstr "搜索…"
 
 #: i18n/en.yaml:0
 msgid "Read more"
