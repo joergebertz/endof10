@@ -2413,6 +2413,22 @@
     "estimatedCost": "Adhésion à prix libre, 1€ minimum"
   },
   {
+    "name": "Libretic",
+    "description": "Libretic est une association loi 1901 née de de la volonté de ses fondateurs de proposer une alternative au sombre avenir numérique que nous dessinent les géants du Net, qui s'approprient nos données personnelles et nos vies privées, nos identités numériques, contrôlent la diffusion d'informations, pratiquent la censure, influencent nos démocraties, polarisent et appauvrissent nos pensées... Nous sommes membre du collectif CHATONS et hébergeur de nombreux services en ligne à base de logiciels libres, sur nos propres serveurs, en Gironde (courrier électronique, stockage et partage de fichiers, messagerie instantanée matrix, sites web, visioconférence, coffre fort numérique...). Nous organisons tous les 1ers jeudi du mois a 20h des ateliers numériques où adhérents comme non adhérents sont invités à participer. Ces moments sont souvent l'occasion pour parler de Linux et pour réinstaller des PC avec.",
+    "url": "https://libretic.fr/",
+    "streetAddress": "",
+    "postalCode": "33360",
+    "addressLocality": "Cénac",
+    "addressRegion": "Gironde",
+    "addressCountry": "FR",
+    "latitude": 44.7786143,
+    "longitude": -0.4623618,
+    "email": "bureau@libretic.fr",
+    "telephone": "+33749486251",
+    "openingHours": "Voir site web.",
+    "estimatedCost": "Gratuit. Pour éventuellement adhérer et accéder aux services en ligne, voir site web."
+  },
+  {
     "name": "Graoulug",
     "url": "https://graoulug.org",
     "streetAddress": "60 rue des Allemands",
