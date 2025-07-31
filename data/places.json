@@ -2779,6 +2779,22 @@
     "openingHours": "Mon-Sat 09:00-19:00",
     "estimatedCost": "Basic install £40; Additional charge for data backup/migration, hardware upgrades etc"
   },
+  { 
+    "name": "Todmorden Makery",
+    "description": "Member run space for repairs, crafting, tool library and tech support.",
+    " URL": "https://todmordenmakery.org.uk",
+    "streetAddress": "Makery Workshop",
+    "postalCode": "OL14 7BX",
+    "addressLocality": "Todmorden",
+    "addressRegion": "West Yorkshire",
+    "addressCountry": "UK",
+    "latitude": 53.71587813,
+    "longitude": -2.09832187,
+    "email": "todmordenmakery@gmail.com",
+    "telephone": "+441706318130",
+    "openingHours": "Mo,We,Fr,Sa 11:00-14:00",
+    "estimatedCost": "Donation" 
+  },
   {
     "name": "Tenebra Studios",
     "url": "https://tenebrastudios.com/",
