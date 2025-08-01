@@ -2718,6 +2718,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Woolloongabba Repair Cafe",
+    "startDate": "2025-10-11T13:00:00+10:00",
+    "endDate": "2025-10-11T16:00:00+10:00",
+    "description": "If you're still using Windows 10, our friendly computer team can help you switch or upgrade before the October deadline!",
+    "inLanguage": "en",
+    "url": "https://www.facebook.com/RepairCafeWoolloongabba/",
+    "streetAddress": "7 Burke Street",
+    "postalCode": "4102",
+    "addressLocality": "Woolloongabba",
+    "addressRegion": "Queensland",
+    "addressCountry": "AU",
+    "latitude": -27.494288,
+    "longitude": 153.033007,
+    "email": "repaircafewoolloongabba@gmail.com",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Freiburger Linux User Group",
     "startDate": "2025-10-15T18:00:00+02:00",
     "endDate": "2025-10-15T21:00:00+02:00",
