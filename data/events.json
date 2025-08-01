@@ -1883,6 +1883,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux: An alternative to Windows at Boquete Library",
+    "startDate": "2025-08-04T11:00:00-05:00",
+    "endDate": "2025-08-04T12:30:00-05:00",
+    "description": "A community chat on the top floor of Boquete Library to learn more about Linux as an alternative to Windows. Boquete residents and visiting experts can also ask questions after the presentation.",
+    "inLanguage": "es",
+    "url": "https://www.eventsboquete.org/reservations/linux-an-alternative-to-windows",
+    "streetAddress": "Av. Central",
+    "postalCode": "04053",
+    "addressLocality": "Bajo Boquete",
+    "addressRegion": "Chiriquí",
+    "addressCountry": "PA",
+    "latitude": 8.77208212190051,
+    "longitude": -82.43303377668359,
+    "email": "chats@eventsboquete.org",
+    "telephone": "+5077202879",
+    "estimatedCost": "Free (2$ donation suggested)",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "LM Presents: End of 10",
     "startDate": "2025-08-08T13:00:00-04:00",
     "endDate": "2025-08-08T19:00:00-04:00",
