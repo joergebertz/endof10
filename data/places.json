@@ -2486,6 +2486,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "ICTech",
+    "description": "La fin du support de Windows 10 est prévue pour le 14 octobre 2025. Pour maintenir la sécurité et optimiser les performances de votre ordinateur, n'hésitez pas à solliciter nos services.",
+    "url": "https://www.ictech.io/",
+    "postalCode": "51000",
+    "addressLocality": "Châlons-en-Champagne",
+    "addressRegion": "Marne",
+    "addressCountry": "FR",
+    "latitude": 48.954878,
+    "longitude": 4.353683,
+    "email": "contact@ictech.io",
+    "telephone": "+33676242556",
+    "openingHours": "Lundi au Vendredi - 10h-18h",
+    "estimatedCost": "Prix libre"
+  },
+  {
     "name": "La Seconde",
     "url": "https://la-seconde.fr/",
     "streetAddress": "128 rue d'Esquermes",
