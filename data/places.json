@@ -2607,6 +2607,21 @@
     "estimatedCost": "50€+"
   },
   {
+    "name": "GEBULL",
+    "description": "Nous sommes une association de promotion des logiciels libres qui tient des réunions ouvertes à tous, les jeudis soir sur Bressuire. Nous aidons régulièrement à l'installation de GNU-Linux sur de vieux ordinateurs.",
+    "url": "https://gebull.org/",
+    "streetAddress": "41 Bd de la Goblechère",
+    "postalCode": "79300",
+    "addressLocality": "Bressuire",
+    "addressRegion": "Nouvelle-Aquitaine",
+    "addressCountry": "FR",
+    "latitude":  46.832707,
+    "longitude": -0.498229,
+    "email": "Contact: https://gebull.org/contactez-nous/",
+    "openingHours": "Consultez le site web pour connaître la date du prochain événement: https://keskonfai.fr/@gebull",
+    "estimatedCost": "gratuit"
+  },
+  {
     "name": "IEL24",
     "description": "Association Informatique & Libertés de Dordogne qui milite pour la démocratisation d'une informatique libre et pour la protection des données personnelles. Vous pouvez trouvez nos bénévoles en ligne en suivant notre lien. Nous pourrons convenir ensemble d'un lieu pour vous aider à prolonger la durée de vie de votre machine. Ce peut, par exemple, être à la Maison des Associations de Périgueux.",
     "url": "https://trouver.iel24.org/",
