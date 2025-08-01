@@ -2027,6 +2027,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux-Installing-Workshop: Drop your Windows like it's hot!",
+    "startDate": "2025-08-19T18:30:00+02:00",
+    "endDate": "2025-08-19T21:30:00+02:00",
+    "description": "Hast du einen alten Laptop, den du wieder zum Laufen bringen willst? Bist du genervt von Windows? Willst du spüren, wie sich Freiheit auf einem Computer anfühlt? Wer Lust hat Linux zu installieren, kommt einfach vorbei und wir schauen uns den Installationsprozess und die ersten Schritte gemeinsam an. Anmeldung erbeten: orga@kometin.at",
+    "inLanguage": "de",
+    "url": "https://events.graz.social/events/3c81e844-1be5-463d-8f81-9025902eca0e",
+    "streetAddress": "Die Kometin (Kulturverrein), Rechbauerstraße 19a",
+    "postalCode": "8010",
+    "addressLocality": "Graz",
+    "addressRegion": "Steiermark",
+    "addressCountry": "AT",
+    "latitude": 47.0698939,
+    "longitude": 15.4507356,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Rencontre et atelier d'installation de Linux",
     "startDate": "2025-08-19T19:00:00+02:00",
     "endDate": "2025-08-19T21:00:00+02:00",
