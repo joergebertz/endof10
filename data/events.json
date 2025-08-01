@@ -2984,6 +2984,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Mit dem Pinguin die Macht der Tech-Konzerne Brechen - Linux-Install Party 25. Oktober",
+    "startDate": "2025-10-25T13:00:00+02:00",
+    "endDate": "2025-10-25T19:00:00+02:00",
+    "description": "Kosten sparen und die Macht der Tech-Konzerne Brechen bei PolDi - KPOE Leopoldstadt",
+    "inLanguage": "de",
+    "url": "https://poldi.leopoldstadt.net/p/article841.html",
+    "streetAddress": "Praterstr. 54, Tuer 8 (ZVPOE)",
+    "postalCode": "1020",
+    "addressLocality": "Wien",
+    "addressRegion": "Wien",
+    "addressCountry": "AT",
+    "latitude": 48.216040,
+    "longitude": 16.387342,
+    "email": "linux@leopoldstadt.net",
+    "telephone": "+4369910614590",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux Install Workshop FSFE ZH",
     "startDate": "2025-10-25T17:00:00+02:00",
     "endDate": "2025-10-25T21:00:00+02:00",
