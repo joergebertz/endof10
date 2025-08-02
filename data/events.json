@@ -2115,6 +2115,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Wendland goes Linux",
+    "startDate": "2025-08-23T14:00:00Z",
+    "endDate": "2025-08-23T17:00:00Z",
+    "description": "Teil 1: Linux kennenlernen und Vorbereitungen treffen",
+    "inLanguage": "de",
+    "url": "https://guteIT.info/aktion.php#WgLinux",
+    "streetAddress": "Platenlaase Nr. 15",
+    "postalCode": "29479",
+    "addressLocality": "Jameln",
+    "addressRegion": "Wendland",
+    "addressCountry": "DE",   
+    "latitude": 53.033533,
+    "longitude": 11.080887,
+    "email": "post@guteit.info",
+    "telephone": "+4958643229891",
+    "estimatedCost": "Hutkasse",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux Install & Android Liberation Party",
     "startDate": "2025-08-27T17:00:00+02:00",
     "endDate": "2025-08-27T21:00:00+02:00",
@@ -2181,6 +2200,25 @@
     "latitude": 50.10895,
     "longitude": 8.65642,
     "estimatedCost": "kostenlos"
+  },
+  {
+    "name": "Wendland goes Linux",
+    "startDate": "2025-08-30T14:00:00Z",
+    "endDate": "2025-08-30T17:00:00Z",
+    "description": "Teil 2: Linux installieren",
+    "inLanguage": "de",
+    "url": "https://guteIT.info/aktion.php#WgLinux",
+    "streetAddress": "Platenlaase Nr. 15",
+    "postalCode": "29479",
+    "addressLocality": "Jameln",
+    "addressRegion": "Wendland",
+    "addressCountry": "DE",
+    "latitude": 53.033533,
+    "longitude": 11.080887,
+    "email": "post@guteit.info",
+    "telephone": "+4958643229891",
+    "estimatedCost": "Hutkasse",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Alameda Linux Installfest",
@@ -2251,6 +2289,25 @@
     "longitude": 9.364920089752953,
     "email": "web@kahlgrund.repair",
     "estimatedCost": "Kostenlos, wir freuen uns über Spenden.",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Wendland goes Linux",
+    "startDate": "2025-09-06T14:00:00Z",
+    "endDate": "2025-09-06T17:00:00Z",
+    "description": "Teil 3: Linux besser kennenlernen",
+    "inLanguage": "de",
+    "url": "https://guteIT.info/aktion.php#WgLinux",
+    "streetAddress": "Platenlaase Nr. 15",
+    "postalCode": "29479",
+    "addressLocality": "Jameln",
+    "addressRegion": "Wendland",
+    "addressCountry": "DE",
+    "latitude": 53.033533,
+    "longitude": 11.080887,
+    "email": "post@guteit.info",
+    "telephone": "+4958643229891",
+    "estimatedCost": "Hutkasse",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
