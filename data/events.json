@@ -376,7 +376,7 @@
   },
   {
     "name": "Journées du Logiciel Libre 2025",
-    "startDate": "2025-05-24T10:00:00+02:00",
+    "startDate": "2025-05-24T10:00:00+02:00",]
     "endDate": "2025-05-25T18:00:00+02:00",
     "description": "Install party des Journées du Logiciel Libre 2025",
     "inLanguage": "fr",
@@ -3307,6 +3307,25 @@
     "latitude": 45.18763,
     "longitude": 5.70510,
     "email": "contact@guilde.asso.fr",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Edinburgh Linux Cafe",
+    "startDate": "2025-12-16T10:00:00+00:00",
+    "endDate": "2025-12-16T13:00:00+00:00",
+    "description": "Help to install and use Linux Mint for Windows users",
+    "inLanguage": "en",
+    "url": "https://www.eventbrite.co.uk/o/edinburgh-linux-cafe-38985621333",
+    "extendedAddress": "Leith Library",
+    "streetAddress": "28-30 Ferry Road",
+    "postalCode": "EH6 4AH",
+    "addressLocality": "Edinburgh",
+    "addressRegion": "Scotland",
+    "addressCountry": "UK",
+    "latitude": 55.97535,
+    "longitude": -3.18,
+    "email": "edinburghlinuxcafe@proton.me",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
