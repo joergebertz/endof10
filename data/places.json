@@ -2675,9 +2675,9 @@
     "addressLocality": "Talence",
     "addressRegion": "Nouvelle-Aquitaine",
     "addressCountry": "FR",
-    "latitude": 12.345678,
-    "longitude": 12.345678,
-    "email": "example@example.com",
+    "latitude": 44.807851,
+    "longitude": 0.588804,
+    "email": "mediatheques@talence.fr",
     "telephone": "+33556847890",
     "openingHours": "Tu-Fr 14:00-18:30; Sa 14:00-18h00",
     "estimatedCost": "Free"
