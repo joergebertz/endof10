@@ -3384,16 +3384,16 @@
     "estimatedCost": "Vrijwillige bijdrage"
   },
   {
-    "name": "Repaircafé Zonneplein",
+    "name": "Repair Café Amsterdam-Noord Zonneplein Tuindorp Oostzaan",
     "description": "Repair cafe en tevens Linux installatie en advies",
-    "url": "https://www.repaircafe.org/cafe/repair-cafe-amsterdam-noord-zonneplein-tuindorp",
+    "url": "https://www.jofelamsterdam.nl/",
     "streetAddress": "Zonneplein 11",
-    "postalCode": "1033EJ",
+    "postalCode": "1033 EJ",
     "addressLocality": "Amsterdam",
     "addressRegion": "Amsterdam",
     "addressCountry": "NL",
-    "latitude": 52.41372,
-    "longitude": 4.89025,
+    "latitude": 52.41312766328221,
+    "longitude": 4.890224674547268,
     "email": "repaircafezonneplein@gmail.com",
     "openingHours": "Eerste zaterdag van de maand 12:30-15:00",
     "estimatedCost": "Vrijwillige bijdrage"
