@@ -2042,6 +2042,38 @@
     "estimatedCost": "Tasuta / Free"
   },
   {
+    "name": "TalTechi Vabavara Teadmuskeskus / TalTech Free Software Knowledge Center",
+    "description": "vabavara entusiastid aitavad Linuxi ja muu vabavara kasutusele võtta / Freeware enthusiasts help to move to Linux and other free and open-source software",
+    "url": "https://vabavarakeskus.ee/",
+    "streetAddress": "Raja 4C",
+    "postalCode": "12616",
+    "addressLocality": "Tallinn",
+    "addressRegion": "Harjumaa",
+    "addressCountry": "EE",
+    "latitude": 59.3954963,
+    "longitude": 24.6639523,
+    "email": "info@vabavarakeskus.ee",
+    "telephone": "+37258659428",
+    "openingHours": "kokkuleppel / by agreement",
+    "estimatedCost": "Tasuta / Free. Ka tasulised teenuseid / also paid services."
+  },
+  {
+    "name": "Zeroconf OÜ / Zeroconf, Ltd.",
+    "description": "Vabavaralised lahendused ja koolitus / Free software solutions and training",
+    "url": "https://zeroconf.ee/",
+    "streetAddress": "Nurme 2",
+    "postalCode": "79511",
+    "addressLocality": "Rapla",
+    "addressRegion": "Raplamaa",
+    "addressCountry": "EE",
+    "latitude": 58.9988217,
+    "longitude": 24.783708,
+    "email": "info@zeroconf.ee",
+    "telephone": "+3725280479",
+    "openingHours": "kokkuleppel / by agreement",
+    "estimatedCost": "esimene konsultatsioon tasuta / First consultation free. Pakume ka tasulisi teenuseid, kes võtavad Linuxi kasutusele. / We also offer paid services moving to Linux."
+  },
+  {
     "name": "OSLUZ - Oficina de Software Libre de la Universidad de Zaragoza",
     "url": "https://osluz.unizar.es",
     "streetAddress": "Pedro Cerbuna, 12 - Edificio Servicios Centrales",
