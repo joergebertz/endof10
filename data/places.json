@@ -299,6 +299,22 @@
     "estimatedCost": "Gratis - free - buy me a coffee."
   },
   {
+    "name": "Lybrafox Technologies sprl",
+    "description": "Support informatique pour PME et associations, spécialiste logiciels libres",
+    "url": "https://www.lybrafox.be",
+    "streetAddress": "boulevard d'Herbatte 111",
+    "postalCode": "5000",
+    "addressLocality": "Namur",
+    "addressRegion": "Namur",
+    "addressCountry": "BE",
+    "latitude": 50.469130,
+    "longitude": 4.873756,
+    "email": "info@lybrafox.be",
+    "telephone": "+3281665500",
+    "openingHours": "sur rendez-vous",
+    "estimatedCost": "50€"
+  },
+  {
     "name": "Atelier 404",
     "description": "Ouvert à partir de janvier 2026. Atelier de réparation d’ordinateurs géré par des étudiants Technicien en Informatique, IFOSUP Wavre, Belgique",
     "url": "https://ifosup.wavre.be",
