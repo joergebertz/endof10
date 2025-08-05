@@ -4092,21 +4092,4 @@
     "openingHours": "毎週木曜日10〜12時、要予約",
     "estimatedCost": "500円"
   }
-  ,
-  {
-    "name": "Jayfiles",
-    "description": "Jayfiles provides Linux support and repair services in the Coalville, Utah area. We specialize in helping users transition from Windows 10 to Linux, ensuring a smooth and efficient migration.",
-    "url": "https://www.jayfiles.com",
-    "streetAddress": "470 S Main St",
-    "addressLocality": "Coalville",
-    "addressRegion": "UT",
-    "addressCountry": "US",
-    "postalCode": "84017",
-    "latitude": 40.9141,
-    "longitude": -111.4007,
-    "email": "jaydenthorup@jayfiles.com",
-    "telephone": "1-801-810-6769",
-    "openingHours": "By Appointment",
-    "estimatedCost": "$50"
-  }
 ]
