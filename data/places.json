@@ -2667,6 +2667,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Espace numérique des médiathèques",
+    "description": "Aide à l'utilisation, pas d'installation",
+    "url": "https://mediatheques.talence.fr/numerique/espaces-numeriques",
+    "streetAddress": "Médiathèque Castagnéra Allée Peixotto",
+    "postalCode": "33 400",
+    "addressLocality": "Talence",
+    "addressRegion": "Nouvelle-Aquitaine",
+    "addressCountry": "FR",
+    "latitude": 12.345678,
+    "longitude": 12.345678,
+    "email": "example@example.com",
+    "telephone": "+33556847890",
+    "openingHours": "Tu-Fr 14:00-18:30; Sa 14:00-18h00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Association Sorgin Informatique Libre",
     "description": "Association d'éducation populaire au numérique libre sur Iparralde (Pays basque nord).",
     "url": "https://www.sorgin-informatique-libre.org/index.php/fr/",
