@@ -90,6 +90,10 @@
   icon: logos/kubuntufocus
   href: 'https://kfocus.org/'
 
+- name: Linux Magazine
+  icon: logos/linuxmagazine
+  href: 'https://www.linux-magazine.com/'
+
 - name: Iuridicum Remedium 
   icon: logos/iure
   href: 'https://www.iure.org/'
