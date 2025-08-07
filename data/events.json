@@ -2474,6 +2474,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "GNU/Linux-Installationsparty «End Of 10»",
+    "startDate": "2025-09-20T13:00:00+02:00",
+    "endDate": "2025-09-20T22:00:00+02:00",
+    "description": "Die Installation eines freien Betriebssystems anstelle von Windows 10/11 mag kompliziert erscheinen. Aber keine Sorge, Sie sind nicht allein: Der Linuxtreff St. Gallen im Ruum42 greift Ihnen gerne unter die Arme!",
+    "inLanguage": "de",
+    "url": "https://ruum42.ch/doku.php/gnu_linux-installationsparty_end_of_10",
+    "streetAddress": "Andreasstrasse 5",
+    "postalCode": "9000",
+    "addressLocality": "St. Gallen",
+    "addressRegion": "St. Gallen",
+    "addressCountry": "CH",
+    "latitude": 47.420776,
+    "longitude": 9.355567,
+    "estimatedCost": "Gratis/Kollekte",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Hannover",
     "startDate": "2025-09-20T10:00:00+02:00",
     "endDate": "2025-09-20T16:00:00+02:00",
