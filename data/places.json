@@ -488,6 +488,22 @@
     "estimatedCost": "Kostenlos"
   },
   {
+    "name": "Linuxtreff St. Gallen",
+    "description": "Der Linuxtreff St. Gallen ist eine engagierte Gemeinschaft von Linux-Enthusiasten, die sich regelmäßig treffen, um Wissen zu teilen, Erfahrungen auszutauschen und anderen bei ihren Anliegen rund um Linux zu helfen.",
+    "url": "https://sg.linuxtreff.ch/",
+    "streetAddress": "Andreasstrasse 5",
+    "postalCode": "9000",
+    "addressLocality": "St. Gallen",
+    "addressRegion": "St. Gallen",
+    "addressCountry": "CH",
+    "latitude": 47.420776,
+    "longitude": 9.355567,
+    "email": "jaros.paul@gmail.com",
+    "telephone": "+491631737743",
+    "openingHours": "Dienstags 18:30-21:30",
+    "estimatedCost": "Gratis"
+  },
+  {
     "name": "Contra La Obsolescencia",
     "url": "https://www.instagram.com/contra_la_obsolescencia?igsh=Ym91Y3pvbWo5eXN0",
     "streetAddress": "400 metros noroeste de Plaza Barcelona",
