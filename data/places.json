@@ -4138,5 +4138,19 @@
     "longitude": 130.785185,
     "openingHours": "毎週木曜日10〜12時、要予約",
     "estimatedCost": "500円"
+  },
+  {
+    "name": "Your Neighborhood PC Guy",
+    "description": "Take back your PC with help from Kansas City's Linux Conversion Experts! Free consultations.",
+    "url": "https://yourneighborhoodpcguy.com/",
+    "streetAddress": "In home & drop off service",
+    "postalCode": "66215",
+    "addressLocality": "Lenexa",
+    "addressRegion": "Kansas",
+    "addressCountry": "US",
+    "latitude": 38.98560192219861,
+    "longitude": -94.74907244353079,
+    "email": "endof10@yourneighborhoodpcguy.com",
+    "openingHours": "By Appointment"
   }
 ]
