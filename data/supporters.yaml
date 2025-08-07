@@ -50,6 +50,10 @@
   icon: logos/euos
   href: 'https://eu-os.eu/'
 
+- name: Fedora
+  icon: logos/fedora
+  href: 'https://fedoraproject.org/'
+
 - name: FOSS United Foundation
   icon: logos/fossunited
   href: 'https://fossunited.org/'
