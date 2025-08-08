@@ -1443,6 +1443,21 @@
     "estimatedCost": "ungefähr 80 €"
   },
   {
+    "name": "FabLab Lüneburg e.V.",
+    "description": "Der Computer-Club in Lüneburg. Jeden 2. Montag ab 19:30h Hackspace / Tux-hilft (Linux Support), jeden Mittwoch und Samstag Nachmittag offene Gemeinschaftswerkstatt (3D-Druck, Elektronik, geöffnet wenn unsere Webseite das anzeigt).",
+    "url": "https://www.fablab-lueneburg.org",
+    "streetAddress": "Blümchensaal 1b",
+    "postalCode": "21337",
+    "addressLocality": "Lüneburg",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 53.244231,
+    "longitude": 10.421281,
+    "email": "info@fablab-lueneburg.org",
+    "openingHours": "Termine siehe Website",
+    "estimatedCost": "Free / Spende"
+  },
+  {
     "name": "Linux User Group Celle",
     "url": "https://lug-celle.de/",
     "streetAddress": "KESS, Herzogin-Agnes-Platz 1",
