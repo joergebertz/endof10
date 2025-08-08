@@ -979,6 +979,21 @@
     "estimatedCost": "kostenlos, freiwillige Spenden"
   },
   {
+    "name": "FabLab Allgäu",
+    "description": "Bei unserem offenen Montag im Makerspace des Jugendhauses ist mit hoher Wahrscheinlichkeit jemand da, der sich mit Linux auskennt und deine Fragen beantworten kann, oder dich bei der Installation unterstützt.",
+    "url": "https://fablab-allgaeu.de/",
+    "streetAddress": "Landwehrstraße 2",
+    "postalCode": "87439",
+    "addressLocality": "Kempten",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 47.729515,
+    "longitude": 10.312152,
+    "email": "info@fablab-allgaeu.de",
+    "openingHours": "Mo 18:00-22:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Café Ramersdorf - Gustav-Adolf-Kirche",
     "description": "Informieren Sie sich oder installieren Sie Linux in unserem regelmäßigen Repair Café",
     "url": "https://gustav-adolf.de/gemeindeleben/repair-cafe-reparieren-statt-wegwerfen",
