@@ -3952,6 +3952,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Your Neighborhood PC Guy",
+    "description": "Take back your PC with help from Kansas City's Linux Conversion Experts! Free consultations.",
+    "url": "https://yourneighborhoodpcguy.com/",
+    "streetAddress": "In home & drop off service",
+    "postalCode": "66215",
+    "addressLocality": "Lenexa",
+    "addressRegion": "Kansas",
+    "addressCountry": "US",
+    "latitude": 38.98560192219861,
+    "longitude": -94.74907244353079,
+    "email": "endof10@yourneighborhoodpcguy.com",
+    "openingHours": "By Appointment"
+  },
+  {
     "name": "Restore Computer Repair",
     "url": "https://www.restorecomputerrepair.com",
     "streetAddress": "8701 Harford Rd",
