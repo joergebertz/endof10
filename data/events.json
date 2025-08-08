@@ -2921,6 +2921,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Dein Weg zu Linux: einfacher Einstieg in die Welt von Linux",
+    "startDate": "2025-10-14T19:00:00+02:00",
+    "endDate": "2025-10-14T21:00:00+02:00",
+    "description": "Dies ist der dritte Teil einer Veranstaltungsreihe. Du kannst selbstverständlich teilnehmen ohne ersten Teile besucht zu haben.",
+    "inLanguage": "de",
+    "url": "https://www.fablab-lueneburg.org/dein-weg-zu-linux-einfacher-einstieg-in-die-welt-von-linux/",
+    "streetAddress": "Blümchensaal 1b",
+    "postalCode": "21337",
+    "addressLocality": "Lüneburg",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 53.244231,
+    "longitude": 10.421281,
+    "email": "info@fablab-lueneburg.org",
+    "estimatedCost": "Eins der 20 kostenfreien Tickets unter https://pretix.eu/fablablg/linux-einstieg-2/4635018/",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Woolloongabba Repair Cafe",
     "startDate": "2025-10-11T09:00:00+10:00",
     "endDate": "2025-10-11T13:00:00+10:00",
