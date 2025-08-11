@@ -572,6 +572,22 @@
     "openingHours": "Lun‑Vie 18:00‑22:00"
   },
   {
+    "name": "Linux pro Domácnost -- Ostrava",
+    "description": "Pomoc s instalací a přechodem na Linux v Ostravě a okolí (Zorin OS, Debian). Zálohování a přenos dat, nastavení systému, elektronický podpis PDF, síť/Wi-Fi, školení. Schůzky po domluvě; setkání možné u VŠB-TUO v Porubě (orientační místo, bez vazby na univerzitu) nebo výjezd k zákazníkovi.",
+    "url": "https://linux-doma.cz/",
+    "streetAddress": "Ostrava-Poruba -- u VŠB-TUO (orientační místo setkání); výjezd k zákazníkovi",
+    "postalCode": "708 00",
+    "addressLocality": "Ostrava",
+    "addressRegion": "Moravskoslezský kraj",
+    "addressCountry": "CZ",
+    "latitude": 49.8305572,
+    "longitude": 18.1605611,
+    "email": "info@linux-doma.cz",
+    "telephone": "+420607271333",
+    "openingHours": "Po domluvě",
+    "estimatedCost": "dle dohody"
+  },
+  {
     "name": "brmlab, z.s.",
     "url": "https://brmlab.cz/",
     "streetAddress": "Pod Kapličkou 3155/20",
