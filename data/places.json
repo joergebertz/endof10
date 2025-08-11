@@ -1282,6 +1282,21 @@
     "estimatedCost": "Spende"
   },
   {
+    "name": "RepairCafé Idstein",
+    "description": "Üblicherweise haben wir 2-3 Computer-Kenner vor Ort im RepairCafé. Da die Kapazitäten begrenzt sind und die Umstellung + Einweisung etwas Zeit in Anspuch nehmen, bitten wir um vorherige Anmeldung per Mail.",
+    "url": "https://www.repaircafe.org/de/cafe/repair-cafe-idstein/",
+    "streetAddress": "Schulgasse 7",
+    "postalCode": "65510",
+    "addressLocality": "Idstein",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE",
+    "latitude": 50.2219346,
+    "longitude": 8.2682488,
+    "email": "repaircafe-Idstein@gmx.de",
+    "openingHours": "Sa 10:00-13:00 Jeden letzten Samstag im Monat außer Dezember",
+    "estimatedCost": "Spende nach eigenem Ermessen"
+  },
+  {
     "name": "Solidarburg - Materialzentrum",
     "url": "https://solidarburg.de/events/event/win10goeslinux/",
     "streetAddress": "Biegenstraße 17",
