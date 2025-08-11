@@ -2406,6 +2406,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Install Party @FOSS Cell GEC Thrissur",
+    "startDate": "2025-09-09T10:00:00+05:30",
+    "endDate": "2025-09-09T16:00:00+05:30",
+    "description": "Install Explore Liberate",
+    "inLanguage": "ml",
+    "url": "http://www.instagram.com/fossgect",
+    "streetAddress": "Govt. Engineering College Thrissur, Ramavarmapuram",
+    "postalCode": "680009",
+    "addressLocality": "Thrissur",
+    "addressRegion": "Kerala",
+    "addressCountry": "IN",
+    "latitude": 10.554716472585211,
+    "longitude": 76.2246814576707,
+    "email": "foss@gectcr.ac.in",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Dein Weg zu Linux: einfacher Einstieg in die Welt von Linux",
     "startDate": "2025-09-09T19:00:00+02:00",
     "endDate": "2025-09-09T21:00:00+02:00",
