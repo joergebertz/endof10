@@ -4068,6 +4068,23 @@
     "openingHours": "Mo-Th 9:00-5:00, Fri 9:00-3:00",
     "estimatedCost": "$80 standerd install, additional fees with file transfers"
   },
+
+{
+   "name": "Honest Repair",
+   "description": "I'm Reid Harrison, I repair personal electronics like phones, laptops, tablets, and also some IT services. I'm committed to complete transparency, and I vow to always do what's best for you, not my bottom line.",
+    "url": "https://links.honestrepair.tech",
+    "streetAddress": "400 Gravois Rd",
+    "postalCode": "63126",
+    "addressLocality": "Fenton",
+    "addressRegion": "Missouri",
+    "addressCountry": "US",
+    "latitude": 38.5121921,
+    "longitude": -90.7420506,
+    "email": "reid@honestrepair.tech",
+    "telephone": "+3147449688",
+    "openingHours": "Mo,Tu,We,Th,Fr 10:00-17:00",
+    "estimatedCost": "$50"
+  },
   {
     "name": "Wahoo Tech Support",
     "url": "https://wahootechsupport.com",
