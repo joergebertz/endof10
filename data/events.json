@@ -1991,6 +1991,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "VanLUG Linux Link @ Richmond",
+    "startDate": "2025-08-13T17:30:00-07:00",
+    "endDate": "2025-00-13T19:30:00-07:00",
+    "description": "Drop-In Session for people looking for help on Linux and Distros, with the friendliest Linux this side of Richmond.",
+    "inLanguage": "en",
+    "url": "https://www.meetup.com/vanlug-bc/events/308680184/",
+    "streetAddress": "100-7700 Minoru Gate",
+    "postalCode": "V6Y 1Z2",
+    "addressLocality": "Richmond",
+    "addressRegion": "British Columbia",
+    "addressCountry": "CA",
+    "latitude": 49.163815,
+    "longitude": -123.140999,
+    "email": "contact@vanlug.ca",
+    "telephone": "(604) 231-6401",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repaircafé Hilversum",
     "startDate": "2025-08-16T11:00:00+02:00",
     "endDate": "2025-08-16T14:00:00+02:00",
