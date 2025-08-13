@@ -2046,6 +2046,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "VanLUG Linux Link @ Surrey",
+    "startDate": "2025-08-19T17:30:00-07:00",
+    "endDate": "2025-08-19T19:30:00-07:00",
+    "description": "Drop-In Session for people looking for help on Linux and Distros, with the friendliest Linux this side of Surrey.",
+    "inLanguage": "en",
+    "url": "https://www.meetup.com/vanlug-bc/events/308680193/",
+    "streetAddress": "15105 105 Avenue",
+    "postalCode": "V3R 7G8",
+    "addressLocality": "Surrey",
+    "addressRegion": "British Columbia",
+    "addressCountry": "CA",
+    "latitude": 49.1933685,
+    "longitude": -122.8034614,
+    "email": "contact@vanlug.ca",
+    "telephone": "(604) 598-7360",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux-Installing-Workshop: Drop your Windows like it's hot!",
     "startDate": "2025-08-19T18:30:00+02:00",
     "endDate": "2025-08-19T21:30:00+02:00",
