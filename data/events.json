@@ -2513,6 +2513,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "GNU/Linux Installationsworkshop",
+    "startDate": "2025-09-14T14:00:00+02:00",
+    "endDate": "2025-09-14T18:00:00+02:00",
+    "description": "Wir helfen euch, GNU/Linux auf eurem Rechner zu installieren",
+    "inLanguage": "de",
+    "url": "https://netzpolitik.gruene.ch",
+    "streetAddress": "Genossenschaftstrasse 10, Seminarraum",
+    "postalCode": "8050",
+    "addressLocality": "Zurich",
+    "addressRegion": "Zurich",
+    "addressCountry": "Schweiz",
+    "latitude": 47.413876,
+    "longitude": 8.559968,
+    "email": "gruene-linux@protonmail.ch",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Rencontre et atelier d'installation de Linux",
     "startDate": "2025-09-16T19:00:00+02:00",
     "endDate": "2025-09-16T21:00:00+02:00",
