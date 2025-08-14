@@ -2888,6 +2888,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Feminist IT 2 the Sky",
+    "startDate": "2025-09-27T09:00:00+02:00",
+    "endDate": "2025-09-27T18:00:00+02:00",
+    "description": "A feminist IT hack & learn day for FLINTA* folks, including a track on Linux and Open Source, where people can try out Linux distributions and install or prepare to install it",
+    "inLanguage": "en",
+    "url": "https://fits.diebin.at/",
+    "streetAddress": "Getreidemarkt 9",
+    "postalCode": "1060",
+    "addressLocality": "Vienna",
+    "addressRegion": "Vienna",
+    "addressCountry": "AT",
+    "latitude": 48.200692,
+    "longitude": 16.363792,
+    "email": "fits@diebin.at",
+    "estimatedCost": "Pay-as-you-can",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Install Party Linux : Adieu Windows 10 !",
     "startDate": "2025-09-27T10:30:00+01:00",
     "endDate": "2025-09-27T13:00:00+01:00",
