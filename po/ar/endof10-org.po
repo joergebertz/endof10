@@ -314,7 +314,7 @@ msgstr ""
 
 #: content/contribute.md:61
 msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr "هل لديكم بالفعل منشورات أو ملصقات إعلانية لحملة «نهاية ويندوز 10»؟"
+msgstr "هل لديكم فعلًا منشورات أو ملصقات إعلانية لحملة «نهاية ويندوز 10»؟"
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
