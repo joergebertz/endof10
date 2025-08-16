@@ -30,6 +30,10 @@
   icon: logos/computertruhe
   href: 'https://computertruhe.de'
 
+- name: Datenpunks e.V.
+  icon: logos/datenpunks_mono_scaled
+  href: 'https://datenpunks.de/'
+
 - name: Debian
   icon: logos/debian
   href: 'https://www.debian.org/'
