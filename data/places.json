@@ -1398,6 +1398,21 @@
     "openingHours": "Jeden ersten Samstag im Monat von 14 bis 17 Uhr."
   },
   {
+    "name": "Stratum0",
+    "description": "Hackspace in Braunschweig",
+    "url": "https://stratum0.org/",
+    "streetAddress": "Hamburger Straße 273A, Eingang A2",
+    "postalCode": "38114",
+    "addressLocality": "Braunschweig",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 52.2785658,
+    "longitude": 10.5211247,
+    "email": "linuxumstieg@stratum0.org",
+    "openingHours": "Auf Anfrage / Upon request",
+    "estimatedCost": "Free"
+  }, 
+  {
     "name": "Linux User Group Hannover",
     "url": "https://lug-hannover.de/",
     "streetAddress": "Schlosswender Strasse 5",
