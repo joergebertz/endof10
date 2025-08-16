@@ -58,6 +58,10 @@
   icon: logos/fossunited
   href: 'https://fossunited.org/'
 
+- name: Framework
+  icon: logos/framework-logo
+  href: 'https://frame.work'
+
 - name: Free Software Foundation Europe
   icon: logos/fsfe
   href: 'https://fsfe.org/'
@@ -94,7 +98,7 @@
   icon: logos/linuxmagazine
   href: 'https://www.linux-magazine.com/'
 
-- name: Iuridicum Remedium 
+- name: Iuridicum Remedium
   icon: logos/iure
   href: 'https://www.iure.org/'
 
@@ -141,4 +145,3 @@
 - name: Zorin OS
   icon: logos/zorinos
   href: 'https://zorin.com/os/'
-
