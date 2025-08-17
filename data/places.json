@@ -851,6 +851,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Werkstatt-Café Walldorf",
+    "description": "Ein Projekt des Vereins Begegnungen in Walldorf e.V.",
+    "url": "https://begegnungen-walldorf.de/werkstattcafe",
+    "streetAddress": "Obere Grabenstraße 15",
+    "postalCode": "69190",
+    "addressLocality": "Walldorf",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 49.30178,
+    "longitude": 8.64175,
+    "email": "werkstattcafe.walldorf@posteo.de",
+    "openingHours": "3. Montag im Monat, 17:00 Uhr",
+    "estimatedCost": "Spende"
+  },
+  {
     "name": "Werkstatt-Café",
     "description": "Ein Projekt der Bürgerstiftung Wiesloch",
     "url": "https://buergerstiftung-wiesloch.de/bsw-arbeit/nachhaltigkeit/werkstatt/",
