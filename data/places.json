@@ -1632,6 +1632,22 @@
     "openingHours": "Mit Termin siehe https://www.eecomputer.com"
   },
   {
+    "name": "Café Aufbruch - Freie Software Treffen",
+    "description": "Einführung in die Installation und Nutzung freier Software (Linux)",
+    "url": "http://agora.free.de/cafe-aufbruch/termine/regelmaessige-veranstaltungen/freie-software",
+    "streetAddress": "Hintere Schildstr. 18",
+    "postalCode": "44263",
+    "addressLocality": "Dortmund-Hörde",
+    "addressRegion": "NRW",
+    "addressCountry": "DE",
+    "latitude": 51.486744,
+    "longitude": 7.4990909,
+    "email": "agora ätt free.de",
+    "telephone": "+49231433809",
+    "openingHours": "Jeden 2. und 4. Mittwoch im Monat um 19 Uhr",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux-Hilfe bei SEMPRIA in Düsseldorf",
     "description": "Als begeisterte Linux-Experten in Düsseldorf (NRW) mit über 30 Jahren Erfahrung bieten wir Beratung und konkrete Hilfestellung zu Linux: Installation, Konfiguration, Hardware-Auswahl, Netzwerk, Backup, Upgrades, Datenrettung u.v.m.",
     "url": "https://www.sempria.de/hop/sempria/linux-doktor",
