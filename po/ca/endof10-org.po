@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-06-23 02:00+0000\n"
+"POT-Creation-Date: 2025-08-18 02:02+0000\n"
 "PO-Revision-Date: 2025-06-23 10:21+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -158,7 +158,11 @@ msgid "Supporters"
 msgstr "Col·laboradors"
 
 #: content/_index.md:71
-msgid "These organizations have joined us in support of the campaign."
+#, fuzzy
+#| msgid "These organizations have joined us in support of the campaign."
+msgid ""
+"These organizations (listed alphabetically) have joined us in support of the "
+"campaign."
 msgstr "Aquestes organitzacions s'han unit per a col·laborar amb la campanya."
 
 #: content/_index.md:75

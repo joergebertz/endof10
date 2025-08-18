@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-06-23 02:00+0000\n"
+"POT-Creation-Date: 2025-08-18 02:02+0000\n"
 "PO-Revision-Date: 2025-06-20 20:59+0800\n"
 "Last-Translator: Jeff Huang <s8321414@gmail.com>\n"
 "Language-Team: Chinese <zh-l10n@linux.org.tw>\n"
@@ -142,7 +142,11 @@ msgid "Supporters"
 msgstr "支持者"
 
 #: content/_index.md:71
-msgid "These organizations have joined us in support of the campaign."
+#, fuzzy
+#| msgid "These organizations have joined us in support of the campaign."
+msgid ""
+"These organizations (listed alphabetically) have joined us in support of the "
+"campaign."
 msgstr "這些組織已加入我們的行列，支持這項活動。"
 
 #: content/_index.md:75

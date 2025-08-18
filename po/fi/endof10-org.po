@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-06-23 02:00+0000\n"
+"POT-Creation-Date: 2025-08-18 02:02+0000\n"
 "PO-Revision-Date: 2025-07-10 19:50+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -154,7 +154,11 @@ msgid "Supporters"
 msgstr "Tukijamme"
 
 #: content/_index.md:71
-msgid "These organizations have joined us in support of the campaign."
+#, fuzzy
+#| msgid "These organizations have joined us in support of the campaign."
+msgid ""
+"These organizations (listed alphabetically) have joined us in support of the "
+"campaign."
 msgstr "Nämä järjestöt ovat liittyneet tukemaan tätä kampanjaa."
 
 #: content/_index.md:75

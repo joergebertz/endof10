@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-06-23 02:00+0000\n"
+"POT-Creation-Date: 2025-08-18 02:02+0000\n"
 "PO-Revision-Date: 2025-06-23 05:47+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -150,7 +150,11 @@ msgid "Supporters"
 msgstr "Podporniki"
 
 #: content/_index.md:71
-msgid "These organizations have joined us in support of the campaign."
+#, fuzzy
+#| msgid "These organizations have joined us in support of the campaign."
+msgid ""
+"These organizations (listed alphabetically) have joined us in support of the "
+"campaign."
 msgstr "Te organizacije so se nam pridružile v podpori kampanje."
 
 #: content/_index.md:75
