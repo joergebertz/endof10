@@ -3069,6 +3069,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Journée de la Découverte du Libre en Gironde",
+    "startDate": "2025-10-11T10:00:00+0w:00",
+    "endDate": "2025-10-11T16:00:00+0w:00",
+    "description": "Install Party, Téléphonie, Services Libres du cloud, Robotique, Openstreemap & réalité augmentée. Les participants comprennent ABUL, Codemonjeu, Libreethic, Openstreemap et UNBEE. Tirage au sort: Gagner une des 3 clés USB/USBc 64gb USB3",
+    "inLanguage": "fr",
+    "url": "https://www.unbee.fr/journee-de-la-decouverte-du-libre-en-gironde/",
+    "streetAddress": "Maison des Associations, 55 avenue du Maréchal de Lattre de Tassigny",
+    "postalCode": "33700",
+    "addressLocality": "Mérignac",
+    "addressRegion": "Nouvelle-Aquitaine",
+    "addressCountry": "FR",
+    "latitude": 44.845832,
+    "longitude": -0.654143,
+    "estimatedCost": "Gratuite"
+  },
+  {
     "name": "Dein Weg zu Linux: einfacher Einstieg in die Welt von Linux",
     "startDate": "2025-10-14T19:00:00+02:00",
     "endDate": "2025-10-14T21:00:00+02:00",
