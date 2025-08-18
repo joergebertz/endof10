@@ -2350,6 +2350,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Repair-Cafe Scharnstein (AT)",
+    "startDate": "2025-09-05T14:00:00+02:00",
+    "endDate": "2025-09-05T17:00:00+02:00",
+    "description": "Modernisiere deinen ‚alten‘ Computer mit Linux",
+    "inLanguage": "de",
+    "url": "https://repaircafe-scharnstein.at/",
+    "streetAddress": "Grubbachstraße 71",
+    "postalCode": "4644",
+    "addressLocality": "Grünau",
+    "addressRegion": "Upper Austria",
+    "addressCountry": "AT",
+    "latitude": 47.884433,
+    "longitude": 13.943734,
+    "estimatedCost": "auf Spendenbasis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "EndOf10 Hackathon",
     "startDate": "2025-09-05T14:00:00+02:00",
     "endDate": "2025-09-05T17:00:00+02:00",
@@ -2514,23 +2531,6 @@
     "longitude": -1.4046270982545757,
     "telephone": "+33251985513",
     "estimatedCost": "Gratuit",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-  },
-  {
-    "name": "Repair-Cafe Scharnstein (AT)",
-    "startDate": "2025-09-13T09:00:00+02:00",
-    "endDate": "2025-09-13T12:00:00+02:00",
-    "description": "Modernisiere deinen ‚alten‘ Computer mit Linux",
-    "inLanguage": "de",
-    "url": "https://repaircafe-scharnstein.at/",
-    "streetAddress": "Kalkofen 6a",
-    "postalCode": "4644",
-    "addressLocality": "Scharnstein",
-    "addressRegion": "Upper Austria",
-    "addressCountry": "AT",
-    "latitude": 47.898933604473704,
-    "longitude": 13.952767187548629,
-    "estimatedCost": "auf Spendenbasis",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
