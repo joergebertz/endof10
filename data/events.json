@@ -2926,6 +2926,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux-Workshop des Reparatur-Café’s Reilingen",
+    "startDate": "2025-09-27T14:00:00+02:00",
+    "endDate": "2025-09-27T17:00:00+02:00",
+    "description": "Windows 10 läuft aus! Entdecken Sie Linux als Alternative zur Weiternutzung Ihrer Geräte. Sie bekommen Information und Hilfe bei Installation von Linux Mint auf Ihrem eigenen Gerät. Um Anmeldung wird gebeten.",
+    "inLanguage": "de",
+    "url": "https://reparatur-cafe-reilingen.de/linux-initiative/",
+    "streetAddress": "Wilhelmstr. 42/3",
+    "postalCode": "68799",
+    "addressLocality": "Reilingen",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 49.29536,
+    "longitude": 8.5642,
+    "email": "linux@reparatur-cafe-reilingen.de",
+    "estimatedCost": "kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Feminist IT 2 the Sky",
     "startDate": "2025-09-27T09:00:00+02:00",
     "endDate": "2025-09-27T18:00:00+02:00",
