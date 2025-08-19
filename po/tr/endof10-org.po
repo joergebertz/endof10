@@ -159,12 +159,12 @@ msgid "Supporters"
 msgstr "Destekçiler"
 
 #: content/_index.md:71
-#, fuzzy
-#| msgid "These organizations have joined us in support of the campaign."
 msgid ""
 "These organizations (listed alphabetically) have joined us in support of the "
 "campaign."
-msgstr "Bu organizasyonlar, kampanyamızda bize destek veriyorlar."
+msgstr ""
+"Bu organizasyonlar (abecesel olarak sıralanmıştır), kampanyamızda bize "
+"destek veriyorlar."
 
 #: content/_index.md:75
 msgid "Convinced?"

@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-08-18 02:02+0000\n"
-"PO-Revision-Date: 2025-06-30 21:39+0200\n"
+"PO-Revision-Date: 2025-08-18 13:23+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
 "Language: sv\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: Lokalize 25.08.0\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -148,13 +148,12 @@ msgid "Supporters"
 msgstr "Stödmedlemmar"
 
 #: content/_index.md:71
-#, fuzzy
-#| msgid "These organizations have joined us in support of the campaign."
 msgid ""
 "These organizations (listed alphabetically) have joined us in support of the "
 "campaign."
 msgstr ""
-"Följande organisationer har anslutit sig till oss för att stödja kampanjen."
+"Följande organisationer (i alfabetisk ordning) har anslutit sig till oss för "
+"att stödja kampanjen."
 
 #: content/_index.md:75
 msgid "Convinced?"

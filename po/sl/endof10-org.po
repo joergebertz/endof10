@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-08-18 02:02+0000\n"
-"PO-Revision-Date: 2025-06-23 05:47+0200\n"
+"PO-Revision-Date: 2025-08-18 07:08+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -150,12 +150,12 @@ msgid "Supporters"
 msgstr "Podporniki"
 
 #: content/_index.md:71
-#, fuzzy
-#| msgid "These organizations have joined us in support of the campaign."
 msgid ""
 "These organizations (listed alphabetically) have joined us in support of the "
 "campaign."
-msgstr "Te organizacije so se nam pridružile v podpori kampanje."
+msgstr ""
+"Te organizacije (navedene po abecednem redu) so se nam pridružile v podpori "
+"kampanje."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -437,7 +437,7 @@ msgstr ""
 "tudi [mesta](/places/), ki nudijo pomoč bolj redno. Upoštevajte, da "
 "informacije tukaj posredujejo organizatorji sami in jih kampanja ne "
 "ocenjuje. Odgovornost za napravo je na lastniku. Za popravke ali pomisleke "
-"nas prosimo [da se obrnete na](https://endof10.org/contribute/#which-"
+"vas prosimo [da se obrnete na nas](https://endof10.org/contribute/#which-"
 "communication-platforms-does-the-end-of-10-campaign-use)."
 
 #: content/events/_index.md:24
@@ -537,7 +537,7 @@ msgstr ""
 "in kolektivov, kjer lahko redno dobite pomoč pri Linuxu. Upoštevajte, da "
 "informacije tukaj posredujejo same organizacije in jih kampanja ne ocenjuje. "
 "Odgovornost za napravo ostaja na lastniku. Za popravke ali pomisleke prosimo "
-"[se obrnite na](https://endof10.org/contribute/#which-communication-"
+"[se obrnite na nas](https://endof10.org/contribute/#which-communication-"
 "platforms-does-the-end-of-10-campaign-use)."
 
 #: content/places/_index.md:22
