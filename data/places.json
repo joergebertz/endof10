@@ -1428,6 +1428,20 @@
     "estimatedCost": "Free"
   }, 
   {
+    "name": "Repair Café Emden",
+    "url": "https://repaircafe-emden.de/",
+    "streetAddress": "Fanny-Hensel-Straße 3A",
+    "postalCode": "26721",
+    "addressLocality": "Emden",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 53.3795355,
+    "longitude": 7.1961263,
+    "email": "kontakt@repaircafe-emden.de",
+    "openingHours": "Jeden 2. Samstag im Monat von 11:00 bis 14:30, siehe Website für mehr details",
+    "estimatedCost": "kostenlos, freiwillige Spende"
+  },
+  {
     "name": "Linux User Group Hannover",
     "url": "https://lug-hannover.de/",
     "streetAddress": "Schlosswender Strasse 5",
