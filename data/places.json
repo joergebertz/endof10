@@ -1356,6 +1356,20 @@
     "estimatedCost": "Frei"
   },
   {
+    "name": "hackwald - Chaostreff Greifswald",
+    "description": "hackwald ist der Chaostreff Greifswald und bietet in regelmäßigen lockeren Treffen allen Interessierten und Technikbegeisterten die Möglichkeit zum Austausch und zum Umsetzen von eigenen oder gemeinsamen Projekten.",
+    "url": "https://hackwald.de/",
+    "streetAddress": "Stralsunder Straße 10/11",
+    "postalCode": "17489",
+    "addressLocality": "Greifswald",
+    "addressRegion": "Mecklenburg-Vorpommern",
+    "addressCountry": "DE",
+    "latitude": 54.100337,
+    "longitude": 13.378901,
+    "email": "kontakt@hackwald.de",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repaircafé Rostock",
     "url": "https://repaircafe-rostock.de/",
     "streetAddress": "Kuphalstraße 77",
