@@ -2226,6 +2226,23 @@
     "email": "dairsierepair@gmail.com"
   },
   {
+    "name": "3. Klimacamp Südtirol/Alto Adige in der Festhalle Latsch (Vinschgau)",
+    "startDate": "2025-08-29T12:00:00+02:00",
+    "endDate": "2025-08-31T18:00:00+02:00",
+    "description": "Im Rahmen des Klimacamps helfen wir bei der Auswahl von Distributionen von Linux und zeigen, wie man sie installiert und sicher einrichtet. \n Nell'ambito del Klimacamp, forniamo assistenza nella scelta delle distribuzioni Linux e mostriamo come installarle e configurarle in modo sicuro.",
+    "url": "https://talk.lugbz.org/t/linux-meets-klimacamp/9583",
+    "streetAddress": "Marktstraße 50",
+    "postalCode": "39021",
+    "addressLocality": "Latsch/Laces",
+    "addressRegion": "Südtirol/AltoAdige",
+    "addressCountry": "IT",
+    "latitude": 46.609867,
+    "longitude": 10.858757,
+    "email": "linux-treff-bx@mailbox.org",
+    "estimatedCost": "free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Assisted Linux Installs at the Library 9am to 2pm CDT (UTC-5)",
     "startDate": "2025-08-30T09:00:00-05:00",
     "endDate": "2025-08-30T14:00:00-05:00",
@@ -2242,23 +2259,6 @@
     "email": "denny@beardyguycreative.com",
     "telephone": "+15739441557",
     "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-  },
-  {
-    "name": "3. Klimacamp Südtirol/Alto Adige in der Festhalle Latsch (Vinschgau)",
-    "startDate": "2025-08-29T12:00:00+02:00",
-    "endDate": "2025-08-31T18:00:00+02:00",
-    "description": "Im Rahmen des Klimacamps helfen wir bei der Auswahl von Distributionen von Linux und zeigen, wie man sie installiert und sicher einrichtet. \n Nell'ambito del Klimacamp, forniamo assistenza nella scelta delle distribuzioni Linux e mostriamo come installarle e configurarle in modo sicuro.",
-    "url": "https://talk.lugbz.org/t/linux-meets-klimacamp/9583",
-    "streetAddress": "Marktstraße 50",
-    "postalCode": "39021",
-    "addressLocality": "Latsch/Laces",
-    "addressRegion": "Südtirol/AltoAdige",
-    "addressCountry": "IT",
-    "latitude": 46.609867,
-    "longitude": 10.858757,
-    "email": "linux-treff-bx@mailbox.org",
-    "estimatedCost": "free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
