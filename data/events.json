@@ -2278,6 +2278,24 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Offener Nachmittag und Linux-Ausprobieren und Installieren",
+    "startDate": "2025-08-30T13:00:00+02:00",
+    "endDate": "2025-08-30T17:30:00+02:00",
+    "description": "Gemeinsam schauen wir uns Linux an und finden heraus, wie du schnell und einfach, deinen Bedürfnissen entsprechend umsteigen kannst. So kannst Du mit Unterstützung direkt vor Ort Linux ausprobieren und/oder installieren. Bei Interesse bring deinen Laptop und das Netzteil mit und mache vorher ein Backup deiner Daten auf einer externen Festplatte.",
+    "inLanguage": "de",
+    "url": "https://hackwald.de/",
+    "streetAddress": "Stralsunder Straße 10/11",
+    "postalCode": "17489",
+    "addressLocality": "Greifswald",
+    "addressRegion": "Mecklenburg-Vorpommern",
+    "addressCountry": "DE",
+    "latitude": 54.100337,
+    "longitude": 13.378901,
+    "email": "kontakt@hackwald.de",
+    "estimatedCost": "kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Wendland goes Linux",
     "startDate": "2025-08-30T14:00:00Z",
     "endDate": "2025-08-30T17:00:00Z",
