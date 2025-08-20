@@ -2590,6 +2590,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Chaos zur Kulturnacht",
+    "startDate": "2025-09-12T18:00:00+02:00",
+    "endDate": "2025-09-12T22:00:00+02:00",
+    "description": "Im Rahmen der Greifswalder Kulturnacht treffen wir uns in der STRAZE und bieten neben Technikbasteln und gesellschaftlichen Themen auch den Austausch zu Linux und einem Umstieg an.",
+    "inLanguage": "de",
+    "url": "https://hackwald.de/",
+    "streetAddress": "Stralsunder Straße 10/11",
+    "postalCode": "17489",
+    "addressLocality": "Greifswald",
+    "addressRegion": "Mecklenburg-Vorpommern",
+    "addressCountry": "DE",
+    "latitude": 54.100337,
+    "longitude": 13.378901,
+    "email": "kontakt@hackwald.de",
+    "estimatedCost": "kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Windows 10 End of Life Install Fest",
     "startDate": "2025-09-13T11:00:00+01:00",
     "endDate": "2025-09-13T16:30:00+01:00",
