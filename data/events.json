@@ -2331,6 +2331,23 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "CryptoParty @ Amerika-Gedenkbibliothek",
+    "startDate": "2025-08-31T14:00:00+02:00",
+    "endDate": "2025-08-31T16:00:00+02:00",
+    "description": "Wir installieren Linux Mint, weitere Distributionen sind nach Absprache möglich. Eine Anmeldung an lip-berlin@posteo.de würde uns helfen die Helferkapazitäten zu planen, spontan kommen ist aber auch möglich.",
+    "inLanguage": "de",
+    "url": "https://www.zlb.de/veranstaltungsuebersicht/linux-install-party/",
+    "extendedAddress": "Amerika-Gedenkbibliothek",
+    "streetAddress": "Blücherplatz 1",
+    "postalCode": "10961",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.49672,
+    "longitude": 13.39295,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Anarchist Repair Cafe",
     "startDate": "2025-09-01T19:00:00+02:00",
     "endDate": "2025-09-01T22:00:00+02:00",
