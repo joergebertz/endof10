@@ -4338,6 +4338,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "In-Person Consultant",
+    "description": "I offer online or remote support",
+    "url": "https://LightLife.media",
+    "postalCode": "8000",
+    "addressLocality": "Cape Town",
+    "addressRegion": "Western Cape",
+    "addressCountry": "ZA",
+    "latitude": 18.423300,
+    "longitude": -33.918861,
+    "email": "secureit@lightlife.media",
+    "telephone": "+27785391327",
+    "openingHours": "Mo-Su 09:00-21:00",
+    "estimatedCost": "ZAR500 per hour est. 2h"
+  }
+  {
     "name": "うきはテック (Ukiha Tech)",
     "description": "IT相談所でLinux導入もお手伝いさせていただきます。",
     "url": "https://www.ukihatech.org/it%E7%9B%B8%E8%AB%87%E6%89%80",
