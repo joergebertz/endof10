@@ -3520,6 +3520,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "うきはテック (Ukiha Tech)",
+    "description": "IT相談所でLinux導入もお手伝いさせていただきます。",
+    "url": "https://www.ukihatech.org/it%E7%9B%B8%E8%AB%87%E6%89%80",
+    "streetAddress": "756 Ukiha-machi Ukiha",
+    "addressLocality": "Ukiha-shi",
+    "addressRegion": "Fukuoka",
+    "addressCountry": "JA",
+    "latitude": 33.331312,
+    "longitude": 130.785185,
+    "openingHours": "毎週木曜日10〜12時、要予約",
+    "estimatedCost": "500円"
+  },
+  {
     "name": "Kaunas Makerspace",
     "url": "https://makerspace.lt/",
     "streetAddress": "Raudondvario pl. 86A",
@@ -4351,18 +4364,5 @@
     "telephone": "+27785391327",
     "openingHours": "Mo-Su 09:00-21:00",
     "estimatedCost": "ZAR500 per hour est. 2h"
-  }
-  {
-    "name": "うきはテック (Ukiha Tech)",
-    "description": "IT相談所でLinux導入もお手伝いさせていただきます。",
-    "url": "https://www.ukihatech.org/it%E7%9B%B8%E8%AB%87%E6%89%80",
-    "streetAddress": "756 Ukiha-machi Ukiha",
-    "addressLocality": "Ukiha-shi",
-    "addressRegion": "Fukuoka",
-    "addressCountry": "JA",
-    "latitude": 33.331312,
-    "longitude": 130.785185,
-    "openingHours": "毎週木曜日10〜12時、要予約",
-    "estimatedCost": "500円"
   }
 ]
