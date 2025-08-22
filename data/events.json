@@ -2572,6 +2572,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "End of 10 Akademy Edition",
+    "startDate": "2025-09-11T16:00:00+02:00",
+    "endDate": "2025-09-11T20:00:00+02:00",
+    "description": "Join KDE at Akademy for a fabulous End Of 10 install fest!",
+    "inLanguage" : "en",
+    "url": "https://akademy.kde.org/2025/program/",
+    "streetAddress": "Technische Universität, Straße des 17. Juni 135",
+    "postalCode": "10623",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.512129,
+    "longitude": 13.326220,
+    "email": "kde-eco-discuss@kde.org",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "FACE Vendée : Ne changez pas d'ordinateur ! Offrez lui une seconde vie libre et durable.",
     "startDate": "2025-09-12T14:00:00+02:00",
     "endDate": "2025-09-12T16:00:00+02:00",
