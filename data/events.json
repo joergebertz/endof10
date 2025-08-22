@@ -2281,6 +2281,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Edinburgh Linux Cafe",
+    "startDate": "2025-08-30T10:00:00+00:00",
+    "endDate": "2025-08-30T13:00:00+00:00",
+    "description": "Help to install and use Linux Mint for Windows users",
+    "inLanguage": "en",
+    "url": "https://www.eventbrite.co.uk/o/edinburgh-linux-cafe-38985621333",
+    "extendedAddress": "Meadowbank Tool Library",
+    "streetAddress": "121 Lawrie Reilly Place",
+    "postalCode": "EH7 5FG",
+    "addressLocality": "Edinburgh",
+    "addressRegion": "Scotland",
+    "addressCountry": "UK",
+    "latitude": 55.959489,
+    "longitude": -3.164778,
+    "email": "edinburghlinuxcafe@proton.me",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "CCC + LUG Frankfurt",
     "startDate": "2025-08-30T11:00:00+02:00",
     "endDate": "2025-08-30T17:00:00+02:00",
