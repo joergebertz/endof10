@@ -2681,6 +2681,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Ringwood Repair Café September",
+    "startDate": "2025-09-13T10:00:00+01:00",
+    "endDate": "2025-09-13T12:00:00+01:00",
+    "description": "Local Repair Café with knowledgable volunteers for Linux installation and basic tutorial. We can't provide ongoing support. Pre-registration essential.",
+    "inLanguage": "en",
+    "url": "https://ti.to/ringwoodrepaircafe-uk/13sept",
+    "streetAddress": "Greyfriars Community Centre, 44 Christchurch Road",
+    "postalCode": "BH24 1DW",
+    "addressLocality": "Ringwood",
+    "addressRegion": "Hampshire",
+    "addressCountry": "GB",
+    "latitude": 50.8451063,
+    "longitude": -1.7890613,
+    "email": "ringwoodrepaircafeuk@gmail.com",
+    "estimatedCost": "Donation",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Windows 10 End of Life Install Fest",
     "startDate": "2025-09-13T11:00:00+01:00",
     "endDate": "2025-09-13T16:30:00+01:00",

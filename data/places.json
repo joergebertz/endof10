@@ -2952,6 +2952,21 @@
     "estimatedCost": "Estimated cost of £55 for a basic Linux installation at our office. Remote IT support is £55 per hour, on-site IT support is £85 per hour."
   },
   {
+    "name": "Ringwood Repair Café",
+    "description": "Our volunteer repairers are happy to work with you to install Linux Mint or your favoured open-source solution, as well as advise on Windows 10 migration more generally. All work performed at your own risk.",
+    "url": "https://greening-ringwood.org.uk/ringwood-repair-cafe",
+    "streetAddress": "Greyfriars Community Centre, 44 Christchurch Road",
+    "postalCode": "BH24 1DW",
+    "addressLocality": "Ringwood",
+    "addressRegion": "Hampshire",
+    "addressCountry": "GB",
+    "latitude": 50.8451063,
+    "longitude": -1.7890613,
+    "email": "ringwoodrepaircafeuk@gmail.com",
+    "openingHours": "Second Saturday of every month (excluding August), 10:00-12:00",
+    "estimatedCost": "Donation"
+  },
+  {
     "name": "Micro Hub",
     "url": "https://microhub.me/endof10/",
     "streetAddress": "Westercraigs",
