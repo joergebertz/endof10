@@ -2902,6 +2902,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Feria instalacion SLUD 2025",
+    "startDate": "2025-09-17T08:00:00-05:00",
+    "endDate": "2025-09-17T14:00:00-05:00",
+    "description": "En la Semana Linux 2025, el Grupo Linux de la Universidad Distrital se une a la campaña “EndOF10” para impulsar la migración hacia tecnologías abiertas.",
+    "inLanguage": "es",
+    "url": "https://glud.org/",
+    "streetAddress": "Carrera 8 # 40 - 62",
+    "postalCode": "110231",
+    "addressLocality": "Bogota D.C.",
+    "addressRegion": "Bogota D.C.",
+    "addressCountry": "CO",
+    "latitude": 4.628610,
+    "longitude": -74.065543,
+    "email": "glud@udistrital.edu.co",
+    "telephone": "+573203481270",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Kieler Linux Tage (Kielux)",
     "startDate": "2025-09-18T15:00:00+02:00",
     "endDate": "2025-09-20T18:00:00+02:00",
