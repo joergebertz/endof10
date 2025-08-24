@@ -2895,6 +2895,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux als Alternative",
+    "startDate": "2025-09-20T09:30:00+02:00",
+    "endDate": "2025-09-20T13:00:00+02:00",
+    "description": "Wir stellen Linux als Alternative zu Windows vor, und helfen bei der Installation von Linux.",
+    "inLanguage": "de",
+    "url": "https://endof10.jesmh.de/",
+    "streetAddress": "Rüttiweg 45",
+    "postalCode": "4143",
+    "addressLocality": "Dornach",
+    "addressRegion": "Solothurn",
+    "addressCountry": "CH",
+    "latitude": 47.4842454,
+    "longitude": 7.6182608,
+    "email": "endof10@jesmh.de",
+    "estimatedCost": "Spende erbeten",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Hannover",
     "startDate": "2025-09-20T10:00:00+02:00",
     "endDate": "2025-09-20T16:00:00+02:00",
