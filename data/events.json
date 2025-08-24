@@ -2263,6 +2263,24 @@
     "email": "dairsierepair@gmail.com"
   },
   {
+    "name": "Linux als Alternative",
+    "startDate": "2025-08-30T09:30:00+02:00",
+    "endDate": "2025-08-30T13:00:00+02:00",
+    "description": "Wir stellen Linux als Alternative zu Windows vor, und helfen bei der Installation von Linux.",
+    "inLanguage": "de",
+    "url": "https://endof10.jesmh.de/",
+    "streetAddress": "Rüttiweg 45",
+    "postalCode": "4143",
+    "addressLocality": "Dornach",
+    "addressRegion": "Solothurn",
+    "addressCountry": "CH",
+    "latitude": 47.4842454,
+    "longitude": 7.6182608,
+    "email": "endof10@jesmh.de",
+    "estimatedCost": "Spende erbeten",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "3. Klimacamp Südtirol/Alto Adige in der Festhalle Latsch (Vinschgau)",
     "startDate": "2025-08-29T12:00:00+02:00",
     "endDate": "2025-08-31T18:00:00+02:00",
