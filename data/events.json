@@ -2626,6 +2626,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux-Install-Party der Datenpunks Bielefeld",
+    "startDate": "2025-09-10T18:00:00+02:00",
+    "endDate": "2025-09-10T22:00:00+02:00",
+    "description": "Linux Install Party der Datenpunks, bei Fragen post@datenpunks.de kontaktieren",
+    "inLanguage": "de",
+    "url": "https://datenpunks.de/linux-install-party/",
+    "streetAddress": "Mühlenstraße 5",
+    "postalCode": "33607",
+    "addressLocality": "Bielefeld",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude":  52.0204596,
+    "longitude": 8.5464700,
+    "estimatedCost": "kostenlos (7€, falls USB-Stick mitgenommen werden soll)"
+  },
+  {
     "name": "VanLUG Linux Link @ Richmond",
     "startDate": "2025-09-10T17:30:00-07:00",
     "endDate": "2025-09-10T19:30:00-07:00",
