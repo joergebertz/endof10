@@ -2,25 +2,37 @@ let mapLoaded = false;
 
 function toGeoJSONFeatures() {
   const searchableLists = document.querySelectorAll(".searchable > li");
-  return [...searchableLists]
-    .map((place) => {
-      const match =
-        /:\/\/www\.openstreetmap\.org\/\?mlat=(.+)&(?:amp;)?mlon=(.+)#map/g.exec(
-          place.innerHTML,
-        );
-      if (!match) {
-        return null;
-      }
+  const groupedByCoordinate = new Map();
+  for(const place of searchableLists) {
+    const match =
+      /:\/\/www\.openstreetmap\.org\/\?mlat=(.+)&(?:amp;)?mlon=(.+)#map/g.exec(
+        place.innerHTML,
+      );
+    if (!match) {
+      continue;
+    }
+    const lat = match[1];
+    const lon = match[2];
+    const matchTime = /datetime="(\d{4}-\d{2}-\d{2}T\d{1,2}:\d{2}.*)"/g.exec(place.innerHTML)
+    const key = `${Math.round(lat * 1000)}|${Math.round(lon * 1000)}`;
+    const coordinateList = groupedByCoordinate.get(key) ?? [];
+    const newEntry = { html: place.innerHTML, coordinates: [lon, lat], time: matchTime?.[1] || '3000' };
+    groupedByCoordinate.set(key, [...coordinateList, newEntry]);
+  }
+  return [...groupedByCoordinate.values()]
+    .map((places) => {
+      // sort by time ASC and if they are equal by the html ASC
+      places.sort((a, b) => a.time.localeCompare(b.time) || a.html.localeCompare(b.html))
+
       return {
         type: "Feature",
-        properties: { description: place.innerHTML },
+        properties: { description: places.map(e=> e.html).join('<hr/>') },
         geometry: {
           type: "Point",
-          coordinates: [match[2], match[1]],
+          coordinates: places[0].coordinates,
         },
       };
-    })
-    .filter((e) => !!e);
+    });
 }
 
 function addMap(containerId) {
