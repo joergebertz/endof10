@@ -4688,5 +4688,19 @@
     "telephone": "+27785391327",
     "openingHours": "Mo-Su 09:00-21:00",
     "estimatedCost": "ZAR500 per hour est. 2h"
+  },
+  {
+    "name": "USU Free Software and Linux Club",
+    "description": "USU FSLC is a student club dedicated to learning more about Linux and Free and Open-Source Software",
+    "url": "https://linux.usu.edu/",
+    "postalCode": "84341",
+    "addressLocality": "Logan",
+    "addressRegion": "Utah",
+    "addressCountry": "US",
+    "latitude": 41.742065,
+    "longitude": -111.813950,
+    "email": "usufslc@gmail.com",
+    "openingHours": "Tuesdays @ 6:30",
+    "estimatedCost": "Free"
   }
 ]
