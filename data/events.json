@@ -3495,6 +3495,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "CryptoParty @ Amerika-Gedenkbibliothek",
+    "startDate": "2025-09-28T14:00:00+02:00",
+    "endDate": "2025-09-28T16:00:00+02:00",
+    "description": "Wir installieren Linux Mint, weitere Distributionen sind nach Absprache möglich. Eine Anmeldung an lip-berlin@posteo.de würde uns helfen die Helferkapazitäten zu planen, spontan kommen ist aber auch möglich.",
+    "inLanguage": "de",
+    "url": "https://www.zlb.de/veranstaltungsuebersicht/linux-install-party/",
+    "extendedAddress": "Amerika-Gedenkbibliothek",
+    "streetAddress": "Blücherplatz 1",
+    "postalCode": "10961",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.49672,
+    "longitude": 13.39295,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Linux-Installations-Café",
     "startDate": "2025-10-18T11:00:00+02:00",
     "endDate": "2025-10-18T13:00:00+02:00",
@@ -3512,6 +3529,23 @@
     "telephone": "+49942184570",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "CryptoParty @ Amerika-Gedenkbibliothek",
+    "startDate": "2025-10-19T14:00:00+02:00",
+    "endDate": "2025-10-19T16:00:00+02:00",
+    "description": "Wir installieren Linux Mint, weitere Distributionen sind nach Absprache möglich. Eine Anmeldung an lip-berlin@posteo.de würde uns helfen die Helferkapazitäten zu planen, spontan kommen ist aber auch möglich.",
+    "inLanguage": "de",
+    "url": "https://www.zlb.de/veranstaltungsuebersicht/linux-install-party/",
+    "extendedAddress": "Amerika-Gedenkbibliothek",
+    "streetAddress": "Blücherplatz 1",
+    "postalCode": "10961",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.49672,
+    "longitude": 13.39295,
+    "estimatedCost": "kostenlos"
   },
   {
     "name": "Rencontre et atelier d'installation de Linux",
