@@ -21,14 +21,16 @@ If you have the technical know-how, you can also make a
 [Merge Request](https://invent.kde.org/websites/endof10-org/-/tree/master/data)
 yourself at the End Of 10 website's repository.
 
+See the [FAQ](https://endof10.org/faq#i-like-to-help-people-install-linux-but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list organizations, not individuals.
+
 ## How can I get involved with the campaign?
 
 There are many ways to get involved! Contact us so we can coordinate your efforts with ours.
 
-- Put repair cafes and independent computer shops offering Linux support in touch with us
-- Organize an installation event and let us know about it
+- Put repair cafes and independent computer shops [offering Linux support](https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-as-an-individual) in touch with us
+- [Organize an installation event](https://endof10.org/faq#how-do-i-organize-an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-organize-a-repair-cafe?) and let us know about it
 - Design materials for new users such as guides, promotional flyers, etc.
-- Distribute materials in cafes, shops, universities, schools in your area
+- [Distribute materials](https://endof10.org/faq#can-i-still-help-if-i-do-not-have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, universities, schools in your area
 - Boost the campaign's online presence by sharing our social media posts
 - Translate the website (more below), campaign materials, etc.
 - Volunteer with FOSS communities participating in the campaign (improving
@@ -58,23 +60,6 @@ https://l10n.kde.org/.
 Learn about the process:
 https://community.kde.org/Get_Involved/translation
 
-## Do you already have a flyer/poster advertising the End Of 10 campaign?
+## Do you already have ads, flyers, posters, jingles, etc. advertising the End Of 10 campaign?
 
-You can find a leaflet in various languages here:
-
-https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets
-
-We are working on posters. Check here again soon.
-
-## Why isn't \<INSERT FAVORITE DISTRO\> promoted on the website?
-
-The End Of 10 website and outreach are intentionally distro-agnostic. The goal is to speak as a big FOSS family. We want the campaign and activities to represent all of our communities.
-
-## Does distro-agnostic mean FOSS communities cannot promote their own work?
-
-Individual FOSS communities are welcome to promote their own work in the context of the campaign, with two caveats: (i) it must be clear you are speaking for your community and not the campaign, and (ii) you must not speak negatively about the work of other communities.
-
-For example, one of the planned activities is a "Lists of 10" social media campaign with the hashtag `#EndOf10`. In this context:
-
-* The official End Of 10 social media account remains as neutral as possible (e.g., "10 reasons to switch to Linux") and does not promote any specific distro.
-* Your community does outreach on social media with a "10 reasons to switch to \<YOUR PROJECT\>" with the `#EndOf10` hashtag. In the list of reasons you promote your own work. However, it would be unacceptable to speak negatively about any other FOSS community's work.
+You can find promotional materials created by the community at the [website repository](https://invent.kde.org/websites/endof10-org/-/tree/master/static/assets). 
