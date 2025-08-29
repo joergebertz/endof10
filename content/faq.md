@@ -10,6 +10,11 @@ menu:
 
 We are on the Fediverse! Follow our Mastodon account and boost our posts: https://floss.social/@endof10
 
+Campaign hashtags are:
+
+ - #EndOf10
+ - #EO10Challenges
+
 ## Why isn't \<INSERT FAVORITE DISTRO\> promoted on the website?
 
 The End Of 10 website and outreach are intentionally distro-agnostic. The goal is to speak as a big FOSS family. We want the campaign and activities to represent all of our communities. FOSS projects are nonetheless encouraged to promote their own work in the context of the campaign, with two caveats: (i) it should be clear you are speaking for your community and not the campaign, and (ii) you must not speak negatively about the work of other FOSS projects.
