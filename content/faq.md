@@ -14,6 +14,18 @@ Campaign hashtags are:
 
  - #EndOf10
  - #EO10Challenges
+ 
+## Is the campaign active on non-Fediverse social media?
+
+Campaign activity is centered on the Fediverse. There are no restrictions on who is able to access our posts and the software behind the Fediverse is aligned with the goals of the campaign.
+
+We are happy when contributors share our campaign posts on their favorite social media platforms. We only ask that you include a link to the original post and make it clear that our Mastodon account is the place to go for official updates. 
+
+Many [supporting organizations](https://endof10.org/#supporters) promoting the End Of 10 campaign are active on a wide range of social media channels. We encourage contributors to follow them and boost their posts.
+
+## How do you do outreach to new users?
+
+Contributors to the campaign have been actively reaching out to news organizations, magazines, radio stations, podcasts, organizations with national and international reach, and more. Check out our [media page](https://endof10.org/media) for a collection of articles, radio programs, podcasts, etc. featuring the End Of 10 campaign!
 
 ## Why isn't \<INSERT FAVORITE DISTRO\> promoted on the website?
 
