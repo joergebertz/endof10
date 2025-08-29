@@ -6,13 +6,17 @@ menu:
     weight: 50
 ---
 
+## Is the campaign active on social media?
+
+We are on the Fediverse! Follow our Mastodon account and boost our posts: https://floss.social/@endof10
+
 ## Why isn't \<INSERT FAVORITE DISTRO\> promoted on the website?
 
 The End Of 10 website and outreach are intentionally distro-agnostic. The goal is to speak as a big FOSS family. We want the campaign and activities to represent all of our communities. FOSS projects are nonetheless encouraged to promote their own work in the context of the campaign, with two caveats: (i) it should be clear you are speaking for your community and not the campaign, and (ii) you must not speak negatively about the work of other FOSS projects.
 
-## Does distro-agnostic mean event organizers cannot promote \<INSERT FAVORITE DISTRO\>?
+## Does distro-agnostic mean event organizers should not promote \<INSERT FAVORITE DISTRO\>?
 
-The campaign does not recommend any specific Linux distribution because we want to leave that to the volunteers and groups that will perform the installation and offer support. In the end, the best distribution for new user will depend on that user's needs and what support is readily available to them.
+The campaign does not recommend any specific Linux distribution because we want to leave that to the volunteers and groups that will perform the installation and offer support. In the end, the best distribution for a new user will depend on that user's needs and what support is readily available to them.
 
 ## I like to help people install Linux, but I am not a part of any group. Can I be listed anyway?
 
@@ -24,15 +28,15 @@ The GDPR is a European Union regulation on data and information privacy in the E
 
 ### What is the issue with vetting individuals?
 
-There are many people worldwide who are interested in the helping new users for the campaign, which is amazing and encouraging. However, there are so many that there is no reasonable way we can vet them all. Some may not be technically competent, some may have other motivations beyond helping people install Linux, some may be trolls, and so on. An established organization or business is responsible for vetting the people on their team, not the campaign, and they can more easily be held accountable if problems arise.
+There are many people worldwide who are interested in the helping new users in the campaign, which is amazing and encouraging. However, there are so many that there is no reasonable way we can check them all. Some may not be technically competent, some may have other motivations beyond helping people install Linux, some may be trolls, and so on. An established organization or business is responsible for vetting the people on their team, not the campaign, and they can more easily be held accountable if problems arise.
 
 ## Is there any way at all I can offer Linux support as an individual?
 
-Yes! The best way to contribute is by finding communities in your area such as Repair Cafés (see [Repair Café International](https://www.repaircafe.org/en/visit/), [Restart Project](https://therestartproject.org/repair-options/find-your-repair-community/), or [iFixit](https://www.ifixit.com/Wiki/How_to_Find_your_Local_Repair_Caf%C3%A9)), [Linux User Groups](https://linux-events.org/SL_LUGs), IT stores offering Linux support, student clubs, [CryptoParties](https://cryptoparty.in/), etc. Tell them about the campaign and get them listed. If they are already listed, you can ask what they need help with. It could be providing in-person support to new users, helping organize Linux install parties and events (for instance, Software Freedom Day), raising funds, or whatever else they are doing to promote Linux.
+Yes! The best way to contribute is by finding communities in your area such as Repair Cafés (see [Repair Café International](https://www.repaircafe.org/en/visit/), [Restart Project](https://therestartproject.org/repair-options/find-your-repair-community/), or [iFixit](https://www.ifixit.com/Wiki/How_to_Find_your_Local_Repair_Caf%C3%A9)), [Linux User Groups](https://linux-events.org/SL_LUGs), IT stores offering Linux support, student clubs, [CryptoParties](https://cryptoparty.in/), etc. Tell them about the campaign and get them listed. If they are already listed, you can ask what they need help with. It could be providing support to new users, helping organize Linux install parties and events (for instance, Software Freedom Day), raising funds, or whatever else they are doing to promote Linux.
 
 ## What if there are no communities in my area?
 
-That's a pity, but it is also an opportunity: you can start one! Organizing your first install event or starting a Repair Café is doable. Many people like you are leading the way. Also, Free & Open Source Software contributors live all over the world. It is truly a global network. Reach out to a software development project and ask if anyone lives in your area and would like to help new users with Linux, or knows someone that would! Don't be disappointed if interest is low at first. It takes time and energy to build a community.
+That is a pity, but it is also an opportunity: you can start one! Organizing your first install event or starting a Repair Café is doable. Many people like you are leading the way. Also, Free & Open Source Software contributors live all over the world. It is truly a global network. Reach out to a software development project and ask if anyone lives in your area and would like to help new users with Linux, or knows someone that would! Don't be disappointed if interest is low at first. It takes time and energy to build a community.
 
 ## How do I organize an install party?
 
@@ -58,9 +62,13 @@ Starting a repair cafe is more work than organizing an event, but well worth it 
  - [Repair Cafe International](https://www.repaircafe.org/en/visit/) has very helpful information at the "[Start Your Own](https://www.repaircafe.org/en/join/start-your-own/)" and "[Linux Repair Café](https://www.repaircafe.org/linux-repair-cafe/)" webpages.
  - [Restart Project](https://therestartproject.org/repair-options/find-your-repair-community/) has prepared a "[End of Windows 10: A Toolkit for Community Repair Groups](https://therestartproject.org/end-of-windows-10-toolkit-for-repair-groups/)".
 
+## Do you have ads, flyers, posters, jingles, etc. for advertising the End Of 10 campaign?
+
+You can find promotional materials created by the community at the [website repository](https://invent.kde.org/websites/endof10-org/-/tree/master/static/assets). 
+ 
 ## Can I still help if I do not have time to organize an install event or Repair Cafe?
 
-Yes! There are [many ways to get involved](https://endof10.org/contribute/#how-can-i-get-involved-with-the-campaign). An often overlooked way to help is simply raising awareness. You can print flyers and leave them in public places, or discuss issues such as planned obsolescence with family, friends, classmates, co-workers, etc. and how Linux is a solution. Moreover, online you can help the campaign from anywhere, for example with translations. Join our [Matrix chat](https://endof10.org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-use) and introduce yourself.
+Yes! There are [many ways to get involved](https://endof10.org/contribute/#how-can-i-get-involved-with-the-campaign). An often overlooked way to help is simply raising awareness. You can print flyers and leave them in public places, or discuss issues such as planned obsolescence with family, friends, classmates, co-workers, etc. and how Linux is a solution. Moreover, online you can help the campaign from anywhere, for example with translations. Join our [Matrix chat](https://endof10.org/contribute/#which-communication-platforms-do-the-end-of-10-campaign-organizers-use) and introduce yourself.
 
 ## No one around me cares about this and I am demotivated. What should I do?
 
@@ -80,4 +88,4 @@ Gamers are a huge demographic, and these days a very good one to try to convert 
 
 ## I have an idea for the campaign. Will End Of 10 implement it?
 
-It depends. Maybe, maybe not. Join our [Matrix chat](https://endof10.org/contribute/#which-communication-platforms-does-the-end-of-10-campaign-use) and present your idea. Be open to feedback. Even when many or the campaign's best ideas came from contributors like you, please understand that we can't and won't implement every idea out there. If End Of 10 is not the best home for your idea, consider looking for a local community listed in our directory and bringing it up there. Our directory of Linux support is a great way to approach, befriend, and team up with passionate and like-minded people to get new ideas rolling. We believe in fostering communities. Get together!
+It depends. Maybe, maybe not. Join our [Matrix chat](https://endof10.org/contribute/#which-communication-platforms-do-the-end-of-10-campaign-organizers-use) and present your idea. Be open to feedback. Even when many or the campaign's best ideas came from contributors like you, please understand that we can't and won't implement every idea out there. If End Of 10 is not the best home for your idea, consider looking for a local community listed in our directory and bringing it up there. Our directory of Linux support is a great way to approach, befriend, and team up with passionate and like-minded people to get new ideas rolling. We believe in fostering communities. Get together!

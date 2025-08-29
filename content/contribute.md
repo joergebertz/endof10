@@ -27,27 +27,23 @@ See the [FAQ](https://endof10.org/faq#i-like-to-help-people-install-linux-but-i-
 
 There are many ways to get involved! Contact us so we can coordinate your efforts with ours.
 
-- Put repair cafes and independent computer shops [offering Linux support](https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-as-an-individual) in touch with us
+- Contact repair cafes and independent computer shops [offering Linux support](https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-as-an-individual) and put them in touch with us
 - [Organize an installation event](https://endof10.org/faq#how-do-i-organize-an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-organize-a-repair-cafe?) and let us know about it
-- Design materials for new users such as guides, promotional flyers, etc.
+- Design materials for new users such as guides, [promotional materials](https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-advertising-the-end-of-10-campaign), etc.
 - [Distribute materials](https://endof10.org/faq#can-i-still-help-if-i-do-not-have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, universities, schools in your area
-- Boost the campaign's online presence by sharing our social media posts
-- Translate the website (more below), campaign materials, etc.
-- Volunteer with FOSS communities participating in the campaign (improving
+- Boost the campaign's online presence by sharing [our social media](https://endof10.org/faq#is-the-campaign-active-on-social-media) posts on your preferred platforms
+- Translate the website (more below), promotional materials, etc.
+- Volunteer with [FOSS communities](https://endof10.org/#supporters) participating in the campaign (improving
   documentation, software debugging, design)
 - \<your ideas\>
 
-## Which communication platforms does the End Of 10 campaign use?
+## Which communication platforms do the End Of 10 campaign organizers use?
 
 Write us at one of these public channels, introduce yourself, and let us know
 how you'd like to get involved:
 
 - Matrix: https://matrix.to/#/#endof10:kde.org
 - Mailing list: https://lists.posteo.de/listinfo/endof10
-
-## Is the campaign active on social media?
-
-We are on the Fediverse! Follow our Mastodon account and boost our posts: https://floss.social/@endof10
 
 ## How can I help with the translation of the endof10.org website?
 
@@ -60,6 +56,3 @@ https://l10n.kde.org/.
 Learn about the process:
 https://community.kde.org/Get_Involved/translation
 
-## Do you already have ads, flyers, posters, jingles, etc. advertising the End Of 10 campaign?
-
-You can find promotional materials created by the community at the [website repository](https://invent.kde.org/websites/endof10-org/-/tree/master/static/assets). 
