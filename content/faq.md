@@ -24,11 +24,11 @@ Unfortunately not. Generally, the campaign lists organizations, not individuals,
 
 ### What is the issue with the GDPR?
 
-The GDPR is a European Union regulation on data and information privacy in the European Union (EU) and the European Economic Area (EEA). Handling the personal data of individuals is subject to the GDPR. The website is hosted by the non-profit KDE e.V., which is registered in Germany. Because the GDPR applies to natural persons only, handling the data of organizations and places does not create any issues for the web hoster; by contrast, handling the personal data of individuals is subject to the GDPR. See: https://gdpr-info.eu/art-1-gdpr/
+The GDPR is a European Union regulation on data and information privacy in the European Union. Handling the personal data of individuals is subject to the GDPR. The website is hosted by the non-profit KDE e.V., which is registered in Germany. Because the GDPR applies to [natural persons only](https://gdpr-info.eu/art-1-gdpr/), handling the data of organizations and places does not create any issues for the web hoster.
 
 ### What is the issue with vetting individuals?
 
-There are many people worldwide who are interested in the helping new users in the campaign, which is amazing and encouraging. However, there are so many that there is no reasonable way we can check them all. Some may not be technically competent, some may have other motivations beyond helping people install Linux, some may be trolls, and so on. An established organization or business is responsible for vetting the people on their team, not the campaign, and they can more easily be held accountable if problems arise.
+There are many people worldwide who are interested in the helping new users in the campaign -- this is amazing and encouraging. However, there are so many that there is no reasonable way we can check them all. Some may have other motivations beyond helping people install Linux, some may be trolls, and so on. An established organization or business is responsible for vetting the people on their team, not the campaign, and can more easily be held accountable if problems arise.
 
 ## Is there any way at all I can offer Linux support as an individual?
 
