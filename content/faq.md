@@ -25,7 +25,7 @@ Many [supporting organizations](https://endof10.org/#supporters) promoting the E
 
 ## How do you do outreach to new users?
 
-Contributors to the campaign have been actively reaching out to news organizations, magazines, radio stations, podcasts, organizations with national and international reach, and more. Check out our [media page](https://endof10.org/media) for a collection of articles, blog posts, radio programs, podcasts, etc. featuring the End Of 10 campaign!
+Contributors to the campaign have been actively reaching out to news organizations, magazines, radio stations, podcasts, organizations with national and international reach, etc. Check out our [media page](https://endof10.org/media) for a collection of articles, blog posts, radio programs, podcasts, and more featuring the End Of 10 campaign!
 
 ## Why isn't \<INSERT FAVORITE DISTRO\> promoted on the website?
 
