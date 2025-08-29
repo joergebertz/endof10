@@ -89,3 +89,7 @@ Gamers are a huge demographic, and these days a very good one to try to convert 
 ## I have an idea for the campaign. Will End Of 10 implement it?
 
 It depends. Maybe, maybe not. Join our [Matrix chat](https://endof10.org/contribute/#which-communication-platforms-do-the-end-of-10-campaign-organizers-use) and present your idea. Be open to feedback. Even when many or the campaign's best ideas came from contributors like you, please understand that we can't and won't implement every idea out there. If End Of 10 is not the best home for your idea, consider looking for a local community listed in our directory and bringing it up there. Our directory of Linux support is a great way to approach, befriend, and team up with passionate and like-minded people to get new ideas rolling. We believe in fostering communities. Get together!
+
+## Can I add my organization as a supporter?
+
+We are honored you would like to support the campaign! The End Of 10 has a narrow focus on Free & Open Source Software and Right to Repair. If your organization is working on these topics and you have a national or international reach, you are welcome to request being added as a supporter of the campaign. If your organization does not meet these requirements, we encourage you instead to organize an event and to support the campaign by helping new users with Linux.
