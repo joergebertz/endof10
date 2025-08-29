@@ -25,11 +25,11 @@ Many [supporting organizations](https://endof10.org/#supporters) promoting the E
 
 ## How do you do outreach to new users?
 
-Contributors to the campaign have been actively reaching out to news organizations, magazines, radio stations, podcasts, organizations with national and international reach, and more. Check out our [media page](https://endof10.org/media) for a collection of articles, radio programs, podcasts, etc. featuring the End Of 10 campaign!
+Contributors to the campaign have been actively reaching out to news organizations, magazines, radio stations, podcasts, organizations with national and international reach, and more. Check out our [media page](https://endof10.org/media) for a collection of articles, blog posts, radio programs, podcasts, etc. featuring the End Of 10 campaign!
 
 ## Why isn't \<INSERT FAVORITE DISTRO\> promoted on the website?
 
-The End Of 10 website and outreach are intentionally distro-agnostic. The goal is to speak as a big FOSS family. We want the campaign and activities to represent all of our communities. FOSS projects are nonetheless encouraged to promote their own work in the context of the campaign, with two caveats: (i) it should be clear you are speaking for your community and not the campaign, and (ii) you must not speak negatively about the work of other FOSS projects.
+The End Of 10 website and campaign outreach are intentionally distro-agnostic. The goal is to speak as a big FOSS family. We want the campaign and activities to represent all of our communities. FOSS projects are nonetheless encouraged to promote their own work in the context of the campaign, with two caveats: (i) it should be clear you are speaking for your community and not the campaign, and (ii) you must not speak negatively about the work of other FOSS projects.
 
 ## Does distro-agnostic mean event organizers should not promote \<INSERT FAVORITE DISTRO\>?
 
