@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-08-18 02:02+0000\n"
-"PO-Revision-Date: 2025-08-18 09:40+0200\n"
+"PO-Revision-Date: 2025-08-29 19:42+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -62,7 +62,7 @@ msgid ""
 msgstr ""
 "Si vas comprar l'ordinador després del 2010, és molt probable que no hi hagi "
 "cap raó per a llençar-lo. Si instal·les un sistema operatiu Linux actual "
-"pots continuar utilitzant-lo durant anys."
+"podràs continuar utilitzant-lo durant anys."
 
 #: content/_index.md:22
 msgid ""
@@ -70,7 +70,7 @@ msgid ""
 "it alone. With any luck, there are people in your area ready to help!"
 msgstr ""
 "La instal·lació d'un sistema operatiu pot semblar difícil, però no cal fer-"
-"ho sol. Amb sort, hi ha gent a prop teu disposada a ajudar!"
+"ho a soles. Amb sort, hi ha gent a prop teu disposada a ajudar!"
 
 #: content/_index.md:28
 msgid "Find someone to help&nbsp;you"
@@ -128,8 +128,8 @@ msgstr ""
 "**Bo per al planeta**{{< br >}} La producció d'un ordinador representa el "
 "75% o més de les emissions de carboni al llarg del seu cicle de vida. "
 "Mantenir un dispositiu que funcioni durant més temps és una forma molt "
-"eficaç de reduir les emissions. Amb un sistema operatiu Linux pots utilitzar "
-"el teu dispositiu més temps."
+"eficaç de reduir les emissions. Amb un sistema operatiu Linux podràs "
+"utilitzar el teu dispositiu més temps."
 
 #: content/_index.md:61 content/press/2025-05-28-press-release/index.md:49
 msgid ""
@@ -139,8 +139,8 @@ msgid ""
 msgstr ""
 "**Assistència comunitària i professional**{{< br >}} Hi ha tallers de "
 "reparació locals i serveis independents, professionals i botigues "
-"d'informàtica disponibles que proporcionen ajuda. També pots trobar suport "
-"en fòrums en línia."
+"d'informàtica disponibles que proporcionen ajuda. També podràs trobar suport "
+"a fòrums en línia."
 
 #: content/_index.md:65 content/press/2025-05-28-press-release/index.md:53
 msgid ""
@@ -209,11 +209,11 @@ msgid ""
 "Send the information by email to endof10 [at] lists.posteo.de. If you can, "
 "help us out by providing that information in JSON format."
 msgstr ""
-"Es pot trobar una descripció de la informació que cal [dels llocs](https://"
-"invent.kde.org/websites/endof10-org#places) i [dels esdeveniments](https://"
-"invent.kde.org/websites/endof10-org#events) al README del repositori Git. "
-"Envia la informació per correu a endof10 [at] lists.posteo.de. Si pots, "
-"ajuda'ns proporcionant aquesta informació en el format JSON."
+"Trobaràs una descripció de la informació que cal [dels llocs](https://invent."
+"kde.org/websites/endof10-org#places) i [dels esdeveniments](https://invent."
+"kde.org/websites/endof10-org#events) al README del repositori Git. Envia la "
+"informació per correu a endof10 [at] lists.posteo.de. Si pots, ajuda'ns "
+"proporcionant aquesta informació en el format JSON."
 
 # skip-rule: t-com_obe_tan
 #: content/contribute.md:20
@@ -346,7 +346,7 @@ msgstr ""
 
 #: content/contribute.md:63
 msgid "You can find a leaflet in various languages here:"
-msgstr "Pots trobar els nostres fullets en diversos idiomes aquí:"
+msgstr "Trobaràs els nostres fullets en diversos idiomes aquí:"
 
 #: content/contribute.md:65
 msgid ""
@@ -421,10 +421,10 @@ msgid ""
 "you promote your own work. However, it would be unacceptable to speak "
 "negatively about any other FOSS community's work."
 msgstr ""
-"La teva comunitat fa difusió a les xarxes socials amb «10 raons per canviar "
-"al \\<TEU PROJECTE\\>» amb l'etiqueta `#EndOf10`. A la llista de raons "
-"promous el teu propi treball. No obstant això, seria inacceptable parlar "
-"negativament sobre el treball de qualsevol altra comunitat FOSS."
+"La teva comunitat fa difusió a les xarxes socials amb «10 raons per a "
+"canviar al \\<TEU PROJECTE\\>» amb l'etiqueta `#EndOf10`. A la llista de "
+"raons promous el teu propi treball. No obstant això, seria inacceptable "
+"parlar negativament sobre el treball de qualsevol altra comunitat FOSS."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -443,9 +443,9 @@ msgid ""
 "owner. For corrections or concerns, please [contact us](https://endof10.org/"
 "contribute/#which-communication-platforms-does-the-end-of-10-campaign-use)."
 msgstr ""
-"Aquí hi ha una llista d'esdeveniments a on pots obtenir ajuda amb el Linux. "
-"També pots cercar [llocs](/places) que proporcionin ajuda de manera més "
-"habitual. Tingues en compte que aquesta informació l'envien les "
+"Aquí hi ha una llista d'esdeveniments a on podràs obtenir ajuda amb el "
+"Linux. També pots cercar [llocs](/places) que proporcionin ajuda de manera "
+"més habitual. Tingues en compte que aquesta informació l'envien les "
 "organitzacions mateixes i la campanya no l'avalua. La responsabilitat d'un "
 "dispositiu és del propietari. Per a correccions o inquietuds, [contacta amb "
 "nosaltres](https://endof10.org/ca/contribute/#which-communication-platforms-"
@@ -513,7 +513,7 @@ msgstr ""
 "sobreescriurà totes les dades de la memòria USB, així que assegura't de fer "
 "una còpia de seguretat dels fitxers que vols conservar. {{< buttonLink href="
 "\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
-"Aconsegueix el Rufus{{< /buttonLink >}}"
+"Obtén el Rufus{{< /buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -550,7 +550,7 @@ msgid ""
 msgstr ""
 "Aquí hi ha una llista de tallers de reparació, botigues independents, "
 "organitzacions, grups i col·lectius on pots obtenir ajuda amb el Linux de "
-"manera habitual. Tingues en compte que la informació d'aquí l'envien les "
+"manera habitual. Cal tenir en compte que la informació d'aquí l'envien les "
 "organitzacions mateixes i la campanya no l'avalua. La responsabilitat d'un "
 "dispositiu és del propietari. Per a correccions o inquietuds, [contacta amb "
 "nosaltres](https://endof10.org/ca/contribute/#which-communication-platforms-"
@@ -586,7 +586,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
-msgstr "El teu podria ser un d'ells."
+msgstr "El teu podria ser-ne un."
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
@@ -613,7 +613,7 @@ msgid ""
 "from 10-20 years ago."
 msgstr ""
 "Sí, és el Linux. El Linux és extremadament flexible i adaptable, i també pot "
-"adequat per a tu. El Linux pot funcionar sense problemes al teu últim "
+"ser adequat per a tu. El Linux pot funcionar sense problemes al teu últim "
 "ordinador portàtil i en una màquina de fa 10-20 anys."
 
 #: content/press/2025-05-28-press-release/index.md:18
@@ -668,8 +668,8 @@ msgid ""
 "\"[International Repair Day](https://openrepair.org/international-repair-"
 "day/)\" on 18 October. You can't make these things up!"
 msgstr ""
-"Irònicament, només passa que el 14 d'octubre també és el «[Dia internacional "
-"dels residus electrònics](https://weee-forum.org/iewd-about/)». Poc després "
+"Irònicament, passa que el 14 d'octubre també és el «[Dia internacional dels "
+"residus electrònics](https://weee-forum.org/iewd-about/)». Poc després "
 "segueix el «[Dia internacional de la reparació](https://openrepair.org/"
 "international-repair-day/)» el 18 d'octubre. Això no potser!"
 
@@ -867,12 +867,12 @@ msgstr ""
 "operatiu, si encara pagues pel Windows, tot i que no l'utilitzis. Això és "
 "injust i sovint no és transparent. Refund4Freedom és una iniciativa de la "
 "Free Software Foundation Europe que defensa el dret dels consumidors a triar "
-"el seu sistema operatiu i obtenir reembossaments per al programari "
+"el seu sistema operatiu i obtenir els reembossaments del programari "
 "preinstal·lat no utilitzat (especialment el Microsoft Windows) en ordinadors "
-"nous. La campanya Refund4Freedom es llança el 29 de maig per a ajudar els "
-"usuaris a obtenir reemborsaments pel programari que no volen. La iniciativa "
-"se centra en primer lloc en el mercat italià, però s'ampliarà a altres llocs "
-"en un futur pròxim. Més informació aquí:"
+"nous. La campanya Refund4Freedom es llança el 29 de maig per ajudar els "
+"usuaris a obtenir els reemborsaments del programari que no volen. La "
+"iniciativa se centra en primer lloc en el mercat italià, però s'ampliarà a "
+"altres llocs en un futur pròxim. Més informació aquí:"
 
 #: content/press/2025-05-28-press-release/index.md:91
 msgid "https://refund4freedom.org/"
@@ -923,19 +923,19 @@ msgstr ""
 
 #: content/team.md:11
 msgid "Øjvind Fritjof Arnfred (Danish Translation)"
-msgstr "Øjvind Fritjof Arnfred (Traducció al danès)"
+msgstr "Øjvind Fritjof Arnfred (traducció al danès)"
 
 #: content/team.md:12
 msgid "Albert Astals Cid (Translation)"
-msgstr "Albert Astals Cid (Traducció)"
+msgstr "Albert Astals Cid (traducció)"
 
 #: content/team.md:13
 msgid "Tobias Bernard (GNOME Design Team)"
-msgstr "Tobias Bernard (Equip de disseny de GNOME)"
+msgstr "Tobias Bernard (equip de disseny de GNOME)"
 
 #: content/team.md:14
 msgid "Xavier Besnard (French Translation)"
-msgstr "Xavier Besnard (Traducció al francès)"
+msgstr "Xavier Besnard (traducció al francès)"
 
 #: content/team.md:15
 msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
@@ -943,59 +943,59 @@ msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:16
 msgid "Tobias Diekershoff (Outreach Events)"
-msgstr "Tobias Diekershoff (Esdeveniments de divulgació)"
+msgstr "Tobias Diekershoff (esdeveniments de divulgació)"
 
 #: content/team.md:17
 msgid "Nico Düsing (Web Development)"
-msgstr "Nico Düsing (Desenvolupament web)"
+msgstr "Nico Düsing (desenvolupament web)"
 
 #: content/team.md:18
 msgid "Finnjan Hofmann (Places/Events)"
-msgstr "Finnjan Hofmann (Llocs/esdeveniments)"
+msgstr "Finnjan Hofmann (llocs/esdeveniments)"
 
 #: content/team.md:19
 msgid "Matjaž Jeran (Slovenian Translation)"
-msgstr "Matjaž Jeran (Traducció a l'eslovè)"
+msgstr "Matjaž Jeran (traducció a l'eslovè)"
 
 #: content/team.md:20
 msgid "Jannick Kremer (German Translation)"
-msgstr "Jannick Kremer (Traducció alemany)"
+msgstr "Jannick Kremer (traducció alemany)"
 
 #: content/team.md:21
 msgid "Bettina Louis (Outreach, Events, Lifelong learning)"
-msgstr "Bettina Louis (Divulgació, esdeveniments, formació contínua)"
+msgstr "Bettina Louis (divulgació, esdeveniments, formació contínua)"
 
 #: content/team.md:22
 msgid "Harald Reingruber (Repair Cafe and FOSS Supporter)"
-msgstr "Harald Reingruber (Taller de reparació i col·laborador FOSS)"
+msgstr "Harald Reingruber (taller de reparació i col·laborador FOSS)"
 
 #: content/team.md:23
 msgid "Bernard Sadaka (Outreach)"
-msgstr "Bernard Sadaka (Divulgació)"
+msgstr "Bernard Sadaka (divulgació)"
 
 #: content/team.md:24
 msgid "Gernot Schiller (Campaign Support)"
-msgstr "Gernot Schiller (Assistència de la campanya)"
+msgstr "Gernot Schiller (assistència de la campanya)"
 
 #: content/team.md:25
 msgid "Carl Schwan (Web Development)"
-msgstr "Carl Schwan (Desenvolupament web)"
+msgstr "Carl Schwan (desenvolupament web)"
 
 #: content/team.md:26
 msgid "Carolina Silva Rode (Outreach Latin America)"
-msgstr "Carolina Silva Rode (Divulgació a Llatinoamèrica)"
+msgstr "Carolina Silva Rode (divulgació a Llatinoamèrica)"
 
 #: content/team.md:27
 msgid "Nicole Teale (KDE's Opt Green)"
-msgstr "Nicole Teale (Opció verda de KDE)"
+msgstr "Nicole Teale (opció verda de KDE)"
 
 #: content/team.md:28
 msgid "Geoffrey Teale (Website)"
-msgstr "Geoffrey Teale (Lloc web)"
+msgstr "Geoffrey Teale (lloc web)"
 
 #: content/team.md:29
 msgid "Gerardo Zamudio (Outreach)"
-msgstr "Gerardo Zamudio (Divulgació)"
+msgstr "Gerardo Zamudio (divulgació)"
 
 #: content/team.md:30
 msgid "KDE Translation Teams"
@@ -1093,7 +1093,7 @@ msgid ""
 "kde.org/privacypolicy/) and [Legal Notices](https://kde.org/community/"
 "whatiskde/impressum/) for more information."
 msgstr ""
-" Gràcies a KDE per donar suport al projecte hostatjant el lloc web i "
+" Gràcies a KDE per donar suport al projecte allotjant el lloc web i "
 "proporcionant la infraestructura. Pots contactar amb els [administradors de "
 "la web de KDE](mailto:kde-www@kde.org) (llista de correu pública) o veure la "
 "[Política de privadesa](https://kde.org/privacypolicy/) i els [Avisos legals]"
