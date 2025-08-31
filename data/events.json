@@ -80,6 +80,10 @@
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
+
+
+
+
   {
     "name": "FLISoL CABA",
     "startDate": "2025-04-26T09:00:00-03:00",
@@ -3706,6 +3710,28 @@
       "estimatedCost": "Free",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
+ {
+    "name": "Repair Café Puchenau",
+    "startDate": "2025-10-31T17:00:00+01:00",
+    "endDate": "2025-10-31T19:00:00+01:00",
+    "description": "Wir helfen dabei, Linux auf Ihrem Computer zu installieren und einzurichten, und zeigen Ihnen, wie das Betriebssystem funktioniert und wie Sie gewohnte Programme finden.",
+    "inLanguage": "de",
+    "url": "https://repaircafe-puchenau.at/",
+   "streetAddress": "Golfplatzstraße 1c",
+    "postalCode": "4048",
+    "addressLocality": "Puchenau",
+    "addressRegion": "",
+    "addressCountry": "AT",
+    "latitude": 48.310376,
+    "longitude": 14.233577,
+    "email": "hallo@repaircafe-puchenau.at",
+    "telephone": "",
+    "estimatedCost": "Donation",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+ },
+
+
+
   {
     "name": "Anarchist Repair Cafe",
     "startDate": "2025-11-03T19:00:00+02:00",
