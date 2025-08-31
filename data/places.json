@@ -238,6 +238,21 @@
     "estimatedCost": "Free for Basic Install, contact for more options"
   },
   {
+    "name": "Mad",
+    "url": "https://www.madbob.org/",
+    "streetAddress": "Corso Peschiera 275",
+    "postalCode": "10141",
+    "addressLocality": "Torino",
+    "addressRegion": "Piemonte",
+    "addressCountry": "IT",
+    "latitude": 45.070943,
+    "longitude": 7.632611,
+    "email": "info@madbob.org",
+    "telephone": "+393487254214",
+    "openingHours": "Su appuntamento",
+    "estimatedCost": "Offerta libera"
+  },
+  {
     "name": "Repair Cafe Perth",
     "description": "Toss it? No Way!",
     "url": "https://repaircafeperth.org.au",
