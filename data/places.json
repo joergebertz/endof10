@@ -1456,7 +1456,7 @@
     "email": "linuxumstieg@stratum0.org",
     "openingHours": "Auf Anfrage / Upon request",
     "estimatedCost": "Free"
-  }, 
+  },
   {
     "name": "Repair Café Emden",
     "url": "https://repaircafe-emden.de/",
@@ -1869,7 +1869,7 @@
     "longitude": 12.3265287,
     "email": "hackbar@riseup.net",
     "estimatedCost": "Free"
-  },  
+  },
   {
     "name": "LUG Leipzig",
     "description": "Stammtisch der Linux User Group Leipzig",
@@ -2132,7 +2132,7 @@
   },
   {
     "name": "AlsLUG - AlsSund Linux User Group ",
-    "description": "Få hjælp til instalation og tips til brug af din linuxPC - følg skiltene med pingvinen",  
+    "description": "Få hjælp til instalation og tips til brug af din linuxPC - følg skiltene med pingvinen",
     "url": "https://alslug.dk/",
     "streetAddress": "Bakkensbro 6 -  1.sal - midt for, Ullerup",
     "postalCode": "6400",
@@ -2869,7 +2869,7 @@
     "addressLocality": "La Roche sur Yon",
     "addressRegion": "Vendée",
     "addressCountry": "FR",
-    "latitude": 46.674585, 
+    "latitude": 46.674585,
     "longitude": -1.435684,
     "email": "contact@krementlibre.org",
     "openingHours": "Sur RDV",
@@ -2884,7 +2884,7 @@
     "addressLocality": "Venansault",
     "addressRegion": "Vendée",
     "addressCountry": "FR",
-    "latitude": 46.723381, 
+    "latitude": 46.723381,
     "longitude": -1.538972,
     "email": "contact@circuitlibre.fr",
     "telephone": "+33680945986",
@@ -3037,7 +3037,7 @@
     "openingHours": "Mon-Sat 09:00-19:00",
     "estimatedCost": "Basic install £40; Additional charge for data backup/migration, hardware upgrades etc"
   },
-  { 
+  {
     "name": "Todmorden Makery",
     "description": "Member run space for repairs, crafting, tool library and tech support.",
     "URL": "https://todmordenmakery.org.uk",
@@ -3051,7 +3051,7 @@
     "email": "todmordenmakery@gmail.com",
     "telephone": "+441706318130",
     "openingHours": "Mo,We,Fr,Sa 11:00-14:00",
-    "estimatedCost": "Donation" 
+    "estimatedCost": "Donation"
   },
   {
     "name": "Tenebra Studios",
@@ -4364,5 +4364,20 @@
     "telephone": "+27785391327",
     "openingHours": "Mo-Su 09:00-21:00",
     "estimatedCost": "ZAR500 per hour est. 2h"
-  }
+  },
+ {
+ "name":"Repair Cafe Weert",
+ "description":"Against unnecessary e-waste we provide devices a second live",
+ "url":"https://www.facebook.com/repaircafeweert/",
+ "streetAddress":"Doctor Kuyperstraat 221",
+ "postalCode":"6004 AK",
+ "addressLocality":"Weert",
+ "addressRegion":"Limburg",
+ "addressCountry":"NL",
+ "latitude":51.248403,
+ "longitude":5.718912,
+ "email":"groenewoudweert@outlook.com",
+ "openingHours":"Second Saturday of month, 13:00-16:00",
+ "estimatedCost":"Free"
+ }
 ]
