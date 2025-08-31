@@ -4379,5 +4379,21 @@
     "telephone": "+27785391327",
     "openingHours": "Mo-Su 09:00-21:00",
     "estimatedCost": "ZAR500 per hour est. 2h"
-  }
+  },
+{
+  "name": "Repair Cafe Renningen",
+  "description": "Beratung, Installation, Einweisung, Hilfestellung für Linux Mint Neueinsteiger",
+  "url": "https://www.agenda-renningen.de/index.php?ID=118",
+  "streetAddress": "Poststr. 11",
+  "postalCode": "71272",
+  "addressLocality": "Renningen",
+  "addressRegion": "Baden-Württemberg",
+  "addressCountry": "DE",
+  "latitude": 48.7686252,
+  "longitude":  8.93199,
+  "email": "repair-cafe@agenda-renningen.de",
+  "openingHours": "siehe Web-Seite",
+  "estimatedCost": "Spendenbasis"
+}
+
 ]
