@@ -3654,6 +3654,21 @@
     "estimatedCost": "Neem contact op voor prijzen"
   },
   {
+    "name": "Repair Cafe Weert",
+    "description": "Against unnecessary e-waste we provide devices a second live",
+    "url": "https://www.facebook.com/repaircafeweert/",
+    "streetAddress": "Doctor Kuyperstraat 221",
+    "postalCode": "6004 AK",
+    "addressLocality": "Weert",
+    "addressRegion": "Limburg",
+    "addressCountry": "NL",
+    "latitude": 51.248403,
+    "longitude": 5.718912,
+    "email": "groenewoudweert@outlook.com",
+    "openingHours": "Second Saturday of month, 13:00-16:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Cafe Gorredijk",
     "url": "https://repaircafegorredijk.nl/",
     "streetAddress": "Schansburg 1",
