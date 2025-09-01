@@ -2808,7 +2808,7 @@
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
-{
+  {
     "name": "Repair Cafe - Arcata, CA, USA",
     "startDate": "2025-09-14T10:00:00-07:00",
     "endDate": "2025-09-14T14:00:00-07:00",
@@ -2824,8 +2824,7 @@
     "longitude": -124.0804256,
     "estimatedCost": "Free, all volunteer. Donations welcome.",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
- },
-
+  },
   {
     "name": "VanLUG Linux Link @ Surrey",
     "startDate": "2025-09-16T17:30:00-07:00",
