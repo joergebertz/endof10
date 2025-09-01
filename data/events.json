@@ -3710,7 +3710,7 @@
       "estimatedCost": "Free",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
- {
+  {
     "name": "Repair Café Puchenau",
     "startDate": "2025-10-31T17:00:00+01:00",
     "endDate": "2025-10-31T19:00:00+01:00",
@@ -3720,18 +3720,14 @@
    "streetAddress": "Golfplatzstraße 1c",
     "postalCode": "4048",
     "addressLocality": "Puchenau",
-    "addressRegion": "",
+    "addressRegion": "Oberösterreich",
     "addressCountry": "AT",
     "latitude": 48.310376,
     "longitude": 14.233577,
     "email": "hallo@repaircafe-puchenau.at",
-    "telephone": "",
     "estimatedCost": "Donation",
    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
- },
-
-
-
+  },
   {
     "name": "Anarchist Repair Cafe",
     "startDate": "2025-11-03T19:00:00+02:00",
