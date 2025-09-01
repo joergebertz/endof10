@@ -2064,6 +2064,20 @@
     "estimatedCost": "Kostenlos"
   },
   {
+    "name": "Krautspace",
+    "description": "A bunch of enthusiasts who happily help to migrate to Linux",
+    "url": "https://kraut.space/",
+    "postalCode": "07743",
+    "addressLocality": "Jena",
+    "addressRegion": "Thüringen",
+    "addressCountry": "DE",
+    "latitude": 50.929004,
+    "longitude": 11.583539,
+    "email": "office@kraut.space",
+    "estimatedCost": "kostenlos, freiwillige Spende",
+    "openingHours": "jeden Dienstag und Donnerstag ab 19:00 Uhr"
+  },
+  {
     "name": "Repair Cafe Nordvest",
     "url": "https://repaircafedanmark.dk/cafes/nordvest/",
     "streetAddress": "Smedetoften 12, 2400 København NV",
