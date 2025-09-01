@@ -2882,6 +2882,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Repair Cafe Renningen",
+    "startDate": "2025-09-20T09:00:00+02:00",
+    "endDate": "2025-09-20T13:00:00+02:00",
+    "description": "Beratung, Installation, Einweisung, Hilfestellung für Linux Mint Neueinsteiger",
+    "inLanguage": "de",
+    "url": "https://www.agenda-renningen.de/index.php?ID=118",
+    "streetAddress": "Poststraße 11",
+    "postalCode": "71272",
+    "addressLocality": "Renningen",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.7686252,
+    "longitude":  8.93199,
+    "email": "repair-cafe@agenda-renningen.de",
+    "estimatedCost": "Spendenbasis"
+  },
+  {
     "name": "GNU/Linux-Installationsparty «End Of 10»",
     "startDate": "2025-09-20T13:00:00+02:00",
     "endDate": "2025-09-20T22:00:00+02:00",
