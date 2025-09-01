@@ -2810,6 +2810,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Tschüss Windows, hallo Linux!, 3pm to 7pm CEST (UTC+2)",
+    "startDate": "2025-09-13T15:00:00+02:00",
+    "endDate": "2025-09-13T19:00:00+02:00",
+    "description": "Windows stellt die Unterstützung für das Betriebssystem Windows 10 am 14. Oktober ein. Das bedeutet, dass es dann keine Updates mehr gibt. Dadurch ist der Computer weniger geschützt und wird immer schlechter funktionieren. Die gute Nachricht: mit einem Linux-Betriebssystem können die Geräte noch lange und gut weiter genutzt werden - und das auch noch kostenfrei. Du musst dich auch nicht besonders gut mit Computern auskennen, um dich zurechtzufinden. Wir helfen bei der Installation und den ersten Schritten. Nutze die Gelegenheit und wechsele in die Welt der freien und offenen Software!",
+    "inLanguage": "de",
+    "url": "https://www.medienwerkstatt-potsdam.de/events/offene-werkstatt-6/",
+    "streetAddress": "Schilfhof 28a",
+    "postalCode": "14478",
+    "addressLocality": "Potsdam",
+    "addressRegion": "Brandenburg",
+    "addressCountry": "DE",
+    "latitude": 52.377784,
+    "longitude": 13.097959,
+    "email": "makespace@medienwerkstatt-potsdam.de",
+    "telephone": "+49331810140",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "GNU/Linux Installationsworkshop",
     "startDate": "2025-09-14T14:00:00+02:00",
     "endDate": "2025-09-14T18:00:00+02:00",
