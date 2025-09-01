@@ -2701,6 +2701,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Edinburgh Linux Cafe",
+    "startDate": "2025-09-11T18:00:00+01:00",
+    "endDate": "2025-09-11T20:00:00+01:00",
+    "description": "Help to install and use Linux Mint for Windows users",
+    "inLanguage": "en",
+    "url": "https://www.eventbrite.co.uk/e/keep-your-laptop-for-longer-linux-install-party-stockbridge-tickets-1641377858359",
+    "extendedAddress": "Edinburgh Cine and Video Society",
+    "streetAddress": "23a Fettes Row",
+    "postalCode": "EH3 6RH",
+    "addressLocality": "Edinburgh",
+    "addressRegion": "Scotland",
+    "addressCountry": "UK",
+    "latitude": 55.958878,
+    "longitude": -3.201908,
+    "email": "edinburghlinuxcafe@proton.me",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "FACE Vendée : Ne changez pas d'ordinateur ! Offrez lui une seconde vie libre et durable.",
     "startDate": "2025-09-12T14:00:00+02:00",
     "endDate": "2025-09-12T16:00:00+02:00",
