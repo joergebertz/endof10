@@ -572,6 +572,20 @@
     "openingHours": "Lun‑Vie 18:00‑22:00"
   },
   {
+    "name": "Gabriel Garrido",
+    "description": "Ayudo a quienes desean usar Linux, sea por curiosidad o para darle una nueva vida a sus computadoras. Español & English",
+    "url": "https://garrido.io",
+    "email": "hola@garrido.io",
+    "streetAddress": "San Rafael",
+    "addressLocality": "Escazú",
+    "addressRegion": "San José",
+    "addressCountry": "CR",
+    "postalCode": "10203",
+    "latitude": 9.928796,
+    "longitude": -84.136334,
+    "estimatedCost": "Gratis para individuos u organizaciones sin fines de lucro. Un café también se agradece."
+  },
+  {
     "name": "Linux pro Domácnost -- Ostrava",
     "description": "Pomoc s instalací a přechodem na Linux v Ostravě a okolí (Zorin OS, Debian). Zálohování a přenos dat, nastavení systému, elektronický podpis PDF, síť/Wi-Fi, školení. Schůzky po domluvě; setkání možné u VŠB-TUO v Porubě (orientační místo, bez vazby na univerzitu) nebo výjezd k zákazníkovi.",
     "url": "https://linux-doma.cz/",
