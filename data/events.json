@@ -3128,6 +3128,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name":"Infoabend zum Supportende von Windows 10",
+    "startDate":"2025-09-23T18:00:00+02:00",
+    "endDate":"2025-09-23T20:00:00+02:00",
+    "description":"Welche Optionen gibt es? Win10 weiternutzen? Neues Gerät anschaffen wegen Windows 11? Eigenen PC sicher weiternutzen?",
+    "inLanguage":"de",
+    "url":"https://www.repaircafe-hilpoltstein.de/workshops-und-kurse",
+    "streetAddress":"Patersholzer Weg 19",
+    "postalCode":"91161",
+    "addressLocality":"Hilpoltstein",
+    "addressRegion":"Mittelfranken",
+    "addressCountry":"DE",
+    "latitude":49.18444,
+    "longitude":11.19889,
+    "email":"linux-hip@repaircafe-hilpoltstein.de",
+    "estimatedCost":"Kostenlos. Freiwillige Spenden.",
+    "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Info-Abend des Repair-Cafés Marbach zum Umstieg auf Linux Mint Cinnamon",
     "startDate": "2025-09-23T19:00:00+02:00",
     "endDate": "2025-09-23T21:00:00+02:00",
