@@ -2,7 +2,7 @@
 title: Frequently Asked Questions
 menu:
   footer:
-    name: Frequently Asked Questions
+    name: FAQ
     weight: 50
 ---
 
