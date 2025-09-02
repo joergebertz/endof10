@@ -3272,6 +3272,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Software Freedom Day 25",
+    "startDate": "2025-09-27T10:00:00+12:00",
+    "endDate": "2025-09-27T17:00:00+12:00",
+    "description": "Community workshop - onsite help to build & maintain PCs with Free and Open-Source Software - Sydenham GNU/Linux Users. EndOf10 Windows service provision at Sydenham Community Centre.",
+    "inLanguage": "en",
+    "url": "https://www.facebook.com/events/1289783849491849/",
+    "streetAddress": "25 Hutcheson Street",
+    "postalCode": "8023",
+    "addressLocality": "Christchurch",
+    "addressRegion": "Canterbury",
+    "addressCountry": "NZ",
+    "latitude": -43.54786,
+    "longitude": 172.638394,
+    "email": "gloworkshop0@gmail.com",
+    "telephone": "+640220582080",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux-Workshop des Reparatur-Café’s Reilingen",
     "startDate": "2025-09-27T14:00:00+02:00",
     "endDate": "2025-09-27T17:00:00+02:00",
