@@ -28,6 +28,7 @@ Learn more about the campaign in these articles, blog posts, radio programs, pod
 - Linux Magazine (2025-08): [Issue 297 "Welcome"](https://www.linux-magazine.com/Issues/2025/297/Welcome)
 - Windows Central (2025-07-29): [With Windows 10’s fast-approaching demise, this Linux migration tool could let you ditch Microsoft’s ecosystem with your data and apps intact — but it's limited to one distro](https://www.windowscentral.com/microsoft/windows-10/windows-10-demise-linux-migration-tool-data-and-apps-intact)
 - Ökotest (2025-07-25): ["Opt Green": Eine nachhaltigere digitale Welt ist möglich](https://www.oekotest.de/sponsored-content/Opt-Green-Eine-nachhaltigere-digitale-Welt-ist-moeglich_15613_1.html)
+- Repair Together (2025-07-19): [Fin du support de Windows 10 : l’obsolescence logicielle qui dérange](https://repairtogether.be/fin-du-support-de-windows-10-lobsolescence-logicielle-qui-derange/)
 - Windows Central (2025-07-14): [Microsoft’s extra year of free Windows 10 security updates feels like a last-minute snooze button — while groups like "The Restart Project" still want to help users](https://www.windowscentral.com/microsoft/windows-10/extra-year-free-windows-10-security-updates-feels-like-snooze-button)
 - Linux Magazine (2025-07): [Issue 296 "News"](https://www.linux-magazine.com/Issues/2025/296/News)
 - ZDNET (2025-06-20): [Ready to ditch Windows? 'End of 10' makes converting your PC to Linux easier than ever](https://www.zdnet.com/article/ready-to-ditch-windows-end-of-10-makes-converting-your-pc-to-linux-easier-than-ever/)
