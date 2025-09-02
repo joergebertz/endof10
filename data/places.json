@@ -1,5 +1,21 @@
 [
   {
+  "name": "Unbee",
+  "description": "Une communauté numérique du Libre qui incite les utilisateurs à tester, puis migrer et utiliser les logiciels libres",
+  "url": "https://www.unbee.fr/",
+  "streetAddress": "Maison des associations, 55 Av. du Maréchal de Lattre de Tassigny, 33700 Mérignac",
+  "postalCode": "33700",
+  "addressLocality": "Mérignac",
+  "addressRegion": "Nouvelle-Aquitaine",
+  "addressCountry": "FR",
+  "latitude": 44.845832,
+  "longitude": -0.654143,
+  "email": "michael.sarrazin@protonmail.com",
+  "telephone": "+33782235105",
+  "openingHours": "Sa 10:00-16:00",
+  "estimatedCost": "12€"
+  },
+  {
     "name": "Montún - Facultad de Informática - Universidad Nacional del Comahue",
     "description": "Grupo de usuarios de GNU/Linux y Software Libre de la Facultad de Informática de la Universidad Nacional del Comahue de Neuquén capital. Busca fomentar el uso de sistemas libres en la comunidad universitaria y también a otras personas e instituciones interesadas. Linux/GNU user group from the public university called Universidad Nacional del Comahue at Neuquén. The goal is to promote free (as in freedom) system usage at the university community, and also to interested people and institutions.",
     "url": "https://montun.fi.uncoma.edu.ar/",
