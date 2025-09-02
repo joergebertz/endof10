@@ -78,7 +78,7 @@ That is a real pity, but it is also an opportunity: you can start one! Organizin
 
 ### How do I organize an install party?
 
-A quick guide to organizing an install party based on our experiences can be found below. However, the most important thing is to start with what works best for you and the people you are helping.
+A quick guide to organizing an install party based on our experiences can be found below. The most important thing is to start with what works best for you and the people you are helping.
 
 Don't forget to write the campaign to have the event listed on the website!
 
