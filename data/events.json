@@ -2501,6 +2501,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "St. Louis Unix Users Group -- SLACC Configuration Hardware Workshop (Online)",
+    "startDate": "2025-09-04T18:00:00-05:00",
+    "endDate": "2025-09-04T18:00:00-05:00",
+    "description": "The St. Louis Area Computer Club is a special interest group of the St. Louis Unix Users Group that meets remotely the first Thursday of each month to support Linux newcomers with configuration and hardware issues. See our website for the next online meeting.",
+    "inLanguage": "en",
+    "url": "https://www.slacc.org",
+    "streetAddress": "P.O. Box 411302",
+    "postalCode": "63141",
+    "addressLocality": "St. Louis MO",
+    "addressRegion": "Missouri",
+    "addressCountry": "US",
+    "latitude": 38.752499,
+    "longitude": 90.373611,
+    "email": "slacc@sluug.org\?Subject=SLACC_Configuration_Hardware_Workshop",
+    "online": "https://www.slacc.org/next.txt",
+    "estimateCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-09-05T14:00:00+02:00",
     "endDate": "2025-09-05T17:00:00+02:00",
