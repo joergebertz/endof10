@@ -126,8 +126,8 @@ Campaign hashtags are:
  
 ### Is the campaign active on social media besides the Fediverse?
 
-Campaign activity is centered on the Fediverse. The reasons for this are twofold: there are no restrictions on who can access our posts and the software is aligned with the goals of the campaign. We are also happy if contributors share our campaign posts on their favorite platforms. We only ask that you include a link to the original post and make it clear that our [Mastodon account](https://floss.social/@endof10) is the place to go for official updates. Additionally, many [End Of 10 supporters](https://endof10.org/#supporters) are active on a wide range of social media channels. We encourage contributors to follow them and boost their posts as well.
+Campaign activity is centered on the Fediverse. The reasons for this are twofold: there are no restrictions on who can access our posts, and the software is aligned with the goals of the campaign. We are happy if contributors share our posts on their favorite platforms. We only ask that you include a link to the original post and make it clear that our [Mastodon account](https://floss.social/@endof10) is the place to go for official updates. Additionally, many [End Of 10 supporters](https://endof10.org/#supporters) are active on a wide range of social media channels. We encourage contributors to follow them and boost their posts as well.
 
 ### So how do you do outreach to new users?
 
-Contributors to the campaign have been doing both local promotion of their events as well as outreach to news organizations, magazines, radio stations, podcasts, and other organizations with national and international reach. Check out [our collection](https://endof10.org/media) of media featuring the End Of 10 campaign. If anything is missing, let us know.
+Contributors to the campaign have been doing both local promotion of their events as well as outreach to news organizations, magazines, radio stations, podcasts, and other organizations with national and international reach. Check out our collection of [media featuring the End Of 10 campaign](https://endof10.org/media). If anything is missing, let us know.
