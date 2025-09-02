@@ -2668,6 +2668,22 @@
     "estimatedCost": "Gratuit. Pour éventuellement adhérer et accéder aux services en ligne, voir site web."
   },
   {
+    "name": "Soluxiom - Jean-François Duprat",
+    "description": "Assistance informatique à domicile",
+    "url": "https://soluxiom.fr/",
+    "streetAddress": "6 rue du domaine de Montgaillard",
+    "postalCode": "33170",
+    "addressLocality": "Gradignan",
+    "addressRegion": "Gironde",
+    "addressCountry": "FR",
+    "latitude": 44.766603,
+    "longitude": -0.628278,
+    "email": "jf.duprat@soluxiom.fr",
+    "telephone": "+33661785390",
+    "openingHours": "Mo-Fr 09:00-19:00",
+    "estimatedCost": "45€+"
+  },
+  {
     "name": "Graoulug",
     "url": "https://graoulug.org",
     "streetAddress": "60 rue des Allemands",
