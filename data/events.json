@@ -2504,7 +2504,7 @@
     "name": "St. Louis Unix Users Group -- SLACC Configuration Hardware Workshop (Online)",
     "startDate": "2025-09-04T18:00:00-05:00",
     "endDate": "2025-09-04T18:00:00-05:00",
-    "description": "The St. Louis Area Computer Club is a special interest group of the St. Louis Unix Users Group that meets remotely the first Thursday of each month to support Linux newcomers with configuration and hardware issues. See our website for the next online meeting.",
+    "description": "The St. Louis Area Computer Club is a special interest group of the St. Louis Unix Users Group that meets remotely the first Thursday of each month to support Linux newcomers with configuration and hardware issues. See our website for the next online meeting. Please add Subject 'SLACC_Configuration_Hardware_Workshop' for email contact.",
     "inLanguage": "en",
     "url": "https://www.slacc.org",
     "streetAddress": "P.O. Box 411302",
@@ -2514,7 +2514,7 @@
     "addressCountry": "US",
     "latitude": 38.752499,
     "longitude": 90.373611,
-    "email": "slacc@sluug.org\?Subject=SLACC_Configuration_Hardware_Workshop",
+    "email": "slacc@sluug.org",
     "online": "https://www.slacc.org/next.txt",
     "estimateCost": "Free",
     "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode"
