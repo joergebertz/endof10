@@ -3235,6 +3235,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name":"Infonachmittag zum Supportende von Windows 10",
+    "startDate":"2025-09-26T14:00:00+02:00",
+    "endDate":"2025-09-26T16:00:00+02:00",
+    "description":"Welche Optionen gibt es? Win10 weiternutzen? Neues Gerät anschaffen wegen Windows 11? Eigenen PC sicher weiternutzen?",
+    "inLanguage":"de",
+    "url":"https://www.repaircafe-hilpoltstein.de/workshops-und-kurse",
+    "streetAddress":"Patersholzer Weg 19",
+    "postalCode":"91161",
+    "addressLocality":"Hilpoltstein",
+    "addressRegion":"Mittelfranken",
+    "addressCountry":"DE",
+    "latitude":49.18444,
+    "longitude":11.19889,
+    "email":"linux-hip@repaircafe-hilpoltstein.de",
+    "estimatedCost":"Kostenlos. Freiwillige Spenden.",
+    "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux Probier- und Installationsworkshop in Uelzen",
     "startDate": "2025-09-26T17:00:00+02:00",
     "endDate": "2025-09-27T14:00:00+02:00",
