@@ -2486,6 +2486,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "LALIS",
+    "description": "Lyon Association Libre Informatique Solidaire",
+    "url": "https://lalis.fr/",
+    "streetAddress": "7 Place Louis Chazette",
+    "postalCode": "69001",
+    "addressLocality": "Lyon",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.7731248,
+    "longitude": 4.8374835,
+    "email": "contact@lalis.fr",
+    "openingHours": "Sur rendez-vous",
+    "estimatedCost": "Prix libre et conscient"
+  },
+  {
     "name": "Linux07",
     "description": "Association locale en Ardèche du Nord autour de GNU/Linux, des logiciels libres et des standards ouverts",
     "url": "https://blog.linux07.fr/",
