@@ -2501,6 +2501,19 @@
     "estimatedCost": "Prix libre et conscient"
   },
   {
+    "name": "ALDIL",
+    "description": "Association Lyonnaise pour le Développement de l'Informatique Libre",
+    "url": "https://aldil.org/",
+    "addressLocality": "Métropole de Lyon",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.75784,
+    "longitude": 4.83512,
+    "email": "aldil@aldil.org",
+    "openingHours": "Voir notre agenda",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux07",
     "description": "Association locale en Ardèche du Nord autour de GNU/Linux, des logiciels libres et des standards ouverts",
     "url": "https://blog.linux07.fr/",
