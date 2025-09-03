@@ -2828,6 +2828,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Réunion mensuelle du Repair Café Wavre, 2ième samedi du mois 14:00 à 17:00",
+    "startDate": "2025-09-13T14:00:00+02:00",
+    "endDate": "2025-09-13T17:00:00+02:00",
+    "description": "Analyse de votre situation et aide à l'installation",
+    "inLanguage": "fr",
+    "url": "https://repairtogether.be/group/repair-cafe-de-wavre/",
+    "streetAddress": "rue des Fontaines 41",
+    "postalCode": "1300",
+    "addressLocality": "Wavre",
+    "addressRegion": "Wallonie",
+    "addressCountry": "BE",
+    "latitude": 50.714203,
+    "longitude": 4.608710,
+    "email": "repaircafewavre@gmail.com",
+    "telephone": "+3210842176",
+    "estimatedCost": "free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Tschüss Windows, hallo Linux!",
     "startDate": "2025-09-13T15:00:00+02:00",
     "endDate": "2025-09-13T19:00:00+02:00",
