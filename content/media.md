@@ -59,6 +59,7 @@ Learn more about the campaign in these articles, blog posts, radio programs, pod
 
 ## End Of 10 in Radio & Podcasts
 
+- Nicht der Weisheit letzter Schluß (2025-09-02): [Linux statt Windows: "Alte" PCs nachhaltig weiternutzen](https://tube.tchncs.de/w/fUBTTC1Jbzph9CLMvEqR9a)
 - Linux Lads (2025-08-25): [Episode 148: The End of 10 Is Nigh](https://linuxlads.com/episodes/148/)
 - Deutschlandfunk (2025-08-21): [Unabhängig von Big Tech – Alternative Apps, eMail- und andere IT-Dienste](https://www.deutschlandfunk.de/unabhaengig-von-big-tech-alternative-apps-email-und-andere-it-dienste-100.html)
 - FLOSS Weekly (2025-07-09): [Episode 840: End-of-10; Not Just Some Guy In A Van](https://hackaday.com/2025/07/09/floss-weekly-episode-840-end-of-10-not-just-some-guy-in-a-van/)
