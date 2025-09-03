@@ -329,6 +329,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Repair Cafe Wavre",
+    "description": "Repair Café Wavre est un groupe au sein de Repair Together, une association sociale et solidaire, qui a pour objectif de mutualiser les moyens nécessaires à la création, au développement et au maintien des Repair Cafés de Belgique, à Bruxelles et en Wallonie.",
+    "url": "https://repairtogether.be/group/repair-cafe-de-wavre/",
+    "streetAddress": "rue des Fontaines 41",
+    "postalCode": "1300",
+    "addressLocality": "Wavre",
+    "addressRegion": "Wallonie",
+    "addressCountry": "BE",
+    "latitude": 50.714203,
+    "longitude": 4.608710,
+    "email": "repaircafewavre@gmail.com",
+    "telephone": "+3210842176",
+    "openingHours": "2ième samedi 14:00-17:00",
+    "estimatedCost": "free"
+  },
+  {
     "name": "Linux @ Kortrijk",
     "url": "https://linux-at-kortrijk.be/events",
     "streetAddress": "Leiestraat 30",
