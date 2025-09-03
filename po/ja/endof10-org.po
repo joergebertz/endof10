@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-08-18 02:02+0000\n"
+"POT-Creation-Date: 2025-09-03 02:08+0000\n"
 "PO-Revision-Date: 2025-06-04 18:47+0900\n"
 "Last-Translator: Lemon73 <Lemonade.Flash.1164@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -222,10 +222,17 @@ msgstr ""
 "で作成することもできます。"
 
 #: content/contribute.md:24
+msgid ""
+"See the [FAQ](https://endof10.org/faq#i-like-to-help-people-install-linux-"
+"but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
+"organizations, not individuals."
+msgstr ""
+
+#: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
 msgstr "キャンペーンに参加するにはどうすればいいですか？"
 
-#: content/contribute.md:26
+#: content/contribute.md:28
 msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
@@ -233,56 +240,73 @@ msgstr ""
 "参加方法はたくさんあります！ぜひご連絡ください。皆様の取り組みと私たちの取り"
 "組みを連携させていきます。"
 
-#: content/contribute.md:28
-msgid ""
-"Put repair cafes and independent computer shops offering Linux support in "
-"touch with us"
-msgstr ""
-"Linux のサポートを提供するリペアカフェや独立系コンピュータショップを私たちに"
-"紹介してください"
-
-#: content/contribute.md:29
-msgid "Organize an installation event and let us know about it"
-msgstr "インスタレーションイベントを企画して私たちに知らせてください"
-
 #: content/contribute.md:30
-msgid "Design materials for new users such as guides, promotional flyers, etc."
-msgstr "ガイドや販促チラシなど、新規ユーザー向けの資料をデザインします。"
+msgid ""
+"Contact repair cafes and independent computer shops [offering Linux support]"
+"(https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-"
+"as-an-individual) and put them in touch with us"
+msgstr ""
 
 #: content/contribute.md:31
 msgid ""
-"Distribute materials in cafes, shops, universities, schools in your area"
-msgstr "地域のカフェ、ショップ、大学、学校で資料を配布する"
+"[Organize an installation event](https://endof10.org/faq#how-do-i-organize-"
+"an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-"
+"organize-a-repair-cafe?) and let us know about it"
+msgstr ""
 
 #: content/contribute.md:32
-msgid "Boost the campaign's online presence by sharing our social media posts"
+msgid ""
+"Design materials for new users such as guides, [promotional materials]"
+"(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
+"advertising-the-end-of-10-campaign), etc."
 msgstr ""
-"ソーシャルメディアの投稿を共有してキャンペーンのオンラインプレゼンスを高めま"
-"しょう"
 
 #: content/contribute.md:33
-msgid "Translate the website (more below), campaign materials, etc."
-msgstr "ウェブサイト (詳細は下記参照)、キャンペーン資料などを翻訳します。"
+msgid ""
+"[Distribute materials](https://endof10.org/faq#can-i-still-help-if-i-do-not-"
+"have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, "
+"universities, schools in your area"
+msgstr ""
 
 #: content/contribute.md:34
 msgid ""
-"Volunteer with FOSS communities participating in the campaign (improving "
-"documentation, software debugging, design)"
+"Boost the campaign's online presence by sharing [our social media](https://"
+"endof10.org/faq#is-the-campaign-active-on-social-media) posts on your "
+"preferred platforms"
+msgstr ""
+
+#: content/contribute.md:35
+#, fuzzy
+#| msgid "Translate the website (more below), campaign materials, etc."
+msgid "Translate the website (more below), promotional materials, etc."
+msgstr "ウェブサイト (詳細は下記参照)、キャンペーン資料などを翻訳します。"
+
+#: content/contribute.md:36
+#, fuzzy
+#| msgid ""
+#| "Volunteer with FOSS communities participating in the campaign (improving "
+#| "documentation, software debugging, design)"
+msgid ""
+"Volunteer with [FOSS communities](https://endof10.org/#supporters) "
+"participating in the campaign (improving documentation, software debugging, "
+"design)"
 msgstr ""
 "キャンペーンに参加している FOSS コミュニティでボランティア活動を行う (ドキュ"
 "メント、ソフトウェアのデバッグ、設計の改善)"
 
-#: content/contribute.md:36
+#: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<あなたのアイデア\\>"
 
-#: content/contribute.md:38
-msgid "Which communication platforms does the End Of 10 campaign use?"
+#: content/contribute.md:40
+#, fuzzy
+#| msgid "Which communication platforms does the End Of 10 campaign use?"
+msgid "Which communication platforms do the End Of 10 campaign organizers use?"
 msgstr ""
 "End Of 10 キャンペーンではどのコミュニケーションプラットフォームを使用してい"
 "ますか？"
 
-#: content/contribute.md:40
+#: content/contribute.md:42
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
@@ -290,31 +314,31 @@ msgstr ""
 "以下の公開チャンネルのいずれかにメッセージをお送りください。自己紹介と、どの"
 "ように参加したいかをお知らせください。"
 
-#: content/contribute.md:43
+#: content/contribute.md:45
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
 msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
 
-#: content/contribute.md:44
+#: content/contribute.md:46
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgstr "メーリングリスト: https://lists.posteo.de/listinfo/endof10"
 
-#: content/contribute.md:46
-msgid "Is the campaign active on social media?"
-msgstr "キャンペーンはソーシャルメディア上でも実施されていますか？"
-
 #: content/contribute.md:48
 msgid ""
-"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
-"https://floss.social/@endof10"
+"You can also find us on the Fediverse. Campaign hashtags are #EndOf10 and "
+"#EO10Challenges."
 msgstr ""
-"私たちは Fediverse に参加しています！ Mastodon アカウントをフォローして、投稿"
-"をブーストしてください: https://floss.social/@endof10"
 
 #: content/contribute.md:50
+#, fuzzy
+#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
+msgid "Mastodon: https://floss.social/@endof10"
+msgstr "メーリングリスト: https://lists.posteo.de/listinfo/endof10"
+
+#: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
 msgstr "endof10.org ウェブサイトの翻訳に協力するにはどうすればいいでしょうか？"
 
-#: content/contribute.md:52
+#: content/contribute.md:54
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
@@ -322,102 +346,16 @@ msgstr ""
 "このウェブサイトは KDE によってホストされており、KDE のすべてのウェブサイトで"
 "使用されている翻訳ワークフローに従っています。"
 
-#: content/contribute.md:55
+#: content/contribute.md:57
 msgid "Find your language team: https://l10n.kde.org/."
 msgstr "あなたの言語のチームを見つけてください: https://l10n.kde.org/"
 
-#: content/contribute.md:58
+#: content/contribute.md:60
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr ""
 "プロセスについてこちらをご覧ください: https://community.kde.org/Get_Involved/"
 "translation"
-
-#: content/contribute.md:61
-msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr "End Of 10 キャンペーンを宣伝するチラシやポスターはすでにお持ちですか？"
-
-#: content/contribute.md:63
-msgid "You can find a leaflet in various languages here:"
-msgstr "さまざまな言語のリーフレットは、こちらからご覧いただけます。"
-
-#: content/contribute.md:65
-msgid ""
-"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
-msgstr ""
-"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
-
-#: content/contribute.md:67
-msgid "We are working on posters. Check here again soon."
-msgstr "ポスターの制作に取り組んでいます。またここを確認してください。"
-
-#: content/contribute.md:69
-msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
-msgstr ""
-"\\<お気に入りのディストリビューション\\> がウェブサイトで宣伝されないのはなぜ"
-"ですか？"
-
-#: content/contribute.md:71
-msgid ""
-"The End Of 10 website and outreach are intentionally distro-agnostic. The "
-"goal is to speak as a big FOSS family. We want the campaign and activities "
-"to represent all of our communities."
-msgstr ""
-"End Of 10 のウェブサイトとアウトリーチは、意図的にディストリビューションに依"
-"存しません。我々の目標は、大きな FOSS ファミリーとして発言することです。私た"
-"ちはキャンペーンと活動を私たちのコミュニティすべてを代表するために。"
-
-#: content/contribute.md:73
-msgid ""
-"Does distro-agnostic mean FOSS communities cannot promote their own work?"
-msgstr ""
-"ディストリビューションに依存しないということは、FOSS コミュニティが自らの作品"
-"を宣伝できないということですか？"
-
-#: content/contribute.md:75
-msgid ""
-"Individual FOSS communities are welcome to promote their own work in the "
-"context of the campaign, with two caveats: (i) it must be clear you are "
-"speaking for your community and not the campaign, and (ii) you must not "
-"speak negatively about the work of other communities."
-msgstr ""
-"個々の FOSS コミュニティは、それぞれの活動をキャンペーンの文脈で自由に宣伝し"
-"て構いませんが、以下の2点には注意が必要です: (i) あなたが話しているのはあくま"
-"で自分のコミュニティの立場であり、キャンペーン全体を代表しているわけではない"
-"ことを明確に示すこと。(ii) 他のコミュニティの活動を否定的に扱わないこと。この"
-"ルールは、お互いの尊重と協力を保ちながら、FOSS の多様な取り組みを支援するため"
-"に設けられています。"
-
-#: content/contribute.md:77
-msgid ""
-"For example, one of the planned activities is a \"Lists of 10\" social media "
-"campaign with the hashtag `#EndOf10`. In this context:"
-msgstr ""
-"例えば、計画されている活動のひとつに、`#EndOf10` というハッシュタグを使った"
-"「10のリスト」ソーシャルメディアキャンペーンがあります。この文脈では:"
-
-#: content/contribute.md:79
-msgid ""
-"The official End Of 10 social media account remains as neutral as possible "
-"(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
-"distro."
-msgstr ""
-"公式の「End Of 10」ソーシャルメディアアカウントは、できるだけ中立的な立場を保"
-"ちます (例えば、「Linux に乗り換える10の理由」といった内容などです)。特定の"
-"ディストリビューション (Linux の種類) を推奨することはありません。"
-
-#: content/contribute.md:80
-msgid ""
-"Your community does outreach on social media with a \"10 reasons to switch "
-"to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
-"you promote your own work. However, it would be unacceptable to speak "
-"negatively about any other FOSS community's work."
-msgstr ""
-"あなたのコミュニティがソーシャルメディアで「\\<YOUR PROJECT\\>に乗り換える10"
-"の理由」という形で #EndOf10 ハッシュタグを使って情報発信するのは歓迎されま"
-"す。そのリストの中で自分たちのプロジェクトの良さをアピールするのは問題ありま"
-"せん。ただし、他の FOSS コミュニティの活動やプロジェクトを否定的に語ることは"
-"許されません。"
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -1115,3 +1053,116 @@ msgstr "新鮮で 新しい<br>ソフトウェア"
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
 msgstr "あなたの古い<br>コンピューター"
+
+#~ msgid ""
+#~ "Put repair cafes and independent computer shops offering Linux support in "
+#~ "touch with us"
+#~ msgstr ""
+#~ "Linux のサポートを提供するリペアカフェや独立系コンピュータショップを私たち"
+#~ "に紹介してください"
+
+#~ msgid "Organize an installation event and let us know about it"
+#~ msgstr "インスタレーションイベントを企画して私たちに知らせてください"
+
+#~ msgid ""
+#~ "Design materials for new users such as guides, promotional flyers, etc."
+#~ msgstr "ガイドや販促チラシなど、新規ユーザー向けの資料をデザインします。"
+
+#~ msgid ""
+#~ "Distribute materials in cafes, shops, universities, schools in your area"
+#~ msgstr "地域のカフェ、ショップ、大学、学校で資料を配布する"
+
+#~ msgid ""
+#~ "Boost the campaign's online presence by sharing our social media posts"
+#~ msgstr ""
+#~ "ソーシャルメディアの投稿を共有してキャンペーンのオンラインプレゼンスを高め"
+#~ "ましょう"
+
+#~ msgid "Is the campaign active on social media?"
+#~ msgstr "キャンペーンはソーシャルメディア上でも実施されていますか？"
+
+#~ msgid ""
+#~ "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+#~ "https://floss.social/@endof10"
+#~ msgstr ""
+#~ "私たちは Fediverse に参加しています！ Mastodon アカウントをフォローして、"
+#~ "投稿をブーストしてください: https://floss.social/@endof10"
+
+#~ msgid ""
+#~ "Do you already have a flyer/poster advertising the End Of 10 campaign?"
+#~ msgstr ""
+#~ "End Of 10 キャンペーンを宣伝するチラシやポスターはすでにお持ちですか？"
+
+#~ msgid "You can find a leaflet in various languages here:"
+#~ msgstr "さまざまな言語のリーフレットは、こちらからご覧いただけます。"
+
+#~ msgid ""
+#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
+#~ "leaflets"
+#~ msgstr ""
+#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
+#~ "leaflets"
+
+#~ msgid "We are working on posters. Check here again soon."
+#~ msgstr "ポスターの制作に取り組んでいます。またここを確認してください。"
+
+#~ msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
+#~ msgstr ""
+#~ "\\<お気に入りのディストリビューション\\> がウェブサイトで宣伝されないのは"
+#~ "なぜですか？"
+
+#~ msgid ""
+#~ "The End Of 10 website and outreach are intentionally distro-agnostic. The "
+#~ "goal is to speak as a big FOSS family. We want the campaign and "
+#~ "activities to represent all of our communities."
+#~ msgstr ""
+#~ "End Of 10 のウェブサイトとアウトリーチは、意図的にディストリビューションに"
+#~ "依存しません。我々の目標は、大きな FOSS ファミリーとして発言することです。"
+#~ "私たちはキャンペーンと活動を私たちのコミュニティすべてを代表するために。"
+
+#~ msgid ""
+#~ "Does distro-agnostic mean FOSS communities cannot promote their own work?"
+#~ msgstr ""
+#~ "ディストリビューションに依存しないということは、FOSS コミュニティが自らの"
+#~ "作品を宣伝できないということですか？"
+
+#~ msgid ""
+#~ "Individual FOSS communities are welcome to promote their own work in the "
+#~ "context of the campaign, with two caveats: (i) it must be clear you are "
+#~ "speaking for your community and not the campaign, and (ii) you must not "
+#~ "speak negatively about the work of other communities."
+#~ msgstr ""
+#~ "個々の FOSS コミュニティは、それぞれの活動をキャンペーンの文脈で自由に宣伝"
+#~ "して構いませんが、以下の2点には注意が必要です: (i) あなたが話しているのは"
+#~ "あくまで自分のコミュニティの立場であり、キャンペーン全体を代表しているわけ"
+#~ "ではないことを明確に示すこと。(ii) 他のコミュニティの活動を否定的に扱わな"
+#~ "いこと。このルールは、お互いの尊重と協力を保ちながら、FOSS の多様な取り組"
+#~ "みを支援するために設けられています。"
+
+#~ msgid ""
+#~ "For example, one of the planned activities is a \"Lists of 10\" social "
+#~ "media campaign with the hashtag `#EndOf10`. In this context:"
+#~ msgstr ""
+#~ "例えば、計画されている活動のひとつに、`#EndOf10` というハッシュタグを使っ"
+#~ "た「10のリスト」ソーシャルメディアキャンペーンがあります。この文脈では:"
+
+#~ msgid ""
+#~ "The official End Of 10 social media account remains as neutral as "
+#~ "possible (e.g., \"10 reasons to switch to Linux\") and does not promote "
+#~ "any specific distro."
+#~ msgstr ""
+#~ "公式の「End Of 10」ソーシャルメディアアカウントは、できるだけ中立的な立場"
+#~ "を保ちます (例えば、「Linux に乗り換える10の理由」といった内容などです)。"
+#~ "特定のディストリビューション (Linux の種類) を推奨することはありません。"
+
+#~ msgid ""
+#~ "Your community does outreach on social media with a \"10 reasons to "
+#~ "switch to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list "
+#~ "of reasons you promote your own work. However, it would be unacceptable "
+#~ "to speak negatively about any other FOSS community's work."
+#~ msgstr ""
+#~ "あなたのコミュニティがソーシャルメディアで「\\<YOUR PROJECT\\>に乗り換える"
+#~ "10の理由」という形で #EndOf10 ハッシュタグを使って情報発信するのは歓迎され"
+#~ "ます。そのリストの中で自分たちのプロジェクトの良さをアピールするのは問題あ"
+#~ "りません。ただし、他の FOSS コミュニティの活動やプロジェクトを否定的に語る"
+#~ "ことは許されません。"

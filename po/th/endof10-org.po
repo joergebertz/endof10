@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-08-18 02:02+0000\n"
+"POT-Creation-Date: 2025-09-03 02:08+0000\n"
 "PO-Revision-Date: 2025-05-30 19:06+0700\n"
 "Last-Translator: Pongsakorn S. <kde@xerusion.me>\n"
 "Language-Team: Thai\n"
@@ -207,181 +207,132 @@ msgstr ""
 "websites/endof10-org/-/tree/master/data) ด้วยตนเองได้ที่ที่เก็บของเว็บไซต์ End Of 10"
 
 #: content/contribute.md:24
+msgid ""
+"See the [FAQ](https://endof10.org/faq#i-like-to-help-people-install-linux-"
+"but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
+"organizations, not individuals."
+msgstr ""
+
+#: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
 msgstr "ฉันจะมีส่วนร่วมกับแคมเปญได้อย่างไร?"
 
-#: content/contribute.md:26
+#: content/contribute.md:28
 msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
 msgstr "มีหลายวิธีที่จะมีส่วนร่วม ติดต่อเราเพื่อให้เราสามารถประสานงาน ระหว่างคุณกับเราได้"
 
-#: content/contribute.md:28
-msgid ""
-"Put repair cafes and independent computer shops offering Linux support in "
-"touch with us"
-msgstr "ให้ร้านซ่อมและร้านคอมพิวเตอร์อิสระที่ให้บริการสนับสนุน Linux ติดต่อเรา"
-
-#: content/contribute.md:29
-msgid "Organize an installation event and let us know about it"
-msgstr "จัดงานติดตั้งและแจ้งให้เราทราบ"
-
 #: content/contribute.md:30
-msgid "Design materials for new users such as guides, promotional flyers, etc."
-msgstr "ออกแบบสื่อต่างๆ สำหรับผู้ใช้ใหม่ เช่น คู่มือ แผ่นพับส่งเสริมการขาย ฯลฯ"
+msgid ""
+"Contact repair cafes and independent computer shops [offering Linux support]"
+"(https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-"
+"as-an-individual) and put them in touch with us"
+msgstr ""
 
 #: content/contribute.md:31
 msgid ""
-"Distribute materials in cafes, shops, universities, schools in your area"
-msgstr "กระจายวัสดุในร้านกาแฟ ร้านค้า มหาวิทยาลัย โรงเรียน ในพื้นที่ของคุณ"
+"[Organize an installation event](https://endof10.org/faq#how-do-i-organize-"
+"an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-"
+"organize-a-repair-cafe?) and let us know about it"
+msgstr ""
 
 #: content/contribute.md:32
-msgid "Boost the campaign's online presence by sharing our social media posts"
-msgstr "เพิ่มการปรากฏของแคมเปญออนไลน์ด้วยการแบ่งปันโพสต์บนโซเชียลมีเดียของเรา"
+msgid ""
+"Design materials for new users such as guides, [promotional materials]"
+"(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
+"advertising-the-end-of-10-campaign), etc."
+msgstr ""
 
 #: content/contribute.md:33
-msgid "Translate the website (more below), campaign materials, etc."
-msgstr "แปลเว็บไซต์ (เพิ่มเติมด้านล่าง) สื่อแคมเปญ ฯลฯ"
+msgid ""
+"[Distribute materials](https://endof10.org/faq#can-i-still-help-if-i-do-not-"
+"have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, "
+"universities, schools in your area"
+msgstr ""
 
 #: content/contribute.md:34
 msgid ""
-"Volunteer with FOSS communities participating in the campaign (improving "
-"documentation, software debugging, design)"
+"Boost the campaign's online presence by sharing [our social media](https://"
+"endof10.org/faq#is-the-campaign-active-on-social-media) posts on your "
+"preferred platforms"
+msgstr ""
+
+#: content/contribute.md:35
+#, fuzzy
+#| msgid "Translate the website (more below), campaign materials, etc."
+msgid "Translate the website (more below), promotional materials, etc."
+msgstr "แปลเว็บไซต์ (เพิ่มเติมด้านล่าง) สื่อแคมเปญ ฯลฯ"
+
+#: content/contribute.md:36
+#, fuzzy
+#| msgid ""
+#| "Volunteer with FOSS communities participating in the campaign (improving "
+#| "documentation, software debugging, design)"
+msgid ""
+"Volunteer with [FOSS communities](https://endof10.org/#supporters) "
+"participating in the campaign (improving documentation, software debugging, "
+"design)"
 msgstr ""
 "อาสาสมัครกับชุมชน FOSS ที่เข้าร่วมในแคมเปญ (ปรับปรุงเอกสาร แก้ไขข้อผิดพลาดของซอฟต์แวร์ "
 "ออกแบบ)"
 
-#: content/contribute.md:36
+#: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<ความคิดของคุณ\\>"
 
-#: content/contribute.md:38
-msgid "Which communication platforms does the End Of 10 campaign use?"
+#: content/contribute.md:40
+#, fuzzy
+#| msgid "Which communication platforms does the End Of 10 campaign use?"
+msgid "Which communication platforms do the End Of 10 campaign organizers use?"
 msgstr "แคมเปญ End Of 10 ใช้แพลตฟอร์มการสื่อสารใดบ้าง?"
 
-#: content/contribute.md:40
+#: content/contribute.md:42
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
 msgstr ""
 "เขียนถึงเราในช่องทางสาธารณะเหล่านี้ แนะนำตัว และแจ้งให้เราทราบว่าคุณต้องการมีส่วนร่วมอย่างไร:"
 
-#: content/contribute.md:43
+#: content/contribute.md:45
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
 msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
 
-#: content/contribute.md:44
+#: content/contribute.md:46
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgstr "Mailing list: https://lists.posteo.de/listinfo/endof10"
 
-#: content/contribute.md:46
-msgid "Is the campaign active on social media?"
-msgstr "มีแคมเปญผ่านโซเชียลมีเดียแล้วหรือยัง?"
-
 #: content/contribute.md:48
 msgid ""
-"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
-"https://floss.social/@endof10"
+"You can also find us on the Fediverse. Campaign hashtags are #EndOf10 and "
+"#EO10Challenges."
 msgstr ""
-"เราอยู่ใน Fediverse! ติดตามบัญชี Mastodon ของเราและโปรโมตโพสต์ของเรา:https://floss."
-"social/@endof10"
 
 #: content/contribute.md:50
+#, fuzzy
+#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
+msgid "Mastodon: https://floss.social/@endof10"
+msgstr "Mailing list: https://lists.posteo.de/listinfo/endof10"
+
+#: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
 msgstr "ฉันสามารถช่วยแปลเว็บไซต์ endof10.org ได้อย่างไร?"
 
-#: content/contribute.md:52
+#: content/contribute.md:54
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
 msgstr "เว็บไซต์นี้โฮสต์โดย KDE และปฏิบัติตามเวิร์กโฟลว์การแปลที่ใช้สำหรับ เว็บไซต์ทั้งหมดของ KDE"
 
-#: content/contribute.md:55
+#: content/contribute.md:57
 msgid "Find your language team: https://l10n.kde.org/."
 msgstr "ค้นหาทีมภาษาของคุณ: https://l10n.kde.org/"
 
-#: content/contribute.md:58
+#: content/contribute.md:60
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr ""
 "เรียนรู้เกี่ยวกับกระบวนการ: https://community.kde.org/Get_Involved/translation"
-
-#: content/contribute.md:61
-msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr "คุณมีแผ่นพับ/โปสเตอร์โฆษณาแคมเปญ End Of 10 แล้วหรือยัง?"
-
-#: content/contribute.md:63
-msgid "You can find a leaflet in various languages here:"
-msgstr "คุณสามารถหาแผ่นพับในหลายภาษาได้ที่นี่:"
-
-#: content/contribute.md:65
-msgid ""
-"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
-msgstr ""
-"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
-
-#: content/contribute.md:67
-msgid "We are working on posters. Check here again soon."
-msgstr "เรากำลังทำโปสเตอร์ โปรดกลับมาตรวจสอบอีกครั้งเร็วๆ นี้"
-
-#: content/contribute.md:69
-msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
-msgstr "ทำไม \\<แทรก ดิสโตร ที่ชื่นชอบ\\> ถึงไม่ได้รับการโปรโมตบนเว็บไซต์?"
-
-#: content/contribute.md:71
-msgid ""
-"The End Of 10 website and outreach are intentionally distro-agnostic. The "
-"goal is to speak as a big FOSS family. We want the campaign and activities "
-"to represent all of our communities."
-msgstr ""
-"เว็บไซต์และช่องทางการติดต่อของ The End Of 10 นั้นตั้งใจให้มีความเป็นกลางต่อดิสโตร "
-"เป้าหมายคือการพูดในฐานะครอบครัวใหญ่ของ FOSS เราต้องการให้แคมเปญและกิจกรรมต่างๆ "
-"เหล่านี้เป็นตัวแทนของชุมชนทั้งหมดของเรา"
-
-#: content/contribute.md:73
-msgid ""
-"Does distro-agnostic mean FOSS communities cannot promote their own work?"
-msgstr ""
-"ความเป็นกลางต่อดิสโตรหมายความว่าชุมชน FOSS ไม่สามารถโปรโมตผลงานของตนเองได้หรือไม่?"
-
-#: content/contribute.md:75
-msgid ""
-"Individual FOSS communities are welcome to promote their own work in the "
-"context of the campaign, with two caveats: (i) it must be clear you are "
-"speaking for your community and not the campaign, and (ii) you must not "
-"speak negatively about the work of other communities."
-msgstr ""
-"ชุมชน FOSS แต่ละแห่งสามารถโปรโมตผลงานของตนเองในบริบทของแคมเปญได้ "
-"โดยมีเงื่อนไขสองประการคือ (i) ต้องชัดเจนว่าคุณกำลังพูดในนามชุมชนของคุณ "
-"ไม่ใช่ในนามของแคมเปญ และ (ii) คุณต้องไม่พูดใ นเชิงลบเกี่ยวกับผลงานของชุมชนอื่น"
-
-#: content/contribute.md:77
-msgid ""
-"For example, one of the planned activities is a \"Lists of 10\" social media "
-"campaign with the hashtag `#EndOf10`. In this context:"
-msgstr ""
-"ตัวอย่างเช่น หนึ่งในกิจกรรมที่วางแผนไว้คือแคมเปญโซเชียลมีเดีย \"Lists of 10\" ที่มีแฮชแท็ก "
-"`#EndOf10` ในบริบทนี้:"
-
-#: content/contribute.md:79
-msgid ""
-"The official End Of 10 social media account remains as neutral as possible "
-"(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
-"distro."
-msgstr ""
-"บัญชีโซเชียลมีเดียอย่างเป็นทางการของ End Of 10 ยังคงเป็นกลางมากที่สุดเท่าที่จะเป็นไปได้(เช่น "
-"\"10 เหตุผลที่ควรเปลี่ยนมาใช้ Linux\") และไม่ได้ส่งเสริมดิสโตรใด ๆ เป็นพิเศษ"
-
-#: content/contribute.md:80
-msgid ""
-"Your community does outreach on social media with a \"10 reasons to switch "
-"to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
-"you promote your own work. However, it would be unacceptable to speak "
-"negatively about any other FOSS community's work."
-msgstr ""
-"ชุมชนของคุณเข้าถึงผู้คนผ่านโซเชียลมีเดียด้วย \"10 เหตุผลที่ควรเปลี่ยนไปใช้ \\<โครงการของคุณ\\>"
-"\" พร้อมแฮชแท็ก `#EndOf10` ในรายการเหตุผล ที่คุณโปรโมตผลงานของคุณเอง อย่างไรก็ตาม "
-"การพูดในเชิงลบเกี่ยวกับผลงานของชุมชน FOSS อื่น ๆ ถือเป็นสิ่งที่ยอมรับไม่ได้"
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -1044,3 +995,103 @@ msgstr "ซอฟต์แวร์<br>ใหม่ล่าสุด"
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
 msgstr "คอมพิวเตอร์<vr>เก่าของคุณ"
+
+#~ msgid ""
+#~ "Put repair cafes and independent computer shops offering Linux support in "
+#~ "touch with us"
+#~ msgstr "ให้ร้านซ่อมและร้านคอมพิวเตอร์อิสระที่ให้บริการสนับสนุน Linux ติดต่อเรา"
+
+#~ msgid "Organize an installation event and let us know about it"
+#~ msgstr "จัดงานติดตั้งและแจ้งให้เราทราบ"
+
+#~ msgid ""
+#~ "Design materials for new users such as guides, promotional flyers, etc."
+#~ msgstr "ออกแบบสื่อต่างๆ สำหรับผู้ใช้ใหม่ เช่น คู่มือ แผ่นพับส่งเสริมการขาย ฯลฯ"
+
+#~ msgid ""
+#~ "Distribute materials in cafes, shops, universities, schools in your area"
+#~ msgstr "กระจายวัสดุในร้านกาแฟ ร้านค้า มหาวิทยาลัย โรงเรียน ในพื้นที่ของคุณ"
+
+#~ msgid ""
+#~ "Boost the campaign's online presence by sharing our social media posts"
+#~ msgstr "เพิ่มการปรากฏของแคมเปญออนไลน์ด้วยการแบ่งปันโพสต์บนโซเชียลมีเดียของเรา"
+
+#~ msgid "Is the campaign active on social media?"
+#~ msgstr "มีแคมเปญผ่านโซเชียลมีเดียแล้วหรือยัง?"
+
+#~ msgid ""
+#~ "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+#~ "https://floss.social/@endof10"
+#~ msgstr ""
+#~ "เราอยู่ใน Fediverse! ติดตามบัญชี Mastodon ของเราและโปรโมตโพสต์ของเรา:https://"
+#~ "floss.social/@endof10"
+
+#~ msgid ""
+#~ "Do you already have a flyer/poster advertising the End Of 10 campaign?"
+#~ msgstr "คุณมีแผ่นพับ/โปสเตอร์โฆษณาแคมเปญ End Of 10 แล้วหรือยัง?"
+
+#~ msgid "You can find a leaflet in various languages here:"
+#~ msgstr "คุณสามารถหาแผ่นพับในหลายภาษาได้ที่นี่:"
+
+#~ msgid ""
+#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
+#~ "leaflets"
+#~ msgstr ""
+#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
+#~ "leaflets"
+
+#~ msgid "We are working on posters. Check here again soon."
+#~ msgstr "เรากำลังทำโปสเตอร์ โปรดกลับมาตรวจสอบอีกครั้งเร็วๆ นี้"
+
+#~ msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
+#~ msgstr "ทำไม \\<แทรก ดิสโตร ที่ชื่นชอบ\\> ถึงไม่ได้รับการโปรโมตบนเว็บไซต์?"
+
+#~ msgid ""
+#~ "The End Of 10 website and outreach are intentionally distro-agnostic. The "
+#~ "goal is to speak as a big FOSS family. We want the campaign and "
+#~ "activities to represent all of our communities."
+#~ msgstr ""
+#~ "เว็บไซต์และช่องทางการติดต่อของ The End Of 10 นั้นตั้งใจให้มีความเป็นกลางต่อดิสโตร "
+#~ "เป้าหมายคือการพูดในฐานะครอบครัวใหญ่ของ FOSS เราต้องการให้แคมเปญและกิจกรรมต่างๆ "
+#~ "เหล่านี้เป็นตัวแทนของชุมชนทั้งหมดของเรา"
+
+#~ msgid ""
+#~ "Does distro-agnostic mean FOSS communities cannot promote their own work?"
+#~ msgstr ""
+#~ "ความเป็นกลางต่อดิสโตรหมายความว่าชุมชน FOSS ไม่สามารถโปรโมตผลงานของตนเองได้หรือไม่?"
+
+#~ msgid ""
+#~ "Individual FOSS communities are welcome to promote their own work in the "
+#~ "context of the campaign, with two caveats: (i) it must be clear you are "
+#~ "speaking for your community and not the campaign, and (ii) you must not "
+#~ "speak negatively about the work of other communities."
+#~ msgstr ""
+#~ "ชุมชน FOSS แต่ละแห่งสามารถโปรโมตผลงานของตนเองในบริบทของแคมเปญได้ "
+#~ "โดยมีเงื่อนไขสองประการคือ (i) ต้องชัดเจนว่าคุณกำลังพูดในนามชุมชนของคุณ "
+#~ "ไม่ใช่ในนามของแคมเปญ และ (ii) คุณต้องไม่พูดใ นเชิงลบเกี่ยวกับผลงานของชุมชนอื่น"
+
+#~ msgid ""
+#~ "For example, one of the planned activities is a \"Lists of 10\" social "
+#~ "media campaign with the hashtag `#EndOf10`. In this context:"
+#~ msgstr ""
+#~ "ตัวอย่างเช่น หนึ่งในกิจกรรมที่วางแผนไว้คือแคมเปญโซเชียลมีเดีย \"Lists of 10\" ที่มีแฮชแท็ก "
+#~ "`#EndOf10` ในบริบทนี้:"
+
+#~ msgid ""
+#~ "The official End Of 10 social media account remains as neutral as "
+#~ "possible (e.g., \"10 reasons to switch to Linux\") and does not promote "
+#~ "any specific distro."
+#~ msgstr ""
+#~ "บัญชีโซเชียลมีเดียอย่างเป็นทางการของ End Of 10 "
+#~ "ยังคงเป็นกลางมากที่สุดเท่าที่จะเป็นไปได้(เช่น \"10 เหตุผลที่ควรเปลี่ยนมาใช้ Linux\") "
+#~ "และไม่ได้ส่งเสริมดิสโตรใด ๆ เป็นพิเศษ"
+
+#~ msgid ""
+#~ "Your community does outreach on social media with a \"10 reasons to "
+#~ "switch to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list "
+#~ "of reasons you promote your own work. However, it would be unacceptable "
+#~ "to speak negatively about any other FOSS community's work."
+#~ msgstr ""
+#~ "ชุมชนของคุณเข้าถึงผู้คนผ่านโซเชียลมีเดียด้วย \"10 เหตุผลที่ควรเปลี่ยนไปใช้ \\<โครงการของคุณ"
+#~ "\\>\" พร้อมแฮชแท็ก `#EndOf10` ในรายการเหตุผล ที่คุณโปรโมตผลงานของคุณเอง "
+#~ "อย่างไรก็ตาม การพูดในเชิงลบเกี่ยวกับผลงานของชุมชน FOSS อื่น ๆ ถือเป็นสิ่งที่ยอมรับไม่ได้"

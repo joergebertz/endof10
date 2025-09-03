@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-08-18 02:02+0000\n"
+"POT-Creation-Date: 2025-09-03 02:08+0000\n"
 "PO-Revision-Date: 2025-04-22 23:17+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -248,10 +248,17 @@ msgstr ""
 "할 수도 있습니다."
 
 #: content/contribute.md:24
+msgid ""
+"See the [FAQ](https://endof10.org/faq#i-like-to-help-people-install-linux-"
+"but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
+"organizations, not individuals."
+msgstr ""
+
+#: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
 msgstr "캠페인에 참여하려면 어떻게 해야 하나요?"
 
-#: content/contribute.md:26
+#: content/contribute.md:28
 #, fuzzy
 #| msgid "Please contact us so we can coordinate your efforts with ours."
 msgid ""
@@ -259,69 +266,71 @@ msgid ""
 "efforts with ours."
 msgstr "관심이 있으시다면 저희와 조율을 위해서 연락해 주십시오."
 
-#: content/contribute.md:28
-#, fuzzy
-#| msgid ""
-#| "Add repair cafes and independent computer shops offering GNU/Linux to our "
-#| "website"
-msgid ""
-"Put repair cafes and independent computer shops offering Linux support in "
-"touch with us"
-msgstr ""
-"웹사이트에 GNU/리눅스 서비스를 제공하는 수리 카페와 독립 컴퓨터 수리점 정보 "
-"추가"
-
-#: content/contribute.md:29
-#, fuzzy
-#| msgid "Organize installation events"
-msgid "Organize an installation event and let us know about it"
-msgstr "설치 행사 개최"
-
 #: content/contribute.md:30
-#, fuzzy
-#| msgid ""
-#| "Design materials for new users like how-tos, promotional flyers, etc."
-msgid "Design materials for new users such as guides, promotional flyers, etc."
-msgstr "새로운 사용자를 위한 따라하기 안내, 광고 전단 등 참고 자료 제작"
+msgid ""
+"Contact repair cafes and independent computer shops [offering Linux support]"
+"(https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-"
+"as-an-individual) and put them in touch with us"
+msgstr ""
 
 #: content/contribute.md:31
-#, fuzzy
-#| msgid ""
-#| "Distribute materials in cafes, shops, universities, schools, and so on in "
-#| "your area"
 msgid ""
-"Distribute materials in cafes, shops, universities, schools in your area"
-msgstr "주변의 카페, 상점, 대학교 등에서 정보 알리기"
+"[Organize an installation event](https://endof10.org/faq#how-do-i-organize-"
+"an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-"
+"organize-a-repair-cafe?) and let us know about it"
+msgstr ""
 
 #: content/contribute.md:32
-msgid "Boost the campaign's online presence by sharing our social media posts"
+msgid ""
+"Design materials for new users such as guides, [promotional materials]"
+"(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
+"advertising-the-end-of-10-campaign), etc."
 msgstr ""
 
 #: content/contribute.md:33
-msgid "Translate the website (more below), campaign materials, etc."
+msgid ""
+"[Distribute materials](https://endof10.org/faq#can-i-still-help-if-i-do-not-"
+"have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, "
+"universities, schools in your area"
 msgstr ""
 
 #: content/contribute.md:34
 msgid ""
-"Volunteer with FOSS communities participating in the campaign (improving "
-"documentation, software debugging, design)"
+"Boost the campaign's online presence by sharing [our social media](https://"
+"endof10.org/faq#is-the-campaign-active-on-social-media) posts on your "
+"preferred platforms"
+msgstr ""
+
+#: content/contribute.md:35
+msgid "Translate the website (more below), promotional materials, etc."
+msgstr ""
+
+#: content/contribute.md:36
+#, fuzzy
+#| msgid ""
+#| "Volunteer with FOSS communities participating in the campaign (improving "
+#| "documentation, software debugging, design)"
+msgid ""
+"Volunteer with [FOSS communities](https://endof10.org/#supporters) "
+"participating in the campaign (improving documentation, software debugging, "
+"design)"
 msgstr ""
 "캠페인에 참여하는 FOSS 커뮤니티 돕기(문서화 개선, 소프트웨어 디버그, 디자인 "
 "등)"
 
-#: content/contribute.md:36
+#: content/contribute.md:38
 #, fuzzy
 #| msgid "Your ideas!"
 msgid "\\<your ideas\\>"
 msgstr "여러분의 아이디어!"
 
-#: content/contribute.md:38
+#: content/contribute.md:40
 #, fuzzy
 #| msgid "Which communication platforms does the End of 10 campaign use?"
-msgid "Which communication platforms does the End Of 10 campaign use?"
+msgid "Which communication platforms do the End Of 10 campaign organizers use?"
 msgstr "End of 10 캠페인에서 주로 사용하는 통신 플랫폼은 무엇인가요?"
 
-#: content/contribute.md:40
+#: content/contribute.md:42
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
@@ -329,31 +338,33 @@ msgstr ""
 "다음 공개 채널로 참가할 수 있습니다. 자기 소개와 함께 참여하고 싶은 방법에 대"
 "해서 알려 주세요."
 
-#: content/contribute.md:43
+#: content/contribute.md:45
 #, fuzzy
 #| msgid "Matrix: https://matrix.to/#/#win2linux:kde.org"
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
 msgstr "Matrix: https://matrix.to/#/#win2linux:kde.org"
 
-#: content/contribute.md:44
+#: content/contribute.md:46
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgstr "메일링 리스트: https://lists.posteo.de/listinfo/endof10"
 
-#: content/contribute.md:46
-msgid "Is the campaign active on social media?"
-msgstr ""
-
 #: content/contribute.md:48
 msgid ""
-"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
-"https://floss.social/@endof10"
+"You can also find us on the Fediverse. Campaign hashtags are #EndOf10 and "
+"#EO10Challenges."
 msgstr ""
 
 #: content/contribute.md:50
+#, fuzzy
+#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
+msgid "Mastodon: https://floss.social/@endof10"
+msgstr "메일링 리스트: https://lists.posteo.de/listinfo/endof10"
+
+#: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
 msgstr "endof10.org 웹사이트 번역을 도우려면 어떻게 해야 하나요?"
 
-#: content/contribute.md:52
+#: content/contribute.md:54
 #, fuzzy
 #| msgid ""
 #| "The website is hosted by KDE and follows the translation workflow used "
@@ -365,112 +376,16 @@ msgstr ""
 "웹사이트는 KDE에서 호스트되며 KDE의 다른 웹사이트와 같은 번역 방식을 사용합니"
 "다. 더 많은 정보는 다음에서 확인할 수 있습니다."
 
-#: content/contribute.md:55
+#: content/contribute.md:57
 msgid "Find your language team: https://l10n.kde.org/."
 msgstr ""
 
-#: content/contribute.md:58
+#: content/contribute.md:60
 #, fuzzy
 #| msgid "https://community.kde.org/Get_Involved/translation"
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr "https://community.kde.org/Get_Involved/translation"
-
-#: content/contribute.md:61
-#, fuzzy
-#| msgid ""
-#| "Do you already have a flyer/poster advertising the End of 10 campaign?"
-msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr "End of 10 캠페인에 대한 전단지/포스터가 있나요?"
-
-#: content/contribute.md:63
-#, fuzzy
-#| msgid "You can find our information flyers in various languages here:"
-msgid "You can find a leaflet in various languages here:"
-msgstr "다음 페이지에서 여러 언어로 된 전단지를 확인할 수 있습니다."
-
-#: content/contribute.md:65
-msgid ""
-"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
-msgstr ""
-"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
-
-#: content/contribute.md:67
-msgid "We are working on posters. Check here again soon."
-msgstr ""
-
-#: content/contribute.md:69
-#, fuzzy
-#| msgid "Why isn't \\<insert favorite distro here\\> promoted on the website?"
-msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
-msgstr "왜 \\<내가 좋아하는 배포판 입력\\>이 웹사이트에서 홍보되지 않나요?"
-
-#: content/contribute.md:71
-msgid ""
-"The End Of 10 website and outreach are intentionally distro-agnostic. The "
-"goal is to speak as a big FOSS family. We want the campaign and activities "
-"to represent all of our communities."
-msgstr ""
-
-#: content/contribute.md:73
-msgid ""
-"Does distro-agnostic mean FOSS communities cannot promote their own work?"
-msgstr ""
-"배포판 중립적이라면 FOSS 커뮤니티에서 자신들의 성과물을 홍보하지 못하는 것 아"
-"닌가요?"
-
-#: content/contribute.md:75
-#, fuzzy
-#| msgid ""
-#| "Individual FOSS communities are welcome to promote their own work in the "
-#| "context of the campaign, with two caveats: (i) it must be clear you are "
-#| "speaking for your community and not the campaign, and (ii) you do not "
-#| "speak negatively about the work of other communities. For example, one of "
-#| "the planned activities is a \"10 reasons to …\" social media campaign "
-#| "with the hashtag `#EndOf10`. In this context:"
-msgid ""
-"Individual FOSS communities are welcome to promote their own work in the "
-"context of the campaign, with two caveats: (i) it must be clear you are "
-"speaking for your community and not the campaign, and (ii) you must not "
-"speak negatively about the work of other communities."
-msgstr ""
-"개별적인 FOSS 커뮤니티에서는 이 캠페인의 취지에 따라서 성과물을 홍보할 수 있"
-"지만 다음 두 가지를 유의해 주셨으면 합니다. 1) 캠페인을 대표하는 것이 아니라 "
-"커뮤니티를 대표해서 발언할 것, 2) 다른 커뮤니티의 성과물을 부정적으로 언급하"
-"지 말 것. 예를 들어서 `#EndOf10` 해시태그를 달고 \"...해야 하는 10가지 이유"
-"\"라는 소셜 미디어 캠페인을 기획한다고 가정합시다. 이때,"
-
-#: content/contribute.md:77
-msgid ""
-"For example, one of the planned activities is a \"Lists of 10\" social media "
-"campaign with the hashtag `#EndOf10`. In this context:"
-msgstr ""
-
-#: content/contribute.md:79
-msgid ""
-"The official End Of 10 social media account remains as neutral as possible "
-"(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
-"distro."
-msgstr ""
-
-#: content/contribute.md:80
-#, fuzzy
-#| msgid ""
-#| "A community may do outreach to end-users from their own social media "
-#| "account with a \"10 reasons to switch to \\<insert favorite distro here\\>"
-#| "\" while including the `#EndOf10` hashtag. However, in the list of "
-#| "reasons it would be unacceptable to disparage any other distro or FOSS "
-#| "community."
-msgid ""
-"Your community does outreach on social media with a \"10 reasons to switch "
-"to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
-"you promote your own work. However, it would be unacceptable to speak "
-"negatively about any other FOSS community's work."
-msgstr ""
-"커뮤니티에서는 일반 사용자를 대상으로 소셜 미디어 계정에 \"\\<내가 좋아하는 "
-"배포판 입력\\>으로 전환해야 하는 10가지 이유\"라는 글을 쓰면서 `#EndOf10` 해"
-"시태그를 추가할 수도 있습니다. 그러나, 여기에서 언급하는 이유에 다른 배포판이"
-"나 FOSS 커뮤니티를 폄하하는 내용을 포함하는 것은 올바르지 않은 행동입니다."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -1081,6 +996,107 @@ msgstr ""
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
 msgstr ""
+
+#, fuzzy
+#~| msgid ""
+#~| "Add repair cafes and independent computer shops offering GNU/Linux to "
+#~| "our website"
+#~ msgid ""
+#~ "Put repair cafes and independent computer shops offering Linux support in "
+#~ "touch with us"
+#~ msgstr ""
+#~ "웹사이트에 GNU/리눅스 서비스를 제공하는 수리 카페와 독립 컴퓨터 수리점 정"
+#~ "보 추가"
+
+#, fuzzy
+#~| msgid "Organize installation events"
+#~ msgid "Organize an installation event and let us know about it"
+#~ msgstr "설치 행사 개최"
+
+#, fuzzy
+#~| msgid ""
+#~| "Design materials for new users like how-tos, promotional flyers, etc."
+#~ msgid ""
+#~ "Design materials for new users such as guides, promotional flyers, etc."
+#~ msgstr "새로운 사용자를 위한 따라하기 안내, 광고 전단 등 참고 자료 제작"
+
+#, fuzzy
+#~| msgid ""
+#~| "Distribute materials in cafes, shops, universities, schools, and so on "
+#~| "in your area"
+#~ msgid ""
+#~ "Distribute materials in cafes, shops, universities, schools in your area"
+#~ msgstr "주변의 카페, 상점, 대학교 등에서 정보 알리기"
+
+#, fuzzy
+#~| msgid ""
+#~| "Do you already have a flyer/poster advertising the End of 10 campaign?"
+#~ msgid ""
+#~ "Do you already have a flyer/poster advertising the End Of 10 campaign?"
+#~ msgstr "End of 10 캠페인에 대한 전단지/포스터가 있나요?"
+
+#, fuzzy
+#~| msgid "You can find our information flyers in various languages here:"
+#~ msgid "You can find a leaflet in various languages here:"
+#~ msgstr "다음 페이지에서 여러 언어로 된 전단지를 확인할 수 있습니다."
+
+#~ msgid ""
+#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
+#~ "leaflets"
+#~ msgstr ""
+#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
+#~ "leaflets"
+
+#, fuzzy
+#~| msgid ""
+#~| "Why isn't \\<insert favorite distro here\\> promoted on the website?"
+#~ msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
+#~ msgstr "왜 \\<내가 좋아하는 배포판 입력\\>이 웹사이트에서 홍보되지 않나요?"
+
+#~ msgid ""
+#~ "Does distro-agnostic mean FOSS communities cannot promote their own work?"
+#~ msgstr ""
+#~ "배포판 중립적이라면 FOSS 커뮤니티에서 자신들의 성과물을 홍보하지 못하는 "
+#~ "것 아닌가요?"
+
+#, fuzzy
+#~| msgid ""
+#~| "Individual FOSS communities are welcome to promote their own work in the "
+#~| "context of the campaign, with two caveats: (i) it must be clear you are "
+#~| "speaking for your community and not the campaign, and (ii) you do not "
+#~| "speak negatively about the work of other communities. For example, one "
+#~| "of the planned activities is a \"10 reasons to …\" social media campaign "
+#~| "with the hashtag `#EndOf10`. In this context:"
+#~ msgid ""
+#~ "Individual FOSS communities are welcome to promote their own work in the "
+#~ "context of the campaign, with two caveats: (i) it must be clear you are "
+#~ "speaking for your community and not the campaign, and (ii) you must not "
+#~ "speak negatively about the work of other communities."
+#~ msgstr ""
+#~ "개별적인 FOSS 커뮤니티에서는 이 캠페인의 취지에 따라서 성과물을 홍보할 수 "
+#~ "있지만 다음 두 가지를 유의해 주셨으면 합니다. 1) 캠페인을 대표하는 것이 아"
+#~ "니라 커뮤니티를 대표해서 발언할 것, 2) 다른 커뮤니티의 성과물을 부정적으"
+#~ "로 언급하지 말 것. 예를 들어서 `#EndOf10` 해시태그를 달고 \"...해야 하는 "
+#~ "10가지 이유\"라는 소셜 미디어 캠페인을 기획한다고 가정합시다. 이때,"
+
+#, fuzzy
+#~| msgid ""
+#~| "A community may do outreach to end-users from their own social media "
+#~| "account with a \"10 reasons to switch to \\<insert favorite distro here"
+#~| "\\>\" while including the `#EndOf10` hashtag. However, in the list of "
+#~| "reasons it would be unacceptable to disparage any other distro or FOSS "
+#~| "community."
+#~ msgid ""
+#~ "Your community does outreach on social media with a \"10 reasons to "
+#~ "switch to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list "
+#~ "of reasons you promote your own work. However, it would be unacceptable "
+#~ "to speak negatively about any other FOSS community's work."
+#~ msgstr ""
+#~ "커뮤니티에서는 일반 사용자를 대상으로 소셜 미디어 계정에 \"\\<내가 좋아하"
+#~ "는 배포판 입력\\>으로 전환해야 하는 10가지 이유\"라는 글을 쓰면서 "
+#~ "`#EndOf10` 해시태그를 추가할 수도 있습니다. 그러나, 여기에서 언급하는 이유"
+#~ "에 다른 배포판이나 FOSS 커뮤니티를 폄하하는 내용을 포함하는 것은 올바르지 "
+#~ "않은 행동입니다."
 
 #, fuzzy
 #~| msgid "{{< div class=\"spacer\" >}} {{< /div >}}"

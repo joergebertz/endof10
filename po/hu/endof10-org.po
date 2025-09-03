@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-08-18 02:02+0000\n"
+"POT-Creation-Date: 2025-09-03 02:08+0000\n"
 "PO-Revision-Date: 2025-07-09 22:03+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -222,10 +222,17 @@ msgstr ""
 "weboldal tárolójába."
 
 #: content/contribute.md:24
+msgid ""
+"See the [FAQ](https://endof10.org/faq#i-like-to-help-people-install-linux-"
+"but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
+"organizations, not individuals."
+msgstr ""
+
+#: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
 msgstr "Hogyan vehetek részt a kampányban?"
 
-#: content/contribute.md:26
+#: content/contribute.md:28
 msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
@@ -233,58 +240,72 @@ msgstr ""
 "Sokféleképpen be lehet kapcsolódni! Vegye fel velünk a kapcsolatot, hogy "
 "összehangolhassuk az Ön és a mi erőfeszítéseinket."
 
-#: content/contribute.md:28
-msgid ""
-"Put repair cafes and independent computer shops offering Linux support in "
-"touch with us"
-msgstr ""
-"Kössön össze minket Linux támogatást nyújtó közösségi szerelőműhelyekkel és "
-"független számítógép-kereskedésekkel"
-
-#: content/contribute.md:29
-msgid "Organize an installation event and let us know about it"
-msgstr "Szervezzen telepítési eseményt, és értesítsen minket róla"
-
 #: content/contribute.md:30
-msgid "Design materials for new users such as guides, promotional flyers, etc."
+msgid ""
+"Contact repair cafes and independent computer shops [offering Linux support]"
+"(https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-"
+"as-an-individual) and put them in touch with us"
 msgstr ""
-"Tervezzen anyagokat az új felhasználók számára, például útmutatókat, "
-"promóciós szórólapokat, stb."
 
 #: content/contribute.md:31
 msgid ""
-"Distribute materials in cafes, shops, universities, schools in your area"
+"[Organize an installation event](https://endof10.org/faq#how-do-i-organize-"
+"an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-"
+"organize-a-repair-cafe?) and let us know about it"
 msgstr ""
-"Terjesszen anyagokat a közeli kávézókban, üzletekben, egyetemeken, iskolákban"
 
 #: content/contribute.md:32
-msgid "Boost the campaign's online presence by sharing our social media posts"
+msgid ""
+"Design materials for new users such as guides, [promotional materials]"
+"(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
+"advertising-the-end-of-10-campaign), etc."
 msgstr ""
-"Fokozza a kampány online jelenlétét a közösségi médiában közzétett "
-"bejegyzéseink megosztásával"
 
 #: content/contribute.md:33
-msgid "Translate the website (more below), campaign materials, etc."
-msgstr "Fordítsa le a honlapot (bővebben alább), a kampányanyagokat, stb."
+msgid ""
+"[Distribute materials](https://endof10.org/faq#can-i-still-help-if-i-do-not-"
+"have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, "
+"universities, schools in your area"
+msgstr ""
 
 #: content/contribute.md:34
 msgid ""
-"Volunteer with FOSS communities participating in the campaign (improving "
-"documentation, software debugging, design)"
+"Boost the campaign's online presence by sharing [our social media](https://"
+"endof10.org/faq#is-the-campaign-active-on-social-media) posts on your "
+"preferred platforms"
+msgstr ""
+
+#: content/contribute.md:35
+#, fuzzy
+#| msgid "Translate the website (more below), campaign materials, etc."
+msgid "Translate the website (more below), promotional materials, etc."
+msgstr "Fordítsa le a honlapot (bővebben alább), a kampányanyagokat, stb."
+
+#: content/contribute.md:36
+#, fuzzy
+#| msgid ""
+#| "Volunteer with FOSS communities participating in the campaign (improving "
+#| "documentation, software debugging, design)"
+msgid ""
+"Volunteer with [FOSS communities](https://endof10.org/#supporters) "
+"participating in the campaign (improving documentation, software debugging, "
+"design)"
 msgstr ""
 "Jelentkezzen önkéntesnek a kampányban résztvevő szabad szoftveres "
 "szervezetekhez (dokumentáció fejlesztésében, szoftverek hibakeresésében, "
 "tervezésben)"
 
-#: content/contribute.md:36
+#: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<az Ön ötletei\\>"
 
-#: content/contribute.md:38
-msgid "Which communication platforms does the End Of 10 campaign use?"
+#: content/contribute.md:40
+#, fuzzy
+#| msgid "Which communication platforms does the End Of 10 campaign use?"
+msgid "Which communication platforms do the End Of 10 campaign organizers use?"
 msgstr "Milyen kommunikációs platformokat használ a 10 vége kampány?"
 
-#: content/contribute.md:40
+#: content/contribute.md:42
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
@@ -292,31 +313,31 @@ msgstr ""
 "Írjon nekünk az alábbi nyilvános csatornák egyikén, mutatkozzon be, és "
 "tudassa velünk, hogyan szeretne részt venni a munkában:"
 
-#: content/contribute.md:43
+#: content/contribute.md:45
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
 msgstr "Matrix: https://matrix.to/#/#endof10:kde.org"
 
-#: content/contribute.md:44
+#: content/contribute.md:46
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgstr "Levelezőlista: https://lists.posteo.de/listinfo/endof10"
 
-#: content/contribute.md:46
-msgid "Is the campaign active on social media?"
-msgstr "A kampány aktív a közösségi médiában?"
-
 #: content/contribute.md:48
 msgid ""
-"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
-"https://floss.social/@endof10"
+"You can also find us on the Fediverse. Campaign hashtags are #EndOf10 and "
+"#EO10Challenges."
 msgstr ""
-"Ott vagyunk a Fediverse-ben! Kövesse Mastodon fiókunkat, és tolja meg "
-"bejegyzéseinket: https://floss.social/@endof10"
 
 #: content/contribute.md:50
+#, fuzzy
+#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
+msgid "Mastodon: https://floss.social/@endof10"
+msgstr "Levelezőlista: https://lists.posteo.de/listinfo/endof10"
+
+#: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
 msgstr "Hogyan segíthetek az endof10.org weboldal fordításában?"
 
-#: content/contribute.md:52
+#: content/contribute.md:54
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
@@ -324,97 +345,15 @@ msgstr ""
 "A weboldalt a KDE üzemelteti, és a KDE összes weboldalán alkalmazott "
 "fordítási munkafolyamatot követi."
 
-#: content/contribute.md:55
+#: content/contribute.md:57
 msgid "Find your language team: https://l10n.kde.org/."
 msgstr "Találja meg a nyelvi csapatát: https://l10n.kde.org/."
 
-#: content/contribute.md:58
+#: content/contribute.md:60
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr ""
 "Ismerje meg a folyamatot: https://community.kde.org/Get_Involved/translation"
-
-#: content/contribute.md:61
-msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr "Van már szórólapja/plakátja, amely a 10 vége kampányt hirdeti?"
-
-#: content/contribute.md:63
-msgid "You can find a leaflet in various languages here:"
-msgstr "Itt találhat egy szórólapot különböző nyelveken:"
-
-#: content/contribute.md:65
-msgid ""
-"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
-msgstr ""
-"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
-
-#: content/contribute.md:67
-msgid "We are working on posters. Check here again soon."
-msgstr "Dolgozunk a plakátokon. Nézzen be ide újra később."
-
-#: content/contribute.md:69
-msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
-msgstr ""
-"Miért nem népszerűsítik a \\<KEDVENC DISZTRIBÚCIÓ HELYE\\> a weboldalon?"
-
-#: content/contribute.md:71
-msgid ""
-"The End Of 10 website and outreach are intentionally distro-agnostic. The "
-"goal is to speak as a big FOSS family. We want the campaign and activities "
-"to represent all of our communities."
-msgstr ""
-"A 10 vége weboldal és a tájékoztató szándékosan disztribúciófüggetlen. A "
-"célja, hogy egy nagy szabad szoftveres családként szóljunk. Azt szeretnénk, "
-"ha a kampány és a tevékenységek valamennyi közösségünket képviselnék."
-
-#: content/contribute.md:73
-msgid ""
-"Does distro-agnostic mean FOSS communities cannot promote their own work?"
-msgstr ""
-"A disztribúciófüggetlenség azt jelenti, hogy a szabad szoftveres közösségek "
-"nem népszerűsíthetik saját munkájukat?"
-
-#: content/contribute.md:75
-msgid ""
-"Individual FOSS communities are welcome to promote their own work in the "
-"context of the campaign, with two caveats: (i) it must be clear you are "
-"speaking for your community and not the campaign, and (ii) you must not "
-"speak negatively about the work of other communities."
-msgstr ""
-"Az egyes szabad szoftveres közösségek a kampány keretében népszerűsíthetik "
-"saját munkájukat, két kikötéssel: (i) egyértelműnek kell lennie, hogy a "
-"saját közösségüket képviselik, nem pedig a kampányt, és (ii) nem "
-"beszélhetnek negatívan más közösségek munkájáról."
-
-#: content/contribute.md:77
-msgid ""
-"For example, one of the planned activities is a \"Lists of 10\" social media "
-"campaign with the hashtag `#EndOf10`. In this context:"
-msgstr ""
-"A tervezett tevékenységek egyike például egy „Lists of 10” közösségi média "
-"kampány az „#EndOf10” hashtaggel. Ebben az összefüggésben:"
-
-#: content/contribute.md:79
-msgid ""
-"The official End Of 10 social media account remains as neutral as possible "
-"(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
-"distro."
-msgstr ""
-"A hivatalos End Of 10 közösségi média fiók a lehető legsemlegesebb marad "
-"(pl. „10 érv a Linuxra váltás mellett”) és nem népszerűsít semmilyen konkrét "
-"disztribúciót."
-
-#: content/contribute.md:80
-msgid ""
-"Your community does outreach on social media with a \"10 reasons to switch "
-"to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
-"you promote your own work. However, it would be unacceptable to speak "
-"negatively about any other FOSS community's work."
-msgstr ""
-"Az Ön közössége a „10 érv az \\<ÖN PROJEKTJÉRE\\> váltás” címkével érhető el "
-"a közösségi médiában. A listában népszerűsítheti saját munkáját. "
-"Elfogadhatatlan lenne azonban rossz színben feltüntetni más szabad "
-"szoftveres közösségek munkáját."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -1009,3 +948,116 @@ msgstr "FRISS, ÚJ<br>SZOFTVER"
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
 msgstr "RÉGI<br>SZÁMÍTÓGÉPE"
+
+#~ msgid ""
+#~ "Put repair cafes and independent computer shops offering Linux support in "
+#~ "touch with us"
+#~ msgstr ""
+#~ "Kössön össze minket Linux támogatást nyújtó közösségi szerelőműhelyekkel "
+#~ "és független számítógép-kereskedésekkel"
+
+#~ msgid "Organize an installation event and let us know about it"
+#~ msgstr "Szervezzen telepítési eseményt, és értesítsen minket róla"
+
+#~ msgid ""
+#~ "Design materials for new users such as guides, promotional flyers, etc."
+#~ msgstr ""
+#~ "Tervezzen anyagokat az új felhasználók számára, például útmutatókat, "
+#~ "promóciós szórólapokat, stb."
+
+#~ msgid ""
+#~ "Distribute materials in cafes, shops, universities, schools in your area"
+#~ msgstr ""
+#~ "Terjesszen anyagokat a közeli kávézókban, üzletekben, egyetemeken, "
+#~ "iskolákban"
+
+#~ msgid ""
+#~ "Boost the campaign's online presence by sharing our social media posts"
+#~ msgstr ""
+#~ "Fokozza a kampány online jelenlétét a közösségi médiában közzétett "
+#~ "bejegyzéseink megosztásával"
+
+#~ msgid "Is the campaign active on social media?"
+#~ msgstr "A kampány aktív a közösségi médiában?"
+
+#~ msgid ""
+#~ "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+#~ "https://floss.social/@endof10"
+#~ msgstr ""
+#~ "Ott vagyunk a Fediverse-ben! Kövesse Mastodon fiókunkat, és tolja meg "
+#~ "bejegyzéseinket: https://floss.social/@endof10"
+
+#~ msgid ""
+#~ "Do you already have a flyer/poster advertising the End Of 10 campaign?"
+#~ msgstr "Van már szórólapja/plakátja, amely a 10 vége kampányt hirdeti?"
+
+#~ msgid "You can find a leaflet in various languages here:"
+#~ msgstr "Itt találhat egy szórólapot különböző nyelveken:"
+
+#~ msgid ""
+#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
+#~ "leaflets"
+#~ msgstr ""
+#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
+#~ "leaflets"
+
+#~ msgid "We are working on posters. Check here again soon."
+#~ msgstr "Dolgozunk a plakátokon. Nézzen be ide újra később."
+
+#~ msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
+#~ msgstr ""
+#~ "Miért nem népszerűsítik a \\<KEDVENC DISZTRIBÚCIÓ HELYE\\> a weboldalon?"
+
+#~ msgid ""
+#~ "The End Of 10 website and outreach are intentionally distro-agnostic. The "
+#~ "goal is to speak as a big FOSS family. We want the campaign and "
+#~ "activities to represent all of our communities."
+#~ msgstr ""
+#~ "A 10 vége weboldal és a tájékoztató szándékosan disztribúciófüggetlen. A "
+#~ "célja, hogy egy nagy szabad szoftveres családként szóljunk. Azt "
+#~ "szeretnénk, ha a kampány és a tevékenységek valamennyi közösségünket "
+#~ "képviselnék."
+
+#~ msgid ""
+#~ "Does distro-agnostic mean FOSS communities cannot promote their own work?"
+#~ msgstr ""
+#~ "A disztribúciófüggetlenség azt jelenti, hogy a szabad szoftveres "
+#~ "közösségek nem népszerűsíthetik saját munkájukat?"
+
+#~ msgid ""
+#~ "Individual FOSS communities are welcome to promote their own work in the "
+#~ "context of the campaign, with two caveats: (i) it must be clear you are "
+#~ "speaking for your community and not the campaign, and (ii) you must not "
+#~ "speak negatively about the work of other communities."
+#~ msgstr ""
+#~ "Az egyes szabad szoftveres közösségek a kampány keretében "
+#~ "népszerűsíthetik saját munkájukat, két kikötéssel: (i) egyértelműnek kell "
+#~ "lennie, hogy a saját közösségüket képviselik, nem pedig a kampányt, és "
+#~ "(ii) nem beszélhetnek negatívan más közösségek munkájáról."
+
+#~ msgid ""
+#~ "For example, one of the planned activities is a \"Lists of 10\" social "
+#~ "media campaign with the hashtag `#EndOf10`. In this context:"
+#~ msgstr ""
+#~ "A tervezett tevékenységek egyike például egy „Lists of 10” közösségi "
+#~ "média kampány az „#EndOf10” hashtaggel. Ebben az összefüggésben:"
+
+#~ msgid ""
+#~ "The official End Of 10 social media account remains as neutral as "
+#~ "possible (e.g., \"10 reasons to switch to Linux\") and does not promote "
+#~ "any specific distro."
+#~ msgstr ""
+#~ "A hivatalos End Of 10 közösségi média fiók a lehető legsemlegesebb marad "
+#~ "(pl. „10 érv a Linuxra váltás mellett”) és nem népszerűsít semmilyen "
+#~ "konkrét disztribúciót."
+
+#~ msgid ""
+#~ "Your community does outreach on social media with a \"10 reasons to "
+#~ "switch to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list "
+#~ "of reasons you promote your own work. However, it would be unacceptable "
+#~ "to speak negatively about any other FOSS community's work."
+#~ msgstr ""
+#~ "Az Ön közössége a „10 érv az \\<ÖN PROJEKTJÉRE\\> váltás” címkével érhető "
+#~ "el a közösségi médiában. A listában népszerűsítheti saját munkáját. "
+#~ "Elfogadhatatlan lenne azonban rossz színben feltüntetni más szabad "
+#~ "szoftveres közösségek munkáját."

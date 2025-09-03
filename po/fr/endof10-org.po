@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-08-18 02:02+0000\n"
+"POT-Creation-Date: 2025-09-03 02:08+0000\n"
 "PO-Revision-Date: 2025-08-19 08:53+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
@@ -229,10 +229,17 @@ msgstr ""
 "org/-/tree/master/data) sur le dépôt du site Internet « Fin de Windows 10 »."
 
 #: content/contribute.md:24
+msgid ""
+"See the [FAQ](https://endof10.org/faq#i-like-to-help-people-install-linux-"
+"but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
+"organizations, not individuals."
+msgstr ""
+
+#: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
 msgstr "Comment puis-je contribuer à la campagne ?"
 
-#: content/contribute.md:26
+#: content/contribute.md:28
 msgid ""
 "There are many ways to get involved! Contact us so we can coordinate your "
 "efforts with ours."
@@ -240,63 +247,76 @@ msgstr ""
 "Il y a de nombreuses manières de s'impliquer ! Veuillez nous contacter afin "
 "que nous puissions coordonner vos efforts avec les nôtres."
 
-#: content/contribute.md:28
-msgid ""
-"Put repair cafes and independent computer shops offering Linux support in "
-"touch with us"
-msgstr ""
-"Nous mettre en contact avec des cafés d'entraide et des boutiques "
-"d'informatique indépendants proposant GNU / Linux"
-
-#: content/contribute.md:29
-msgid "Organize an installation event and let us know about it"
-msgstr "Organiser un évènement d'installation et nous le faire savoir"
-
 #: content/contribute.md:30
-msgid "Design materials for new users such as guides, promotional flyers, etc."
+msgid ""
+"Contact repair cafes and independent computer shops [offering Linux support]"
+"(https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-"
+"as-an-individual) and put them in touch with us"
 msgstr ""
-"Concevoir des bulletins d'informations pour les nouveaux utilisateurs comme "
-"des guides, des dépliants promotionnels, etc."
 
 #: content/contribute.md:31
 msgid ""
-"Distribute materials in cafes, shops, universities, schools in your area"
+"[Organize an installation event](https://endof10.org/faq#how-do-i-organize-"
+"an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-"
+"organize-a-repair-cafe?) and let us know about it"
 msgstr ""
-"Distribuer des bulletins d'informations dans les cafés, les magasins, les "
-"universités, les écoles, etc. de votre région"
 
 #: content/contribute.md:32
-msgid "Boost the campaign's online presence by sharing our social media posts"
+msgid ""
+"Design materials for new users such as guides, [promotional materials]"
+"(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
+"advertising-the-end-of-10-campaign), etc."
 msgstr ""
-"Renforcer la présence en ligne de la campagne en partageant nos messages sur "
-"les réseaux sociaux"
 
 #: content/contribute.md:33
-msgid "Translate the website (more below), campaign materials, etc."
+msgid ""
+"[Distribute materials](https://endof10.org/faq#can-i-still-help-if-i-do-not-"
+"have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, "
+"universities, schools in your area"
+msgstr ""
+
+#: content/contribute.md:34
+msgid ""
+"Boost the campaign's online presence by sharing [our social media](https://"
+"endof10.org/faq#is-the-campaign-active-on-social-media) posts on your "
+"preferred platforms"
+msgstr ""
+
+#: content/contribute.md:35
+#, fuzzy
+#| msgid "Translate the website (more below), campaign materials, etc."
+msgid "Translate the website (more below), promotional materials, etc."
 msgstr ""
 "Traduire le site Internet (Voir plus d'informations ci-dessous), le matériel "
 "de la campagne, etc."
 
-#: content/contribute.md:34
+#: content/contribute.md:36
+#, fuzzy
+#| msgid ""
+#| "Volunteer with FOSS communities participating in the campaign (improving "
+#| "documentation, software debugging, design)"
 msgid ""
-"Volunteer with FOSS communities participating in the campaign (improving "
-"documentation, software debugging, design)"
+"Volunteer with [FOSS communities](https://endof10.org/#supporters) "
+"participating in the campaign (improving documentation, software debugging, "
+"design)"
 msgstr ""
 "Bénévole auprès des communautés FOSS (Free & Open Source Software) "
 "participant à la campagne (Amélioration de la documentation, débogage de "
 "logiciels, conception)"
 
-#: content/contribute.md:36
+#: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<Vos idées\\>"
 
-#: content/contribute.md:38
-msgid "Which communication platforms does the End Of 10 campaign use?"
+#: content/contribute.md:40
+#, fuzzy
+#| msgid "Which communication platforms does the End Of 10 campaign use?"
+msgid "Which communication platforms do the End Of 10 campaign organizers use?"
 msgstr ""
 "Quelles sont les plate-formes de communication utilisées par la campagne "
 "« Fin de Windows 10 » ?"
 
-#: content/contribute.md:40
+#: content/contribute.md:42
 msgid ""
 "Write us at one of these public channels, introduce yourself, and let us "
 "know how you'd like to get involved:"
@@ -304,32 +324,32 @@ msgstr ""
 "Écrivez-nous sur l'un de ces canaux publics, présentez-vous et dites-nous "
 "comment vous souhaitez contribuer :"
 
-#: content/contribute.md:43
+#: content/contribute.md:45
 msgid "Matrix: https://matrix.to/#/#endof10:kde.org"
 msgstr "Matrix : https://matrix.to/#/#endof10:kde.org"
 
-#: content/contribute.md:44
+#: content/contribute.md:46
 msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgstr "Liste de diffusion : https://lists.posteo.de/listinfo/endof10"
 
-#: content/contribute.md:46
-msgid "Is the campaign active on social media?"
-msgstr "La campagne est-elle active sur les réseaux sociaux ?"
-
 #: content/contribute.md:48
 msgid ""
-"We are on the Fediverse! Follow our Mastodon account and boost our posts: "
-"https://floss.social/@endof10"
+"You can also find us on the Fediverse. Campaign hashtags are #EndOf10 and "
+"#EO10Challenges."
 msgstr ""
-"Nous sommes sur le Fediverse ! Suivez notre compte sur Mastodon et boostez "
-"nos messages : https://floss.social/@endof10"
 
 #: content/contribute.md:50
+#, fuzzy
+#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
+msgid "Mastodon: https://floss.social/@endof10"
+msgstr "Liste de diffusion : https://lists.posteo.de/listinfo/endof10"
+
+#: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
 msgstr ""
 "Comment puis-je aider à la traduction du site Internet « endof10.org » ?"
 
-#: content/contribute.md:52
+#: content/contribute.md:54
 msgid ""
 "The website is hosted by KDE and follows the translation workflow used for "
 "all of KDE's websites."
@@ -337,107 +357,16 @@ msgstr ""
 "Le site Internet est hébergé par KDE et suit le flux de traduction utilisé "
 "pour tous les sites Internet de KDE."
 
-#: content/contribute.md:55
+#: content/contribute.md:57
 msgid "Find your language team: https://l10n.kde.org/."
 msgstr "Trouvez votre équipe linguistique : https://l10n.kde.org/."
 
-#: content/contribute.md:58
+#: content/contribute.md:60
 msgid ""
 "Learn about the process: https://community.kde.org/Get_Involved/translation"
 msgstr ""
 "En apprendre plus sur le processus : https://community.kde.org/Get_Involved/"
 "translation"
-
-#: content/contribute.md:61
-msgid "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-msgstr ""
-"Avez-vous déjà un dépliant / une affiche annonçant la campagne « Fin de "
-"Windows 10 » ?"
-
-#: content/contribute.md:63
-msgid "You can find a leaflet in various languages here:"
-msgstr ""
-"Vous pouvez trouver nos dépliants d'informations en plusieurs langues ici :"
-
-#: content/contribute.md:65
-msgid ""
-"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
-msgstr ""
-"https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/leaflets"
-
-#: content/contribute.md:67
-msgid "We are working on posters. Check here again soon."
-msgstr ""
-"Nous travaillons sur des affiches. Revenez bientôt ici pour voir "
-"l'avancement."
-
-#: content/contribute.md:69
-msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
-msgstr ""
-"Pourquoi la distribution \\<Insérez ici votre distribution favorite\\> n'est "
-"pas elle pas recommandée sur le site Internet ?"
-
-#: content/contribute.md:71
-msgid ""
-"The End Of 10 website and outreach are intentionally distro-agnostic. The "
-"goal is to speak as a big FOSS family. We want the campaign and activities "
-"to represent all of our communities."
-msgstr ""
-"Le site Internet « Fin de Windows 10 » et la communication sont "
-"intentionnellement totalement décorrélés de toute distribution. L'objectif "
-"est de parler en tant que grande famille des logiciels libres. Nous voulons "
-"que la campagne et les activités représentent toutes nos communautés."
-
-#: content/contribute.md:73
-msgid ""
-"Does distro-agnostic mean FOSS communities cannot promote their own work?"
-msgstr ""
-"Est ce que être neutre vis-à-vis des distributions signifie-t-il que les "
-"communautés FOSS ne peuvent pas faire la promotion de leur propre travail ?"
-
-#: content/contribute.md:75
-msgid ""
-"Individual FOSS communities are welcome to promote their own work in the "
-"context of the campaign, with two caveats: (i) it must be clear you are "
-"speaking for your community and not the campaign, and (ii) you must not "
-"speak negatively about the work of other communities."
-msgstr ""
-"Les communautés individuelles de logiciels libres (FOSS) sont invitées à "
-"faire la promotion de leur propre travail dans le contexte de la campagne, "
-"avec deux mises en garde : (i) il doit être clair que vous parlez au nom de "
-"votre communauté et non de la campagne et (ii) vous parlez nullement de "
-"façon négative du travail des autres communautés."
-
-#: content/contribute.md:77
-msgid ""
-"For example, one of the planned activities is a \"Lists of 10\" social media "
-"campaign with the hashtag `#EndOf10`. In this context:"
-msgstr ""
-"Par exemple, l'une des activités prévues est une campagne de média sociaux "
-"« Liste de 10 » avec le hashtag « #EndOf10 ». Dans ce cadre :"
-
-#: content/contribute.md:79
-msgid ""
-"The official End Of 10 social media account remains as neutral as possible "
-"(e.g., \"10 reasons to switch to Linux\") and does not promote any specific "
-"distro."
-msgstr ""
-"Le compte de réseau social officiel « Fin de Windows 10 » reste aussi neutre "
-"que possible (Par exemple, « 10 bonnes raisons de passer à Linux ») et ne "
-"fait la promotion d'aucune distribution spécifique."
-
-#: content/contribute.md:80
-msgid ""
-"Your community does outreach on social media with a \"10 reasons to switch "
-"to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list of reasons "
-"you promote your own work. However, it would be unacceptable to speak "
-"negatively about any other FOSS community's work."
-msgstr ""
-"Une communauté peut communiquer sur les réseaux sociaux sur « 10 raisons de "
-"passer à la distribution \\<Insérez ici votre projet\\> » tout en incluant "
-"le hashtag « #EndOf10 ». Dans la liste de raisons, vous faites aussi la "
-"promotion de votre propre travail. Cependant, il serait inacceptable d'être "
-"critique envers toute autre distribution ou communauté « FOSS »."
 
 #: content/events/_index.md:0
 msgid "Upcoming Events"
@@ -1155,6 +1084,131 @@ msgstr "NOUVEAUX <br> LOGICIEL PRÊTS À L'EMPLOI"
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
 msgstr "VOTRE VIEIL <br> ORDINATEUR"
+
+#~ msgid ""
+#~ "Put repair cafes and independent computer shops offering Linux support in "
+#~ "touch with us"
+#~ msgstr ""
+#~ "Nous mettre en contact avec des cafés d'entraide et des boutiques "
+#~ "d'informatique indépendants proposant GNU / Linux"
+
+#~ msgid "Organize an installation event and let us know about it"
+#~ msgstr "Organiser un évènement d'installation et nous le faire savoir"
+
+#~ msgid ""
+#~ "Design materials for new users such as guides, promotional flyers, etc."
+#~ msgstr ""
+#~ "Concevoir des bulletins d'informations pour les nouveaux utilisateurs "
+#~ "comme des guides, des dépliants promotionnels, etc."
+
+#~ msgid ""
+#~ "Distribute materials in cafes, shops, universities, schools in your area"
+#~ msgstr ""
+#~ "Distribuer des bulletins d'informations dans les cafés, les magasins, les "
+#~ "universités, les écoles, etc. de votre région"
+
+#~ msgid ""
+#~ "Boost the campaign's online presence by sharing our social media posts"
+#~ msgstr ""
+#~ "Renforcer la présence en ligne de la campagne en partageant nos messages "
+#~ "sur les réseaux sociaux"
+
+#~ msgid "Is the campaign active on social media?"
+#~ msgstr "La campagne est-elle active sur les réseaux sociaux ?"
+
+#~ msgid ""
+#~ "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
+#~ "https://floss.social/@endof10"
+#~ msgstr ""
+#~ "Nous sommes sur le Fediverse ! Suivez notre compte sur Mastodon et "
+#~ "boostez nos messages : https://floss.social/@endof10"
+
+#~ msgid ""
+#~ "Do you already have a flyer/poster advertising the End Of 10 campaign?"
+#~ msgstr ""
+#~ "Avez-vous déjà un dépliant / une affiche annonçant la campagne « Fin de "
+#~ "Windows 10 » ?"
+
+#~ msgid "You can find a leaflet in various languages here:"
+#~ msgstr ""
+#~ "Vous pouvez trouver nos dépliants d'informations en plusieurs langues "
+#~ "ici :"
+
+#~ msgid ""
+#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
+#~ "leaflets"
+#~ msgstr ""
+#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
+#~ "leaflets"
+
+#~ msgid "We are working on posters. Check here again soon."
+#~ msgstr ""
+#~ "Nous travaillons sur des affiches. Revenez bientôt ici pour voir "
+#~ "l'avancement."
+
+#~ msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
+#~ msgstr ""
+#~ "Pourquoi la distribution \\<Insérez ici votre distribution favorite\\> "
+#~ "n'est pas elle pas recommandée sur le site Internet ?"
+
+#~ msgid ""
+#~ "The End Of 10 website and outreach are intentionally distro-agnostic. The "
+#~ "goal is to speak as a big FOSS family. We want the campaign and "
+#~ "activities to represent all of our communities."
+#~ msgstr ""
+#~ "Le site Internet « Fin de Windows 10 » et la communication sont "
+#~ "intentionnellement totalement décorrélés de toute distribution. "
+#~ "L'objectif est de parler en tant que grande famille des logiciels libres. "
+#~ "Nous voulons que la campagne et les activités représentent toutes nos "
+#~ "communautés."
+
+#~ msgid ""
+#~ "Does distro-agnostic mean FOSS communities cannot promote their own work?"
+#~ msgstr ""
+#~ "Est ce que être neutre vis-à-vis des distributions signifie-t-il que les "
+#~ "communautés FOSS ne peuvent pas faire la promotion de leur propre "
+#~ "travail ?"
+
+#~ msgid ""
+#~ "Individual FOSS communities are welcome to promote their own work in the "
+#~ "context of the campaign, with two caveats: (i) it must be clear you are "
+#~ "speaking for your community and not the campaign, and (ii) you must not "
+#~ "speak negatively about the work of other communities."
+#~ msgstr ""
+#~ "Les communautés individuelles de logiciels libres (FOSS) sont invitées à "
+#~ "faire la promotion de leur propre travail dans le contexte de la "
+#~ "campagne, avec deux mises en garde : (i) il doit être clair que vous "
+#~ "parlez au nom de votre communauté et non de la campagne et (ii) vous "
+#~ "parlez nullement de façon négative du travail des autres communautés."
+
+#~ msgid ""
+#~ "For example, one of the planned activities is a \"Lists of 10\" social "
+#~ "media campaign with the hashtag `#EndOf10`. In this context:"
+#~ msgstr ""
+#~ "Par exemple, l'une des activités prévues est une campagne de média "
+#~ "sociaux « Liste de 10 » avec le hashtag « #EndOf10 ». Dans ce cadre :"
+
+#~ msgid ""
+#~ "The official End Of 10 social media account remains as neutral as "
+#~ "possible (e.g., \"10 reasons to switch to Linux\") and does not promote "
+#~ "any specific distro."
+#~ msgstr ""
+#~ "Le compte de réseau social officiel « Fin de Windows 10 » reste aussi "
+#~ "neutre que possible (Par exemple, « 10 bonnes raisons de passer à "
+#~ "Linux ») et ne fait la promotion d'aucune distribution spécifique."
+
+#~ msgid ""
+#~ "Your community does outreach on social media with a \"10 reasons to "
+#~ "switch to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list "
+#~ "of reasons you promote your own work. However, it would be unacceptable "
+#~ "to speak negatively about any other FOSS community's work."
+#~ msgstr ""
+#~ "Une communauté peut communiquer sur les réseaux sociaux sur « 10 raisons "
+#~ "de passer à la distribution \\<Insérez ici votre projet\\> » tout en "
+#~ "incluant le hashtag « #EndOf10 ». Dans la liste de raisons, vous faites "
+#~ "aussi la promotion de votre propre travail. Cependant, il serait "
+#~ "inacceptable d'être critique envers toute autre distribution ou "
+#~ "communauté « FOSS »."
 
 #, fuzzy
 #~| msgid "{{< div class=\"spacer\" >}} {{< /div >}}"
