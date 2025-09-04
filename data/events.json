@@ -3452,6 +3452,24 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Central INdiana Linux User Group (CINLUG) October Meeting",
+    "startDate": "2025-10-01T18:30:00-04:00",
+    "endDate": "2025-10-01T20:00:00-04:00",
+    "description": "User group meeting that will focus on installing GNU/Linux on old laptops",
+    "inLanguage": "en",
+    "url": "https://www.cinlug.org/",
+    "streetAddress": "6220 Castleway West Drive",
+    "postalCode": "46250",
+    "addressLocality": "Indianapolis",
+    "addressRegion": "Indiana",
+    "addressCountry": "US",
+    "latitude": 39.900616,
+    "longitude": -86.060943,
+    "email": "events@cinlug.org",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode"
+  },
+  {
     "name": "Infonachmittag zum Supportende von Windows 10",
     "startDate": "2025-10-04T14:00:00+02:00",
     "endDate": "2025-10-04T16:00:00+02:00",
