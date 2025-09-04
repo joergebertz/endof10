@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-09-03 02:08+0000\n"
-"PO-Revision-Date: 2025-08-18 08:12+0300\n"
+"PO-Revision-Date: 2025-09-03 17:20+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -230,6 +230,9 @@ msgid ""
 "but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
 "organizations, not individuals."
 msgstr ""
+"Див. [Поширені питання та відповіді на них](https://endof10.org/faq#i-like-"
+"to-help-people-install-linux-but-i-am-not-a-part-of-any-group-can-i-be-"
+"listed-anyway), щоб ознайомитися зі списком організацій, а не окремих осіб."
 
 #: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
@@ -249,6 +252,10 @@ msgid ""
 "(https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-"
 "as-an-individual) and put them in touch with us"
 msgstr ""
+"Зв'яжіться із ремонтними майстернями та незалежними комп'ютерними "
+"крамницями, [що пропонують підтримку Linux](https://endof10.org/faq#is-there-"
+"any-way-at-all-i-can-offer-linux-support-as-an-individual), і запропонуйте "
+"їм зв'язатися із нами"
 
 #: content/contribute.md:31
 msgid ""
@@ -256,6 +263,9 @@ msgid ""
 "an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-"
 "organize-a-repair-cafe?) and let us know about it"
 msgstr ""
+"[Організуйте зустріч зі встановленням](https://endof10.org/faq#how-do-i-"
+"organize-an-install-party) або [започаткуйте Repair Cafe](https://endof10."
+"org/faq#how-do-i-organize-a-repair-cafe?), і повідомте нам про це"
 
 #: content/contribute.md:32
 msgid ""
@@ -263,6 +273,9 @@ msgid ""
 "(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
 "advertising-the-end-of-10-campaign), etc."
 msgstr ""
+"Створіть навчальні матеріал для нових користувачів, зокрема настанови, "
+"[рекламні брошури](https://endof10.org/faq#do-you-have-ads-flyers-posters-"
+"jingles-etc-for-advertising-the-end-of-10-campaign) тощо."
 
 #: content/contribute.md:33
 msgid ""
@@ -270,6 +283,9 @@ msgid ""
 "have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, "
 "universities, schools in your area"
 msgstr ""
+"[Розповсюджуйте матеріали](https://endof10.org/faq#can-i-still-help-if-i-do-"
+"not-have-time-to-organize-an-install-event-or-repair-cafe) у кав'ярнях, "
+"крамницях, університетах, школах у вашій місцевості"
 
 #: content/contribute.md:34
 msgid ""
@@ -277,36 +293,33 @@ msgid ""
 "endof10.org/faq#is-the-campaign-active-on-social-media) posts on your "
 "preferred platforms"
 msgstr ""
+"Допоможіть із поширенням даних щодо кампанії, поділившись даними про неї у "
+"[дописах у соціальних мережах](https://endof10.org/faq#is-the-campaign-"
+"active-on-social-media)"
 
 #: content/contribute.md:35
-#, fuzzy
-#| msgid "Translate the website (more below), campaign materials, etc."
 msgid "Translate the website (more below), promotional materials, etc."
-msgstr "Перекладіть сайт (докладніше нижче, матеріали кампанії тощо."
+msgstr "Перекладіть сайт (докладніше нижче, матеріали для просування тощо."
 
 #: content/contribute.md:36
-#, fuzzy
-#| msgid ""
-#| "Volunteer with FOSS communities participating in the campaign (improving "
-#| "documentation, software debugging, design)"
 msgid ""
 "Volunteer with [FOSS communities](https://endof10.org/#supporters) "
 "participating in the campaign (improving documentation, software debugging, "
 "design)"
 msgstr ""
-"Зголошуйтеся до участь у спільнотах вільного програмного забезпечення, що "
-"беруть участь у кампанії (удосконалення документації, діагностика "
-"програмного забезпечення, дизайн)"
+"Зголошуйтеся до участь у [спільнотах вільного програмного забезпечення]"
+"(https://endof10.org/#supporters), що беруть участь у кампанії "
+"(удосконалення документації, діагностика програмного забезпечення, дизайн)"
 
 #: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<ваші ідеї\\>"
 
 #: content/contribute.md:40
-#, fuzzy
-#| msgid "Which communication platforms does the End Of 10 campaign use?"
 msgid "Which communication platforms do the End Of 10 campaign organizers use?"
-msgstr "Які платформи поширення даних використовує кампанія «Кінець 10»?"
+msgstr ""
+"Які платформи поширення даних використовують організації кампанії «Кінець "
+"10»?"
 
 #: content/contribute.md:42
 msgid ""
@@ -329,12 +342,12 @@ msgid ""
 "You can also find us on the Fediverse. Campaign hashtags are #EndOf10 and "
 "#EO10Challenges."
 msgstr ""
+"Ви також можете знайти нас на Fediverse. Геш-мітками кампанії є #EndOf10 і "
+"#EO10Challenges."
 
 #: content/contribute.md:50
-#, fuzzy
-#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgid "Mastodon: https://floss.social/@endof10"
-msgstr "Список листування: https://lists.posteo.de/listinfo/endof10"
+msgstr "Mastodon: https://floss.social/@endof10"
 
 #: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"

@@ -237,31 +237,23 @@ msgid ""
 msgstr ""
 
 #: content/contribute.md:35
-#, fuzzy
-#| msgid "Translate the website (more below), campaign materials, etc."
 msgid "Translate the website (more below), promotional materials, etc."
-msgstr "翻译网站（详见下文），活动材料等。"
+msgstr ""
 
 #: content/contribute.md:36
-#, fuzzy
-#| msgid ""
-#| "Volunteer with FOSS communities participating in the campaign (improving "
-#| "documentation, software debugging, design)"
 msgid ""
 "Volunteer with [FOSS communities](https://endof10.org/#supporters) "
 "participating in the campaign (improving documentation, software debugging, "
 "design)"
-msgstr "与参与活动的FOSS社区志愿者合作（改进文档、软件调试、设计）"
+msgstr ""
 
 #: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<你的方案\\>"
 
 #: content/contribute.md:40
-#, fuzzy
-#| msgid "Which communication platforms does the End Of 10 campaign use?"
 msgid "Which communication platforms do the End Of 10 campaign organizers use?"
-msgstr "“告别 Win10”活动使用哪个交流平台？"
+msgstr ""
 
 #: content/contribute.md:42
 msgid ""
@@ -284,10 +276,8 @@ msgid ""
 msgstr ""
 
 #: content/contribute.md:50
-#, fuzzy
-#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgid "Mastodon: https://floss.social/@endof10"
-msgstr "邮件列表： https://lists.posteo.de/listinfo/endof10"
+msgstr ""
 
 #: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
@@ -884,100 +874,3 @@ msgstr ""
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
 msgstr ""
-
-#~ msgid ""
-#~ "Put repair cafes and independent computer shops offering Linux support in "
-#~ "touch with us"
-#~ msgstr "提交能提供 Linux 支持的维修点和独立电脑店"
-
-#~ msgid "Organize an installation event and let us know about it"
-#~ msgstr "组织一场安装活动并告知我们"
-
-#~ msgid ""
-#~ "Design materials for new users such as guides, promotional flyers, etc."
-#~ msgstr "设计面向新用户的材料，如上手指南、宣传单页等。"
-
-#~ msgid ""
-#~ "Distribute materials in cafes, shops, universities, schools in your area"
-#~ msgstr "在你所在地区的咖啡馆、商店、高校和其它院校分发相关材料"
-
-#~ msgid ""
-#~ "Boost the campaign's online presence by sharing our social media posts"
-#~ msgstr "分享我们在社交媒体上的贴文，以提高活动在互联网上的曝光率"
-
-#~ msgid "Is the campaign active on social media?"
-#~ msgstr "这项活动是否有活跃的社交媒体账号？"
-
-#~ msgid ""
-#~ "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
-#~ "https://floss.social/@endof10"
-#~ msgstr ""
-#~ "我们有联邦宇宙账号！请关注我们的 Mastodon 账户并转发我们的贴文： https://"
-#~ "floss.social/@Endof10"
-
-#~ msgid ""
-#~ "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-#~ msgstr "已经制作了宣传“告别 Win10”的传单/海报了吗？"
-
-#~ msgid "You can find a leaflet in various languages here:"
-#~ msgstr "你可以在这里找到各种语言的传单："
-
-#~ msgid ""
-#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
-#~ "leaflets"
-#~ msgstr ""
-#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
-#~ "leaflets"
-
-#~ msgid "We are working on posters. Check here again soon."
-#~ msgstr "我们正在制作海报。请稍后再试。"
-
-#~ msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
-#~ msgstr "为什么这个站点没有推广\\<在此插入你推的发行版\\>？"
-
-#~ msgid ""
-#~ "The End Of 10 website and outreach are intentionally distro-agnostic. The "
-#~ "goal is to speak as a big FOSS family. We want the campaign and "
-#~ "activities to represent all of our communities."
-#~ msgstr ""
-#~ "告别 Win10 网站及相关外链活动刻意保持与发行版无关。活动的目标是为整个 "
-#~ "FOSS 大家庭发生。我们希望宣传活动和各项活动能哦谷代表我们所有的社区。"
-
-#~ msgid ""
-#~ "Does distro-agnostic mean FOSS communities cannot promote their own work?"
-#~ msgstr "发行版无关是否意味着 FOSS 社区不能推广自己的作品？"
-
-#~ msgid ""
-#~ "Individual FOSS communities are welcome to promote their own work in the "
-#~ "context of the campaign, with two caveats: (i) it must be clear you are "
-#~ "speaking for your community and not the campaign, and (ii) you must not "
-#~ "speak negatively about the work of other communities."
-#~ msgstr ""
-#~ "各 FOSS 社区可以推广其在本次活动框架下进行的各项工作，但有两点需要注意："
-#~ "(i) 推广时必须明确声明你代表的是你的社区，而不是本次活动；(ii) 不得对其他"
-#~ "社区的工作进行负面评价。"
-
-#~ msgid ""
-#~ "For example, one of the planned activities is a \"Lists of 10\" social "
-#~ "media campaign with the hashtag `#EndOf10`. In this context:"
-#~ msgstr ""
-#~ "例如，计划开展的活动之一是名为\"10 清单\"的社交媒体宣传活动，并使用标签 "
-#~ "`#EndOf10`。在此语境下："
-
-#~ msgid ""
-#~ "The official End Of 10 social media account remains as neutral as "
-#~ "possible (e.g., \"10 reasons to switch to Linux\") and does not promote "
-#~ "any specific distro."
-#~ msgstr ""
-#~ "告别 Win10 官方社交媒体账号尽量保持中立（例如，“改用 Linux的 10 个理"
-#~ "由”），并且不推广任何特定的发行版。"
-
-#~ msgid ""
-#~ "Your community does outreach on social media with a \"10 reasons to "
-#~ "switch to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list "
-#~ "of reasons you promote your own work. However, it would be unacceptable "
-#~ "to speak negatively about any other FOSS community's work."
-#~ msgstr ""
-#~ "你的开源社区可以通过社交媒体进行外联活动，发布 “切换到 <你到项目> 的 10 个"
-#~ "理由”系列内容，并带上 `#EndOf10` 标签。在理由列表中，可以宣传自己的工作。"
-#~ "但是，绝不允许对任何其他 FOSS 社区的工作发表负面评论。"

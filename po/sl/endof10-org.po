@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-09-03 02:08+0000\n"
-"PO-Revision-Date: 2025-08-18 07:08+0200\n"
+"PO-Revision-Date: 2025-09-03 07:12+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.7\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -223,6 +223,10 @@ msgid ""
 "but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
 "organizations, not individuals."
 msgstr ""
+"Za informacije o tem, zakaj na seznam uvrščamo organizacije in ne "
+"posameznikov, glejte [Pogosta vprašanja](https://endof10.org/faq#i-like-to-"
+"help-people-install-linux-but-i-am-not-a-part-of-any-group-can-i-be-listed-"
+"anyway)."
 
 #: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
@@ -242,6 +246,9 @@ msgid ""
 "(https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-"
 "as-an-individual) and put them in touch with us"
 msgstr ""
+"Obrnite se na servisne centre in neodvisne računalniške trgovine [ki "
+"ponujajo podporo za Linux] (https://endof10.org/faq#is-there-any-way-at-all-"
+"i-can-offer-linux-support-as-an-individual) in jih povežite z nami."
 
 #: content/contribute.md:31
 msgid ""
@@ -249,6 +256,9 @@ msgid ""
 "an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-"
 "organize-a-repair-cafe?) and let us know about it"
 msgstr ""
+"[Organizirajte dogodek namestitve](https://endof10.org/faq#how-do-i-organize-"
+"an-install-party) ali [ustanovite Repair Cafe](https://endof10.org/faq#how-"
+"do-i-organize-a-repair-cafe?) in nas o tem obvestite."
 
 #: content/contribute.md:32
 msgid ""
@@ -256,6 +266,9 @@ msgid ""
 "(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
 "advertising-the-end-of-10-campaign), etc."
 msgstr ""
+"Oblikujte gradiva za nove uporabnike, kot so priročniki, [promocijski "
+"materiali](https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-"
+"etc-for-advertising-the-end-of-10-campaign), itd."
 
 #: content/contribute.md:33
 msgid ""
@@ -263,6 +276,9 @@ msgid ""
 "have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, "
 "universities, schools in your area"
 msgstr ""
+"[Razširjajte materijale](https://endof10.org/faq#can-i-still-help-if-i-do-"
+"not-have-time-to-organize-an-install-event-or-repair-cafe) v kavarnah, "
+"trgovinah, univerzah, šolah v vaši bližini"
 
 #: content/contribute.md:34
 msgid ""
@@ -270,33 +286,29 @@ msgid ""
 "endof10.org/faq#is-the-campaign-active-on-social-media) posts on your "
 "preferred platforms"
 msgstr ""
+"Okrepite spletno prisotnost kampanje z deljenjem objav [na socialnih "
+"omrežjih](https://endof10.org/faq#is-the-campaign-active-on-social-media) na "
+"vaših najljubših platformah"
 
 #: content/contribute.md:35
-#, fuzzy
-#| msgid "Translate the website (more below), campaign materials, etc."
 msgid "Translate the website (more below), promotional materials, etc."
-msgstr "Prevedite spletno stran (več spodaj), gradiva kampanje itd."
+msgstr "Prevedite spletno stran (več spodaj), promocijska gradiva, itd."
 
 #: content/contribute.md:36
-#, fuzzy
-#| msgid ""
-#| "Volunteer with FOSS communities participating in the campaign (improving "
-#| "documentation, software debugging, design)"
 msgid ""
 "Volunteer with [FOSS communities](https://endof10.org/#supporters) "
 "participating in the campaign (improving documentation, software debugging, "
 "design)"
 msgstr ""
-"Prostovoljec s skupnostmi FOSS, ki sodelujejo v kampanji (izboljšanje "
-"dokumentacije, odpravljanje napak programske opreme, oblikovanje)"
+"Prostovoljno delo v [skupnostih FOSS](https://endof10.org/#supporters) in "
+"sodelovanje v kampanji (izboljšanje dokumentacije, odpravljanje napak v "
+"programski opremi, oblikovanje)"
 
 #: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<Vaše ideje\\>"
 
 #: content/contribute.md:40
-#, fuzzy
-#| msgid "Which communication platforms does the End Of 10 campaign use?"
 msgid "Which communication platforms do the End Of 10 campaign organizers use?"
 msgstr ""
 "Katere komunikacijske platforme uporablja kampanja End Of 10/Konec desetke?"
@@ -322,12 +334,12 @@ msgid ""
 "You can also find us on the Fediverse. Campaign hashtags are #EndOf10 and "
 "#EO10Challenges."
 msgstr ""
+"Najdete nas tudi na Fediverseu. Ključne besede kampanje so #EndOf10 in "
+"#EO10Challenges."
 
 #: content/contribute.md:50
-#, fuzzy
-#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgid "Mastodon: https://floss.social/@endof10"
-msgstr "Dopisni seznam: https://lists.posteo.de/listinfo/endof10"
+msgstr "Mastodon: https://floss.social/@endof10"
 
 #: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"

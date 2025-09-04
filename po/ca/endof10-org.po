@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-09-03 02:08+0000\n"
-"PO-Revision-Date: 2025-08-29 19:42+0200\n"
+"PO-Revision-Date: 2025-09-03 10:57+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -232,6 +232,9 @@ msgid ""
 "but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
 "organizations, not individuals."
 msgstr ""
+"Mira a la [PMF](https://endof10.org/faq#i-like-to-help-people-install-linux-"
+"but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) perquè llistem "
+"organitzacions i no particulars."
 
 #: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
@@ -251,6 +254,10 @@ msgid ""
 "(https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-"
 "as-an-individual) and put them in touch with us"
 msgstr ""
+"Contacta amb els tallers de reparació i botigues independents d'ordinadors "
+"[oferint suport per al Linux](https://endof10.org/faq#is-there-any-way-at-"
+"all-i-can-offer-linux-support-as-an-individual) i posa'ls en contacte amb "
+"nosaltres"
 
 #: content/contribute.md:31
 msgid ""
@@ -258,6 +265,9 @@ msgid ""
 "an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-"
 "organize-a-repair-cafe?) and let us know about it"
 msgstr ""
+"[Organitza un esdeveniment d'instal·lació](https://endof10.org/faq#how-do-i-"
+"organize-an-install-party) o [comença un taller de reparació](https://"
+"endof10.org/faq#how-do-i-organize-a-repair-cafe?) i fes-nos-ho saber"
 
 #: content/contribute.md:32
 msgid ""
@@ -265,6 +275,9 @@ msgid ""
 "(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
 "advertising-the-end-of-10-campaign), etc."
 msgstr ""
+"Dissenya materials per a usuaris nous com guies, [material promocional]"
+"(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
+"advertising-the-end-of-10-campaign), etc."
 
 #: content/contribute.md:33
 msgid ""
@@ -272,6 +285,9 @@ msgid ""
 "have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, "
 "universities, schools in your area"
 msgstr ""
+"[Distribueix material](https://endof10.org/faq#can-i-still-help-if-i-do-not-"
+"have-time-to-organize-an-install-event-or-repair-cafe) en cafes, botigues, "
+"universitats, escoles de la teva zona"
 
 #: content/contribute.md:34
 msgid ""
@@ -279,35 +295,33 @@ msgid ""
 "endof10.org/faq#is-the-campaign-active-on-social-media) posts on your "
 "preferred platforms"
 msgstr ""
+"Impulsa la presència en línia de la campanya compartint les nostres "
+"publicacions a les [xarxes socials](https://endof10.org/faq#is-the-campaign-"
+"active-on-social-media) a les teves plataformes preferides"
 
 #: content/contribute.md:35
-#, fuzzy
-#| msgid "Translate the website (more below), campaign materials, etc."
 msgid "Translate the website (more below), promotional materials, etc."
-msgstr "Tradueix el lloc web (més a sota), materials de la campanya, etc."
+msgstr "Tradueix el lloc web (més, a sota), materials de promoció, etc."
 
 #: content/contribute.md:36
-#, fuzzy
-#| msgid ""
-#| "Volunteer with FOSS communities participating in the campaign (improving "
-#| "documentation, software debugging, design)"
 msgid ""
 "Volunteer with [FOSS communities](https://endof10.org/#supporters) "
 "participating in the campaign (improving documentation, software debugging, "
 "design)"
 msgstr ""
-"Fes de voluntari a les comunitats FOSS que participen en la campanya "
-"(millora de documentació, depuració de programari, disseny)"
+"Fes de voluntari a les [comunitats FOSS](https://endof10.org/#supporters) "
+"que participen en la campanya (millora de documentació, depuració de "
+"programari, disseny)"
 
 #: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<les teves idees\\>"
 
 #: content/contribute.md:40
-#, fuzzy
-#| msgid "Which communication platforms does the End Of 10 campaign use?"
 msgid "Which communication platforms do the End Of 10 campaign organizers use?"
-msgstr "Quines plataformes de comunicació utilitza la campanya «Final del 10»?"
+msgstr ""
+"Quines plataformes de comunicació utilitzen els organitzadors de la campanya "
+"«Final del 10»?"
 
 #: content/contribute.md:42
 msgid ""
@@ -330,12 +344,12 @@ msgid ""
 "You can also find us on the Fediverse. Campaign hashtags are #EndOf10 and "
 "#EO10Challenges."
 msgstr ""
+"També ens pots trobar al Fedivers. Les etiquetes de la campanya són #EndOf10 "
+"i #EO10Challenges."
 
 #: content/contribute.md:50
-#, fuzzy
-#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgid "Mastodon: https://floss.social/@endof10"
-msgstr "Llista de correu: https://lists.posteo.de/listinfo/endof10"
+msgstr "Mastodon: https://floss.social/@endof10"
 
 #: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
