@@ -3148,6 +3148,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Install Party Nijmegen, zondag 21 september 2025",
+    "startDate": "2025-09-21T14:00:00+02:00",
+    "endDate": "2025-09-21T16:30:00+02:00",
+    "description": "Linux User Group Nijmegen helpt in de Bibliotheek Gelderland Zuid (Mariënburg) mensen met oudere laptops naar Linux over te stappen. De Bibliotheek biedt ons de ruimte maar geeft zelf geen Linux-ondersteuning.",
+    "inLanguage": "nl",
+    "url": "https://linuxnijmegen.nl/bijeenkomsten/lugn157-dinsdag-9-september-2025",
+    "streetAddress": "Mariënburg 29",
+    "postalCode": "6511 PS",
+    "addressLocality": "Nijmegen",
+    "addressRegion": "Gelderland",
+    "addressCountry": "NL",
+    "latitude": 51.8454012,
+    "longitude": 5.8670264,
+    "email": "info@linuxnijmegen.nl",
+    "estimatedCost": "Gratis"
+  },
+  {
     "name": "Linux Install Workshop FSFE ZH",
     "startDate": "2025-09-22T18:00:00+02:00",
     "endDate": "2025-09-22T21:00:00+02:00",
