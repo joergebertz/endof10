@@ -2958,12 +2958,12 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
-    "name": "Kieler Linux Tage (Kielux)",
+    "name": "Kieler Open Source und Linux Tage (Kielux)",
     "startDate": "2025-09-18T15:00:00+02:00",
-    "endDate": "2025-09-20T18:00:00+02:00",
-    "description": "Im Rahmen der Kieler Open Source und Linux Tage geben wir Starthilfe für Unetschlossene in Form von USB-Sticks - solange der Vorrat reicht. Auf unserem Kielux-Stick findet ihr das anfängerfreundliche LinuxMint und Einführungstexte. Mit diesem USB-Stick könnt ihr Linux auf euerem Computer sowohl unverbindlich ausprobieren als auch installieren. Den Stick könnt ihr zum Selbstkostenpreis bei uns kaufen. Auf Wusnch erhaltet ihr auch Beratung dazu.",
+    "endDate": "2025-09-20T19:00:00+02:00",
+    "description": "Das Ende von Windows 10 ist eine Chance für alle noch Zögernden, endlich Linux auszuprobieren. Im Rahmen der Kielux bieten wir vom 18.-20. September für Neugierige Vorträge, Beratung, Info-Flyer und Kielux-USB-Sticks mit dem anfängerfreundlichen Linux Mint (zum Selbstkostenpreis + nur, solange der Vorrat reicht) an. So könnt Ihr Euch informieren und Linux auf eurem Computer sowohl unverbindlich ausprobieren als auch installieren.",
     "inLanguage": "de",
-    "url": "https://kielux.de",
+    "url": "https://kielux.de/aktionen",
     "streetAddress": "Schauenburgerstraße 116",
     "postalCode": "24118",
     "addressLocality": "Kiel",
@@ -2971,7 +2971,7 @@
     "addressCountry": "DE",
     "latitude": 54.335021,
     "longitude": 10.119379,
-    "estimatedCost": "Eintritt kostenlos, Beratung kostenlos, USB-Stick: Selbstkostenpreis",
+    "estimatedCost": "Eintritt + Beratung kostenlos, USB-Stick: Selbstkostenpreis",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
