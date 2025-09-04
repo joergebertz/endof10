@@ -3863,6 +3863,21 @@
     "estimatedCost": "89€"
   },
   {
+    "name": "(un)Repair Cafe",
+    "description": "We komen elke tweede donderdagavond bijeen in de Catu Squat aan de Catullusweg in Rotterdam. We helpen je graag met het installeren van Linux.<br>We meet every second Thursday evening at the Catu Squat in Catullusweg, Rotterdam. We are happy to support with linux installations.",
+    "url": "https://unrepair.klank.school/",
+    "streetAddress": "Catullusweg 11",
+    "postalCode": "3076KB",
+    "addressLocality": "Rotterdam",
+    "addressRegion": "Zuid-Holland",
+    "addressCountry": "NL",
+    "latitude": 51.876800,
+    "longitude": 4.523951,
+    "email": "computer@klank.school",
+    "openingHours": "Elke tweede donderdag 18:00-21:00 (Kijk op de website voor de openingstijden)",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "AI-free computing - GNU/Linux Ōtautahi Workshops",
     "description": "Onsite help to build & maintain safe PCs using GNU/Linux & BSD FOSS distributions with artificial intelligence kept optional. EndOf10 Windows service provision.",
     "url": "https://www.infohelp.co.nz/glow.html",
