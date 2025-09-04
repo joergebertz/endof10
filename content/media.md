@@ -22,6 +22,7 @@ Learn more about the campaign in these articles, blog posts, radio programs, pod
 
 ## End Of 10 in Articles & Blog Posts
 
+- Tips Gmunden (2025-09-03): [Elektroschrott - Repair-Cafe (Page 27)](https://zeitung-pdf.tips.at/_PDFDATA/2025_36/TIG_36.pdf)
 - Irish Times (2025-08-28): [Windows 10 support shutdown offers window of opportunity for a Linux OS developed in Dublin](https://www.irishtimes.com/business/2025/08/28/windows-10-support-shutdown-offers-window-of-opportunity-for-a-linux-os-developed-in-dublin/)
 - taz (2025-08-27): [Cyber Insecurity muss nicht sein](https://taz.de/Bewegungstermine-in-Berlin/!6109600/)
 - Nachhaltig in Graz (2025-08-10): [Linux statt Microsoft?](https://nachhaltig-in-graz.at/linux-statt-microsoft/)
@@ -59,6 +60,7 @@ Learn more about the campaign in these articles, blog posts, radio programs, pod
 
 ## End Of 10 in Radio & Podcasts
 
+- Radio B138 (Upper Austrian free and local radio station) (2025-09-02): [Repair-Cafe bekämpft Elektroschrott mit Linux (first 40 minutes of the show)](https://de.cba.media/730554)
 - Nicht der Weisheit letzter Schluß (2025-09-02): [Linux statt Windows: "Alte" PCs nachhaltig weiternutzen](https://tube.tchncs.de/w/fUBTTC1Jbzph9CLMvEqR9a)
 - Linux Lads (2025-08-25): [Episode 148: The End of 10 Is Nigh](https://linuxlads.com/episodes/148/)
 - Deutschlandfunk (2025-08-21): [Unabhängig von Big Tech – Alternative Apps, eMail- und andere IT-Dienste](https://www.deutschlandfunk.de/unabhaengig-von-big-tech-alternative-apps-email-und-andere-it-dienste-100.html)
