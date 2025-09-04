@@ -2667,6 +2667,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Install Party Nijmegen",
+    "startDate": "2025-09-09T20:00:00+02:00",
+    "endDate": "2025-09-09T22:30:00+02:00",
+    "description": "Linux User Group Nijmegen helpt in De Klinker mensen met oudere laptops naar Linux over te stappen.",
+    "inLanguage": "nl",
+    "url": "https://linuxnijmegen.nl/bijeenkomsten/lugn157-dinsdag-9-september-2025",
+    "streetAddress": "Van Broeckhuysenstraat 46",
+    "postalCode": "6511 PK",
+    "addressLocality": "Nijmegen",
+    "addressRegion": "Gelderland",
+    "addressCountry": "NL",
+    "latitude": 51.8438242,
+    "longitude": 5.8659438,
+    "email": "info@linuxnijmegen.nl",
+    "estimatedCost": "Gratis"
+  },
+  {
     "name": "Linux-Install-Party der Datenpunks Bielefeld",
     "startDate": "2025-09-10T18:00:00+02:00",
     "endDate": "2025-09-10T22:00:00+02:00",
