@@ -1753,6 +1753,22 @@
     "estimatedCost": "1,20 EUR pro Minute (erste 10 Minuten kostenlos)"
   },
   {
+  "name": "Klimabüro Gütersloh",
+  "description": "Der Ort für demokratische Initiativen in Gütersloh",
+  "url": "https://fsub.de",
+  "streetAddress": "Schulstraße 5",
+  "postalCode": "33330",
+  "addressLocality": "Gütersloh",
+  "addressRegion": "Nordrhein-Westfalen",
+  "addressCountry": "DE",
+  "latitude": 51.908385,
+  "longitude": 8.37938,
+  "email": "endof10@free-owl.de",
+  "telephone": "+4952413057212",
+  "openingHours": "Nach Vereinbarung",
+  "estimatedCost": "Kostenlos oder Spende"
+  },
+  {
     "name": "Repaircafé Klimagruppe Königswinter",
     "url": "https://klimagruppe-koenigswinter.de/linux-workshops-im-repaircafe-ihr-computer-lebt-weiter/",
     "streetAddress": "Dollendorfer Straße 34",
