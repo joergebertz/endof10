@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-09-03 02:08+0000\n"
-"PO-Revision-Date: 2025-05-28 19:18-0300\n"
+"PO-Revision-Date: 2025-09-07 16:41-0300\n"
 "Last-Translator: Geraldo Simiao <geraldosimiao@fedoraproject.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: Lokalize 25.08.0\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -154,12 +154,12 @@ msgid "Supporters"
 msgstr "Apoiadores"
 
 #: content/_index.md:71
-#, fuzzy
-#| msgid "These organizations have joined us in support of the campaign."
 msgid ""
 "These organizations (listed alphabetically) have joined us in support of the "
 "campaign."
-msgstr "Essas organizações se juntaram a nós em apoio à campanha."
+msgstr ""
+"Essas organizações (listadas em ordem alfabética) se juntaram a nós em apoio "
+"à campanha."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -229,6 +229,9 @@ msgid ""
 "but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
 "organizations, not individuals."
 msgstr ""
+"Veja as [FAQ](https://endof10.org/faq#i-like-to-help-people-install-linux-"
+"but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) para saber por que "
+"listamos organizações, não indivíduos."
 
 #: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
@@ -278,33 +281,27 @@ msgid ""
 msgstr ""
 
 #: content/contribute.md:35
-#, fuzzy
-#| msgid "Translate the website (more below), campaign materials, etc."
 msgid "Translate the website (more below), promotional materials, etc."
-msgstr "Traduza o site (mais abaixo), materiais de campanha, etc."
+msgstr "Traduza o site (mais abaixo), materiais promocionais, etc."
 
 #: content/contribute.md:36
-#, fuzzy
-#| msgid ""
-#| "Volunteer with FOSS communities participating in the campaign (improving "
-#| "documentation, software debugging, design)"
 msgid ""
 "Volunteer with [FOSS communities](https://endof10.org/#supporters) "
 "participating in the campaign (improving documentation, software debugging, "
 "design)"
 msgstr ""
-"Seja voluntário nas comunidades FOSS que participam da campanha (melhorando "
-"a documentação, depuração de software, design)"
+"Seja voluntário em [comunidades de software livre](https://endof10.org/"
+"#supporters) participando da campanha (melhorando documentação, depuração de "
+"software, design)"
 
 #: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<suas ideias\\>"
 
 #: content/contribute.md:40
-#, fuzzy
-#| msgid "Which communication platforms does the End Of 10 campaign use?"
 msgid "Which communication platforms do the End Of 10 campaign organizers use?"
-msgstr "Quais plataformas de comunicação a campanha End of 10 utiliza?"
+msgstr ""
+"Quais plataformas de comunicação os organizadores da campanha End Of 10 usam?"
 
 #: content/contribute.md:42
 msgid ""
@@ -329,10 +326,8 @@ msgid ""
 msgstr ""
 
 #: content/contribute.md:50
-#, fuzzy
-#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgid "Mastodon: https://floss.social/@endof10"
-msgstr "Lista de discussão: https://lists.posteo.de/listinfo/endof10"
+msgstr "Mastodon: https://floss.social/@endof10"
 
 #: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
@@ -376,10 +371,8 @@ msgid ""
 msgstr ""
 
 #: content/events/_index.md:24
-#, fuzzy
-#| msgid "Add a place or event"
 msgid "Add your event"
-msgstr "Adicionar um lugar ou evento"
+msgstr "Adicionar seu evento"
 
 #: content/install.md:0
 msgid "DIY Install Guide"
@@ -403,18 +396,12 @@ msgid ""
 msgstr ""
 
 #: content/install.md:19
-#, fuzzy
-#| msgid ""
-#| "{{< box severity=\"warning\" >}}⚠️ **Do Backups!** ⚠️ Before you start, "
-#| "make sure to back up any important data from the computer you're about to "
-#| "reinstall!{{< /box >}}"
 msgid ""
 "Before you start, make sure to back up any important data from the computer "
 "you're about to reinstall!"
 msgstr ""
-"{{< box severity=\"warning\" >}}⚠️ **Faça backups!** ⚠️ Antes de começar, "
-"certifique-se de fazer cópias de segurança (backups) de todos os dados "
-"importantes do computador que você está prestes a reinstalar!{{< /box >}}"
+"Antes de começar, faça backup de todos os dados importantes do computador "
+"que você está prestes a reinstalar!"
 
 #: content/install.md:24
 msgid ""
@@ -427,13 +414,6 @@ msgstr ""
 "algumas sugestões."
 
 #: content/install.md:27
-#, fuzzy
-#| msgid ""
-#| "**Flash to a USB key**{{< br >}} Flash the operating system to a USB "
-#| "stick using a standard tool, such as Rufus. This will overwrite all data "
-#| "on the USB stick, so make sure to back up the files you want to keep. {{< "
-#| "br >}} {{< buttonLink href=\"https://rufus.ie/en/\" class=\"btn_small "
-#| "btn_mt\" target=\"_blank\" >}}Get Rufus →{{< /buttonLink >}}"
 msgid ""
 "**Flash to a USB key**{{< br >}} Flash the operating system to a USB stick "
 "using a standard tool, such as Rufus. This will overwrite all data on the "
@@ -444,9 +424,9 @@ msgstr ""
 "**Transferir para um pendrive**{{< br >}} Transfira o sistema operacional "
 "para um pendrive usando uma ferramenta padrão, como o Rufus. Isso "
 "substituirá todos os dados do pendrive, portanto, certifique-se de fazer "
-"backup dos arquivos que deseja manter. {{< br >}} {{< buttonLink href="
-"\"https://rufus.ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}"
-"Baixe o Rufus →{{< /buttonLink >}}"
+"backup dos arquivos que deseja manter. {{< buttonLink href=\"https://rufus."
+"ie/en/\" class=\"btn_small btn_mt\" target=\"_blank\" >}}Baixe o Rufus {{< /"
+"buttonLink >}}"
 
 #: content/install.md:32
 msgid ""
@@ -463,10 +443,8 @@ msgstr ""
 "Siga as instruções e pronto! Bem-vindo ao seu novo e velho computador!"
 
 #: content/places/_index.md:0
-#, fuzzy
-#| msgid "Where can I find Linux support?"
 msgid "Find Linux Support"
-msgstr "Onde posso encontrar suporte para Linux?"
+msgstr "Encontrar suporte para Linux"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -504,10 +482,14 @@ msgid ""
 "estimated 200 to 400 million laptops and computers worldwide into security "
 "risks and heavily polluting e-waste."
 msgstr ""
+"Em 14 de outubro de 2025, a Microsoft encerrará o suporte ao Windows 10. A "
+"Microsoft não fornecerá mais atualizações para o sistema, o que transformará "
+"cerca de 200 a 400 milhões de laptops e computadores em todo o mundo em "
+"riscos à segurança e lixo eletrônico altamente poluente."
 
 #: content/press/2025-05-28-press-release/index.md:10
 msgid "Yours may be one of them."
-msgstr ""
+msgstr "O seu pode ser um deles."
 
 #: content/press/2025-05-28-press-release/index.md:12
 msgid "<!--more-->\n"
@@ -619,11 +601,11 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:62
 msgid "Associazione LibreItalia"
-msgstr ""
+msgstr "Associazione LibreItalia"
 
 #: content/press/2025-05-28-press-release/index.md:63
 msgid "Computertruhe e.V."
-msgstr ""
+msgstr "Computertruhe e.V."
 
 #: content/press/2025-05-28-press-release/index.md:64
 msgid "Debian"
@@ -639,7 +621,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:67
 msgid "FOSS United Foundation"
-msgstr ""
+msgstr "FOSS United Foundation"
 
 #: content/press/2025-05-28-press-release/index.md:68
 msgid "Free Software Foundation Europe"
@@ -647,7 +629,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:69
 msgid "GNOME Foundation"
-msgstr ""
+msgstr "Fundação GNOME"
 
 #: content/press/2025-05-28-press-release/index.md:70
 msgid "iFixit"
@@ -671,7 +653,7 @@ msgstr ""
 
 #: content/press/2025-05-28-press-release/index.md:75
 msgid "Nextcloud"
-msgstr ""
+msgstr "Nextcloud"
 
 #: content/press/2025-05-28-press-release/index.md:76
 msgid "openSUSE"
@@ -750,7 +732,7 @@ msgstr ""
 
 #: content/press/_index.md:0
 msgid "Press"
-msgstr ""
+msgstr "Imprensa"
 
 #: content/press/_index.md:0
 msgid "Press releases about the End of 10 campaign"
@@ -793,10 +775,8 @@ msgid "Joseph P. De Veaugh-Geiss (KDE Eco)"
 msgstr "Joseph P. De Veaugh-Geiss (KDE Eco)"
 
 #: content/team.md:16
-#, fuzzy
-#| msgid "Tobias Diekershoff (FSFE)"
 msgid "Tobias Diekershoff (Outreach Events)"
-msgstr "Tobias Diekershoff (FSFE)"
+msgstr "Tobias Diekershoff (eventos de extensão)"
 
 #: content/team.md:17
 msgid "Nico Düsing (Web Development)"
@@ -831,10 +811,8 @@ msgid "Gernot Schiller (Campaign Support)"
 msgstr ""
 
 #: content/team.md:25
-#, fuzzy
-#| msgid "Nico Düsing (Web Development)"
 msgid "Carl Schwan (Web Development)"
-msgstr "Nico Düsing (Web Development)"
+msgstr "Carl Schwan (desenvolvimento web)"
 
 #: content/team.md:26
 msgid "Carolina Silva Rode (Outreach Latin America)"
@@ -916,17 +894,20 @@ msgstr "O evento termina às {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Abrir mapa"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Ocultar mapa"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Este mapa é fornecido pelo OpenStreetMap, consulte a [Política de "
+"privacidade](https://osmfoundation.org/wiki/Privacy_Policy) do servidor "
+"deles."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
@@ -965,11 +946,11 @@ msgstr "Publicado em"
 
 #: i18n/en.yaml:0
 msgid "FRESH NEW<br>SOFTWARE"
-msgstr ""
+msgstr "SOFTWARE<br>NOVO"
 
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
-msgstr ""
+msgstr "SEU COMPUTADOR<br>ANTIGO"
 
 #~ msgid ""
 #~ "Put repair cafes and independent computer shops offering Linux support in "
