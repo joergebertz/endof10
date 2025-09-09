@@ -2558,6 +2558,20 @@
     "estimatedCost": "Pay as much as you want"
   },
   {
+    "name": "L'Atelier de Bidouille Informatique Libre de Grenoble",
+    "url": "https://www.abil-grenoble.org/",
+    "streetAddress": "Centre de Loisirs Enfance et Famille (CLEF) - 2, rue Henri Ding - 1er étage",
+    "postalCode": "38000",
+    "addressLocality": "Grenoble",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.18333296753884,
+    "longitude": 5.727199532528059,
+    "email": "contact@abil-grenoble.org",
+    "openingHours": "Lu 19:00-21:00 sauf vacances scolaires; inscription sur le site",
+    "estimatedCost": "Gratuit"
+  },
+  {
     "name": "GUILDE",
     "description": "Guilde des Utilisateurs d'Informatique Libre du Dauphiné. Réunion les 3ème mardis du mois à la Turbine.",
     "url": "https://guilde.asso.fr/",
