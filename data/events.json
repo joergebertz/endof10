@@ -3306,6 +3306,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux-Café Darmstadt - Präsentation von Linux",
+    "startDate": "2025-09-25T19:00:00+02:00",
+    "endDate": "2025-09-25T23:59:00+02:00",
+    "description": "Infos zu Linux und zur Umstellung.",
+    "inLanguage": "de",
+    "url": "https://ewaste.joohome.de/component/content/article/linux-cafe?catid=2",
+    "streetAddress": "Mahalia-Jackson-Straße 1",
+    "postalCode": "64285",
+    "addressLocality": "Darmstadt",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE",
+    "latitude": 49.846879,
+    "longitude": 8.644049,
+    "email": "ewaste@joohome.de",
+    "estimatedCost": "auf Spendenbasis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Infonachmittag zum Supportende von Windows 10",
     "startDate": "2025-09-26T14:00:00+02:00",
     "endDate": "2025-09-26T16:00:00+02:00",
