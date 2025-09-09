@@ -1157,6 +1157,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "FabLab Würzburg",
+    "url": "https://www.fablab-wuerzburg.de/",
+    "streetAddress": "Schönleinstrasse 5",
+    "postalCode": "97080",
+    "addressLocality": "Würzburg",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 49.801756,
+    "longitude": 9.92884,
+    "email": "vorstand@nerd2nerd.org",
+    "telephone": "+4993135823240",
+    "openingHours": "Th 18:30, Sa 14:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "berlinCreators e.V.",
     "url": "https://berlincreators.de/",
     "streetAddress": "Lehrter Straße 53",
