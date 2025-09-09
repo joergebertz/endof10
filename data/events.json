@@ -2791,6 +2791,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Chaostreff Bern - Linux Install Event",
+    "startDate": "2025-09-13T10:00:00+02:00",
+    "endDate": "2025-09-13T16:00:00+02:00",
+    "description": "Wir laden euch an einen Tag rund um Linux ein; es werden Fragen beantwortet, Pakete installiert und Lösungen gefunden.",
+    "inLanguage": "de",
+    "url": "https://chaostreffbern.ch/endof10_linux_installation_event.html",
+    "streetAddress": "Zwyssigstrasse 45",
+    "postalCode": "3007",
+    "addressLocality": "Bern",
+    "addressRegion": "BE",
+    "addressCountry": "CH",
+    "latitude": 46.9441851,
+    "longitude": 7.4219167,
+    "email": "info@chaostreffbern.ch",
+    "estimatedCost": "kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Ringwood Repair Café September",
     "startDate": "2025-09-13T10:00:00+01:00",
     "endDate": "2025-09-13T12:00:00+01:00",
