@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-09-03 02:08+0000\n"
-"PO-Revision-Date: 2025-08-18 13:23+0200\n"
+"PO-Revision-Date: 2025-09-08 21:13+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
 "Language: sv\n"
@@ -221,6 +221,9 @@ msgid ""
 "but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
 "organizations, not individuals."
 msgstr ""
+"Se [vanliga frågor](https://endof10.org/faq#i-like-to-help-people-install-"
+"linux-but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) för att ta "
+"reda på varför vi listar organisationer, inte individer."
 
 #: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
@@ -240,6 +243,9 @@ msgid ""
 "(https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-"
 "as-an-individual) and put them in touch with us"
 msgstr ""
+"Kontakta reparationscaféer och oberoende datorbutiker [som erbjuder Linux-"
+"support] (https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-"
+"support-as-an-individual) och hjälp dem kontakta oss."
 
 #: content/contribute.md:31
 msgid ""
@@ -247,6 +253,9 @@ msgid ""
 "an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-"
 "organize-a-repair-cafe?) and let us know about it"
 msgstr ""
+"[Organisera ett installationsevenemang](https://endof10.org/faq#how-do-i-"
+"organize-an-install-party) eller [starta ett reparationscafé](https://"
+"endof10.org/faq#how-do-i-organize-a-repair-cafe?) och berätta om det för oss."
 
 #: content/contribute.md:32
 msgid ""
@@ -254,6 +263,9 @@ msgid ""
 "(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
 "advertising-the-end-of-10-campaign), etc."
 msgstr ""
+"Skapa material för nya användare, såsom handledningar, [reklammaterial]"
+"(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
+"advertising-the-end-of-10-campaign) etc."
 
 #: content/contribute.md:33
 msgid ""
@@ -261,6 +273,9 @@ msgid ""
 "have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, "
 "universities, schools in your area"
 msgstr ""
+"Distribuera material](https://endof10.org/faq#can-i-still-help-if-i-do-not-"
+"have-time-to-organize-an-install-event-or-repair-cafe) på kaféer, i butiker, "
+"på universitet och skolor i ditt område."
 
 #: content/contribute.md:34
 msgid ""
@@ -268,18 +283,15 @@ msgid ""
 "endof10.org/faq#is-the-campaign-active-on-social-media) posts on your "
 "preferred platforms"
 msgstr ""
+"Stärk kampanjens närvaro på nätet genom att dela inlägg på [våra sociala "
+"medier](https://endof10.org/faq#is-the-campaign-active-on-social-media) på "
+"plattformarna du föredrar."
 
 #: content/contribute.md:35
-#, fuzzy
-#| msgid "Translate the website (more below), campaign materials, etc."
 msgid "Translate the website (more below), promotional materials, etc."
 msgstr "Översätt webbplatsen (mer om det nedan), kampanjmaterial etc."
 
 #: content/contribute.md:36
-#, fuzzy
-#| msgid ""
-#| "Volunteer with FOSS communities participating in the campaign (improving "
-#| "documentation, software debugging, design)"
 msgid ""
 "Volunteer with [FOSS communities](https://endof10.org/#supporters) "
 "participating in the campaign (improving documentation, software debugging, "
@@ -293,8 +305,6 @@ msgid "\\<your ideas\\>"
 msgstr "\\<your ideas\\>"
 
 #: content/contribute.md:40
-#, fuzzy
-#| msgid "Which communication platforms does the End Of 10 campaign use?"
 msgid "Which communication platforms do the End Of 10 campaign organizers use?"
 msgstr "Vilka kommunikationsplattformar använder kampanjen Slutet för 10?"
 
@@ -319,12 +329,12 @@ msgid ""
 "You can also find us on the Fediverse. Campaign hashtags are #EndOf10 and "
 "#EO10Challenges."
 msgstr ""
+"Du hittar oss också på Fediverse. Kampanjens taggar är #EndOf10 och "
+"#EO10Challenges."
 
 #: content/contribute.md:50
-#, fuzzy
-#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgid "Mastodon: https://floss.social/@endof10"
-msgstr "E-postlista: https://lists.posteo.de/listinfo/endof10"
+msgstr "Mastodon: https://floss.social/@endof10"
 
 #: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
