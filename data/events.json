@@ -3488,6 +3488,25 @@
     "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode"
   },
   {
+    "name": "St. Louis Unix Users Group -- SLACC Configuration Hardware Workshop (Online)",
+    "startDate": "2025-10-02T18:00:00-05:00",
+    "endDate": "2025-10-02T21:00:00-05:00",
+    "description": "The St. Louis Area Computer Club is a special interest group of the St. Louis Unix Users Group that meets remotely the first Thursday of each month to support Linux newcomers with configuration and hardware issues. For email contact please use the subject line 'Configuration_Hardware_Workshop'. Next online meeting: https://www.slacc.org/next.txt",
+    "inLanguage": "en",
+    "url": "https://www.slacc.org",
+    "streetAddress": "P.O. Box 411302",
+    "postalCode": "63141",
+    "addressLocality": "St. Louis MO",
+    "addressRegion": "Missouri",
+    "addressCountry": "US",
+    "latitude": 38.752499,
+    "longitude": 90.373611,
+    "email": "slacc@sluug.org",
+    "online": "https://www.slacc.org/next.txt",
+    "estimateCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode"
+  },
+  {
     "name": "Linux Installfest at the San Marcos Public Library",
     "startDate": "2025-10-04T13:00:00-05:00",
     "endDate": "2025-10-04T16:00:00-05:00",
