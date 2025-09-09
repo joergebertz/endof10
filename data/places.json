@@ -1372,6 +1372,20 @@
     "estimatedCost": "Spende"
   },
   {
+    "name": "Linux-Café Darmstadt",
+    "url": "https://ewaste.joohome.de/",
+    "streetAddress": "Mahalia-Jackson-Straße 1",
+    "postalCode": "64285",
+    "addressLocality": "Darmstadt",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE",
+    "latitude": 49.846879,
+    "longitude": 8.644049,
+    "email": "ewaste@joohome.de",
+    "openingHours": "Termine siehe Website",
+    "estimatedCost": "auf Spendenbasis"
+  },
+  {
     "name": "RepairCafé Idstein",
     "description": "Üblicherweise haben wir 2-3 Computer-Kenner vor Ort im RepairCafé. Da die Kapazitäten begrenzt sind und die Umstellung + Einweisung etwas Zeit in Anspuch nehmen, bitten wir um vorherige Anmeldung per Mail.",
     "url": "https://www.repaircafe.org/de/cafe/repair-cafe-idstein/",
