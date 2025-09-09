@@ -2663,6 +2663,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Tmi Juhani Irjanen",
+    "url": "https://tmi-juhaniiranen.net/linux-kayttojarjestelman-asennus-tietokoneelle-helposti-ubuntu-ja-mint-valmiiksi-asennettuna/",
+    "streetAddress": "Pysäkkitie 1",
+    "postalCode": "01800",
+    "addressLocality": "Klaukkala",
+    "addressRegion": "Uusimaa",
+    "addressCountry": "FI",
+    "latitude": 60.370000,
+    "longitude": 24.789167,
+    "email": "juha@tmi-juhaniiranen.net",
+    "telephone": "+358 40 1868350",
+    "openingHours": "By Appointment / Sopimuksen mukaan",
+    "estimatedCost": "50 EUR/hour"
+  },
+  {
     "name": "association Linux Informatique Sélestat",
     "url": "https://www.lis67.eu",
     "streetAddress": "3 rue de la Filature",
