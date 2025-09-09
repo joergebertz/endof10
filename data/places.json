@@ -2519,6 +2519,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Tietokonepalvelu Hietaniemi",
+    "description": "Hinnasto-sivun mukaan Linux-asennukset 50 EUR",
+    "url": "https://www.tietokonepalveluhietaniemi.fi",
+    "streetAddress": "Kalevan Puistotie 15",
+    "addressLocality": "Tampere",
+    "addressRegion": "Pirkanmaa",
+    "addressCountry": "FI",
+    "latitude": 61.5017733,
+    "longitude": 23.7871877,
+    "email": "myynti@tkph.fi",
+    "openingHours": "Mo-Fr 09:00-17:00, Sa 10:00-16:00",
+    "estimatedCost": "50 EUR"
+  },
+  {
     "name": "Savon Diginatiivit",
     "url": "https://diginatiivit.fi/",
     "streetAddress": "Kauppakatu 44",
