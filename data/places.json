@@ -2663,6 +2663,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Timon tietokoneapu",
+    "url": "https://www.timontietokoneapu.fi/tietokonehuolto/",
+    "streetAddress": "Palikkapolku 1 B",
+    "postalCode": "00420",
+    "addressLocality": "Helsinki",
+    "addressRegion": "Uusimaa",
+    "addressCountry": "FI",
+    "latitude": 60.237060,
+    "longitude": 24.876730,
+    "email": "info@timontietokoneapu.fi",
+    "telephone": "+358456146444",
+    "openingHours": "Mo-Fr 16:00-21:00, Sa-Su 12:00-18:00",
+    "estimatedCost": "Contact for pricing (from 10 EUR for remote support)"
+  },
+  {
     "name": "Tmi Juhani Irjanen",
     "url": "https://tmi-juhaniiranen.net/linux-kayttojarjestelman-asennus-tietokoneelle-helposti-ubuntu-ja-mint-valmiiksi-asennettuna/",
     "streetAddress": "Pysäkkitie 1",
