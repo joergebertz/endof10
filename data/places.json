@@ -3713,6 +3713,21 @@
     "estimatedCost": "Offerta libera"
   },
   {
+    "name": "Sportello Linux di Trento",
+    "description": "Il primo sportello Linux del LinuxTrent",
+    "url": "https://linuxtrent.it/sportello-linux",
+    "streetAddress": "Via Zara 7/A",
+    "postalCode": "38122",
+    "addressLocality": "Trento",
+    "addressRegion": "Trentino-Alto Adige/Trentino-Südtirol",
+    "addressCountry": "IT",
+    "latitude": 46.06459,
+    "longitude": 11.13353,
+    "email": "sportello.trento@linuxtrent.it",
+    "openingHours": "Martedì 17:45-19:45",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Associazione Azza, in ricordo di Francesco",
     "streetAddress": "Via Borgo Pieve, 122",
     "postalCode": "31033",
