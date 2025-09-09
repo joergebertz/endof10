@@ -736,6 +736,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "CC86 e.V.",
+    "description": "Wir sind ein Verein aus computerinteressierten Personen. Nicht nur Software, nicht nur Hardware - alles!",
+    "url": "https://cc86.org/",
+    "streetAddress": "Schützenstraße 16",
+    "postalCode": "74072",
+    "addressLocality": "Heilbronn",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 49.139432,
+    "longitude": 9.206063,
+    "email": "vorstand@cc86.org",
+    "telephone": "+497131962311",
+    "openingHours": "Mo,Th 19:00-22:00",
+    "estimatedCost": "Donation"
+  },
+  {
     "name": "hacKNology e.V.",
     "description": "Hackerspace and Makerspace in Konstanz",
     "url": "https://www.hacknology.de/",
