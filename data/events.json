@@ -3811,6 +3811,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux-Café Darmstadt - Backups und Umstellung",
+    "startDate": "2025-10-16T15:00:00+02:00",
+    "endDate": "2025-10-16T20:00:00+02:00",
+    "description": "Backups und Linux-Installation.",
+    "inLanguage": "de",
+    "url": "https://ewaste.joohome.de/component/content/article/linux-cafe?catid=2",
+    "streetAddress": "Mahalia-Jackson-Straße 1",
+    "postalCode": "64285",
+    "addressLocality": "Darmstadt",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE",
+    "latitude": 49.846879,
+    "longitude": 8.644049,
+    "email": "ewaste@joohome.de",
+    "estimatedCost": "auf Spendenbasis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Welthaus Aachen e.V.",
     "startDate": "2025-10-17T14:00:00+02:00",
     "endDate": "2025-10-17T19:00:00+02:00",
