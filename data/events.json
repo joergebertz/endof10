@@ -3470,6 +3470,24 @@
     "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode"
   },
   {
+    "name": "Linux Installfest at the San Marcos Public Library",
+    "startDate": "2025-10-04T13:00:00-05:00",
+    "endDate": "2025-10-04T16:00:00-05:00",
+    "description": "We'll help you install Debian Linux and any additional software you need.",
+    "inLanguage": "en",
+    "url": "https://smlug.7813248.xyz/",
+    "streetAddress": "625 E Hopkins St",
+    "postalCode": "78666",
+    "addressLocality": "San Marcos",
+    "addressRegion": "Texas",
+    "addressCountry": "US",
+    "latitude": 29.88566090947609,
+    "longitude": -97.93123570747608,
+    "email": "endof10stuff@7813248.xyz",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Infonachmittag zum Supportende von Windows 10",
     "startDate": "2025-10-04T14:00:00+02:00",
     "endDate": "2025-10-04T16:00:00+02:00",
