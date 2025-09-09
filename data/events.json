@@ -3199,6 +3199,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "St. Louis Unix Users Group -- New Linux Beginner Workshop (Online)",
+    "startDate": "2025-09-23T18:00:00-05:00",
+    "endDate": "2025-09-23T21:00:00-05:00",
+    "description": "The Linux Users Group is a special interest group of the St. Louis Unix Users Group that meets remotely on the 4th Tuesday of each month to support Linux newcomers. Next online meeting: https://www.newlinux.org/next.txt",
+    "inLanguage": "en",
+    "url": "https://www.newlinux.org",
+    "streetAddress": "P. O. Box 411302",
+    "postalCode": "63141",
+    "addressLocality": "St. Louis",
+    "addressRegion": "Missouri",
+    "addressCountry": "US",
+    "latitude": 38.752499,
+    "longitude": 90.373611,
+    "email": "newlug@sluug.org",
+    "estimateCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode"
+  },
+  {
     "name": "Info-Abend des Repair-Cafés Marbach zum Umstieg auf Linux Mint Cinnamon",
     "startDate": "2025-09-23T19:00:00+02:00",
     "endDate": "2025-09-23T21:00:00+02:00",
