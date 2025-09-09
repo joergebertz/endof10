@@ -431,6 +431,32 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Linux Link at Richmond library",
+    "url": "https://vanlug.ca/events/",
+    "streetAddress": "100-7700 Minoru Gate",
+    "postalCode": "V6Y 1Z2",
+    "addressLocality": "Richmond",
+    "addressRegion": "British Columbia",
+    "addressCountry": "CA",
+    "latitude": 49.163815,
+    "longitude": -123.141,
+    "openingHours": "See events list",
+    "estimatedCost": "Free, volunteer-based"
+  },
+  {
+    "name": "Linux Link at Guildford branch of Surrey library",
+    "url": "https://vanlug.ca/events/",
+    "streetAddress": "15105 105 Ave",
+    "postalCode": "V3R 7G8",
+    "addressLocality": "Surrey",
+    "addressRegion": "British Columbia",
+    "addressCountry": "CA",
+    "latitude": 49.1934722,
+    "longitude": -122.8031503,
+    "openingHours": "See events list",
+    "estimatedCost": "Free, volunteer-based"
+  },
+  {
     "name": "The Working Centre's Computer Recycling Project",
     "url": "https://www.theworkingcentre.org/cr/",
     "streetAddress": "58 Queen Street South",
