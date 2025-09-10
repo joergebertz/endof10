@@ -2663,6 +2663,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Infinite Mho Oy",
+    "url": "http://www.infinitemho.fi/",
+    "streetAddress": "Ei käyntiosoitetta",
+    "postalCode": "00810",
+    "addressLocality": "Helsinki",
+    "addressRegion": "Uusimaa",
+    "addressCountry": "FI",
+    "latitude": 60.1100964,
+    "longitude": 24.6890654,
+    "email": "endof10@infinitemho.fi",
+    "telephone": "+358445000600",
+    "openingHours": "Mo,Tu,We,Th,Fr 09:00-17:00",
+    "estimatedCost": "50 €/h"
+  },
+  {
     "name": "Timon tietokoneapu",
     "url": "https://www.timontietokoneapu.fi/tietokonehuolto/",
     "streetAddress": "Palikkapolku 1 B",
