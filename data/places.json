@@ -529,6 +529,20 @@
     "estimatedCost": "Kostenlos"
   },
   {
+    "name": "Chaos Computer Club Basel",
+    "url": "https://ccc-basel.ch/linux-installations-workshop.html",
+    "streetAddress": "Birsfelderstrasse 6",
+    "postalCode": "4132",
+    "addressLocality": "Muttenz",
+    "addressRegion": "BL",
+    "addressCountry": "CH",
+    "latitude": 47.53230,
+    "longitude": 7.63421,
+    "email": "chaos@ccc-basel.ch",
+    "openingHours": "Workshop-Termine siehe Webseite",
+    "estimatedCost": "Kostenlos"
+  },
+  {
     "name": "Linuxtreff St. Gallen",
     "description": "Der Linuxtreff St. Gallen ist eine engagierte Gemeinschaft von Linux-Enthusiasten, die sich regelmäßig treffen, um Wissen zu teilen, Erfahrungen auszutauschen und anderen bei ihren Anliegen rund um Linux zu helfen.",
     "url": "https://sg.linuxtreff.ch/",
