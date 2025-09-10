@@ -1,5 +1,23 @@
 [
   {
+    "name": "Makespace Madrid",
+    "startDate": "2025-10-14T17:00:00+02:00",
+    "endDate": "2025-10-14T20:00:00+02:00"
+    "description": "Linux Install Party",
+    "inLanguage": "es",
+    "url": "https://makespacemadrid.org/",
+    "streetAddress": "Calle Ruiz de Palacios 7",
+    "postalCode": "28039",
+    "addressLocality": "Madrid",
+    "addressRegion": "Madrid",
+    "addressCountry": "ES",
+    "latitude": 40.27419,
+    "longitude": -3.42155,
+    "email": "info@makespacemadrid.org",
+    "openingHours": "Mo-Su 18:00-20:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Hackerspace Bielefeld e.V.",
     "startDate": "2025-03-29T12:00:00+01:00",
     "endDate": "2025-03-29T19:00:00+01:00",
