@@ -1806,6 +1806,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "RepairCafé Bünde",
+    "description": "Installation von Linux während der RepairCafé-Veranstaltungen (Termine auf der Homepage beachten!)",
+    "url": "https://www.reparatur-initiativen.de/repair-cafe-buende",
+    "streetAddress": "Stauffenbergstraße 3",
+    "postalCode": "32257",
+    "addressLocality": "Bünde",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 52.184568,
+    "longitude": 8.580572,
+    "estimatedCost": "Free"
+  },
+  {
     "name": "EE Computer",
     "description": "Computer, Notebooks und Service",
     "url": "https://www.eecomputer.com/",
