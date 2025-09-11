@@ -3142,6 +3142,21 @@
     "estimatedCost": "Basic Info & Chat: Free. Basic Installation £30."
   },
   {
+    "name": "Birmingham LUG",
+    "description": "Information and help for Linux curious due to Windows 10 soon becoming unsuported.  We will not install Linux, but we can show you what Linux will look like on your laptop.  We can provide on-demand support and a demo at 6:30 on 3rd Tuesday of the month, but please email us in advance. The monthly meetup starts at 7:30.",
+    "url": "https://www.birminghamlug.org.uk/",
+    "streetAddress": "The Bull, 1 Price Street",
+    "postalCode": "B4 6JU",
+    "addressLocality": "Birmingham",
+    "addressRegion": "The West Midlands",
+    "addressCountry": "GB",
+    "latitude": 52.4864874,
+    "longitude": -1.8978091,
+    "email": "contact@birminghamlug.org.uk",
+    "openingHours": "Tu[3] 6:30-11:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Devon and Cornwall Linux Users group",
     "description": "A group of GNU/Linux and Free software enthusiasts holding some monthly meetings and having an e-mail discussion list, Matrix and IRC Channels.",
     "url": "https://www.dcglug.org.uk/",
