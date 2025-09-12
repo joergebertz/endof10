@@ -1,20 +1,5 @@
 [
   {
-    "name": "Makespace Madrid",
-    "description": "Makespace Madrid es una entidad sin ánimo de lucro que busca empoderar a las personas para que lleven a cabo sus propios proyectos",
-    "url": "https://makespacemadrid.org/",
-    "streetAddress": "Madrid",
-    "postalCode": "28039",
-    "addressLocality": "Madrid",
-    "addressRegion": "Madrid",
-    "addressCountry": "ES",
-    "latitude": 40.27419,
-    "longitude": -3.42155,
-    "email": "info@makespacemadrid.org",
-    "openingHours": "Mo-Su 18:00-20:00",
-    "estimatedCost": "Free"
-  },
-  {
     "name": "Montún - Facultad de Informática - Universidad Nacional del Comahue",
     "description": "Grupo de usuarios de GNU/Linux y Software Libre de la Facultad de Informática de la Universidad Nacional del Comahue de Neuquén capital. Busca fomentar el uso de sistemas libres en la comunidad universitaria y también a otras personas e instituciones interesadas. Linux/GNU user group from the public university called Universidad Nacional del Comahue at Neuquén. The goal is to promote free (as in freedom) system usage at the university community, and also to interested people and institutions.",
     "url": "https://montun.fi.uncoma.edu.ar/",
