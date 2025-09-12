@@ -3214,6 +3214,23 @@
     "estimatedCost": "Gratis"
   },
   {
+    "name": "Restart Party + Install Party de Restarters VLC + GNU/Linux València",
+    "startDate": "2025-09-21T17:00:00+02:00",
+    "endDate": "2025-09-21T20:00:00+02:00",
+    "description": "Nos reunimos en el COiP. Edición especial, ¡Install Party! ¡Trae tu ordenador y recibe ayuda para instalar GNU/Linux!",
+    "inLanguage": "es",
+    "url": "https://restartersvlc.wordpress.com/",
+    "streetAddress": "Carrer Olimpia Arocena Torres, 42",
+    "postalCode": "46018",
+    "addressLocality": "València",
+    "addressRegion": "València",
+    "addressCountry": "ES",
+    "latitude":  39.4705671,
+    "longitude": -0.3964901,
+    "email": "restartersvlc@protonmail.com",
+    "estimatedCost": "Gratis"
+  },
+  {
     "name": "Linux Install Workshop FSFE ZH",
     "startDate": "2025-09-22T18:00:00+02:00",
     "endDate": "2025-09-22T21:00:00+02:00",
