@@ -3197,6 +3197,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Liberazione digitale @ L'isola che c'è 2025",
+    "startDate": "2025-09-21T10:00:00+02:00",
+    "endDate": "2025-09-21T12:00:00+02:00",
+    "description": "Conferenza + laboratorio. Porta il tuo vecchio telefono o computer, proveremo a dargli nuova vita con sistemi operativi liberi.",
+    "inLanguage": "it",
+    "url": "https://www.fieralisolachece.org/programma/",
+    "streetAddress": "Parco Comunale, via Varesina 51",
+    "postalCode": "22079",
+    "addressLocality": "Villa Guardia",
+    "addressRegion": "Lombardia",
+    "addressCountry": "IT",
+    "latitude": 45.774073,
+    "longitude": 9.026186,
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux Install Party Nijmegen, zondag 21 september 2025",
     "startDate": "2025-09-21T14:00:00+02:00",
     "endDate": "2025-09-21T16:30:00+02:00",
