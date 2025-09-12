@@ -2429,6 +2429,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Makespace Madrid",
+    "description": "Makespace Madrid es una entidad sin ánimo de lucro que busca empoderar a las personas para que lleven a cabo sus propios proyectos",
+    "url": "https://makespacemadrid.org/",
+    "streetAddress": "Calle Ruiz Palacios 7",
+    "postalCode": "28039",
+    "addressLocality": "Madrid",
+    "addressRegion": "Madrid",
+    "addressCountry": "ES",
+    "latitude": 40.27419,
+    "longitude": -3.42155,
+    "email": "info@makespacemadrid.org",
+    "openingHours": "Mo-Su 18:00-20:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "sl1200",
     "url": "https://dystopic.world",
     "streetAddress": "carrer Rita Boldú 2",
