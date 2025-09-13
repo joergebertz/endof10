@@ -3213,6 +3213,22 @@
     "openingHours": "Lundi au Samedi - 9h/18h",
     "estimatedCost": "À la carte"
   },
+    {
+    "name": "Les Accords Du Lion D'Or",
+    "description": "Tiers-Lieu à vocation culturelle",
+    "url": "https://www.liondor.org",
+    "streetAddress": "87 Rue du 19 mars 1962",
+    "postalCode": "71290",
+    "addressLocality": "Simandre",
+    "addressRegion": "Bourgogne",
+    "addressCountry": "FR",
+    "latitude": 46.623482, 
+    "longitude": 4.988572,
+    "email": "etienne@liondor.org",
+    "telephone": "+33 3 85 37 77 67",
+    "openingHours": "Sur rendez-vous 1 j/mois",
+    "estimatedCost": "20€+15€ adhésions"
+  },
   {
     "name": "Wilde IT",
     "url": "https://wilde-it.co.uk",
