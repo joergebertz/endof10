@@ -2946,6 +2946,21 @@
     "estimatedCost": "Adhésion à prix libre, 1€ minimum"
   },
   {
+    "name": "Giroll",
+    "description": "Aide à l'installation et l'usage de logiciels libres.",
+    "url": "https://www.giroll.org/",
+    "streetAddress": "20 rue Tourat",
+    "postalCode": "33000",
+    "addressLocality": "Bordeaux",
+    "addressRegion": "Gironde",
+    "addressCountry": "FR",
+    "latitude": -0.5731434,
+    "longitude": 44.8505209,
+    "email": "contact@giroll.org",
+    "openingHours": "Jeudi 18:30-20:30",
+    "estimatedCost": "Contribution libre"
+  },
+  {
     "name": "Libretic",
     "description": "Nous organisons tous les 1ers jeudi du mois a 20h des ateliers numériques où adhérents comme non adhérents sont invités à participer. Ces moments sont souvent l'occasion pour parler de Linux et pour réinstaller des PC avec.",
     "url": "https://libretic.fr/",
