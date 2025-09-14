@@ -3008,6 +3008,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Malsfelder Reparatur-Cafè",
+    "startDate": "2025-09-20T14:30:00+02:00",
+    "endDate": "2025-09-20T16:30:00+02:00",
+    "description": "Spezial Ende von Windows 10",
+    "inLanguage": "de",
+    "url": "https://rc.oben-unten.de/betriebssystemwechsel/",
+    "streetAddress": "Kirchstraße 9",
+    "postalCode": "34323",
+    "addressLocality": "Malsfeld",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE",
+    "latitude": 51.0911292,
+    "longitude": 9.5404089,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "Kieler Open Source und Linux Tage (Kielux)",
     "startDate": "2025-09-18T15:00:00+02:00",
     "endDate": "2025-09-20T19:00:00+02:00",
