@@ -4403,12 +4403,12 @@
     "addressLocality": "Rialto",
     "addressRegion": "California",
     "addressCountry": "US",
-    "latitude": 34.1090,
-    "longitude": -117.2154,
+    "latitude": 34.082904,
+    "longitude": -117.221785,
     "email": "Support@MobilePCClinic.Net",
     "telephone": "+1-909-367-8003",
-    "openingHours": "Su-Th 8:00am-9:00pm, Fr 8:00am-4:00pm",
-    "estimatedCost": "$80"
+    "openingHours": "Su-Th 8:00am-9:00pm, Fr 8:00am-9:00pm",
+    "estimatedCost": "USD$80"
   },
   {
     "name": "Sean's Technical Consulting",
