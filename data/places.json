@@ -1095,6 +1095,21 @@
     "estimatedCost": "kostenlos, freiwillige Spenden"
   },
   {
+    "name": "bytewerk",
+    "description": "Hackerspace of bingo e.V. Ingolstadt",
+    "url": "https://bytewerk.org/",
+    "streetAddress": "Proviantstraße 12a",
+    "postalCode": "85049",
+    "addressLocality": "Ingolstadt",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.766674,
+    "longitude": 11.425934,
+    "email": "webmaster@bingo-ev.de",
+    "telephone": "+498419313568",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "FabLab Allgäu",
     "description": "Bei unserem offenen Montag im Makerspace des Jugendhauses ist mit hoher Wahrscheinlichkeit jemand da, der sich mit Linux auskennt und deine Fragen beantworten kann, oder dich bei der Installation unterstützt.",
     "url": "https://fablab-allgaeu.de/",
