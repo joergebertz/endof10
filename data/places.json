@@ -3022,6 +3022,21 @@
     "estimatedCost": "Cotisation annuelle 15€ (carte de membre MJC) + 15€ (Club Linux)"
   },
   {
+    "name": "CLX Wimille",
+    "description": "Antenne du Club LinuX Nord-Pas de Calais à Wimille, actuellement ouverte à l'atelier numérique citoyen, en face de la médiathèque, le dernier samedi du mois de 10h à midi sauf congés scolaires. Envoyez un mail à wimille@cls.asso.fr en cas de doute.",
+    "url": "https://clx.asso.fr/spip/?-Wimille-76-",
+    "streetAddress": "1 bis rue de Lozembrune",
+    "postalCode": "62126",
+    "addressLocality": "Wimille",
+    "addressRegion": "Hauts-de-France",
+    "addressCountry": "FR",
+    "latitude": 50.763952,
+    "longitude": 1.6304285,
+    "email": "wimille@clx.asso.fr",
+    "openingHours": "Sa 10:00-12:00",
+    "estimatedCost": "gratuite"
+  },
+  {
     "name": "AGU3L - Annecy Groupe Utilisateurs Linux et Logiciels Libres",
     "url": "https://agu3l.org",
     "streetAddress": "6 rue de l'aérodrome",
