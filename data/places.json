@@ -3557,6 +3557,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "TechnoLine - a Great Side Company",
+    "description": "Specialized in computer-based services like computer fixing, etc. and also basic like printing services",
+    "url": "https://gstechnoline.odoo.com/",
+    "streetAddress": "Rajbharpara, Pumlia, Kamalpur, Chakdaha",
+    "postalCode": "741222",
+    "addressLocality": "Chakdaha",
+    "addressRegion": "West Bengal",
+    "addressCountry": "IN",
+    "latitude": 23.0496,
+    "longitude": 88.5366,
+    "email": "greatside2019@gmail.com",
+    "telephone": "+91 81015 82919",
+    "openingHours": "By Appointment only",
+    "estimatedCost": "$0.2+"
+  },
+  {
     "name": "انجمن فارسی اوبونتو",
     "description": "پرسشی دارید؟ جامعهٔ کاربران اوبونتو ایران، آمادهٔ پاسخگویی به شماست. شما میتوانید در اینجا دربارهٔ هر توزیع و هر نرم افزار آزادی که میخواهید بپرسید",
     "url": "https://forum.ubuntu-ir.org/",
