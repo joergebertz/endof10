@@ -2352,6 +2352,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Ringsted Repair Cafe",
+    "description": "Vi tilbyder hjælp til install af Linux efter forudgående aftale på mail.",
+    "url": "https://repaircafedanmark.dk/cafes/ringsted/",
+    "streetAddress": "Ringsted Kulturhus, Søgade 3",
+    "postalCode": "4100",
+    "addressLocality": "Ringsted",
+    "addressRegion": "Sjælland",
+    "addressCountry": "DK",
+    "latitude": 55.444279,
+    "longitude": 11.788887,
+    "email": "repaircaferingsted@gmail.com",
+    "openingHours": "Sidste lørdag i måned 10:00-13:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Linux Roskilde",
     "url": "https://linuxroskilde.dk",
     "streetAddress": "Bygning 27.1 (Lokale I)",
