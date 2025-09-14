@@ -5038,5 +5038,19 @@
     "telephone": "+27785391327",
     "openingHours": "Mo-Su 09:00-21:00",
     "estimatedCost": "ZAR500 per hour est. 2h"
+  },
+  {
+    "name": "Chaostreff Osnabrück",
+    "url": "https://chaostreff-osnabrueck.de/",
+    "postalCode": "49074",
+    "addressLocality": "Osnabrück",
+    "addressRegion": "Lower Saxony",
+    "addressCountry": "DE",
+    "latitude": 52.272740,
+    "longitude": 8.045857,
+    "email": "info@chaostreff-osnabrueck.de",
+    "telephone": "+49221596191049",
+    "openingHours": "thursday 19:00-22:00",
+    "estimatedCost": "Free"
   }
 ]
