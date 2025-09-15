@@ -628,6 +628,22 @@
     "openingHours": "Lun‑Vie 18:00‑22:00"
   },
   {
+    "name": "Abierta",
+    "description": "Asesoramiento y soporte gratuito para migrar de Windows 10 a un sistema operativo libre y aplicaciones alternativas.",
+    "url": "https://abierta.cr/",
+    "streetAddress": "200 metros al este de la iglesia católica, Portegolpe, Tempate",
+    "postalCode": "50304",
+    "addressLocality": "Santa Cruz",
+    "addressRegion": "Guanacaste",
+    "addressCountry": "CR",
+    "latitude": 10.345,
+    "longitude": -85.7337,
+    "email": "endof10@abierta.cr",
+    "telephone": "+50686081084",
+    "openingHours": "Mo,Tu,We,Th,Fr 09:00-17:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Gabriel Garrido",
     "description": "Ayudo a quienes desean usar Linux, sea por curiosidad o para darle una nueva vida a sus computadoras. Español & English",
     "url": "https://garrido.io",
