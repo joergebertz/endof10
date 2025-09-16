@@ -3843,22 +3843,6 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
-    "name": "Linux Install Workshop FSFE ZH",
-    "startDate": "2025-10-14T18:00:00+02:00",
-    "endDate": "2025-10-14T21:00:00+02:00",
-    "description": "Die Lokalgruppe Zürich der Free Software Foundation Europe hilft Dir dabei, ein Linux Betriebssystem auf deinem Computer zu installieren. The local group Zurich of the Free Software Foundation Europe assists you in installing a Linux operating system on your device.",
-    "url": "https://gath.io/LSRngBAJEBgUKJnK2gXaB",
-    "streetAddress": "ASZ Computerraum, 2. Stock, Sihlquai 131",
-    "postalCode": "8005",
-    "addressLocality": "Zürich",
-    "addressRegion": "Zürich",
-    "addressCountry": "CH",
-    "latitude": 47.384840,
-    "longitude": 8.533840,
-    "estimatedCost": "Gratis",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-  },
-  {
     "name": "Freiburger VFDB Funkamateure",
     "startDate": "2025-10-14T17:15:00+02:00",
     "endDate": "2025-10-14T18:45:00+02:00",
@@ -3874,6 +3858,22 @@
     "longitude": 7.829306,
     "email": "endof10-vortrag@vfdb.unbox.at",
     "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Linux Install Workshop FSFE ZH",
+    "startDate": "2025-10-14T18:00:00+02:00",
+    "endDate": "2025-10-14T21:00:00+02:00",
+    "description": "Die Lokalgruppe Zürich der Free Software Foundation Europe hilft Dir dabei, ein Linux Betriebssystem auf deinem Computer zu installieren. The local group Zurich of the Free Software Foundation Europe assists you in installing a Linux operating system on your device.",
+    "url": "https://gath.io/LSRngBAJEBgUKJnK2gXaB",
+    "streetAddress": "ASZ Computerraum, 2. Stock, Sihlquai 131",
+    "postalCode": "8005",
+    "addressLocality": "Zürich",
+    "addressRegion": "Zürich",
+    "addressCountry": "CH",
+    "latitude": 47.384840,
+    "longitude": 8.533840,
+    "estimatedCost": "Gratis",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
