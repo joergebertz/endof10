@@ -2092,6 +2092,21 @@
     "estimatedCost": "Bei Hilfe zur Selbsthilfe - kostenlos"
   },
   {
+    "name": "Netz39 Magdeburg",
+    "description": "Netz39 ist der Hotspot für den Austausch von Technologie, Gesellschaft und Kultur im Bereich der informationsverarbeitenden Technologien.",
+    "url": "https://www.netz39.de",
+    "streetAddress": "Leibnitzstr. 32",
+    "postalCode": "39104",
+    "addressLocality": "Magdeburg",
+    "addressRegion": "Sachsen-Anhalt",
+    "addressCountry": "DE",
+    "latitude": 52.119570,
+    "longitude": 11.628906,
+    "email": "endof10@netz39.de",
+    "openingHours": "Nach Vereinbarung",
+    "estimatedCost": "Kostenlos"
+  },
+  {
     "name": "Verwaltungslabor der FHVD",
     "description": "Fachhochschule für Verwaltung und Dienstleistung",
     "url": "https://verwaltungslabor.digital/",
@@ -4717,19 +4732,5 @@
     "telephone": "+27785391327",
     "openingHours": "Mo-Su 09:00-21:00",
     "estimatedCost": "ZAR500 per hour est. 2h"
-  },
-  {
-    "name": "Netz39 Magdeburg",
-    "url": "https://www.netz39.de",
-    "streetAddress": "Leibnitzstr. 32",
-    "postalCode": "39104",
-    "addressLocality": "Magdeburg",
-    "addressRegion": "Sachsen-Anhalt",
-    "addressCountry": "DE",
-    "latitude": 52.119570,
-    "longitude": 11.628906,
-    "email": "endof10@netz39.de",
-    "openingHours": "Nach Vereinbarung",
-    "estimatedCost": "Kostenlos"
   }
 ]
