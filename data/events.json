@@ -4303,6 +4303,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Install @ Abingdon Library",
+    "startDate": "2025-11-01T11:00:00+00:00",
+    "endDate": "2025-11-01T15:00:00+00:00",
+    "description": "We install Linux together and help you learn to use it. Or just come and have a chat about Linux.",
+    "inLanguage": "en",
+    "url": "https://oelnbod.gitlab.io/posts/abingdon-end-of-10-returns/",
+    "streetAddress": "Abingdon Library, The Charter",
+    "postalCode": "OX14 3LY",
+    "addressLocality": "Abingdon",
+    "addressRegion": "Oxfordshire",
+    "addressCountry": "GB",
+    "latitude": 51.67165,
+    "longitude": -1.28306,
+    "email": "joel.body@proton.me",
+    "telephone": "+447398743532",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Anarchist Repair Cafe",
     "startDate": "2025-11-03T19:00:00+02:00",
     "endDate": "2025-11-03T22:00:00+02:00",
