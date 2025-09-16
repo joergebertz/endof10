@@ -3807,26 +3807,7 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
-    "name": "Wir befreien BIG TECH - #UnplugTrump mit Linux",
-    "startDate": "2025-10-14T17:00:00+02:00",
-    "endDate": "2025-10-14T21:00:00+02:00",
-    "description": "Wir installieren gemeinsam Linux.",
-    "inLanguage": "de",
-    "url": "https://fsub.de",
-    "streetAddress": "Schulstraße 5",
-    "postalCode": "33330",
-    "addressLocality": "Gütersloh",
-    "addressRegion": "Nordrhein-Westfalen",
-    "addressCountry": "DE",
-    "latitude": 51.908385,
-    "longitude": 8.37938,
-    "email": "endof10@free-owl.de",
-    "telephone": "+4952413057212",
-    "estimatedCost": "Spende",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-  },
-  {
-    "name": "Makespace Madrid",
+    "name": "MakeSpace Madrid",
     "startDate": "2025-10-14T17:00:00+02:00",
     "endDate": "2025-10-14T20:00:00+02:00",
     "description": "Linux Install Party",
@@ -3837,8 +3818,8 @@
     "addressLocality": "Madrid",
     "addressRegion": "Madrid",
     "addressCountry": "ES",
-    "latitude": 40.27419,
-    "longitude": -3.42155,
+    "latitude": 40.461591,
+    "longitude": -3.704301,
     "email": "info@makespacemadrid.org",
     "estimatedCost": "Free"
   },
