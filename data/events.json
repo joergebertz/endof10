@@ -3230,6 +3230,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Po Kolei",
+    "startDate": "2025-09-23T17:30:00+02:00",
+    "endDate": "2025-09-23T20:00:00+02:00",
+    "description": "Weź swój sprzęt. Przyjdź i zobacz jak twój komputer może działać dla ciebie.",
+    "inLanguage": "pl",
+    "url": "https://mobilizon.pl/events/93b2359b-9546-4e4e-9261-d93d5cfabfb9",
+    "streetAddress": "Kolejowa 11",
+    "postalCode": "05-220",
+    "addressLocality": "Zielonka",
+    "addressRegion": "Mazowieckie",
+    "addressCountry": "PL",
+    "latitude": 52.30895,
+    "longitude": 21.15465,
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Infoabend zum Supportende von Windows 10",
     "startDate": "2025-09-23T18:00:00+02:00",
     "endDate": "2025-09-23T20:00:00+02:00",
