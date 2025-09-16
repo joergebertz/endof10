@@ -4039,6 +4039,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Chaos Computer Club Basel - Linux-Installations-Workshop",
+    "startDate": "2025-10-22T18:00:00+02:00",
+    "endDate": "2025-10-22T22:00:00+02:00",
+    "description": "Wir bieten bei uns in Muttenz Unterstützung bei der Installation eines Linux-Betriebssystems an. Anmeldung im Voraus erforderlich, siehe Webseite.",
+    "inLanguage": "de",
+    "url": "https://ccc-basel.ch/linux-installations-workshop.html",
+    "streetAddress": "Birsfelderstrasse 6",
+    "postalCode": "4132",
+    "addressLocality": "Muttenz",
+    "addressRegion": "BL",
+    "addressCountry": "CH",
+    "latitude": 47.53230,
+    "longitude": 7.63421,
+    "email": "chaos@ccc-basel.ch",
+    "estimatedCost": "Kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux: Kostenfreie Alternative zu Windows 10",
     "startDate": "2025-10-22T19:00:00+02:00",
     "endDate": "2025-10-22T20:30:00+02:00",
