@@ -4160,6 +4160,24 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Netz39 Linux Install Party",
+    "startDate": "2025-10-25T16:00:00+02:00",
+    "endDate": "2025-10-25T21:00:00+02:00",
+    "description": "Linux-Installation und -Support",
+    "inLanguage": "de",
+    "url": "https://www.netz39.de",
+    "streetAddress": "Leibnitzstr. 32",
+    "postalCode": "39104",
+    "addressLocality": "Magdeburg",
+    "addressRegion": "Sachsen-Anhalt",
+    "addressCountry": "DE",
+    "latitude": 52.119570,
+    "longitude": 11.628906,
+    "email": "endof10@netz39.de",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux Install Workshop FSFE ZH",
     "startDate": "2025-10-25T17:00:00+02:00",
     "endDate": "2025-10-25T21:00:00+02:00",
