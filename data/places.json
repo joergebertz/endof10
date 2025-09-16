@@ -2747,6 +2747,22 @@
     "estimatedCost": "Cotisation annuelle de 20€"
   },
   {
+    "name": "Les Accords Du Lion D'Or",
+    "description": "Tiers-Lieu à vocation culturelle",
+    "url": "https://www.liondor.org",
+    "streetAddress": "87 Rue du 19 mars 1962",
+    "postalCode": "71290",
+    "addressLocality": "Simandre",
+    "addressRegion": "Bourgogne",
+    "addressCountry": "FR",
+    "latitude": 46.623482,
+    "longitude": 4.988572,
+    "email": "etienne@liondor.org",
+    "telephone": "+33 3 85 37 77 67",
+    "openingHours": "Sur rendez-vous 1 j/mois",
+    "estimatedCost": "20€+15€ adhésions"
+  },
+  {
     "name": "La FABrique du Loch",
     "description": "Atelier de fabrication inclusif (fablab), qui permet l’accès à des ressources et le partage des savoir-faire pour propager la créativité sur le territoire (autour d’Auray). Facilement accessible en vélo, bus ou train !",
     "url": "https://www.lafabriqueduloch.org/",
@@ -3212,22 +3228,6 @@
     "telephone": "+33680945986",
     "openingHours": "Lundi au Samedi - 9h/18h",
     "estimatedCost": "À la carte"
-  },
-    {
-    "name": "Les Accords Du Lion D'Or",
-    "description": "Tiers-Lieu à vocation culturelle",
-    "url": "https://www.liondor.org",
-    "streetAddress": "87 Rue du 19 mars 1962",
-    "postalCode": "71290",
-    "addressLocality": "Simandre",
-    "addressRegion": "Bourgogne",
-    "addressCountry": "FR",
-    "latitude": 46.623482, 
-    "longitude": 4.988572,
-    "email": "etienne@liondor.org",
-    "telephone": "+33 3 85 37 77 67",
-    "openingHours": "Sur rendez-vous 1 j/mois",
-    "estimatedCost": "20€+15€ adhésions"
   },
   {
     "name": "Wilde IT",
