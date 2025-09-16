@@ -3748,6 +3748,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Installationscafé",
+    "startDate": "2025-10-08T17:00:00+02:00",
+    "endDate": "2025-10-08T19:00:00+02:00",
+    "description": "Den 8. oktober inviterer Kritik Digital til Linux Installationscafé i Ungdommens Demokratihus! Kom og red din gamle computer fra skraldespanden. Vi står klar til at hjælpe med installation og brug af Linux. Læs mere på vores hjemmeside.",
+    "inLanguage": "da",
+    "url": "https://kritikdigital.dk/nyt/linux-installationscafe",
+    "streetAddress": "Slagtehusgade 10a",
+    "postalCode": "1715",
+    "addressLocality": "København V",
+    "addressRegion": "Hovedstaden",
+    "addressCountry": "DK",
+    "latitude": 55.668838,
+    "longitude": 12.560203,
+    "email": "kritikdigital@protonmail.com",
+    "estimatedCost": "Gratis",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux-Café Darmstadt - Backups",
     "startDate": "2025-10-09T15:00:00+02:00",
     "endDate": "2025-10-09T20:00:00+02:00",
