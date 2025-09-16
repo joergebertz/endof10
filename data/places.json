@@ -314,6 +314,22 @@
     "estimatedCost": "50€"
   },
   {
+    "name": "Cyberoak Repair Cafe and Cybersecurity consultant",
+    "description": "Cyberoak is a local initiative that helps people transition to Linux, repair their devices, and learn about digital privacy. We combine tech support with community care—every donation goes toward helping children in need.",
+    "url": "https://www.cyberoak.eu",
+    "streetAddress": "Grote Heimelinkstraat 143",
+    "postalCode": "9100",
+    "addressLocality": "Sint-Niklaas",
+    "addressRegion": "Oost-Vlaanderen",
+    "addressCountry": "BE",
+    "latitude": 51.1724179,
+    "longitude": 4.1648042,
+    "email": "hello@cyberoak.eu",
+    "telephone": "+323694459",
+    "openingHours": "Only on appointment",
+    "estimatedCost": "Donations go to support children facing hunger"
+  },
+  {
     "name": "Repair Cafe Louvain-La-Neuve",
     "description": "Le Repair Café de LLN est un groupe de bénévoles qui se mettent à la disposition du public afin de réparer des objets endommagés, hors d'usage, abimés. Le but est de lutter contre la surconsommation, l'obsolescence programmée et les déchets évitables. Il est associé à Repair Together, une association sociale et solidaire, qui a pour objectif la création, le développement et le maintien des Repair Cafés de Belgique, à Bruxelles et en Wallonie",
     "url": "https://rc.maisondd.be/Permanence-hebdomadaire",
