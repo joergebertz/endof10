@@ -4068,6 +4068,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux-Installationsnachmittag in Uelsen",
+    "startDate": "2025-10-18T14:00:00+02:00",
+    "endDate": "2025-10-18T17:00:00+02:00",
+    "description": "Der Verein Uelsen nachhaltig sowie der Ortsverband der Grünen Uelsen laden in lockerer Atmosphäre zum Linux-Installationsnachmittag ein. Interessierte können ihren eigenen PC oder ihr Notebook mitbringen und gemeinsam mit erfahrenen Anwendern Linux installieren.",
+    "inLanguage": "de",
+    "url": "https://klomp.de/index.php/escucos-techblog/103-linux-mint-installationsnachmittag-workshop-uelsen-windows10-support-ende-endof10",
+    "streetAddress": "Itterbecker Straße 18",
+    "postalCode": "49843",
+    "addressLocality": "Uelsen",
+    "addressRegion": "Niedersachsen",
+    "addressCountry": "DE",
+    "latitude": 52.494607,
+    "longitude": 6.882767,
+    "estimatedCost": "freiwillige Spende",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "CryptoParty @ Amerika-Gedenkbibliothek",
     "startDate": "2025-10-19T14:00:00+02:00",
     "endDate": "2025-10-19T16:00:00+02:00",
@@ -4601,23 +4618,6 @@
     "longitude": 5.70510,
     "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
-  },
-  {
-    "name": "Linux-Installationsnachmittag in Uelsen",
-    "startDate": "2025-10-18T14:00:00+02:00",
-    "endDate": "2025-10-18T17:00:00+02:00",
-    "description": "Der Verein Uelsen nachhaltig sowie der Ortsverband der Grünen Uelsen laden in lockerer Atmosphäre zum Linux-Installationsnachmittag ein. Interessierte können ihren eigenen PC oder ihr Notebook mitbringen und gemeinsam mit erfahrenen Anwendern Linux installieren.",
-    "inLanguage": "de",
-    "url": "https://klomp.de/index.php/escucos-techblog/103-linux-mint-installationsnachmittag-workshop-uelsen-windows10-support-ende-endof10",
-    "streetAddress": "Itterbecker Straße 18",
-    "postalCode": "49843",
-    "addressLocality": "Uelsen",
-    "addressRegion": "Niedersachsen",
-    "addressCountry": "DE",
-    "latitude": 52.494607,
-    "longitude": 6.882767,
-    "estimatedCost": "freiwillige Spende",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
 ]
