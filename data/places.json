@@ -330,6 +330,22 @@
     "estimatedCost": "Donations go to support children facing hunger"
   },
   {
+    "name": "Repair Cafe Court-St-Étienne",
+    "description": "Le Repair Café de Court-St-Étienne est un groupe de bénévoles qui se mettent à la disposition du public afin de réparer des objets endommagés, hors d'usage, abimés. Le but est de lutter contre la surconsommation, l'obsolescence programmée et les déchets évitables. Il est associé à Repair Together, une association sociale et solidaire, qui a pour objectif la création, le développement et le maintien des Repair Cafés de Belgique, à Bruxelles et en Wallonie.",
+    "url": "https://repairtogether.be/group/repair-cafe-court-saint-etienne/",
+    "streetAddress": "Rue Emile Henricot 61",
+    "postalCode": "1490",
+    "addressLocality": "Court-Saint-Étienne",
+    "addressRegion": "Wallonie",
+    "addressCountry": "BE",
+    "latitude": 50.64581 ,
+    "longitude": 4.56589,
+    "email": "repair.cafe.cse@gmail.com",
+    "telephone": "+32486682997",
+    "openingHours": "Le 3ème samedi du mois, sur rendez-vous, de 10h à 13h.",
+    "estimatedCost": "free"
+  },
+  {
     "name": "Repair Cafe Louvain-La-Neuve",
     "description": "Le Repair Café de LLN est un groupe de bénévoles qui se mettent à la disposition du public afin de réparer des objets endommagés, hors d'usage, abimés. Le but est de lutter contre la surconsommation, l'obsolescence programmée et les déchets évitables. Il est associé à Repair Together, une association sociale et solidaire, qui a pour objectif la création, le développement et le maintien des Repair Cafés de Belgique, à Bruxelles et en Wallonie",
     "url": "https://rc.maisondd.be/Permanence-hebdomadaire",
