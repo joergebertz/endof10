@@ -3495,6 +3495,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Repair Cafe (beta session)",
+    "startDate": "2025-09-27T14:00:00+02:00",
+    "endDate": "2025-09-27T16:00:00+02:00",
+    "description": "Linux Repair Cafe (beta session)",
+    "inLanguage": "nl",
+    "url": "https://www.meetup.com/randomdata/events/311068876/",
+    "streetAddress": "Concordiastraat 68, Room 126",
+    "postalCode": "3551EM",
+    "addressLocality": "Utrecht",
+    "addressRegion": "Utrecht",
+    "addressCountry": "NL",
+    "latitude": 52.0989208,
+    "longitude": 5.095425,
+    "email": "info@randomdata.nl",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux-Workshop des Reparatur-Café’s Reilingen",
     "startDate": "2025-09-27T14:00:00+02:00",
     "endDate": "2025-09-27T17:00:00+02:00",
