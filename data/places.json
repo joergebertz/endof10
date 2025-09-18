@@ -1579,6 +1579,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Hackerspace Rostock",
+    "url": "https://hack-hro.de/",
+    "streetAddress": "Friedhofsweg 44a",
+    "postalCode": "18057",
+    "addressLocality": "Rostock",
+    "addressRegion": "Mecklenburg-Vorpommern",
+    "addressCountry": "DE",
+    "latitude": 54.087343,
+    "longitude": 12.124473,
+    "email": "polybos@hack-hro.de",
+    "telephone": "+4938136779944",
+    "openingHours": "Mittwochs, ab 19 Uhr",
+    "estimatedCost": "Free / Spende"
+  },
+  {
     "name": "Repaircafé Rostock",
     "url": "https://repaircafe-rostock.de/",
     "streetAddress": "Kuphalstraße 77",
