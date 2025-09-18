@@ -2229,6 +2229,22 @@
     "estimatedCost": "Kostenlos"
   },
   {
+    "name": "Mehrgenerationenhaus Schönebeck",
+    "description": "Revival Café im MGH Schönebeck",
+    "url": "https://www.rueckenwind-schoenebeck.de",
+    "streetAddress": "Bahnhofstr. 11/12",
+    "postalCode": "39218",
+    "addressLocality": "Schönebeck",
+    "addressRegion": "Sachsen-Anhalt",
+    "addressCountry": "DE",
+    "latitude": 52.0184895195446,
+    "longitude": 11.73254,
+    "email": "SBK.Linux@online.de",
+    "telephone": "+49 3928 7687749",
+    "openingHours": "mittwochs 14-16 Uhr",
+    "estimatedCost": "kostenlos, Spende möglich"
+  },
+  {
     "name": "Verwaltungslabor der FHVD",
     "description": "Fachhochschule für Verwaltung und Dienstleistung",
     "url": "https://verwaltungslabor.digital/",
