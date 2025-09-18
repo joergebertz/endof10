@@ -4314,6 +4314,25 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Installons Linux !",
+    "startDate": "2025-10-25T14:00:00+02:00",
+    "endDate": "2025-10-25T16:00:00+02:00",
+    "description": "Windows 10 n’est plus supporté ? Votre PC s’essouffle ? Donnez-lui un coup de jeune ! Installons y Linux !",
+    "inLanguage": "fr",
+    "url": "https://fccl-vandoeuvre.fr/linux",
+    "streetAddress": "164 avenue du Général Leclerc",
+    "postalCode": "54500",
+    "addressLocality": "Vandœuvre-lès-Nancy",
+    "addressRegion": "Grand Est",
+    "addressCountry": "FR",
+    "latitude": 48.667262,
+    "longitude": 6.167504,
+    "email": "contact@fccl-vandoeuvre.fr",
+    "telephone": "+33383518053",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Netz39 Linux Install Party",
     "startDate": "2025-10-25T16:00:00+02:00",
     "endDate": "2025-10-25T21:00:00+02:00",
