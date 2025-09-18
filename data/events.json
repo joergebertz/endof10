@@ -4494,6 +4494,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Installons Linux !",
+    "startDate": "2025-11-08T10:00:00+01:00",
+    "endDate": "2025-11-08T12:00:00+01:00",
+    "description": "Windows 10 n’est plus supporté ? Votre PC s’essouffle ? Donnez-lui un coup de jeune ! Installons y Linux !",
+    "inLanguage": "fr",
+    "url": "https://fccl-vandoeuvre.fr/linux",
+    "streetAddress": "2 rue de Malines",
+    "postalCode": "54500",
+    "addressLocality": "Vandœuvre-lès-Nancy",
+    "addressRegion": "Grand Est",
+    "addressCountry": "FR",
+    "latitude": 48.663019,
+    "longitude": 6.172948,
+    "email": "contact@fccl-vandoeuvre.fr",
+    "telephone": "+33383518053",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-11-15T09:00:00+01:00",
     "endDate": "2025-11-15T12:00:00+01:00",
