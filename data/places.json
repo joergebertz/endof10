@@ -3046,8 +3046,8 @@
     "addressLocality": "Bordeaux",
     "addressRegion": "Gironde",
     "addressCountry": "FR",
-    "latitude": -0.5731434,
-    "longitude": 44.8505209,
+    "latitude": 44.8505209,
+    "longitude": -0.5731434,
     "email": "contact@giroll.org",
     "openingHours": "Jeudi 18:30-20:30",
     "estimatedCost": "Contribution libre"
