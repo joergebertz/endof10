@@ -1174,8 +1174,8 @@
   },
   {
     "name": "bytewerk",
-    "description": "Hackerspace of bingo e.V. Ingolstadt",
-    "url": "https://bytewerk.org/",
+    "description": "Hackerspace of bingo e.V. Ingolstadt: https://bytewerk.org/. Wenn Du fragen zu Linux hast, schreib uns eine Mail oder komm vorbei. Für Mitglieder des bingo e.V. bieten wir eine kostenlose IT-Supportsprechstunde an. Details auf der Webseite des bingo e.V.",
+    "url": "https://bingo-ev.de/service/",
     "streetAddress": "Proviantstraße 12a",
     "postalCode": "85049",
     "addressLocality": "Ingolstadt",
@@ -1185,6 +1185,7 @@
     "longitude": 11.425934,
     "email": "webmaster@bingo-ev.de",
     "telephone": "+498419313568",
+    "openingHours": "Montag und Donnerstag von 18 – 20 Uhr",
     "estimatedCost": "Free"
   },
   {
