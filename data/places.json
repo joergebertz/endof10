@@ -4280,6 +4280,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Wyzer Technology",
+    "description": "Simply Smarter Solutions",
+    "url": "https://www.wyzer.co.nz/live/linux-migration/",
+    "streetAddress": "1 Condor Drive",
+    "postalCode": "3112",
+    "addressLocality": "Pyes Pa",
+    "addressRegion": "Bay of Plenty",
+    "addressCountry": "NZ",
+    "latitude": -37.74339,
+    "longitude": 176.13456,
+    "email": "linux@wyzer.co.nz",
+    "telephone": "+64226747185",
+    "openingHours": "Mo,We,Fr 09:00-13:00",
+    "estimatedCost": "To be quoted upon inspection"
+  },
+  {
     "name": "AI-free computing - GNU/Linux Ōtautahi Workshops",
     "description": "Onsite help to build & maintain safe PCs using GNU/Linux & BSD FOSS distributions with artificial intelligence kept optional. EndOf10 Windows service provision.",
     "url": "https://www.infohelp.co.nz/glow.html",
