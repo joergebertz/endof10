@@ -3928,6 +3928,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "«End of 10» na und! Linux offers unlimited support",
+    "startDate": "2025-10-13T14:00:00+02:00",
+    "endDate": "2025-10-17T16:00:00+02:00",
+    "description": "«No E-Waste»-Woche, vom 13.10.-17.10.2025, jeweils von 14-16 Uhr im MGH Schönebeck. Euer Rechner ist noch lange kein Elektroschrott, nur weil Mircosoft Windows 10 beendet, lernt die Alternativen kennen. Kommt und staunt, wie schnell Euer Laptop wirklich ist.",
+    "inLanguage": "de",
+    "url": "https://www.rueckenwind-schoenebeck.de",
+    "streetAddress": "Bahnhofstr. 11/12",
+    "postalCode": "39218",
+    "addressLocality": "Schönebeck",
+    "addressRegion": "Sachsen-Anhalt",
+    "addressCountry": "DE",
+    "latitude": 52.0184895195446,
+    "longitude": 11.73254,
+    "email": "SBK.Linux@online.de",
+    "telephone": "+49 3928 7687749",
+    "estimatedCost": "kostenlos, Spende möglich",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "MakeSpace Madrid",
     "startDate": "2025-10-14T17:00:00+02:00",
     "endDate": "2025-10-14T20:00:00+02:00",
