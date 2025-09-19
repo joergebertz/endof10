@@ -5084,5 +5084,20 @@
     "telephone": "+27785391327",
     "openingHours": "Mo-Su 09:00-21:00",
     "estimatedCost": "ZAR500 per hour est. 2h"
+  },
+  {
+    "name": "Hackzogtum Coburg",
+    "description": "Hackspace in Coburg, Germany",
+    "url": "https://hackzogtum-coburg.de",
+    "postalCode": "96450",
+    "addressLocality": "Coburg",
+    "addressRegion": "",
+    "addressCountry": "DE",
+    "latitude": 50.26315,
+    "longitude": 10.96611,
+    "email": "info@hackzogtum-coburg.de",
+    "telephone": "",
+    "openingHours": "Tue 19:00-22:00",
+    "estimatedCost": "Free"
   }
 ]

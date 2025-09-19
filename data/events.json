@@ -4732,5 +4732,24 @@
     "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "End of Ten - Einstieg in den Umstieg auf Linux",
+    "startDate": "2025-10-04T14:00:00+01:00",
+    "endDate": "2025-10-04T23:00:00+01:00",
+    "description": "Linux Installationsparty",
+    "inLanguage": "de",
+    "url": "https://hackzogtum-coburg.de/posts/endOf10250919",
+    "extendedAddress": "",
+    "streetAddress": "Heiligkreuzstr. 3",
+    "postalCode": "96450",
+    "addressLocality": "Coburg",
+    "addressRegion": "",
+    "addressCountry": "DE",
+    "latitude": 50.26315,
+    "longitude": 10.96611,
+    "email": "info@hackzogtum-coburg.de",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
 ]
