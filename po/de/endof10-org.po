@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-09-03 02:08+0000\n"
-"PO-Revision-Date: 2025-07-13 22:10+0200\n"
+"PO-Revision-Date: 2025-08-31 15:09+0200\n"
 "Last-Translator: Philipp Kiemle <l10n@prly.mozmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.04.3\n"
+"X-Generator: Lokalize 25.08.0\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -157,12 +157,12 @@ msgid "Supporters"
 msgstr "Unterstützer"
 
 #: content/_index.md:71
-#, fuzzy
-#| msgid "These organizations have joined us in support of the campaign."
 msgid ""
 "These organizations (listed alphabetically) have joined us in support of the "
 "campaign."
-msgstr "Diese Organisationen unterstützen unsere Kampagne."
+msgstr ""
+"Diese Organisationen (in alphabetischer Reihenfolge) unterstützen unsere "
+"Kampagne."
 
 #: content/_index.md:75
 msgid "Convinced?"
