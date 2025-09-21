@@ -4088,6 +4088,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Install Party à l'Université de Rennes, 6pm to 10pm CEST (UTC+2)",
+    "startDate": "2025-10-14T18:00:00+02:00",
+    "endDate": "2025-10-14T13:22:00+02:00",
+    "description": "Les bibliothèques de Rennes avec l'aide de l'association en faveur du logiciel libre Actux organisent une install party le 14 octobre pour vous aider à passer sous Linux.",
+    "inLanguage": "fr",
+    "url": "https://bibliotheques.univ-rennes.fr/actualites/install-party-linux-sur-le-campus-de-beaulieu",
+    "streetAddress": "bâtiment 2, Campus Beaulieu. 263 avenue du Général Leclerc",
+    "postalCode": "35042",
+    "addressLocality": "Rennes",
+    "addressRegion": "Bretagne",
+    "addressCountry": "FR",
+    "latitude": 48.11551,
+    "longitude": -1.63542,
+    "email": "bu-contact@listes.univ-rennes.fr",
+    "telephone": "",
+    "estimatedCost": "Gratuit",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  }, 
+  {
     "name": "Chaos Computer Club Basel - Linux-Installations-Workshop",
     "startDate": "2025-10-15T18:00:00+02:00",
     "endDate": "2025-10-15T22:00:00+02:00",
