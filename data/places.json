@@ -2917,6 +2917,21 @@
     "estimatedCost": "Cotisation annuelle de 20€"
   },
   {
+    "name": "Garlatek",
+    "description": "Le répair café à Aubagne qui boulègue le numérique",
+    "url": "https://www.garlatek.org/",
+    "streetAddress": "12 cours beaumond",
+    "postalCode": "13400",
+    "addressLocality": "Aubagne",
+    "addressRegion": "Bouches-du-Rhône",
+    "addressCountry": "FR",
+    "latitude": 43.290430,
+    "longitude": 5.570339,
+    "email": "garlatek@ekimia.fr",
+    "openingHours": "Deuxième samedi du mois - voir site",
+    "estimatedCost": "Gratuit (en fonction du lieu)"
+  },
+  {
     "name": "Les Accords Du Lion D'Or",
     "description": "Tiers-Lieu à vocation culturelle",
     "url": "https://www.liondor.org",
