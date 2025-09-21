@@ -4550,6 +4550,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Débogue tes humanités ! Les systèmes d’exploitation",
+    "startDate": "2025-11-06T15:30:00-04:00",
+    "endDate": "2025-11-06T17:30:00-04:00",
+    "inLanguage": "fr",
+    "description": "La séance du 6 novembre 2025 sera spécifiquement dédiée aux systèmes d’exploitation. Au menu : créer une sauvegarde de son système, partitionner un disque et installer une distribution Linux !",
+    "url": "https://debogue.ecrituresnumeriques.ca/",
+    "streetAddress": "3000 rue Jean-Brillant, salle 2074",
+    "postalCode": "H3T 1N7",
+    "addressLocality": "Montréal",
+    "addressRegion": "Québec",
+    "addressCountry": "CA",
+    "latitude": 45.499427,
+    "longitude": -73.616554,
+    "email": "contact@ecrituresnumeriques.ca",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "VHS Herrenberg",
     "startDate": "2025-11-08T09:00:00+01:00",
     "endDate": "2025-11-08T15:00:00+01:00",
