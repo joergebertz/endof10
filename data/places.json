@@ -4790,6 +4790,22 @@
     "estimatedCost": "$40 USD / Free consultations"
   },
   {
+    "name": "Silver IT, LLC",
+    "description": "Linux computer sales and services",
+    "url": "https://www.slvit.us/",
+    "streetAddress": "407 W. 8th Ave.",
+    "postalCode": "81120",
+    "addressLocality": "Antonito",
+    "addressRegion": "Colorado",
+    "addressCountry": "US",
+    "latitude": 37.079,
+    "longitude": -106.013,
+    "email": "support@slvit.us",
+    "telephone": "+17199367778",
+    "openingHours": "Appointment only",
+    "estimatedCost": "$20 USD"
+  },
+  {
     "name": "Mundane Data LLC",
     "url": "https://mundanedata.com",
     "streetAddress": "on-site/remote support",
