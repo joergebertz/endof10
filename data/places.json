@@ -1992,6 +1992,22 @@
     "estimatedCost": "Kostenlos oder Spende"
   },
   {
+    "name": "Makerspace Gütersloh",
+    "description": "Die offene Werkstatt in Gütersloh",
+    "url": "https://makerspace-gt.de/",
+    "streetAddress": "Bogenstraße 1-8",
+    "postalCode": "33330",
+    "addressLocality": "Gütersloh",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.9021235769519, 
+    "longitude": 8.377293871638633,
+    "email": "repair@makerspace-gt.de",
+    "telephone": "+4952412249910",
+    "openingHours": "Beim Repair Café, jeden 1. und 3. Samstag im Monat von 11 bis 14 Uhr. Bitte per E-Mail oder Anrufbeantworter anmelden.",
+    "estimatedCost": "Spende"
+  },
+  {
     "name": "Repaircafé Klimagruppe Königswinter",
     "url": "https://klimagruppe-koenigswinter.de/linux-workshops-im-repaircafe-ihr-computer-lebt-weiter/",
     "streetAddress": "Dollendorfer Straße 34",
