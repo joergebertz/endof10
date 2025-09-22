@@ -1,20 +1,4 @@
-[ 
-  {
-    "name": "Centro di documentazione, ricerca e iniziativa delle donne di Bologna",
-    "startDate": "2025-10-05T12:00:00+02:00",
-    "endDate": "2025-10-05T17:30:00+02:00",
-    "description": "Fuga da Windows 10",
-    "inLanguage": "it",
-    "url": "https://women.it/evento/fuga-da-windows-10-rinnoviamo-i-pc-insieme/",
-    "streetAddress": "Via del Piombo 5",
-    "postalCode": "40125",
-    "addressLocality": "Bologna",
-    "addressRegion": "Emilia-Romagna",
-    "addressCountry": "IT",
-    "latitude": 44.4884737,
-    "longitude": 11.3560062,
-    "estimatedCost": "Gratuito"
-  },
+[
   {
     "name": "Hackerspace Bielefeld e.V.",
     "startDate": "2025-03-29T12:00:00+01:00",
@@ -3783,6 +3767,22 @@
     "telephone": "+33 185539974",
     "estimatedCost": "Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Centro di documentazione, ricerca e iniziativa delle donne di Bologna",
+    "startDate": "2025-10-05T12:00:00+02:00",
+    "endDate": "2025-10-05T17:30:00+02:00",
+    "description": "Fuga da Windows 10",
+    "inLanguage": "it",
+    "url": "https://women.it/evento/fuga-da-windows-10-rinnoviamo-i-pc-insieme/",
+    "streetAddress": "Via del Piombo 5",
+    "postalCode": "40125",
+    "addressLocality": "Bologna",
+    "addressRegion": "Emilia-Romagna",
+    "addressCountry": "IT",
+    "latitude": 44.4884737,
+    "longitude": 11.3560062,
+    "estimatedCost": "Gratuito"
   },
   {
     "name": "VHS Köln",
