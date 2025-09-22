@@ -3197,6 +3197,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Makerspace Gütersloh - Repair Café",
+    "startDate": "2025-09-20T11:00:00+02:00",
+    "endDate": "2025-09-20T14:00:00+02:00",
+    "description": "Wir unterstützen Dich bei der Installation von Linux. Bitte per E-Mail oder Anrufbeantworter anmelden.",
+    "inLanguage": "de",
+    "url": "https://www.reparatur-initiativen.de/makerspace-gt",
+    "streetAddress": "Blessenstätte 1",
+    "postalCode": "33330",
+    "addressLocality": "Gütersloh",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.90423728283598,
+    "longitude": 8.37703458855232,
+    "email": "repair@makerspace-gt.de",
+    "telephone": "+4952412249910",
+    "estimatedCost": "Spende",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Liberazione digitale @ L'isola che c'è 2025",
     "startDate": "2025-09-21T10:00:00+02:00",
     "endDate": "2025-09-21T12:00:00+02:00",
