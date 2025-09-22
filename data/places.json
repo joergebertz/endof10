@@ -2932,6 +2932,21 @@
     "estimatedCost": "Gratuit (en fonction du lieu)"
   },
   {
+    "name": "Ekimia",
+    "description": "Ekimia est une entreprise spécialisée dans les logiciels libres ",
+    "url": "https://ekimia.fr",
+    "streetAddress": "44 cours julien",
+    "postalCode": "13006",
+    "addressLocality": "Marseille",
+    "addressRegion": "Bouches-du-Rhône",
+    "addressCountry": "FR",
+    "latitude": 43.2947,
+    "longitude": 5.3828,
+    "email": "contact@ekimia.fr",
+    "openingHours": "Lun-Ven 09:00-18:00",
+    "estimatedCost": "30€"
+  },
+  {
     "name": "Les Accords Du Lion D'Or",
     "description": "Tiers-Lieu à vocation culturelle",
     "url": "https://www.liondor.org",
