@@ -4195,6 +4195,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Makerspace Gütersloh - Repair Café",
+    "startDate": "2025-10-18T11:00:00+02:00",
+    "endDate": "2025-10-18T14:00:00+02:00",
+    "description": "Wir unterstützen Dich bei der Installation von Linux. Bitte per E-Mail oder Anrufbeantworter anmelden.",
+    "inLanguage": "de",
+    "url": "https://www.reparatur-initiativen.de/makerspace-gt",
+    "streetAddress": "Blessenstätte 1",
+    "postalCode": "33330",
+    "addressLocality": "Gütersloh",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.90423728283598,
+    "longitude": 8.37703458855232,
+    "email": "repair@makerspace-gt.de",
+    "telephone": "+4952412249910",
+    "estimatedCost": "Spende",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux-Installationsnachmittag in Uelsen",
     "startDate": "2025-10-18T14:00:00+02:00",
     "endDate": "2025-10-18T17:00:00+02:00",
@@ -4675,6 +4694,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Makerspace Gütersloh - Repair Café",
+    "startDate": "2025-11-15T11:00:00+02:00",
+    "endDate": "2025-11-15T14:00:00+02:00",
+    "description": "Wir unterstützen Dich bei der Installation von Linux. Bitte per E-Mail oder Anrufbeantworter anmelden.",
+    "inLanguage": "de",
+    "url": "https://www.reparatur-initiativen.de/makerspace-gt",
+    "streetAddress": "Blessenstätte 1",
+    "postalCode": "33330",
+    "addressLocality": "Gütersloh",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.90423728283598,
+    "longitude": 8.37703458855232,
+    "email": "repair@makerspace-gt.de",
+    "telephone": "+4952412249910",
+    "estimatedCost": "Spende",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux-Café Darmstadt - Linux-Installation",
     "startDate": "2025-11-15T14:00:00+01:00",
     "endDate": "2025-11-15T19:00:00+01:00",
@@ -4767,6 +4805,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Makerspace Gütersloh - Repair Café",
+    "startDate": "2025-12-06T11:00:00+02:00",
+    "endDate": "2025-12-06T14:00:00+02:00",
+    "description": "Wir unterstützen Dich bei der Installation von Linux. Bitte per E-Mail oder Anrufbeantworter anmelden.",
+    "inLanguage": "de",
+    "url": "https://www.reparatur-initiativen.de/makerspace-gt",
+    "streetAddress": "Blessenstätte 1",
+    "postalCode": "33330",
+    "addressLocality": "Gütersloh",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.90423728283598,
+    "longitude": 8.37703458855232,
+    "email": "repair@makerspace-gt.de",
+    "telephone": "+4952412249910",
+    "estimatedCost": "Spende",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "ComputerCafe Stuttgart Kaltental",
     "startDate": "2025-12-13T12:00:00+01:00",
     "endDate": "2025-12-13T17:30:00+01:00",
@@ -4801,6 +4858,25 @@
     "longitude": 5.70510,
     "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Makerspace Gütersloh - Repair Café",
+    "startDate": "2025-12-20T11:00:00+02:00",
+    "endDate": "2025-12-20T14:00:00+02:00",
+    "description": "Wir unterstützen Dich bei der Installation von Linux. Bitte per E-Mail oder Anrufbeantworter anmelden.",
+    "inLanguage": "de",
+    "url": "https://www.reparatur-initiativen.de/makerspace-gt",
+    "streetAddress": "Blessenstätte 1",
+    "postalCode": "33330",
+    "addressLocality": "Gütersloh",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 51.90423728283598,
+    "longitude": 8.37703458855232,
+    "email": "repair@makerspace-gt.de",
+    "telephone": "+4952412249910",
+    "estimatedCost": "Spende",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   }
 ]
