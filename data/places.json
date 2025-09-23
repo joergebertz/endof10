@@ -620,6 +620,23 @@
     "estimatedCost": "Gratis"
   },
   {
+    "name": "Jäckle Data Management GmbH",
+    "description": "Wir beraten, unterstüzen Sie individuell oder führen den Wechsel auf GNU+Linux mit Ihnen durch.",
+    "inLanguage": "de",
+    "url": "https://datamanager.ch/",
+    "streetAddress": "Rodelstrasse 39",
+    "postalCode": "8266",
+    "addressLocality": "Steckborn",
+    "addressRegion": "Thurgau",
+    "addressCountry": "CH",
+    "latitude": 47.66123,
+    "longitude": 8.98016,
+    "email": "info@datamanager.ch",
+    "telephone": "+41527612615",
+    "openingHours": "Auf Anfrage",
+    "estimatedCost": "300-400 CHF"
+  },
+  {
     "name": "Contra La Obsolescencia",
     "url": "https://www.instagram.com/contra_la_obsolescencia?igsh=Ym91Y3pvbWo5eXN0",
     "streetAddress": "400 metros noroeste de Plaza Barcelona",
