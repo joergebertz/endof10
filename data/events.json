@@ -4677,6 +4677,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Lounge - Digital Justice Society",
+    "startDate": "2025-11-09T12:00:00+10:30",
+    "endDate": "2025-11-09T16:00:00+10:30",
+    "description": "Linux Workshop by Digital Justice Society! Come down and have the world’s most widely operating system installed on your laptop! Take the next step in your digital justice journey with the help of some really smart computer nerds!",
+    "inLanguage": "en",
+    "url": "https://adlsolarpunk.net/@digital_justice_society",
+    "streetAddress": "7A Barrpowell St, Welland",
+    "postalCode": "5007",
+    "addressLocality": "Adelaide",
+    "addressRegion": "South Australia",
+    "addressCountry": "AU",
+    "latitude": -34.911029,
+    "longitude": 138.560826,
+    "email": "hello@digitaljusticesociety.org",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Repair-Cafe Scharnstein (AT)",
     "startDate": "2025-11-15T09:00:00+01:00",
     "endDate": "2025-11-15T12:00:00+01:00",
