@@ -3407,6 +3407,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux installieren im Chaos Computer Club Freiburg",
+    "startDate": "2025-09-25T18:00:00+02:00",
+    "endDate": "2025-09-25T21:00:00+02:00",
+    "description": "Hier findet ihr Leute, die euch (nicht-kommerziell) unterstützen, Linux zu installieren! Bitte Backup vorher machen oder im Zweifel Festplatte mitbringen. Anmeldung an endof10@cccfr.de hilft uns, falls nicht möglich könnt ihr auch spontan kommen. Und bitte allermindestens 1h vor Ende da sein. Bis dann! :)",
+    "inLanguage": "de",
+    "url": "https://cccfr.de/calendar/2025-09-25-EndOf10.html",
+    "streetAddress": "Adlerstraße 12a",
+    "postalCode": "79098",
+    "addressLocality": "Freiburg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude":  47.9931420,
+    "longitude": 7.8405806,
+    "email": "endof10@cccfr.de",
+    "estimatedCost": "Kostenlos / Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux: Kostenfreie Alternative zu Windows 10",
     "startDate": "2025-09-25T13:30:00+02:00",
     "endDate": "2025-09-25T15:00:00+02:00",
@@ -3659,6 +3677,24 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Linux installieren im Chaos Computer Club Freiburg",
+    "startDate": "2025-10-01T18:00:00+02:00",
+    "endDate": "2025-10-01T21:00:00+02:00",
+    "description": "Hier findet ihr Leute, die euch (nicht-kommerziell) unterstützen, Linux zu installieren! Bitte Backup vorher machen oder im Zweifel Festplatte mitbringen. Anmeldung an endof10@cccfr.de hilft uns, falls nicht möglich könnt ihr auch spontan kommen. Und bitte allermindestens 1h vor Ende da sein. Bis dann! :)",
+    "inLanguage": "de",
+    "url": "https://cccfr.de/calendar/2025-10-01-EndOf10.html",
+    "streetAddress": "Adlerstraße 12a",
+    "postalCode": "79098",
+    "addressLocality": "Freiburg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude":  47.9931420,
+    "longitude": 7.8405806,
+    "email": "endof10@cccfr.de",
+    "estimatedCost": "Kostenlos / Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Central INdiana Linux User Group (CINLUG) October Meeting",
     "startDate": "2025-10-01T18:30:00-04:00",
     "endDate": "2025-10-01T20:00:00-04:00",
@@ -3766,6 +3802,24 @@
     "email": "ca@lists.parinux.org",
     "telephone": "+33 185539974",
     "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Linux installieren im Chaos Computer Club Freiburg",
+    "startDate": "2025-10-05T13:00:00+02:00",
+    "endDate": "2025-10-05T17:00:00+02:00",
+    "description": "Hier findet ihr Leute, die euch (nicht-kommerziell) unterstützen, Linux zu installieren! Bitte Backup vorher machen oder im Zweifel Festplatte mitbringen. Anmeldung an endof10@cccfr.de hilft uns, falls nicht möglich könnt ihr auch spontan kommen. Und bitte allermindestens 1h vor Ende da sein. Am Sonntag mit Kaffee und Kuchen. Bis dann! :)",
+    "inLanguage": "de",
+    "url": "https://cccfr.de/calendar/2025-10-05-EndOf10.html",
+    "streetAddress": "Adlerstraße 12a",
+    "postalCode": "79098",
+    "addressLocality": "Freiburg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude":  47.9931420,
+    "longitude": 7.8405806,
+    "email": "endof10@cccfr.de",
+    "estimatedCost": "Kostenlos / Free",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
@@ -3979,6 +4033,24 @@
     "latitude": 44.845832,
     "longitude": -0.654143,
     "estimatedCost": "Gratuite"
+  },
+  {
+    "name": "Linux installieren im Chaos Computer Club Freiburg",
+    "startDate": "2025-10-12T13:00:00+02:00",
+    "endDate": "2025-10-12T17:00:00+02:00",
+    "description": "Hier findet ihr Leute, die euch (nicht-kommerziell) unterstützen, Linux zu installieren! Bitte Backup vorher machen oder im Zweifel Festplatte mitbringen. Anmeldung an endof10@cccfr.de hilft uns, falls nicht möglich könnt ihr auch spontan kommen. Und bitte allermindestens 1h vor Ende da sein. Am Sonntag mit Kaffee und Kuchen. Bis dann! :)",
+    "inLanguage": "de",
+    "url": "https://cccfr.de/calendar/2025-10-12-EndOf10.html",
+    "streetAddress": "Adlerstraße 12a",
+    "postalCode": "79098",
+    "addressLocality": "Freiburg",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude":  47.9931420,
+    "longitude": 7.8405806,
+    "email": "endof10@cccfr.de",
+    "estimatedCost": "Kostenlos / Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
     "name": "Netz39 Linux Install Party",
