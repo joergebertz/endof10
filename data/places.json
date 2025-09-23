@@ -3253,6 +3253,21 @@
     "estimatedCost": "Gratuit"
   },
   {
+    "name": "CLX Fourmies",
+    "description": "Antenne du Club LinuX Nord-Pas de Calais à Fourmies, actuellement ouverte au Tiers-Lieu le Central le troisième samedi du mois de 9h15 à 12h00.",
+    "url": "https://clx.asso.fr/spip/?-Fourmies-77",
+    "streetAddress": "42 rue Saint-Louis",
+    "postalCode": "59610",
+    "addressLocality": "Fourmies",
+    "addressRegion": "Hauts-de-France",
+    "addressCountry": "FR",
+    "latitude": 50.015774,
+    "longitude": 4.045151,
+    "email": "contact@clx.asso.fr",
+    "openingHours": "Sa 9:15-12:00",
+    "estimatedCost": "Gratuit"
+  },
+  {
     "name": "CLX Moncheaux",
     "description": "Antenne du Club LinuX Nord-Pas de Calais à Moncheaux, actuellement ouverte à l'Ecole de Moncheaux le troisième mercredi du mois de 18h30 à 23h30, et les samedis de 9h30 à 12h00 selon disponibilité de la salle.",
     "url": "https://clx.asso.fr/spip/?-Moncheaux-81-",
