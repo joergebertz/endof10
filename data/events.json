@@ -3947,6 +3947,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux-Café im Technikmuseum Berlin",
+    "startDate": "2025-10-11T14:00:00+02:00",
+    "endDate": "2025-10-11T17:00:00+02:00",
+    "description": "Hilfe zur Selbsthilfe. Wer Linux kennenlernen oder auf dem eigenen Rechner installieren möchte, findet hier Unterstützung",
+    "inLanguage": "de",
+    "url": "https://technikmuseum.berlin/veranstaltung/linux-cafe/#2025-10-11T14:00:00+02:00/",
+    "streetAddress": "Trebbiner Str. 9",
+    "postalCode": "10963",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE",
+    "latitude": 52.4971811,
+    "longitude": 13.3759289,
+    "email": "linuxcafe-technikmuseum@kde.org",
+    "telephone": "",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Journée de la Découverte du Libre en Gironde",
     "startDate": "2025-10-11T10:00:00+02:00",
     "endDate": "2025-10-11T16:00:00+02:00",
