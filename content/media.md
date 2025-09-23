@@ -22,6 +22,7 @@ Learn more about the campaign in these articles, blog posts, radio programs, pod
 
 ## End Of 10 in Articles & Blog Posts
 
+- LWN.net (2025-09-17): [Providing support for Windows 10 refugees](https://lwn.net/Articles/1037132/)
 - Tips Gmunden (2025-09-03): [Elektroschrott - Repair-Cafe (Page 27)](https://zeitung-pdf.tips.at/_PDFDATA/2025_36/TIG_36.pdf)
 - Irish Times (2025-08-28): [Windows 10 support shutdown offers window of opportunity for a Linux OS developed in Dublin](https://www.irishtimes.com/business/2025/08/28/windows-10-support-shutdown-offers-window-of-opportunity-for-a-linux-os-developed-in-dublin/)
 - taz (2025-08-27): [Cyber Insecurity muss nicht sein](https://taz.de/Bewegungstermine-in-Berlin/!6109600/)
