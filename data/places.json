@@ -3433,6 +3433,22 @@
     "estimatedCost": "Payez comme vous pouvez"
   },
   {
+    "name": "BOC47",
+    "description": "Le projet BOC47 - Boite à Outils numérique Coopérative du 47 - est porté par le collectif d'acteurs du Lot-et-Garonne qui vise à faire du numérique et de ses enjeux (libertés, démocratie, souveraineté, inclusivité, citoyenneté, impacts sociaux-environnementaux, ...) un levier de coopération et de dynamique territoriale. BOC47 héberge localement à Agen des outils numériques coopératifs basés sur des logiciels open-source et propose de l’accompagnement à la prise en main de ces outils. Nous sommes membre du collectif national des C. H.A.T.O.N.S.",
+    "url": "https://boc47.org/",
+    "streetAddress": "156 Avenue Jean Jaurès",
+    "postalCode": "47000",
+    "addressLocality": "Agen",
+    "addressRegion": "Nouvelle-Aquitaine",
+    "addressCountry": "FR",
+    "latitude": 44.20292822220772,
+    "longitude": 0.6298751701557056,
+    "email": "bonjour@boc47.org",
+    "telephone": "+33623688506",
+    "openingHours": "Lundi - jeudi 09:00-17:00",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Services Informatiques Pays Basque",
     "url": "https://sipb64.github.io",
     "postalCode": "64600",
