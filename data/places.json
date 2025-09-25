@@ -3298,6 +3298,21 @@
     "estimatedCost": "Gratuit"
   },
   {
+    "name": "ClissXXI",
+    "description": "Foires aux install'",
+    "url": "https://www.cliss21.com/site/educ-populaire/foire-aux-install-et-animations/",
+    "streetAddress": "123 avenue Jean Jaures",
+    "postalCode": "62800",
+    "addressLocality": "Lievin",
+    "addressRegion": "Hauts-de-France",
+    "addressCountry": "FR",
+    "latitude": 50.4230473,
+    "longitude": 2.7845195,
+    "email": "contact@cliss21.com",
+    "openingHours": "Voir sur le site les prochaines foires aux install'",
+    "estimatedCost": "Gratuit"
+  },
+  {
     "name": "CLX Moncheaux",
     "description": "Antenne du Club LinuX Nord-Pas de Calais à Moncheaux, actuellement ouverte à l'Ecole de Moncheaux le troisième mercredi du mois de 18h30 à 23h30, et les samedis de 9h30 à 12h00 selon disponibilité de la salle.",
     "url": "https://clx.asso.fr/spip/?-Moncheaux-81-",
