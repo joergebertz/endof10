@@ -2716,6 +2716,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Aku Talikka",
+    "description": "Y-tunnus 2945582-6",
+    "streetAddress": "sovittavissa",
+    "postalCode": "13100",
+    "addressLocality": "Hämeenlinna",
+    "addressRegion": "Egentliga Tavastland",
+    "addressCountry": "FI",
+    "latitude": 60.9970,
+    "longitude": 24.4669,
+    "email": "aku.talikka@outlook.com",
+    "telephone": "+358407590903",
+    "openingHours": "kysy",
+  },
+  {
     "name": "Tampere Hacklab",
     "description": "Tervetuloa tiistain avoimiin oviin hakemaan Linux-apua paikan päältä. Muina aikoina ota yhteyttä sähköpostitse. / You are welcome to our Tuesday open hours to get Linux help on premises. At other times, please contact via email.",
     "url": "https://tampere.hacklab.fi/",
@@ -2815,6 +2829,20 @@
     "telephone": "+358456146444",
     "openingHours": "Mo-Fr 16:00-21:00, Sa-Su 12:00-18:00",
     "estimatedCost": "Contact for pricing (from 10 EUR for remote support)"
+  },
+  {
+    "name": "Aku Talikka",
+    "description": "Y-tunnus 2945582-6",
+    "streetAddress": "sovittavissa",
+    "postalCode": "04200",
+    "addressLocality": "Kerava",
+    "addressRegion": "Uusimaa",
+    "addressCountry": "FI",
+    "latitude": 60.405426,
+    "longitude": 25.103298,
+    "email": "aku.talikka@outlook.com",
+    "telephone": "+358407590903",
+    "openingHours": "kysy",
   },
   {
     "name": "Tmi Juhani Irjanen",
