@@ -4312,6 +4312,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "HamLab",
+    "description": "Lab for Hackers, Amateurs and Makers.",
+    "url": "https://www.hamlab.lt",
+    "streetAddress": "Linkmenų 25",
+    "postalCode": "LT-08217",
+    "addressLocality": "Vilnius",
+    "addressRegion": "Vilnius county",
+    "addressCountry": "LT",
+    "latitude": 54.707263,
+    "longitude": 25.272079,
+    "email": "simonas+hamlab@5grupe.lt",
+    "telephone": "+37060029810",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "SYN2CAT - Level2 Hackerspace",
     "url": "https://www.syn2cat.lu/address/",
     "streetAddress": "87 route de Thionville",
@@ -5205,20 +5221,5 @@
     "telephone": "+27785391327",
     "openingHours": "Mo-Su 09:00-21:00",
     "estimatedCost": "ZAR500 per hour est. 2h"
-  },
-  {
-    "name": "HamLab",
-    "description": "Lab for Hackers, Amateurs and Makers.",
-    "url": "https://www.hamlab.lt",
-    "postalCode": "LT-08217",
-    "addressLocality": "Vilnius",
-    "addressRegion": "Vilnius county",
-    "addressCountry": "LT",
-    "latitude": 54.707263,
-    "longitude": 25.272079,
-    "email": "simonas+hamlab@5grupe.lt",
-    "telephone": "+37060029810",
-    "openingHours": "By Appointment",
-    "estimatedCost": "Free"
   }
 ]
