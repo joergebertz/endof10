@@ -338,7 +338,7 @@
     "addressLocality": "Court-Saint-Étienne",
     "addressRegion": "Wallonie",
     "addressCountry": "BE",
-    "latitude": 50.64581 ,
+    "latitude": 50.64581,
     "longitude": 4.56589,
     "email": "repair.cafe.cse@gmail.com",
     "telephone": "+32486682997",
@@ -2000,7 +2000,7 @@
     "addressLocality": "Gütersloh",
     "addressRegion": "Nordrhein-Westfalen",
     "addressCountry": "DE",
-    "latitude": 51.9021235769519, 
+    "latitude": 51.9021235769519,
     "longitude": 8.377293871638633,
     "email": "repair@makerspace-gt.de",
     "telephone": "+4952412249910",
@@ -2641,6 +2641,20 @@
     "email": "bancoreciclaxevigo@galicia.isf.es",
     "openingHours": "Contactar por correo",
     "estimatedCost": "Free"
+  },
+  {
+    "name": "GUL UC3M - Grupo de Usuarios de Linux",
+    "description": "El Grupo de Usuarios de Linux es una asociación de estudiantes unidos por nuestras inquietudes en torno a los ordenadores, la informática y, en concreto, la idea común de la utilización y promoción del software libre.",
+    "url": "https://gul.uc3m.es/",
+    "streetAddress": "Avenida de la Universidad 30",
+    "postalCode": "28911",
+    "addressLocality": "Leganés",
+    "addressRegion": "Madrid",
+    "addressCountry": "ES",
+    "latitude": 40.332538,
+    "longitude": -3.767133,
+    "email": "gul@uc3m.es",
+    "estimatedCost": "Gratis"
   },
   {
     "name": "Makespace Madrid",
