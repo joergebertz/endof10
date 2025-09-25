@@ -4640,6 +4640,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "St. Louis Unix Users Group -- New Linux Beginner Workshop (Online)",
+    "startDate": "2025-10-28T18:00:00-05:00",
+    "endDate": "2025-10-28T21:00:00-05:00",
+    "description": "The New Linux Users Group is a special interest group of the St. Louis Unix Users Group that meets remotely on the 4th Tuesday of each month to support Linux newcomers. Next free and open online meeting: https://www.newlinux.org/next.txt",
+    "inLanguage": "en",
+    "url": "https://www.newlinux.org",
+    "streetAddress": "P. O. Box 411302",
+    "postalCode": "63141",
+    "addressLocality": "St. Louis MO",
+    "addressRegion": "Missouri",
+    "addressCountry": "US",
+    "latitude": 38.752499,
+    "longitude": -90.373611,
+    "email": "newlug@sluug.org",
+    "estimateCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode"
+  },
+  {
     "name": "Linux Install & Android Liberation Party",
     "startDate": "2025-10-29T17:00:00+01:00",
     "endDate": "2025-10-29T21:00:00+01:00",
