@@ -4527,6 +4527,22 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Keet Support",
+    "description": "Wij installeren Linux op jouw computer. Je kunt de laptop langsbrengen, opsturen, of we installeren samen Linux! We install linux on your computer!",
+    "url": "https://keetsupport.nl",
+    "streetAddress": "Schipperslaan 4F1",
+    "postalCode": "1906BG",
+    "addressLocality": "Limmen",
+    "addressRegion": "Noord-Holland",
+    "addressCountry": "NL",
+    "latitude": 52.578308,
+    "longitude": 4.6948542,
+    "email": "info@keetsupport.nl",
+    "telephone": "+31723690200",
+    "openingHours": "Op afspraak, By appointment only",
+    "estimatedCost": "€ 65,-"
+  },
+  {
     "name": "Repair Cafe Gorredijk",
     "url": "https://repaircafegorredijk.nl/",
     "streetAddress": "Schansburg 1",
