@@ -4071,6 +4071,25 @@
     "estimatedCost": "Gratuite"
   },
   {
+    "name": "End of 10 Hamburg",
+    "startDate": "2025-10-11T15:00:00+02:00",
+    "endDate": "2025-10-11T19:00:00+02:00",
+    "description": "Wir unterstützen Dich bei der Umstellung auf ein Linuxsystem und veranstalten dazu eine Linux-Install-Party in den Gebäuden des Chaos Computer Club in Hamburg.",
+    "inLanguage": "de",
+    "url": "https://endof10hh.de/",
+    "streetAddress": "Zeiseweg 9",
+    "postalCode": "22765",
+    "addressLocality": "Hamburg",
+    "addressRegion": "Germany",
+    "addressCountry": "DE",
+    "latitude": 53.5585405,
+    "longitude": 9.9445404,
+    "email": "info@endof10.hmh-ev.de",
+    "telephone": "+494040180142",
+    "estimatedCost": "Kostenlos",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux installieren im Chaos Computer Club Freiburg",
     "startDate": "2025-10-12T13:00:00+02:00",
     "endDate": "2025-10-12T17:00:00+02:00",
