@@ -3605,6 +3605,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Het Repair Café Het Hogeland - Linux installatie, advies en ondersteuning",
+    "startDate": "2025-09-27T10:00:00+02:00",
+    "endDate": "2025-09-27T12:00:00+02:00",
+    "description": "Linux installatie, advies en ondersteuning in het Repair Café in samenwerking met Hogeland Linux (hogelandlinux.nl)",
+    "inLanguage": "nl",
+    "url": "https://www.repair-cafe-het-hogeland.nl/",
+    "streetAddress": "De Poort, Borgweg 36",
+    "postalCode": "9951BB",
+    "addressLocality": "Winsum",
+    "addressRegion": "Groningen",
+    "addressCountry": "NL",
+    "latitude": 53.3285716,
+    "longitude": 6.5147209,
+    "email": "info@hogelandlinux.nl",
+    "estimatedCost": "Donation",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Install Party Linux : Adieu Windows 10 !",
     "startDate": "2025-09-27T10:30:00+02:00",
     "endDate": "2025-09-27T13:00:00+02:00",
@@ -4477,6 +4495,24 @@
     "estimatedCost": "10 Euro"
   },
   {
+    "name": "Het Repair Café Het Hogeland - Linux installatie, advies en ondersteuning",
+    "startDate": "2025-10-25T10:00:00+02:00",
+    "endDate": "2025-10-25T12:00:00+02:00",
+    "description": "Linux installatie, advies en ondersteuning in het Repair Café in samenwerking met Hogeland Linux (hogelandlinux.nl)",
+    "inLanguage": "nl",
+    "url": "https://www.repair-cafe-het-hogeland.nl/",
+    "streetAddress": "De Poort, Borgweg 36",
+    "postalCode": "9951BB",
+    "addressLocality": "Winsum",
+    "addressRegion": "Groningen",
+    "addressCountry": "NL",
+    "latitude": 53.3285716,
+    "longitude": 6.5147209,
+    "email": "info@hogelandlinux.nl",
+    "estimatedCost": "Donation",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "ComputerCafe Stuttgart Kaltental",
     "startDate": "2025-10-25T12:00:00+02:00",
     "endDate": "2025-10-25T17:30:00+02:00",
@@ -4855,6 +4891,24 @@
     "longitude": 5.70510,
     "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Het Repair Café Het Hogeland - Linux installatie, advies en ondersteuning",
+    "startDate": "2025-11-29T10:00:00+01:00",
+    "endDate": "2025-11-29T12:00:00+01:00",
+    "description": "Linux installatie, advies en ondersteuning in het Repair Café in samenwerking met Hogeland Linux (hogelandlinux.nl)",
+    "inLanguage": "nl",
+    "url": "https://www.repair-cafe-het-hogeland.nl/",
+    "streetAddress": "De Poort, Borgweg 36",
+    "postalCode": "9951BB",
+    "addressLocality": "Winsum",
+    "addressRegion": "Groningen",
+    "addressCountry": "NL",
+    "latitude": 53.3285716,
+    "longitude": 6.5147209,
+    "email": "info@hogelandlinux.nl",
+    "estimatedCost": "Donation",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
