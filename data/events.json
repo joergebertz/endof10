@@ -1,5 +1,24 @@
 [
   {
+  "name": "Install'Party du Lion d'Or #3 Célebrons la fin de Windows 10",
+  "startDate": "2025-10-14T10:00:00+02:00",
+  "endDate": "2025-10-14T20:00:00+02:00",
+  "description": "Afin de proposer une alternative au consumérisme propagandé par Microsoft annonçant la fin du support de Windows 10 et invitant à acheter un nouvel ordinateur, venez prolonger la vie de votre PC/Mac actuel et vous libérer d'une partie de la surveillance de masse.",
+  "inLanguage": "fr",
+  "url": "https://www.liondor.org/",
+  "streetAddress": "87 rue du 19 mars 1962",
+  "postalCode": "71290",
+  "addressLocality": "Simandre",
+  "addressRegion": "Bourgogne Franche-Conté",
+  "addressCountry": "FR",
+  "latitude": 46.623482,
+  "longitude": 4.988572,
+  "email": "etienne@liondor.org",
+  "telephone": "+33 3 85 37 77 67",
+  "estimatedCost": "Prix Libre",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Hackerspace Bielefeld e.V.",
     "startDate": "2025-03-29T12:00:00+01:00",
     "endDate": "2025-03-29T19:00:00+01:00",
