@@ -5406,5 +5406,20 @@
     "telephone": "+27785391327",
     "openingHours": "Mo-Su 09:00-21:00",
     "estimatedCost": "ZAR500 per hour est. 2h"
+  },
+  {
+    "name": "FOSS Club SSET",
+    "description": "Free and Open Source Software Community at SCMS School of Engineering and Technology, Angamaly, Kerala.",
+    "url": "https://fossunited.org/c/sset",
+    "postalCode": "683576",
+    "addressLocality": "Palissery",
+    "addressRegion": "Angamaly",
+    "addressCountry": "IN",
+    "latitude": 10.270454,
+    "longitude": 76.399173,
+    "email": "fossclubsset@gmail.com",
+    "telephone": "+919061225084",
+    "openingHours": "By Appointment Only",
+    "estimatedCost": "Free"
   }
 ]
