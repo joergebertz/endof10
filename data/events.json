@@ -3823,6 +3823,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "#endof10 Cloud Cleaning // Servus.at X MFRU Festival @info.tocka",
+    "startDate": "2025-10-04T17:00:00+02:00",
+    "endDate": "2025-10-04T20:00:00+02:00",
+    "description": "Join the #endof10 Cloud Clinic Session at MFRU / International Festival of Computer Arts Maribor and take control of your own hardware together with the Austrian media art initiative servus.at – Kunst und Kultur im Netz. Session realized in cooperation with by @info.tocka. // Pridružite se #endof10 Cloud Clinic Session na MFRU / Mednarodnem festivalu računalniške umetnosti Maribor in prevzemite nadzor nad svojo strojno opremo skupaj z avstrijsko pobudo za medijsko umetnost servus.at – Kunst und Kultur im Netz. Srečanje je bilo organizirano v sodelovanju z @info.tocka",
+    "inLanguage": "en",
+    "url": "https://www.mfru.org/events/servus-at-cloud-cleaning-end-of-10",
+    "streetAddress": "Glavni Trg, 22",
+    "postalCode": "2000",
+    "addressLocality": "Maribor",
+    "addressRegion": "Drava",
+    "addressCountry": "SI",
+    "latitude": 46.5570797,
+    "longitude": 15.6472036,
+    "email": "eco@servus.at",
+    "estimatedCost": "Free / Donation",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux installieren im Chaos Computer Club Freiburg",
     "startDate": "2025-10-05T13:00:00+02:00",
     "endDate": "2025-10-05T17:00:00+02:00",
