@@ -2818,6 +2818,22 @@
     "estimatedCost": "50 EUR/hour"
   },
   {
+    "name": "Kannettavatietokone.fi",
+    "description": "Kannettavatietokone.fi myynti ja asiakaspalvelu. Tarjoamme Linux-asennusta ja Linux-yhteensopivia tietokoneita.",
+    "url": "https://kannettavatietokone.fi",
+    "streetAddress": "Hakakatu 12",
+    "postalCode": "20540",
+    "addressLocality": "Turku",
+    "addressRegion": "Varsinais-Suomi",
+    "addressCountry": "FI",
+    "latitude": 60.457121,
+    "longitude": 22.305693,
+    "email": "info@laptech.fi",
+    "telephone": "+358 10 5489 581",
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "estimatedCost": "Linux valmiiksi asennettuna uusiin/käytettyihin koneisiin: 0€. Asennus asiakkaan omaan koneeseen: 49€"
+  },
+  {
     "name": "association Linux Informatique Sélestat",
     "url": "https://www.lis67.eu",
     "streetAddress": "3 rue de la Filature",
