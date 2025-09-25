@@ -2128,6 +2128,22 @@
     "estimatedCost": "Kostenlos"
   },
   {
+    "name": "together 4 IT",
+    "description": "Wir helfen Ihnen gerne bei der Umstellung auf Linux.",
+    "url": "https://www.together4it.de/",
+    "streetAddress": "Hohlweg 24",
+    "postalCode": "56288",
+    "addressLocality": "Kastellaun",
+    "addressRegion": "Rheinland-Pfalz",
+    "addressCountry": "DE",
+    "latitude": 50.068943,
+    "longitude": 7.437787,
+    "email": "info@together4it.de",
+    "telephone": "+49 6762 949 00 37",
+    "openingHours": "Mo - Fr 9:00-15:00",
+    "estimatedCost": "75€"
+  },
+  {
     "name": "LUG Saar e.V.",
     "description": "Wöchentliches Treffen der Linux User Group Saar e.V.",
     "url": "https://www.lugsaar.de/",
