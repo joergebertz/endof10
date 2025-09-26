@@ -736,6 +736,22 @@
     "estimatedCost": "Zdarma"
   },
   {
+    "name": "RUNTECH",
+    "description": "Kontaktujte emailem naši IT firmu pro instalaci a konfiguraci Linuxové distribuce. Konzultace je zdarma. Contact our IT company by email for the installation and configuration of a Linux distribution. Consultation is free. ",
+    "url": "https://www.runtech.cz/cms/sluzby-produkty/linux-instalace",
+    "streetAddress": "Českolipská 387/13",
+    "postalCode": "19000",
+    "addressLocality": "Praha",
+    "addressRegion": "Praha",
+    "addressCountry": "CZ",
+    "latitude": 50.12537265618396,
+    "longitude": 14.49667355773606,
+    "email": "info@runtech.cz",
+    "telephone": "+420730653526",
+    "openingHours": "24/7",
+    "estimatedCost": "Zdarma/domluvou (free/upon agreement)"
+  }, 
+  {
     "name": "TAKT Hackerspace Prague",
     "description": "small hackerspace in Prague",
     "url": "https://taktpraha.cz/",
