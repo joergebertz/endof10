@@ -5365,6 +5365,19 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Layer Zero (Cyberia Computer Club)",
+    "url": "https://layerze.ro/",
+    "streetAddress": "Contact Us",
+    "addressLocality": "Minneapolis",
+    "addressRegion": "Minnesota",
+    "addressCountry": "US",
+    "latitude": 44.923221,
+    "longitude": -93.221162,
+    "email": "ops@cyberia.club",
+    "openingHours": "Contact Us",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Light Life Media",
     "description": "Online or remote support with the Light Life Media company.",
     "url": "https://LightLife.media",
