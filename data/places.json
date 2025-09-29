@@ -3193,6 +3193,22 @@
     "estimatedCost": "Don"
   },
   {
+   "name": "Atelier Linux au Blanc",
+   "description": "Installer un logiciel, diagnostiquer mon ordinateur, échanger sur GNU/Linux et les Logiciels Libres, configurer mon imprimante, trouver des réponses à mes questions",
+   "url": "https://reparlab.webnode.fr/numerique/",
+   "streetAddress": "14 quai Aubépin",
+   "postalCode": "36300",
+   "addressLocality": "Le Blanc",
+   "addressRegion": "Centre Val de Loire",
+   "addressCountry": "FR",
+   "latitude": 46.629634,
+   "longitude": 1.062855,
+   "email": "linuxaublanc@reparlab.org",
+   "telephone": "+33986494513",
+   "openingHours": "Mercredi 14:00-17:00",
+   "estimatedCost": "Gratuit pour les adhérents"
+  },
+  {
     "name": "Ateliers Partagés de l'Estuaire",
     "description": "L'association anime un repair-café tous les deuxieme samedi du mois de 14h a 17h. N'hésitez pas à venir nous rencontrer pour votre passage sous Linux.",
     "url": "https://ateliers-partages-rochefort.fr/",
