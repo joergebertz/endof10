@@ -3871,6 +3871,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "FOSS Club SSET",
+    "description": "Free and Open Source Software Community at SCMS School of Engineering and Technology, Angamaly, Kerala.",
+    "url": "https://fossunited.org/c/sset",
+    "postalCode": "683576",
+    "addressLocality": "Angamaly",
+    "addressRegion": "Kerela",
+    "addressCountry": "IN",
+    "latitude": 10.270454,
+    "longitude": 76.399173,
+    "email": "fossclubsset@gmail.com",
+    "telephone": "+919061225084",
+    "openingHours": "By Appointment",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Kochi FOSS Meetups",
     "url": "https://kochifoss.org/",
     "streetAddress": "Kakkanad or XMPP/Matrix/Telegram group",
