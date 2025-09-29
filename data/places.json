@@ -266,6 +266,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Hackerspace Brussels (HSBXL)",
+    "description": "The hackerspace encourages people to understand technology they use. We can help you make the switch to Linux.",
+    "url": "https://hsbxl.be/",
+    "streetAddress": "Rue osseghem 53",
+    "postalCode": "1080",
+    "addressLocality": "Sint-Jans Molenbeek",
+    "addressRegion": "Bruxelles/Brussel/Brussels",
+    "addressCountry": "BE",
+    "latitude": 50.85516,
+    "longitude": 4.32111,
+    "email": "contact@hsbxl.be",
+    "openingHours": "Tuesdays 17:00-21:00, Fridays, or e-mail to arrange a different time",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Repair Café de la FUNOC",
     "description": "Service gratuit de réparation, mise à jour Windows, installation Linux, etc",
     "url": "https://funoc.be/",
