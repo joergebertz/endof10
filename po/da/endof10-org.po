@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-09-03 02:08+0000\n"
-"PO-Revision-Date: 2025-05-29 15:14+0200\n"
+"PO-Revision-Date: 2025-09-22 11:35+0200\n"
 "Last-Translator: rasmus rosendahl-kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
 "Language: da\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: Poedit 3.2.2\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -155,12 +155,11 @@ msgid "Supporters"
 msgstr "Støtter"
 
 #: content/_index.md:71
-#, fuzzy
-#| msgid "These organizations have joined us in support of the compaign."
 msgid ""
 "These organizations (listed alphabetically) have joined us in support of the "
 "campaign."
-msgstr "Disse organisationer støtter op om kampagnen."
+msgstr ""
+"Disse organisationer (vist alfabetisk) har sluttet sig til os i kampagnen."
 
 #: content/_index.md:75
 msgid "Convinced?"
@@ -229,6 +228,9 @@ msgid ""
 "but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for why we list "
 "organizations, not individuals."
 msgstr ""
+"Se vores [FAQ](https://endof10.org/faq#i-like-to-help-people-install-linux-"
+"but-i-am-not-a-part-of-any-group-can-i-be-listed-anyway) for information om "
+"hvorfor vi nævner organisationer og ikke individer."
 
 #: content/contribute.md:26
 msgid "How can I get involved with the campaign?"
@@ -248,6 +250,9 @@ msgid ""
 "(https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-support-"
 "as-an-individual) and put them in touch with us"
 msgstr ""
+"Kontakt Repair Cafeer og uafhængige computerforretninger [der tilbyder Linux "
+"support](https://endof10.org/faq#is-there-any-way-at-all-i-can-offer-linux-"
+"support-as-an-individual) og henvis dem til os"
 
 #: content/contribute.md:31
 msgid ""
@@ -255,6 +260,9 @@ msgid ""
 "an-install-party) or [start a Repair Cafe](https://endof10.org/faq#how-do-i-"
 "organize-a-repair-cafe?) and let us know about it"
 msgstr ""
+"[Organisér en installations-fest](https://endof10.org/faq#how-do-i-organize-"
+"an-install-party) eller [start en Repair Cafè](https://endof10.org/faq#how-"
+"do-i-organize-a-repair-cafe?) og fortæl os om det"
 
 #: content/contribute.md:32
 msgid ""
@@ -262,6 +270,9 @@ msgid ""
 "(https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-etc-for-"
 "advertising-the-end-of-10-campaign), etc."
 msgstr ""
+"Design materialer til nye brugere, som foreksempel vejledninger, [promo-"
+"materialer](https://endof10.org/faq#do-you-have-ads-flyers-posters-jingles-"
+"etc-for-advertising-the-end-of-10-campaign), etc."
 
 #: content/contribute.md:33
 msgid ""
@@ -269,6 +280,9 @@ msgid ""
 "have-time-to-organize-an-install-event-or-repair-cafe) in cafes, shops, "
 "universities, schools in your area"
 msgstr ""
+"[Uddel materiale](https://endof10.org/faq#can-i-still-help-if-i-do-not-have-"
+"time-to-organize-an-install-event-or-repair-cafe) i cafeer, butikker, "
+"universiteter og skoler i dit lokalområde"
 
 #: content/contribute.md:34
 msgid ""
@@ -276,35 +290,31 @@ msgid ""
 "endof10.org/faq#is-the-campaign-active-on-social-media) posts on your "
 "preferred platforms"
 msgstr ""
+"Boost kampagnens online synlighed ved at dele [vores opslag](https://endof10."
+"org/faq#is-the-campaign-active-on-social-media) på dine foretrukne platforme"
 
 #: content/contribute.md:35
-#, fuzzy
-#| msgid "Translate the website (more below), campaign materials, etc."
 msgid "Translate the website (more below), promotional materials, etc."
-msgstr "Oversæt hjemmesiden (mere info herunder), kampagnematerialer etc."
+msgstr "Oversæt hjemmesiden (mere info herunder), kampagnematerialer mv."
 
 #: content/contribute.md:36
-#, fuzzy
-#| msgid ""
-#| "Volunteer with FOSS communities participating in the campaign (improving "
-#| "documentation, software debugging, design)"
 msgid ""
 "Volunteer with [FOSS communities](https://endof10.org/#supporters) "
 "participating in the campaign (improving documentation, software debugging, "
 "design)"
 msgstr ""
-"Bliv frivillig i FOSS-fællesskaber der deltager i kampagnen (styrk "
-"eksempelvis dokumentationen eller hjælp med design og debugging)"
+"Bliv frivillig i [FOSS-fællesskaber](https://endof10.org/#supporters) der "
+"deltager i kampagnen (ved eksempelvis at skrive dokumentationen eller hjælpe "
+"med design og debugging)"
 
 #: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<dine ideer\\>"
 
 #: content/contribute.md:40
-#, fuzzy
-#| msgid "Which communication platforms does the End Of 10 campaign use?"
 msgid "Which communication platforms do the End Of 10 campaign organizers use?"
-msgstr "Hvilke kommunikationsplatforme benytter End Of 10 kampagnen?"
+msgstr ""
+"Hvilke kommunikationsplatforme benytter End Of 10 kampagnens organisatorer?"
 
 #: content/contribute.md:42
 msgid ""
@@ -327,12 +337,12 @@ msgid ""
 "You can also find us on the Fediverse. Campaign hashtags are #EndOf10 and "
 "#EO10Challenges."
 msgstr ""
+"Du kan også finde os i fødiverset. Kampagnens hastags er \"EndOf10 og "
+"#EO10Challenges."
 
 #: content/contribute.md:50
-#, fuzzy
-#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgid "Mastodon: https://floss.social/@endof10"
-msgstr "Mailing liste: https://lists.posteo.de/listinfo/endof10"
+msgstr "Mastodon: https://floss.social/@endof10"
 
 #: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
@@ -459,10 +469,8 @@ msgstr ""
 "gemme først, og voilà! Velkommen til din nye, gamle computer!"
 
 #: content/places/_index.md:0
-#, fuzzy
-#| msgid "Where can I find Linux support?"
 msgid "Find Linux Support"
-msgstr "Hvor kan jeg finde support til Linux?"
+msgstr "Find Linux Support"
 
 #: content/places/_index.md:0
 msgid "Places"
@@ -574,7 +582,7 @@ msgstr "https://endof10.org/"
 #: content/press/2025-05-28-press-release/index.md:26
 msgid "Why can't I just migrate my current machine to Windows 11?"
 msgstr ""
-"Hvorfor kan jeg ikke bare migrere min nuværende maskine til Windows 11?h"
+"Hvorfor kan jeg ikke bare migrere min nuværende maskine til Windows 11?"
 
 #: content/press/2025-05-28-press-release/index.md:28
 msgid ""
@@ -827,11 +835,11 @@ msgstr "https://fsfe.org/activities/deviceneutrality/index"
 
 #: content/press/_index.md:0
 msgid "Press"
-msgstr ""
+msgstr "Presse"
 
 #: content/press/_index.md:0
 msgid "Press releases about the End of 10 campaign"
-msgstr ""
+msgstr "Pressemeddelelser om End of 10 kampagnen"
 
 #: content/team.md:0
 msgid "Team behind End of 10"
@@ -989,17 +997,19 @@ msgstr "Begivenheden slutter kl {{ . }}."
 
 #: i18n/en.yaml:0
 msgid "Load Map"
-msgstr ""
+msgstr "Vis kort"
 
 #: i18n/en.yaml:0
 msgid "Hide Map"
-msgstr ""
+msgstr "Skjul kort"
 
 #: i18n/en.yaml:0
 msgid ""
 "This map is provided by OpenStreetMap, see the [Privacy Policy](https://"
 "osmfoundation.org/wiki/Privacy_Policy) of their server."
 msgstr ""
+"Dette kort er skabt med OpenStreetMap, se [Privatlivspolitikken](https://"
+"osmfoundation.org/wiki/Privacy_Policy) på deres server."
 
 #: i18n/en.yaml:0
 msgid "End of 10 website content"
