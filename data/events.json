@@ -4375,6 +4375,25 @@
     "estimatedCost": "Spendenbasis"
   },
   {
+   "name": "Installe partie GNU/Linux, 10:00-17:30 (UTC+2)",
+   "startDate": "2025-10-18T10:00:00+02:00",
+   "endDate": "2025-10-18T17:30:00+02:00",
+   "description": "Mettez à jour Window$ 10 définitivement en passant à GNU/Linux",
+   "inLanguage": "fr",
+   "url": "https://reparlab.webnode.fr/numerique/",
+   "streetAddress": "14 quai Aubépin",
+   "postalCode": "36300",
+   "addressLocality": "LE BLANC",
+   "addressRegion": "Centre - Val de Loire",
+   "addressCountry": "FR",
+   "latitude": 46.629634,
+   "longitude": 1.062855,
+   "email": "linuxaublanc@reparlab.org",
+   "telephone": "+339 86 49 45 13",
+   "estimatedCost": "Gratuit pour les adhérents",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux-Installations-Café",
     "startDate": "2025-10-18T11:00:00+02:00",
     "endDate": "2025-10-18T13:00:00+02:00",
