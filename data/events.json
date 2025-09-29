@@ -4375,7 +4375,7 @@
     "estimatedCost": "Spendenbasis"
   },
   {
-   "name": "Installe partie GNU/Linux, 10:00-17:30 (UTC+2)",
+   "name": "Installe partie GNU/Linux",
    "startDate": "2025-10-18T10:00:00+02:00",
    "endDate": "2025-10-18T17:30:00+02:00",
    "description": "Mettez à jour Window$ 10 définitivement en passant à GNU/Linux",
