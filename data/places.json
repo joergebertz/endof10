@@ -3795,6 +3795,22 @@
     "estimatedCost": "£100-200"
   },
   {
+    "name": "SHARE Oxford Tech Rescue",
+    "description": "Our monthly session where volunteers can help you keep your old tech going, including installing Google Chrome OS or Linux.",
+    "url": "https://shareoxford.org/repair/",
+    "streetAddress": "Makespace Oxford, 1 Aristotle Lane",
+    "postalCode": "OX2 6TP",
+    "addressLocality": "Oxford",
+    "addressRegion": "Oxfordshire",
+    "addressCountry": "GB",
+    "latitude": 51.76790000199507,
+    "longitude": -1.2690009608800585,
+    "email": "repaircafe@shareoxford.org",
+    "telephone": "+447410942204",
+    "openingHours": "Mo 11:00-15:30",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Blue Penguin Computing",
     "url": "https://www.blue-penguin-computing.co.uk",
     "addressLocality": "Sheffield",
