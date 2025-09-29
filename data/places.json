@@ -3570,6 +3570,22 @@
     "estimatedCost": "Gratuit"
   },
   {
+    "name": "ABUL",
+    "description": "Association Bordelaise des Utilisateurs de Logiciel Libre",
+    "url": "https://abul.org/",
+    "streetAddress": "19 rue Denis Papin",
+    "postalCode": "33600",
+    "addressLocality": "Pessac",
+    "addressRegion": "Nouvelle-Aquitaine",
+    "addressCountry": "FR",
+    "latitude": 44.810950,
+    "longitude": -0.658200,
+    "email": "contact@abul.org",
+    "telephone": "+33682059918",
+    "openingHours": "on demand",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "IEL24",
     "description": "Association Informatique & Libertés de Dordogne qui milite pour la démocratisation d'une informatique libre et pour la protection des données personnelles. Vous pouvez trouvez nos bénévoles en ligne en suivant notre lien. Nous pourrons convenir ensemble d'un lieu pour vous aider à prolonger la durée de vie de votre machine. Ce peut, par exemple, être à la Maison des Associations de Périgueux.",
     "url": "https://trouver.iel24.org/",
