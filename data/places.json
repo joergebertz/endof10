@@ -765,7 +765,7 @@
     "telephone": "+420730653526",
     "openingHours": "24/7",
     "estimatedCost": "Zdarma/domluvou (free/upon agreement)"
-  }, 
+  },
   {
     "name": "TAKT Hackerspace Prague",
     "description": "small hackerspace in Prague",
@@ -3208,20 +3208,20 @@
     "estimatedCost": "Don"
   },
   {
-   "name": "Atelier Linux au Blanc",
-   "description": "Installer un logiciel, diagnostiquer mon ordinateur, échanger sur GNU/Linux et les Logiciels Libres, configurer mon imprimante, trouver des réponses à mes questions",
-   "url": "https://reparlab.webnode.fr/numerique/",
-   "streetAddress": "14 quai Aubépin",
-   "postalCode": "36300",
-   "addressLocality": "Le Blanc",
-   "addressRegion": "Centre Val de Loire",
-   "addressCountry": "FR",
-   "latitude": 46.629634,
-   "longitude": 1.062855,
-   "email": "linuxaublanc@reparlab.org",
-   "telephone": "+33986494513",
-   "openingHours": "Mercredi 14:00-17:00",
-   "estimatedCost": "Gratuit pour les adhérents"
+    "name": "Atelier Linux au Blanc",
+    "description": "Installer un logiciel, diagnostiquer mon ordinateur, échanger sur GNU/Linux et les Logiciels Libres, configurer mon imprimante, trouver des réponses à mes questions",
+    "url": "https://reparlab.webnode.fr/numerique/",
+    "streetAddress": "14 quai Aubépin",
+    "postalCode": "36300",
+    "addressLocality": "Le Blanc",
+    "addressRegion": "Centre Val de Loire",
+    "addressCountry": "FR",
+    "latitude": 46.629634,
+    "longitude": 1.062855,
+    "email": "linuxaublanc@reparlab.org",
+    "telephone": "+33986494513",
+    "openingHours": "Mercredi 14:00-17:00",
+    "estimatedCost": "Gratuit pour les adhérents"
   },
   {
     "name": "Ateliers Partagés de l'Estuaire",
