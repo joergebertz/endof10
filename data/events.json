@@ -4911,6 +4911,38 @@
     "estimatedCost": "59,00 €"
   },
   {
+    "name": "Erfindergeist Jülich e.V. - Infoveranstaltung: Umstieg auf Linux",
+    "startDate": "2025-11-08T10:00:00+02:00",
+    "endDate": "2025-11-08T11:30:00+02:00",
+    "description": "Erfahrt, warum sich der Umstieg lohnt, welche Möglichkeiten es gibt und wie Linux euren Rechnern neues Leben einhauchen kann.",
+    "inLanguage": "de",
+    "url": "https://erfindergeist.org/2025/09/30/end-of-10-veranstaltungsreihe-umstieg-auf-linux/",
+    "streetAddress": "Marie-Juchacz-Weg 2",
+    "postalCode": "52428",
+    "addressLocality": "Jülich",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 50.919474,
+    "longitude": 6.355631,
+    "estimatedCost": "kostenlos"
+  },
+  {
+    "name": "Erfindergeist Jülich e.V. - Installationshilfe Linux",
+    "startDate": "2025-11-15T10:00:00+02:00",
+    "endDate": "2025-11-15T14:00:00+02:00",
+    "description": "Bringt euren Laptop – wir unterstützen euch vor Ort bei der Installation von Linux und beantworten eure Fragen. Achtung: Bitte macht vorher ein Backup eurer Daten.",
+    "inLanguage": "de",
+    "url": "https://erfindergeist.org/2025/09/30/end-of-10-veranstaltungsreihe-umstieg-auf-linux/",
+    "streetAddress": "Marie-Juchacz-Weg 2",
+    "postalCode": "52428",
+    "addressLocality": "Jülich",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 50.919474,
+    "longitude": 6.355631,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "EndOf10 @ SFSCON",
     "startDate": "2025-11-08T10:00:00+01:00",
     "endDate": "2025-11-08T12:00:00+01:00",
