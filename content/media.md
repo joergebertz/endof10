@@ -14,7 +14,7 @@ Learn more about the campaign in these articles, blog posts, radio programs, pod
 - Bits & Bäume: [Lieber Linux statt teurer neuer Rechner - wir unterstützen die End of 10 Kampagne! ](https://bits-und-baeume.org/posts/end-of-10/)
 - Digitale Gesellschaft: [End of 10 – Zeit, Microsoft den Stecker zu ziehen](https://digitalegesellschaft.de/2025/07/end-of-10/)
 - KDE: [KDE for Windows 10 Exiles: Upgrade your software, not your computer](https://kde.org/for/w10-exiles/)
-- openSuse: [Upgrade to Freedom Campaign Shifts to End of 10](https://news.opensuse.org/2025/05/05/utf-campaign-shifts-to-eot/)
+- openSUSE: [Cantillon Lessons Guide Shift to Open-Source](https://news.opensuse.org/2025/09/15/cantillon-lessons-guide-shift-to-open-source/), [Upgrade to Freedom Campaign Shifts to End of 10](https://news.opensuse.org/2025/05/05/utf-campaign-shifts-to-eot/)
 - Open Source Initiative: [End of 10: The Open Source alternative to forced obsolescence](https://opensource.org/blog/end-of-10-the-open-source-alternative-to-forced-obsolescence)
 - Runder Tisch Reparatur: [Ende des Windows 10 Supports steht bevor! Wie geht es weiter?](https://runder-tisch-reparatur.de/ende-des-windows-10-supports-steht-bevor-wie-geht-es-weiter/)
 - The Document Foundation: [The end of Windows 10 is approaching, so it’s time to consider Linux and LibreOffice](https://blog.documentfoundation.org/blog/2025/06/11/the-end-of-windows-10/)
