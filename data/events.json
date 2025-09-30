@@ -4342,6 +4342,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "GELOS Linux Installfest",
+    "startDate": "2025-10-16T14:00:00-03:00",
+    "endDate": "2025-10-16T19:00:00-03:00",
+    "description": "Linux Installation.",
+    "inLanguage": "pt",
+    "url": "https://gelos.club/2025/09/25/installfest-2025-2.html",
+    "streetAddress": "Rua Miguel Petroni, 214",
+    "postalCode": "13562-296",
+    "addressLocality": "São Carlos",
+    "addressRegion": "São Paulo",
+    "addressCountry": "BR",
+    "latitude": -22.008071778308917,
+    "longitude": -47.89794445037842,
+    "email": "contato@gelos.club",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux-Café Darmstadt - Backups und Umstellung",
     "startDate": "2025-10-16T15:00:00+02:00",
     "endDate": "2025-10-16T20:00:00+02:00",
