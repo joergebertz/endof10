@@ -5071,6 +5071,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Novembre Vert : install-party Linux & débat ouvert",
+    "startDate": "2025-11-15T14:00:00+01:00",
+    "endDate": "2025-11-15T20:00:00+01:00",
+    "description": "Accompagnement au passage de Windows 10 vers un système libre (install-party) et débat avec des experts et partenaires du logiciel libre : Hygiène numérique, éthique, sortir des GAFAM.",
+    "inLanguage": "fr",
+    "url": "https://www.ateliers-partages-rochefort.fr/endof10",
+    "streetAddress": "73 rue Toufaire",
+    "postalCode": "17300",
+    "addressLocality": "Rochefort",
+    "addressRegion": "Nouvelle-Aquitaine",
+    "addressCountry": "FR",
+    "latitude": 45.934857,
+    "longitude": -0.958773,
+    "email": "contact@ateliers-partages-rochefort.fr",
+    "telephone": "+33973361556",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "Rencontre et atelier d'installation de Linux",
     "startDate": "2025-11-18T19:00:00+01:00",
     "endDate": "2025-11-18T21:00:00+01:00",
