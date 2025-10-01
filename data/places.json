@@ -2970,6 +2970,20 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Alpinux : Atelier Fablab",
+    "description": "Toute personne intéressée peut venir faire réparer son ordinateur ou bien installer Linux et autres logiciels libres, mais aussi discuter et partager ses connaissances avec les membres de l'association",
+    "url": "https://alpinux.org/",
+    "streetAddress": "24 avenue Daniel Rops",
+    "postalCode": "73000",
+    "addressLocality": "Chambéry",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.62863290424714,
+    "longitude": 5.93107355759067,
+    "openingHours": "1ers et 3èmes jeudi du mois de 18h à 20h",
+    "estimatedCost": "Gratuit"
+  },
+  {
     "name": "Linux Arverne",
     "description": "LUG - Groupe d'Utilisateurs de Logiciels Libres sur Clermont-Ferrand et ses environs. Rencontres les jeudis soirs.",
     "url": "https://linuxarverne.org/association/nous-rencontrer",
