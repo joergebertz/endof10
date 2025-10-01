@@ -3332,6 +3332,21 @@
     "estimatedCost": "Contribution libre"
   },
   {
+    "name": "1forma-tic.fr",
+    "description": "Assistance informatique : Mettre l'informatique au service de l'humain",
+    "url": "https://1forma-tic.fr/",
+    "streetAddress": "26 ter, rue André Lapelleterie",
+    "postalCode": "33130",
+    "addressLocality": "Bègles",
+    "addressRegion": "Gironde",
+    "addressCountry": "FR",
+    "latitude": 44.81126,
+    "longitude": -0.55367,
+    "email": "contact@1forma-tic.fr",
+    "openingHours": "12h -> 22h 7j/7, sur RDV par SMS +33770772770",
+    "estimatedCost": "Gratuit en 2025 : Installation Linux à la place de Windows 10. Service complémentaire optionnel : SSD neuf + transfert de données  ~ 120 €, Ǧ1 et tarif solidaire sur demande."
+  },
+  {
     "name": "Libretic",
     "description": "Nous organisons tous les 1ers jeudi du mois a 20h des ateliers numériques où adhérents comme non adhérents sont invités à participer. Ces moments sont souvent l'occasion pour parler de Linux et pour réinstaller des PC avec.",
     "url": "https://libretic.fr/",
