@@ -651,6 +651,21 @@
     "estimatedCost": "CHF 100.- +"
   },
   {
+    "name": "ada—low",
+    "description": "Digital empowerment Développer le pouvoir d’agir vis-à-vis des technologies du numérique. Ateliers sur des questions et enjeux du numérique. Objectifs : Faciliter des échanges essentiels autour de l’usage des technologies. Écouter les questionnements et partager les expériences. Aborder les technologies de manière décomplexée.",
+    "url": "https://www.adaflow.ch/",
+    "streetAddress": "Place de la gare, 10",
+    "postalCode": "1003",
+    "addressLocality": "Lausanne",
+    "addressRegion": "Vaud",
+    "addressCountry": "CH",
+    "latitude": 46.51774,
+    "longitude": 6.62846,
+    "email": "hello@adaflow.ch",
+    "openingHours": "Sur rendez-vous",
+    "estimatedCost": "Prix Libre"
+  },
+  {
     "name": "Linux und Open Source Treff",
     "url": "https://openki.net/course/iCSJJJ8ZhTkJshJ6a/linux-und-open-source-treff",
     "postalCode": "8005",
