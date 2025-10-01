@@ -4236,6 +4236,23 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux-Präsentation",
+    "startDate": "2025-10-13T19:00:00+02:00",
+    "endDate": "2025-10-13T21:00:00+02:00",
+    "description": "Haben Sie schon einmal einen PC gesehen, auf dem Linux als Betriebssystem installiert ist? Nein? Aber Sie haben Interesse daran? Dann sind Sie hier richtig!",
+    "inLanguage": "de",
+    "url": "https://digitalcourage.de/termine/muenchen-linux-praesentation",
+    "streetAddress": "Sendlinger Str. 7 (Innenhof, JIZ)",
+    "postalCode": "80331",
+    "addressLocality": "München",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.13554,
+    "longitude": 11.57239,
+    "email": "ortsgruppe@muenchen.digitalcourage.de",
+    "estimatedCost": "Gegen Spende"
+  },
+  {
     "name": "Install'Party du Lion d'Or #3 Célebrons la fin de Windows 10",
     "startDate": "2025-10-14T10:00:00+02:00",
     "endDate": "2025-10-14T20:00:00+02:00",
@@ -4838,6 +4855,23 @@
     "longitude": 8.530270,
     "estimatedCost": "Gratis",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Linux-Installation",
+    "startDate": "2025-10-27T19:00:00+02:00",
+    "endDate": "2025-10-27T21:00:00+02:00",
+    "description": "Haben Sie Interesse daran, Linux als Betriebssystem auf Ihrem PC zu installieren? Wissen Sie nicht so richtig, wie das geht? Dann sind Sie hier richtig! – Anmeldung erbeten!",
+    "inLanguage": "de",
+    "url": "https://digitalcourage.de/termine/muenchen-linux-installationsparty",
+    "streetAddress": "Sendlinger Str. 7 (Innenhof, JIZ)",
+    "postalCode": "80331",
+    "addressLocality": "München",
+    "addressRegion": "Bayern",
+    "addressCountry": "DE",
+    "latitude": 48.13554,
+    "longitude": 11.57239,
+    "email": "ortsgruppe@muenchen.digitalcourage.de",
+    "estimatedCost": "Gegen Spende"
   },
   {
     "name": "St. Louis Unix Users Group -- New Linux Beginner Workshop (Online)",
