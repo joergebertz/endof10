@@ -637,21 +637,6 @@
     "estimatedCost": "300-400 CHF"
   },
   {
-    "name": "Contra La Obsolescencia",
-    "url": "https://www.instagram.com/contra_la_obsolescencia?igsh=Ym91Y3pvbWo5eXN0",
-    "streetAddress": "400 metros noroeste de Plaza Barcelona",
-    "postalCode": "506",
-    "addressLocality": "Tres Rios",
-    "addressRegion": "Tres Rios",
-    "addressCountry": "CR",
-    "latitude": 9.9147211,
-    "longitude": -83.9897081,
-    "email": "freefallen@tutanota.com",
-    "telephone": "50663511114",
-    "openingHours": "Mo-Th 10:00-16:00",
-    "estimatedCost": "Free"
-  },
-  {
     "name": "Comme une Forêt",
     "url": "https://commeuneforet.ch/",
     "streetAddress": "Le Planuit 8",
@@ -721,6 +706,21 @@
     "email": "endof10@abierta.cr",
     "telephone": "+50686081084",
     "openingHours": "Lun‑Vie 09:00-17:00",
+    "estimatedCost": "Free"
+  },
+  {
+    "name": "Contra La Obsolescencia",
+    "url": "https://www.instagram.com/contra_la_obsolescencia?igsh=Ym91Y3pvbWo5eXN0",
+    "streetAddress": "400 metros noroeste de Plaza Barcelona",
+    "postalCode": "506",
+    "addressLocality": "Tres Rios",
+    "addressRegion": "Tres Rios",
+    "addressCountry": "CR",
+    "latitude": 9.9147211,
+    "longitude": -83.9897081,
+    "email": "freefallen@tutanota.com",
+    "telephone": "50663511114",
+    "openingHours": "Mo-Th 10:00-16:00",
     "estimatedCost": "Free"
   },
   {
