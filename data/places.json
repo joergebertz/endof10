@@ -3465,6 +3465,21 @@
     "estimatedCost": "Free"
   },
   {
+    "name": "Premier Samedi du libre",
+    "description": "Tout est bénévole. On peut venir découvrir les logiciels libres. Installation de GNU/Linux, distributions Android, logiciel libres (y compris sous Android ou OS non libres). Résolution de problèmes avec un périphérique, logiciel libre, etc. Aide pour quitter services non libres (GMail, etc). Ateliers (Blender, auto-hébergement, Wikimedia, etc).",
+    "url": "https://samedis-du-libre.org/Premier-Samedi-du-Libre",
+    "streetAddress": "30 avenue Corentin Carriou",
+    "postalCode": "75019",
+    "addressLocality": "Paris",
+    "addressRegion": "Île de France",
+    "addressCountry": "FR",
+    "latitude": 48.895687,
+    "longitude": 2.387032,
+    "email": "ca@parinux.org",
+    "openingHours": "Premier Samedi du mois, 14h00 à 18h00. Annoncé avant sur parinux.org (si pas annoncé -> pas d'événement).",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "ICTech",
     "description": "La fin du support de Windows 10 est prévue pour le 14 octobre 2025. Pour maintenir la sécurité et optimiser les performances de votre ordinateur, n'hésitez pas à solliciter nos services.",
     "url": "https://www.ictech.io/",
