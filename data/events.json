@@ -1,5 +1,24 @@
 [
   {
+    "name": "Linux Install Party @ RepairCafé Werder",
+    "startDate": "2025-09-04T11:00:00+02:00",
+    "endDate": "2025-09-04T18:00:00+02:00",
+    "description": "Wir installieren gemeinsam Linux. Linux ausprobieren und installieren ab 13 Uhr. Informationsveranstaltung zu Betriebssystemen und Linux ab 11 Uhr in Deutsch. Bitte melden Sie sich ohne Notwendigkeit von persönlichen Daten unter folgendem Link an: https://docs.google.com/forms/d/e/1FAIpQLSeeOPC2PSkhc2q53TZou9-mY98fCKuNuTQuMOaonCEsV8qqIg/viewform - We install Linux together. Linux try-out & install session starting 1 p.m.. Info Seminar starting 11 a.m. held in german. Please register without need for personal data under the following address: https://docs.google.com/forms/d/e/1FAIpQLSeeOPC2PSkhc2q53TZou9-mY98fCKuNuTQuMOaonCEsV8qqIg/viewform",
+    "inLanguage": "de,en",
+    "url": "https://klimawerkstatt-linux.org/",
+    "streetAddress": "Luisenstraße 16",
+    "postalCode": "14542",
+    "addressLocality": "Werder(Havel)",
+    "addressRegion": "Brandenburg",
+    "addressCountry": "DE",
+    "latitude": 52.39528280997463,
+    "longitude": 12.926483860162463,
+    "email": "klimawerkstatt-linux@mailbox.org",
+    "telephone": "+493081456805",
+    "estimatedCost": "Kostenlos/Free (Spende optional / optional donation)",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Hackerspace Bielefeld e.V.",
     "startDate": "2025-03-29T12:00:00+01:00",
     "endDate": "2025-03-29T19:00:00+01:00",

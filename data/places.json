@@ -1,5 +1,21 @@
 [
   {
+    "name": "Halle36 e.V. Repair Cafe",
+    "description": "Repair Café in der Klimawerkstatt Werder. Häufig Helfende Anwesend, die bei Installation und Einrichtung von Linux unterstützen können. Gerne vorher per Mail oder telefonisch nachfragen ob jemand da sein wird. Möglichkeit zur freiwilligen Spende.<br>Repair Café at Klimawerkstatt Werder. Often helpers present who can assist with installing or configuring Linux. Contact beforehand via mail or telephone to find out whether someone english speaking with relevant knowledge will be present. Voluntary donations welcome.",
+    "url": "https://www.halle36.org/projekte/repair-cafe/",
+    "streetAddress": "Luisenstraße 16",
+    "postalCode": "14542",
+    "addressLocality": "Werder(Havel)",
+    "addressRegion": "Brandenburg",
+    "addressCountry": "DE",
+    "latitude": 52.39528280997463,
+    "longitude": 12.926483860162463,
+    "email": "klimawerkstatt-linux@mailbox.org",
+    "telephone": "+493081456805",
+    "openingHours": "Erster Samstag im Monat, 15-18 Uhr; Vorher nachfragen ob Linux-Kundige da sein werden.",
+    "estimatedCost": "Kostenlos/Free  (Spende optional / optional donation)"
+  },
+  {
     "name": "Montún - Facultad de Informática - Universidad Nacional del Comahue",
     "description": "Grupo de usuarios de GNU/Linux y Software Libre de la Facultad de Informática de la Universidad Nacional del Comahue de Neuquén capital. Busca fomentar el uso de sistemas libres en la comunidad universitaria y también a otras personas e instituciones interesadas. Linux/GNU user group from the public university called Universidad Nacional del Comahue at Neuquén. The goal is to promote free (as in freedom) system usage at the university community, and also to interested people and institutions.",
     "url": "https://montun.fi.uncoma.edu.ar/",
