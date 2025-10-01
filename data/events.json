@@ -3695,6 +3695,25 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Cyber-Goûter",
+    "startDate": "2025-10-01T17:00:00+02:00",
+    "endDate": "2025-10-01T20:00:00+02:00",
+    "description": "Viens bidouiller, apprendre et partager autour d’un goûter  Une fois par mois, on se retrouve pour parler de nos usages du numérique, bricoler et s’entraider. On peut être support pour installer Linux sur des PC.",
+    "inLanguage": "fr",
+    "url": "https://lenumerozero.info/%C2%A8-%E2%9C%AECyber-gouter-%E2%9C%AE-%C2%A8-7585",
+    "streetAddress": "43 Rue Michelet ",
+    "postalCode": "42000",
+    "addressLocality": "Saint-Étienne",
+    "addressRegion": "Auvergne Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.43189,
+    "longitude": 4.39059,
+    "email": "cybergouter@riseup.net",
+    "estimatedCost": "Gratuit",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+
+  },
+  {
     "name": "Linux installieren im Chaos Computer Club Freiburg",
     "startDate": "2025-10-01T18:00:00+02:00",
     "endDate": "2025-10-01T21:00:00+02:00",
@@ -4518,6 +4537,24 @@
     "longitude": 5.70510,
     "email": "contact@guilde.asso.fr",
     "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
+    "name": "Cyber-Goûter",
+    "startDate": "2025-10-22T17:00:00+02:00",
+    "endDate": "2025-10-22T20:00:00+02:00",
+    "description": "Viens bidouiller, apprendre et partager autour d’un goûter ! Une fois par mois, on se retrouve pour parler de nos usages du numérique, cricoler et s’entraider. On peut être support pour installer Linux sur des PC.",
+    "inLanguage": "fr",
+    "url":"https://lenumerozero.info/%C2%A8-%E2%9C%AECyber-gouter-%E2%9C%AE-%C2%A8-7585",
+    "streetAddress": "43 Rue Michelet ",
+    "postalCode": "42000",
+    "addressLocality": "Saint-Étienne",
+    "addressRegion": "Auvergne Rhône-Alpes",
+    "addressCountry": "FR",
+    "latitude": 45.43189,
+    "longitude": 4.39059,
+    "email": "cybergouter@riseup.net",
+    "estimatedCost": "Gratuit",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
