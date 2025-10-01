@@ -4001,6 +4001,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "End of Windows 10 Technical Support Session at BASE Bristol",
+    "startDate": "2025-10-08T19:00:00+01:00",
+    "endDate": "2025-10-08T21:00:00+01:00",
+    "description": "In this session we will explain the different Linux options available and provide support for you to switch to a more private and secure operating system without having to buy a new device.",
+    "inLanguage": "en",
+    "url": "https://basebristol.org/events/end-of-windows-10-technical-support-session/",
+    "streetAddress": "14 Robertson Road",
+    "postalCode": "BS5 6JY",
+    "addressLocality": "Bristol",
+    "addressRegion": "Bristol",
+    "addressCountry": "GB",
+    "latitude": 51.469625341210445,
+    "longitude": -2.5629613294994438,
+    "email": "digitalsecurity1312@proton.me",
+    "estimatedCost": "Free/donation",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux-Café Darmstadt - Backups",
     "startDate": "2025-10-09T15:00:00+02:00",
     "endDate": "2025-10-09T20:00:00+02:00",
