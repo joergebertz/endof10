@@ -4593,6 +4593,22 @@
     "estimatedCost": "kostenlos"
   },
   {
+    "name": "Linux-Install-Party der Datenpunks Bielefeld",
+    "startDate": "2025-10-19T15:30:00+02:00",
+    "endDate": "2025-10-19T19:00:00+02:00",
+    "description": "Linux Install Party der Datenpunks, bei Fragen post@datenpunks.de kontaktieren",
+    "inLanguage": "de",
+    "url": "https://datenpunks.de/linux-install-party/",
+    "streetAddress": "Rolandstraße 16",
+    "postalCode": "33615",
+    "addressLocality": "Bielefeld",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE",
+    "latitude": 52.0285652,
+    "longitude": 8.5227699,
+    "estimatedCost": "kostenlos (7€, falls USB-Stick mitgenommen werden soll)"
+  },
+  {
     "name": "Rencontre et atelier d'installation de Linux",
     "startDate": "2025-10-21T19:00:00+02:00",
     "endDate": "2025-10-21T21:00:00+02:00",
