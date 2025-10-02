@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-09-03 02:08+0000\n"
+"POT-Creation-Date: 2025-10-02 02:00+0000\n"
 "PO-Revision-Date: 2025-09-16 15:58+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: French <French <kde-francophone@kde.org>>\n"
@@ -973,18 +973,22 @@ msgid "Geoffrey Teale (Website)"
 msgstr "Geoffrey Teale (Site Internet)"
 
 #: content/team.md:29
+msgid "Aaron Wey (Technical Support)"
+msgstr ""
+
+#: content/team.md:30
 msgid "Gerardo Zamudio (Outreach)"
 msgstr "Gerardo Zamudio (Outreach)"
 
-#: content/team.md:30
+#: content/team.md:31
 msgid "KDE Translation Teams"
 msgstr "Les équipes de traduction de KDE"
 
-#: content/team.md:31
+#: content/team.md:32
 msgid "*and many more!*"
 msgstr "*et de nombreuses autres personnes ! *"
 
-#: content/team.md:33
+#: content/team.md:34
 msgid ""
 "Have you contributed to the project but your name is missing from this page? "
 "Contact the End Of 10 team, include a link to confirm your contributions, "
