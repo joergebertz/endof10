@@ -4502,6 +4502,23 @@
     "estimatedCost": "Spendenbasis"
   },
   {
+    "name": "Linux Presentation Day 2025.2 (LPD) - Computerclub Itzehoe e.V.",
+    "startDate": "2025-05-31T11:00:00+02:00",
+    "endDate": "2025-05-31T17:00:00+02:00",
+    "description": "Wir zeigen Menschen Linux am Linux Presentation Day 2025.2.",
+    "inLanguage": "de",
+    "url": "https://www.cciz.de/2025/10/linux-presentation-day-2025-2-lpd/",
+    "streetAddress": "Carl-Stein-Straße 32",
+    "postalCode": "25524",
+    "addressLocality": "Itzehoe",
+    "addressRegion": "Schleswig-Holstein",
+    "addressCountry": "DE",
+    "latitude": 53.938027,
+    "longitude": 9.501935,
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Installe partie GNU/Linux",
     "startDate": "2025-10-18T10:00:00+02:00",
     "endDate": "2025-10-18T17:30:00+02:00",
