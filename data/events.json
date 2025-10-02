@@ -4966,6 +4966,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Installationsworkshop, 14pm to 17pm CEST (UTC+2)",
+    "startDate": "2025-11-01T14:00:00+02:00",
+    "endDate": "2025-11-01T17:00:00+02:00",
+    "description": "Gib deinem Rechner eine zweite Chance und installiere mit uns Linux.",
+    "inLanguage": "de",
+    "url": "https://ow-gernsheim.de/typography/workshops",
+    "streetAddress": "Bleichstrasse 27",
+    "postalCode": "64579",
+    "addressLocality": "Gernsheim",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE",
+    "latitude": 49.749511,
+    "longitude": 8.485552,
+    "email": "info@ow-gernsheim.de",
+    "telephone": "+4962581318330",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux Install @ Abingdon Library",
     "startDate": "2025-11-01T11:00:00+00:00",
     "endDate": "2025-11-01T15:00:00+00:00",
