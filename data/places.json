@@ -2693,6 +2693,21 @@
     "openingHours": "kokkuleppel / by agreement",
     "estimatedCost": "esimene konsultatsioon tasuta / First consultation free. Pakume ka tasulisi teenuseid, kes võtavad Linuxi kasutusele. / We also offer paid services moving to Linux."
   },
+  { 
+    "name": "Medialab Invisible - La Casa Invisible", 
+    "description": "Espacio de activismo digital, cultura libre y cacharreo en Málaga", 
+    "url": "https://lainvisible.net/", 
+    "streetAddress": "C/ Nosquera nº 11", 
+    "postalCode": "29008",
+    "addressLocality": "MÁLAGA", 
+    "addressRegion": "Andalucia", 
+    "addressCountry": "ES", 
+    "latitude": 36.72291903773881, 
+    "longitude": -4.422692467185399, 
+    "email": "medialab@lainvisible.net", 
+    "openingHours": "Todos los días",  
+    "estimatedCost": "Donación de 10€-30€, gratis para gente no pudiente."
+  },
   {
     "name": "OSLUZ - Oficina de Software Libre de la Universidad de Zaragoza",
     "url": "https://osluz.unizar.es",
