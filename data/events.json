@@ -4877,6 +4877,22 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Cryptoparty Tübingen in Kooperation mit den Linux-User-Groups Reutlingen und Tübingen",
+    "startDate": "2025-10-25T10:30:00+02:00",
+    "endDate": "2025-10-25T13:30:00+02:00",
+    "description": "Linux Install Party",
+    "inLanguage": "de",
+    "url": "https://cryptoparty-tuebingen.de/",
+    "streetAddress": "Stadtbücherei Tübingen, Nonnengasse 19",
+    "postalCode": "72070",
+    "addressLocality": "Tübingen",
+    "addressRegion": "Baden-Württemberg",
+    "addressCountry": "DE",
+    "latitude": 48.522379,
+    "longitude": 9.055803,
+    "estimatedCost": "kostenlos"
+  },
+  {
     "name": "ComputerCafe Stuttgart Kaltental",
     "startDate": "2025-10-25T12:00:00+02:00",
     "endDate": "2025-10-25T17:30:00+02:00",
