@@ -4093,6 +4093,25 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Linux Repair Event in Delft",
+    "startDate": "2025-10-11T11:00:00+02:00",
+    "endDate": "2025-10-11T14:00:00+02:00",
+    "description": "We install Linux together.",
+    "inLanguage": "nl",
+    "url": "https://repaircafedelft.nl/red-je-oude-pc-of-laptop/",
+    "streetAddress": "Papsouwselaan 224",
+    "postalCode": "2624EG",
+    "addressLocality": "Delft",
+    "addressRegion": "Zuid-Holland",
+    "addressCountry": "NL",
+    "latitude": 51.99998491080341,
+    "longitude": 4.35359438403132,
+    "email": "info@repaircafedelft.nl",
+    "openingHours": "See schedule on site",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://repaircafedelft.nl/red-je-oude-pc-of-laptop/"
+  },
+  {
     "name": "Chaos Computer Club Basel - Linux-Installations-Workshop",
     "startDate": "2025-10-11T14:00:00+02:00",
     "endDate": "2025-10-11T18:00:00+02:00",

@@ -4806,6 +4806,21 @@
     "estimatedCost": "89€"
   },
   {
+    "name": "Repair Cafe Delft",
+    "description": "The Delft Repair Cafe supports the community with repairs",
+    "url": "https://repaircafedelft.nl/",
+    "streetAddress": "Papsouwselaan 224",
+    "postalCode": "2624EG",
+    "addressLocality": "Delft",
+    "addressRegion": "Zuid-Holland",
+    "addressCountry": "NL",
+    "latitude": 51.99998491080341,
+    "longitude": 4.35359438403132,
+    "email": "info@repaircafedelft.nl",
+    "openingHours": "1st & 3rd Sa of the month",
+    "estimatedCost": "Free"
+  },
+  {
     "name": "(un)Repair Cafe",
     "description": "We komen elke tweede donderdagavond bijeen in de Catu Squat aan de Catullusweg in Rotterdam. We helpen je graag met het installeren van Linux.<br>We meet every second Thursday evening at the Catu Squat in Catullusweg, Rotterdam. We are happy to support with linux installations.",
     "url": "https://unrepair.klank.school/",
