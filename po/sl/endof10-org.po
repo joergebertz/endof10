@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-10-02 02:00+0000\n"
-"PO-Revision-Date: 2025-09-08 10:41+0200\n"
+"PO-Revision-Date: 2025-10-02 07:06+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Poedit 3.7\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -248,7 +248,7 @@ msgid ""
 msgstr ""
 "Obrnite se na servisne centre in neodvisne računalniške trgovine [ki "
 "ponujajo podporo za Linux](https://endof10.org/faq#is-there-any-way-at-all-i-"
-"can-offer-linux-support-as-an-individual) in jih povežite z nami."
+"can-offer-linux-support-as-an-individual) in jih povežite z nami"
 
 #: content/contribute.md:31
 msgid ""
@@ -258,7 +258,7 @@ msgid ""
 msgstr ""
 "[Organizirajte dogodek namestitve](https://endof10.org/faq#how-do-i-organize-"
 "an-install-party) ali [ustanovite Repair Cafe](https://endof10.org/faq#how-"
-"do-i-organize-a-repair-cafe?) in nas o tem obvestite."
+"do-i-organize-a-repair-cafe?) in nas o tem obvestite"
 
 #: content/contribute.md:32
 msgid ""
@@ -930,7 +930,7 @@ msgstr "Geoffrey Teale (Spletišče)"
 
 #: content/team.md:29
 msgid "Aaron Wey (Technical Support)"
-msgstr ""
+msgstr "Aaron Wey (Tehnična podpora)"
 
 #: content/team.md:30
 msgid "Gerardo Zamudio (Outreach)"

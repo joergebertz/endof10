@@ -944,7 +944,7 @@ msgstr "Geoffrey Teale (Web sitesi)"
 
 #: content/team.md:29
 msgid "Aaron Wey (Technical Support)"
-msgstr ""
+msgstr "Aaron Wey (Teknik destek)"
 
 #: content/team.md:30
 msgid "Gerardo Zamudio (Outreach)"

@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: websites-endof10-org 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-10-02 02:00+0000\n"
-"PO-Revision-Date: 2025-09-03 11:37+0200\n"
+"PO-Revision-Date: 2025-10-02 12:20+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Lokalize 25.08.1\n"
 
 #: config.yaml:0 content/_index.md:0
 msgid "End of 10"
@@ -939,7 +939,7 @@ msgstr "Geoffrey Teale (Website)"
 
 #: content/team.md:29
 msgid "Aaron Wey (Technical Support)"
-msgstr ""
+msgstr "Aaron Wey (Technische ondersteuning)"
 
 #: content/team.md:30
 msgid "Gerardo Zamudio (Outreach)"

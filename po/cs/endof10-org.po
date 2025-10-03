@@ -273,33 +273,23 @@ msgid ""
 msgstr ""
 
 #: content/contribute.md:35
-#, fuzzy
-#| msgid "Translate the website (more below), campaign materials, etc."
 msgid "Translate the website (more below), promotional materials, etc."
-msgstr "Překládat tuto webovou stránku (víc níže), materiály kampaně, atd."
+msgstr ""
 
 #: content/contribute.md:36
-#, fuzzy
-#| msgid ""
-#| "Volunteer with FOSS communities participating in the campaign (improving "
-#| "documentation, software debugging, design)"
 msgid ""
 "Volunteer with [FOSS communities](https://endof10.org/#supporters) "
 "participating in the campaign (improving documentation, software debugging, "
 "design)"
 msgstr ""
-"Dělat dobrovolnickou práci FOSS komunity v kampani (vylepšování dokumentace, "
-"ladění softwaru, návrh)"
 
 #: content/contribute.md:38
 msgid "\\<your ideas\\>"
 msgstr "\\<vaše nápady\\>"
 
 #: content/contribute.md:40
-#, fuzzy
-#| msgid "Which communication platforms does the End Of 10 campaign use?"
 msgid "Which communication platforms do the End Of 10 campaign organizers use?"
-msgstr "Které komunikační platformy v End Of 10 používáme?"
+msgstr ""
 
 #: content/contribute.md:42
 msgid ""
@@ -324,10 +314,8 @@ msgid ""
 msgstr ""
 
 #: content/contribute.md:50
-#, fuzzy
-#| msgid "Mailing list: https://lists.posteo.de/listinfo/endof10"
 msgid "Mastodon: https://floss.social/@endof10"
-msgstr "E-mailová konference: https://lists.posteo.de/listinfo/endof10"
+msgstr ""
 
 #: content/contribute.md:52
 msgid "How can I help with the translation of the endof10.org website?"
@@ -1042,117 +1030,3 @@ msgstr "NEJNOVĚJŠÍ<br> SOFTWARE"
 #: i18n/en.yaml:0
 msgid "YOUR OLD<br>COMPUTER"
 msgstr "VÁŠ STARÝ<BR>POČÍTAČ"
-
-#~ msgid ""
-#~ "Put repair cafes and independent computer shops offering Linux support in "
-#~ "touch with us"
-#~ msgstr ""
-#~ "Zprostředkovat nám kontakt opravářské kavárny nebo nezávislého obchodu s "
-#~ "počítači nabízející Linux"
-
-#~ msgid "Organize an installation event and let us know about it"
-#~ msgstr "Zorganizovat instalační akci a dát nám o tom vědět"
-
-#~ msgid ""
-#~ "Design materials for new users such as guides, promotional flyers, etc."
-#~ msgstr ""
-#~ "Navrhovat materiály pro nové uživatele jako příručky, propagační letáky, "
-#~ "atd."
-
-#~ msgid ""
-#~ "Distribute materials in cafes, shops, universities, schools in your area"
-#~ msgstr ""
-#~ "Distribuovat materiály v kavárnách, obchodech, univerzitách a školách ve "
-#~ "vaší oblasti"
-
-#~ msgid ""
-#~ "Boost the campaign's online presence by sharing our social media posts"
-#~ msgstr ""
-#~ "Posílit přítomnost naší online kampaně sdílením našich příspěvků na "
-#~ "sociálních sítích"
-
-#~ msgid "Is the campaign active on social media?"
-#~ msgstr "Je tato kampaň aktivní na sociálních sítích?"
-
-#~ msgid ""
-#~ "We are on the Fediverse! Follow our Mastodon account and boost our posts: "
-#~ "https://floss.social/@endof10"
-#~ msgstr ""
-#~ "Jsme na Fediversu! Sledujte náš účet na Mastodonu a boostněte naše "
-#~ "příspěvky: https://floss.social/@endof10"
-
-#~ msgid ""
-#~ "Do you already have a flyer/poster advertising the End Of 10 campaign?"
-#~ msgstr "Máte už leták/plakát upozorňující na kampaň End Of 10?"
-
-#~ msgid "You can find a leaflet in various languages here:"
-#~ msgstr "Naše letáky v různých jazycích najdete zde:"
-
-#~ msgid ""
-#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
-#~ "leaflets"
-#~ msgstr ""
-#~ "https://invent.kde.org/teams/eco/opt-green/-/tree/master/materials/"
-#~ "leaflets"
-
-#~ msgid "We are working on posters. Check here again soon."
-#~ msgstr "Také pracujeme na plakátech. Brzy se sem přijďte podívat znovu."
-
-#~ msgid "Why isn't \\<INSERT FAVORITE DISTRO\\> promoted on the website?"
-#~ msgstr ""
-#~ "Proč na této stránce není propagována distribuce \\<SEM VLOŽTE OBLÍBENOU "
-#~ "DISTRIBUCI\\>?"
-
-#~ msgid ""
-#~ "The End Of 10 website and outreach are intentionally distro-agnostic. The "
-#~ "goal is to speak as a big FOSS family. We want the campaign and "
-#~ "activities to represent all of our communities."
-#~ msgstr ""
-#~ "Webová stránka End Of 10 a její dosah je záměrně nezávislý na "
-#~ "distribucích. Náš cíl je hovořit za celou velkou rodinu FOSS. Chceme tuto "
-#~ "kampaň a související aktivity dělat tak, abychom reprezentovali všechny "
-#~ "naše komunity."
-
-#~ msgid ""
-#~ "Does distro-agnostic mean FOSS communities cannot promote their own work?"
-#~ msgstr ""
-#~ "Znamená nezávislost na distribucích to, že FOSS komunity nemohou "
-#~ "propagovat svou vlastní práci?"
-
-#~ msgid ""
-#~ "Individual FOSS communities are welcome to promote their own work in the "
-#~ "context of the campaign, with two caveats: (i) it must be clear you are "
-#~ "speaking for your community and not the campaign, and (ii) you must not "
-#~ "speak negatively about the work of other communities."
-#~ msgstr ""
-#~ "Jednotlivé FOSS komunity jsou zvány k propagování jejich vlastní práce v "
-#~ "kontextu této kampaně za dodržení těchto podmínek: (i) musí to být jasné, "
-#~ "že mluvíte o vaší komunitě a ne o této kampaní a (ii) nesmíte negativně "
-#~ "hovořit o práci jiných komunit."
-
-#~ msgid ""
-#~ "For example, one of the planned activities is a \"Lists of 10\" social "
-#~ "media campaign with the hashtag `#EndOf10`. In this context:"
-#~ msgstr ""
-#~ "Například jedna z plánovaných aktivit je kampaň \"Seznamy desítek\" se "
-#~ "štítkem `#EndOf10`. V tomto kontextu:"
-
-#~ msgid ""
-#~ "The official End Of 10 social media account remains as neutral as "
-#~ "possible (e.g., \"10 reasons to switch to Linux\") and does not promote "
-#~ "any specific distro."
-#~ msgstr ""
-#~ "Oficiální účet End Of 10 na sociálních médiích zůstává co možná nejvíce "
-#~ "neutrální (např. \"10 důvodů proč přejít na Linux\") a nepropaguje žádnou "
-#~ "konkrétní distribuci."
-
-#~ msgid ""
-#~ "Your community does outreach on social media with a \"10 reasons to "
-#~ "switch to \\<YOUR PROJECT\\>\" with the `#EndOf10` hashtag. In the list "
-#~ "of reasons you promote your own work. However, it would be unacceptable "
-#~ "to speak negatively about any other FOSS community's work."
-#~ msgstr ""
-#~ "Komunity mají na sociálních sítích dosah pomocí \"Deset důvodů přejít na "
-#~ "\\<VÁŠ PROJEKT\\>\" společně se štítkem `#EndOf10`. V seznamu důvodů "
-#~ "propagujte vaši vlastní práci. Avšak je nepřijatelné, abyste negativně "
-#~ "mluvili o práci jiné FOSS komunity."
