@@ -12,7 +12,7 @@ Microsoft has changed its tune several times this year and they are now offering
 
 None of those options are really free, are they?
 
-The good news is that the End Of 10 campaign does not need to end either, not yet! For those Windows 10 users who haven't already, there's time to do the last Windows update in your life — install Linux!
+The good news is that the End Of 10 campaign does not need to end either, not yet! For those Windows 10 users who haven't already, there's time to do the last Windows update in your life — upgrade to Linux!
 
 If you make the change now you won't need to link your computer to a Microsoft account, pay Reward Points, upload your private data to corporate servers, or waste your hard-earned money on unnecessary fees.
 
