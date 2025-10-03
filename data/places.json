@@ -3817,6 +3817,22 @@
     "estimatedCost": "À la carte"
   },
   {
+    "name": "Gatekeeper Technology Ltd.",
+    "description": "Local Linux-only business",
+    "url": "https://www.gatekeeper.ltd.uk/endof10/",
+    "streetAddress": "1 Sedgwick St.",
+    "postalCode": "CB1 3AJ",
+    "addressLocality": "Cambridge",
+    "addressRegion": "Cambridgeshire",
+    "addressCountry": "GB",
+    "latitude": 52.19809,
+    "longitude": 0.14422,
+    "email": "endof10@gatekeeper.ltd.uk",
+    "telephone": "+441223704038",
+    "openingHours": "by appointment",
+    "estimatedCost": "Donation"
+  },
+  {
     "name": "Wilde IT",
     "url": "https://wilde-it.co.uk",
     "streetAddress": "Staplake Road",
