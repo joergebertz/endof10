@@ -3984,6 +3984,24 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
   },
   {
+    "name": "Novinarska konferenca v okviru kampanje Konec10",
+    "startDate": "2025-10-07T11:55:00+02:00",
+    "endDate": "2025-10-07T12:55:00+02:00",
+    "description": "Part of endof10 campaign",
+    "inLanguage": "sl",
+    "url": "https://dogodki.kompot.si/events/5781cc69-9c9e-40e0-89a6-feaeb7f0b90b",
+    "streetAddress": "Kersnikova ulica 2",
+    "postalCode": "1000",
+    "addressLocality": "Ljubljana",
+    "addressRegion": "Ljubljana",
+    "addressCountry": "SI",
+    "latitude": 46.067020,
+    "longitude": 14.522059,
+    "email": "info@kompot.si",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "EndOf10 - Linux auf deinem Computer",
     "startDate": "2025-10-07T16:30:00+02:00",
     "endDate": "2025-10-07T18:30:00+02:00",
