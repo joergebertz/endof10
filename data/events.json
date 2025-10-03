@@ -4750,6 +4750,25 @@
     "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode"
   },
   {
+    "name": "Linux Day 2025 - South Tyrol",
+    "startDate": "2025-10-25T09:00:00+02:00",
+    "endDate": "2025-10-25T13:00:00+02:00",
+    "description": "EndOf10, i.e. the end of hardware planned obsolescence, will be celebrated with the help of FUSS GNU/Linux and lots of Free Software at the Linux Day 2025 - South Tyrol. Organized by the Linux User Group Bozen-Bolzano-Bulsan (LUGBZ), the FUSS Project, the SwapToLearn-Helfergruppe (Vinzenzgemeinschaft), PC-Doktor-Bozen and the Polo Culturale Terraferma.",
+    "inLanguage": "en",
+    "url": "https://fuss.bz.it/post/2025-10-25_linuxday-2025/",
+    "streetAddress": "Sala Culturale 'Finetto', Piazza Don Bosco 21 - Don-Bosco-Platz 21",
+    "postalCode": "39100",
+    "addressLocality": "Bolzano/Bozen",
+    "addressRegion": "South Tyrol",
+    "addressCountry": "IT",
+    "latitude": 46.489341,
+    "longitude": 11.324820,
+    "email": "info@fuss.bz.it",
+    "telephone": "+390471411371",
+    "estimatedCost": "Free",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"
+  },
+  {
     "name": "Linux Day Palermo by Sputnix.it",
     "startDate": "2025-10-25T09:00:00+02:00",
     "endDate": "2025-10-25T19:00:00+02:00",
